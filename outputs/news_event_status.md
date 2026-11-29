@@ -1,10 +1,10 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-11-28T20:06:47.560337+00:00`
+- generated_at: `2026-11-29T20:34:42.254075+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `7`
-- event_detection_confidence: `69`
+- major_event_count: `10`
+- event_detection_confidence: `72`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
 - narrative_direction: `supports_risk_expansion`
@@ -27,25 +27,73 @@
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: MSF charity condemns Israeli drone strike that killed two staff outside Gaza clinic - Reuters
+- headline: Yemen's Houthis say they attacked Saudi Arabia's Jeddah port - Reuters
 - source: Reuters
-- published_at: `2026-11-28T17:02:37+00:00`
+- published_at: `2026-11-29T20:13:53+00:00`
 - importance_score: `100`
 - confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Iran's flogging of singer was warning from anxious hardliners, insiders say - Reuters
+- headline: Yemen war can end 'tomorrow' if Houthis come to the table, Saudi-led coalition official says - Reuters
 - source: Reuters
-- published_at: `2026-11-28T07:14:00+00:00`
+- published_at: `2026-11-29T19:00:29+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Jordan's Court of Cassation upholds death sentences for perpetrators of deadly church attack - Reuters
+- source: Reuters
+- published_at: `2026-11-29T17:39:21+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Myanmar military strikes kill dozens in Rakhine and Kayah states, residents say - Reuters
+- source: Reuters
+- published_at: `2026-11-29T08:21:50+00:00`
 - importance_score: `100`
 - confidence: `medium`
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Son of Hamas chief survives Israeli strike, Hamas says - Reuters
+- headline: SpaceX says Washington Post reporting Iran used Starlink to attacks US forces is 'patently false' - Reuters
 - source: Reuters
-- published_at: `2026-11-27T23:26:36+00:00`
+- published_at: `2026-11-28T23:27:00+00:00`
+- importance_score: `100`
+- confidence: `medium`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Saudi Arabia intercepts missiles as Houthis claim attacks on Riyadh airport, energy sites - Reuters
+- source: Reuters
+- published_at: `2026-11-28T22:43:55+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: UK pensions department says cyberattack hit services, payments unaffected - Reuters
+- source: Reuters
+- published_at: `2026-11-28T17:22:34+00:00`
+- importance_score: `100`
+- confidence: `medium`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: MSF charity condemns Israeli drone strike that killed two staff outside Gaza clinic - Reuters
+- source: Reuters
+- published_at: `2026-11-28T17:02:37+00:00`
+- importance_score: `100`
+- confidence: `medium`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Iran's flogging of singer was warning from anxious hardliners, insiders say - Reuters
+- source: Reuters
+- published_at: `2026-11-28T14:26:44+00:00`
 - importance_score: `100`
 - confidence: `medium`
 
@@ -54,29 +102,5 @@
 - headline: The doctor, the patient and the smartwatch: What physicians think of the third voice at your appointment
 - source: CNBC
 - published_at: `2026-11-28T13:00:02+00:00`
-- importance_score: `85`
-- confidence: `medium`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: US disables ship trying to leave Iran, as Tehran vows to confront blockade - Reuters
-- source: Reuters
-- published_at: `2026-11-27T20:06:57+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Trump and NATO chief urge Russia to avoid actions that widen Ukraine war - Reuters
-- source: Reuters
-- published_at: `2026-11-27T11:13:46+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Norse Atlantic files for bankruptcy, halts flights as Iran war drives up fuel costs - Reuters
-- source: Reuters
-- published_at: `2026-11-27T07:39:00+00:00`
-- importance_score: `99`
+- importance_score: `79`
 - confidence: `medium`
