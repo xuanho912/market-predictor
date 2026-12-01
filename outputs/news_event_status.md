@@ -1,14 +1,14 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-01T02:09:24.234104+00:00`
+- generated_at: `2026-12-01T09:28:07.592910+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `2`
-- event_detection_confidence: `77`
+- major_event_count: `5`
+- event_detection_confidence: `74`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
 - narrative_direction: `supports_risk_expansion`
-- narrative_strength: `67`
+- narrative_strength: `100`
 - price_reaction_confirmed: `False`
 - confirmation_score: `25`
 
@@ -27,11 +27,35 @@
 
 ### geopolitical_risk_escalation / risk_off
 
+- headline: US strikes vessel in Caribbean, killing six - Reuters
+- source: Reuters
+- published_at: `2026-12-01T00:29:00+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: SpaceX, others cut from Golden Dome software contracts, Bloomberg News reports - Reuters
+- source: Reuters
+- published_at: `2026-11-30T21:50:14+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Saudi-led coalition says Yemen's Houthis attacked gas facility - Reuters
+- source: Reuters
+- published_at: `2026-11-30T21:27:08+00:00`
+- importance_score: `100`
+- confidence: `medium`
+
+### geopolitical_risk_escalation / risk_off
+
 - headline: Assad adviser wanted over 2013 chemical attacks arrested in Beirut, sources say - Reuters
 - source: Reuters
 - published_at: `2026-11-30T18:47:37+00:00`
 - importance_score: `100`
-- confidence: `high`
+- confidence: `medium`
 
 ### geopolitical_risk_escalation / risk_off
 
@@ -39,4 +63,4 @@
 - source: CNBC
 - published_at: `2026-11-30T18:42:50+00:00`
 - importance_score: `100`
-- confidence: `high`
+- confidence: `medium`

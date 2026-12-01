@@ -1,6 +1,6 @@
 # Historical Replay Benchmark
 
-Generated at: `2026-12-01T02:09:35.644766+00:00`
+Generated at: `2026-12-01T09:28:19.523973+00:00`
 Validation type: `historical_replay`
 Status: `research_evaluation_only_not_forward_validation`
 Sample size: `80`
@@ -260,12 +260,12 @@ Overfit warning: `{'level': 'medium', 'reasons': ['high signal confirmation is m
 - 60d: sample `80`, primary_hit `0.55`, primary_closer `0.55`, primary_mae `0.089609`, avg `-0.000947`, median `-0.006884`
 
 ### options_conflicted
-- sample_size: `80`
-- 3d: sample `80`, primary_hit `0.525`, primary_closer `0.525`, primary_mae `0.023873`, avg `0.001469`, median `-0.003137`
-- 5d: sample `80`, primary_hit `0.5`, primary_closer `0.575`, primary_mae `0.027059`, avg `0.00117`, median `-4.9e-05`
-- 10d: sample `80`, primary_hit `0.525`, primary_closer `0.5875`, primary_mae `0.031714`, avg `0.007104`, median `-0.001965`
-- 20d: sample `80`, primary_hit `0.475`, primary_closer `0.4625`, primary_mae `0.057893`, avg `0.009366`, median `0.005521`
-- 60d: sample `80`, primary_hit `0.55`, primary_closer `0.55`, primary_mae `0.089609`, avg `-0.000947`, median `-0.006884`
+- sample_size: `0`
+- 3d: sample `0`, primary_hit `None`, primary_closer `None`, primary_mae `None`, avg `None`, median `None`
+- 5d: sample `0`, primary_hit `None`, primary_closer `None`, primary_mae `None`, avg `None`, median `None`
+- 10d: sample `0`, primary_hit `None`, primary_closer `None`, primary_mae `None`, avg `None`, median `None`
+- 20d: sample `0`, primary_hit `None`, primary_closer `None`, primary_mae `None`, avg `None`, median `None`
+- 60d: sample `0`, primary_hit `None`, primary_closer `None`, primary_mae `None`, avg `None`, median `None`
 
 ### flow_confirmed
 - sample_size: `0`

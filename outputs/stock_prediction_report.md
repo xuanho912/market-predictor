@@ -1,6 +1,6 @@
 # Stock Prediction Report
 
-Generated at: `2026-12-01T02:09:36.164878+00:00`
+Generated at: `2026-12-01T09:28:20.059986+00:00`
 Model version: `stock_baseline_v1`
 
 This module extends the dashboard to watchlist stocks. It is not a trading system and does not produce execution instructions.
@@ -25,9 +25,9 @@ This module extends the dashboard to watchlist stocks. It is not a trading syste
 - primary: `stock_downside_continuation` / `32.3%`
 - secondary: `stock_failed_bounce` / `18.7%`
 - risk: `stock_event_risk` / `14.9%`
-- stock_confluence_score: `43.05` / `weak`
-- stock_alpha_score_v1: `25.5` / `weak_or_no_alpha_edge`
-- 20d_outperformance_probability: `31.6%`
+- stock_confluence_score: `42.87` / `weak`
+- stock_alpha_score_v1: `23.5` / `weak_or_no_alpha_edge`
+- 20d_outperformance_probability: `30.8%`
 - 60d_expected_return: `-4.2%`
 - risk_reward_ratio: `0.5`
 - strongest_alert: `Stock Breakdown Warning` / `WARNING` / `62.71`
@@ -83,7 +83,7 @@ This module extends the dashboard to watchlist stocks. It is not a trading syste
 - primary: `stock_downside_continuation` / `38.8%`
 - secondary: `stock_failed_bounce` / `16.4%`
 - risk: `stock_event_risk` / `11.9%`
-- stock_confluence_score: `34.54` / `weak`
+- stock_confluence_score: `37.67` / `weak`
 - stock_alpha_score_v1: `0` / `weak_or_no_alpha_edge`
 - 20d_outperformance_probability: `12.6%`
 - 60d_expected_return: `-5.4%`
@@ -112,12 +112,12 @@ This module extends the dashboard to watchlist stocks. It is not a trading syste
 - primary: `stock_downside_continuation` / `28.2%`
 - secondary: `stock_failed_bounce` / `23.5%`
 - risk: `stock_event_risk` / `11.0%`
-- stock_confluence_score: `29.53` / `weak`
+- stock_confluence_score: `31.55` / `weak`
 - stock_alpha_score_v1: `27.5` / `weak_or_no_alpha_edge`
 - 20d_outperformance_probability: `44.5%`
 - 60d_expected_return: `-1.9%`
 - risk_reward_ratio: `0.48`
-- strongest_alert: `Stock Failed Bounce Risk` / `NO_ALERT` / `36.5`
+- strongest_alert: `Stock Breakdown Warning` / `NO_ALERT` / `33.74`
 - historical_analog_support: `supportive` / samples `10`
 - validation_status: `not_yet_validated`
 
