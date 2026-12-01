@@ -1,10 +1,10 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-01T11:44:42.858315+00:00`
+- generated_at: `2026-12-01T17:27:51.517158+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `7`
-- event_detection_confidence: `75`
+- major_event_count: `6`
+- event_detection_confidence: `80`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
 - narrative_direction: `supports_risk_expansion`
@@ -27,9 +27,25 @@
 
 ### geopolitical_risk_escalation / risk_off
 
+- headline: Iran will soon carry out plans to counter US blockade, Guards' navy official says - Reuters
+- source: Reuters
+- published_at: `2026-12-01T15:55:47+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
 - headline: Israel committed war crimes of murder and forcible transfer in Lebanon, UN investigation says - Reuters
 - source: Reuters
-- published_at: `2026-12-01T10:36:41+00:00`
+- published_at: `2026-12-01T12:01:14+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Russian missile and drone strikes kill four in Kyiv - Reuters
+- source: Reuters
+- published_at: `2026-12-01T11:31:55+00:00`
 - importance_score: `100`
 - confidence: `high`
 
@@ -43,40 +59,16 @@
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: US strikes vessel in Caribbean, killing six - Reuters
+- headline: Canada imposes sanctions on Russia's missile programme - Reuters
 - source: Reuters
-- published_at: `2026-12-01T00:29:00+00:00`
+- published_at: `2026-12-01T07:20:00+00:00`
 - importance_score: `100`
 - confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: SpaceX, others cut from Golden Dome software contracts, Bloomberg News reports - Reuters
+- headline: Russian strike kills a man in Ukraine's Zaporizhzhia, governor says - Reuters
 - source: Reuters
-- published_at: `2026-11-30T21:50:14+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Saudi-led coalition says Yemen's Houthis attacked gas facility - Reuters
-- source: Reuters
-- published_at: `2026-11-30T21:27:08+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Assad adviser wanted over 2013 chemical attacks arrested in Beirut, sources say - Reuters
-- source: Reuters
-- published_at: `2026-11-30T18:47:37+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Netflix taps seasoned WBD execs for new film label
-- source: CNBC
-- published_at: `2026-11-30T18:42:50+00:00`
+- published_at: `2026-12-01T04:30:00+00:00`
 - importance_score: `100`
 - confidence: `medium`

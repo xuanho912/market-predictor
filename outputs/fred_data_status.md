@@ -1,6 +1,6 @@
 # FRED Data Status
 
-Generated at: `2026-12-01T11:44:55.373607Z`
+Generated at: `2026-12-01T17:28:04.889624Z`
 
 ## Provider
 
@@ -8,7 +8,7 @@ Generated at: `2026-12-01T11:44:55.373607Z`
 - provider available: `True`
 - fallback used: `False`
 - rate limited: `False`
-- successful series: `IG_OAS, BAA_SPREAD, HY_OAS, DGS2, DGS10, DGS3MO, RECESSION, DFII10, FINANCIAL_STRESS`
+- successful series: `BAA_SPREAD, DGS10, HY_OAS, IG_OAS, DGS2, DGS3MO, FINANCIAL_STRESS, DFII10, RECESSION`
 - failed series: `none`
 
 ## Series
@@ -21,8 +21,8 @@ Generated at: `2026-12-01T11:44:55.373607Z`
 | DGS2 | DGS2 | True | 2026-11-27 | 4.69 | fred-api | False |  |
 | DGS3MO | DGS3MO | True | 2026-11-27 | 4.35 | fred-api | False |  |
 | FINANCIAL_STRESS | STLFSI4 | True | 2026-11-20 | -0.0697 | fred-api | True |  |
-| HY_OAS | BAMLH0A0HYM2 | True | 2026-11-27 | 3.68 | fred-api | False |  |
-| IG_OAS | BAMLC0A0CM | True | 2026-11-27 | 0.97 | fred-api | False |  |
+| HY_OAS | BAMLH0A0HYM2 | True | 2026-11-30 | 3.6 | fred-api | False |  |
+| IG_OAS | BAMLC0A0CM | True | 2026-11-30 | 0.96 | fred-api | False |  |
 | RECESSION | USREC | True | 2026-10-01 | 0.0 | fred-api | True |  |
 
 ## Data Completeness Effect
@@ -37,10 +37,10 @@ Generated at: `2026-12-01T11:44:55.373607Z`
 
 | symbol | edge without | edge with | primary without | primary with | risk expansion delta | failed bounce delta |
 |---|---|---|---|---|---:|---:|
-| SPY | MODERATE_EDGE | RISK_WARNING | bounce_path | bounce_path | 0.1477 | 0.0669 |
-| QQQ | WEAK_EDGE | RISK_WARNING | bearish_path | bearish_path | 0.1477 | 0.08 |
-| IWM | MODERATE_EDGE | RISK_WARNING | bounce_path | bearish_path | 0.1477 | 0.079 |
-| DIA | MODERATE_EDGE | RISK_WARNING | bounce_path | bounce_path | 0.1477 | 0.0558 |
+| SPY | MODERATE_EDGE | RISK_WARNING | bounce_path | bearish_path | 0.1359 | 0.0751 |
+| QQQ | WEAK_EDGE | RISK_WARNING | bearish_path | bearish_path | 0.136 | 0.0652 |
+| IWM | MODERATE_EDGE | RISK_WARNING | bounce_path | bounce_path | 0.136 | 0.0444 |
+| DIA | MODERATE_EDGE | RISK_WARNING | bounce_path | bearish_path | 0.136 | 0.0752 |
 
 ## Warning
 

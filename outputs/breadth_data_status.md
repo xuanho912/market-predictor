@@ -1,6 +1,6 @@
 # Breadth Data Status
 
-Generated at: 2026-12-01T11:44:22.720500+00:00
+Generated at: 2026-12-01T17:27:38.068592+00:00
 
 Provider available: True
 True breadth available: False
@@ -11,14 +11,14 @@ Stale data: True
 
 ## Market Internal Resonance
 
-- resonance_score: 71.21
+- resonance_score: 70.01
 - resonance_state: aligned
 - label: market_internal_resonance
 - aligned_symbols: none
 - surface_only_symbols: QQQ
 - sector_score: 70.0
-- equal_weight_vs_cap_weight_20d: 0.027376
-- small_cap_vs_large_cap_20d: 0.009657
+- equal_weight_vs_cap_weight_20d: 0.012603
+- small_cap_vs_large_cap_20d: 0.008297
 
 ## Universe Status
 
@@ -38,7 +38,7 @@ Stale data: True
 - new highs/lows 20d: 26 / 7
 - new highs/lows 52w: 7 / 0
 - improvement / deterioration / confirmation / conflict / quality: 100.0 / 47.76 / 96.18 / 36.3 / 100.0
-- internal_resonance: mixed / score 81.8 / SPY 内部信号分歧：成分股/行业有部分支持，但等权、小盘或新高新低没有完全确认。
+- internal_resonance: mixed / score 81.09 / SPY 内部信号分歧：成分股/行业有部分支持，但等权、小盘或新高新低没有完全确认。
 
 ### QQQ
 
@@ -56,7 +56,7 @@ Stale data: True
 - new highs/lows 20d: 0 / 0
 - new highs/lows 52w: 0 / 0
 - improvement / deterioration / confirmation / conflict / quality: 8.67 / 70.67 / 9.39 / 69.07 / 4.0
-- internal_resonance: surface_only / score 12.54 / QQQ 指数表面强但内部没充分跟上：confirmation 9，conflict 69，RSP/SPY 2.74%，IWM/SPY 0.97%。
+- internal_resonance: surface_only / score 11.83 / QQQ 指数表面强但内部没充分跟上：confirmation 9，conflict 69，RSP/SPY 1.26%，IWM/SPY 0.83%。
 
 ### DIA
 
@@ -74,13 +74,13 @@ Stale data: True
 - new highs/lows 20d: 4 / 0
 - new highs/lows 52w: 2 / 0
 - improvement / deterioration / confirmation / conflict / quality: 100.0 / 63.32 / 94.93 / 48.13 / 100.0
-- internal_resonance: mixed / score 78.67 / DIA 内部信号分歧：成分股/行业有部分支持，但等权、小盘或新高新低没有完全确认。
+- internal_resonance: mixed / score 77.95 / DIA 内部信号分歧：成分股/行业有部分支持，但等权、小盘或新高新低没有完全确认。
 
 ### IWM
 
 - status: proxy
 - source: iwm-spy-relative-strength-proxy
-- latest_date: 2026-11-30
+- latest_date: 2026-12-01
 - true_breadth: False
 - proxy: True
 - constituents used / expected: None / None
@@ -91,8 +91,8 @@ Stale data: True
 - advancers / decliners / A-D ratio: None / None / None
 - new highs/lows 20d: None / None
 - new highs/lows 52w: None / None
-- improvement / deterioration / confirmation / conflict / quality: 74.86 / 51.27 / 72.14 / 47.45 / 64
-- internal_resonance: mixed / score 53.17 / IWM 内部信号分歧：成分股/行业有部分支持，但等权、小盘或新高新低没有完全确认。
+- improvement / deterioration / confirmation / conflict / quality: 65.19 / 49.14 / 64.89 / 45.86 / 64
+- internal_resonance: mixed / score 51.0 / IWM 内部信号分歧：成分股/行业有部分支持，但等权、小盘或新高新低没有完全确认。
 
 ## Notes
 
