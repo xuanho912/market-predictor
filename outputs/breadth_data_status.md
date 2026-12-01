@@ -1,6 +1,6 @@
 # Breadth Data Status
 
-Generated at: 2026-12-01T10:10:56.699001+00:00
+Generated at: 2026-12-01T11:17:58.581219+00:00
 
 Provider available: True
 True breadth available: False
@@ -11,7 +11,7 @@ Stale data: True
 
 ## Market Internal Resonance
 
-- resonance_score: 71.17
+- resonance_score: 71.21
 - resonance_state: aligned
 - label: market_internal_resonance
 - aligned_symbols: none
@@ -34,11 +34,11 @@ Stale data: True
 - stale_constituents: False
 - stale_price_data: False
 - percent_above_20d / 50d / 200d: 0.5089 / 0.6275 / 0.576
-- advancers / decliners / A-D ratio: 225 / 276 / 0.8152
-- new highs/lows 20d: 26 / 8
-- new highs/lows 52w: 7 / 1
-- improvement / deterioration / confirmation / conflict / quality: 100.0 / 48.04 / 96.16 / 36.51 / 100.0
-- internal_resonance: mixed / score 81.67 / SPY 内部信号分歧：成分股/行业有部分支持，但等权、小盘或新高新低没有完全确认。
+- advancers / decliners / A-D ratio: 226 / 275 / 0.8218
+- new highs/lows 20d: 26 / 7
+- new highs/lows 52w: 7 / 0
+- improvement / deterioration / confirmation / conflict / quality: 100.0 / 47.76 / 96.18 / 36.3 / 100.0
+- internal_resonance: mixed / score 81.8 / SPY 内部信号分歧：成分股/行业有部分支持，但等权、小盘或新高新低没有完全确认。
 
 ### QQQ
 

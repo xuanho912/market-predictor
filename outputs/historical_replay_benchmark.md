@@ -1,6 +1,6 @@
 # Historical Replay Benchmark
 
-Generated at: `2026-12-01T10:11:34.208578+00:00`
+Generated at: `2026-12-01T11:18:24.470611+00:00`
 Validation type: `historical_replay`
 Status: `research_evaluation_only_not_forward_validation`
 Sample size: `80`
@@ -177,27 +177,27 @@ Overfit warning: `{'level': 'medium', 'reasons': ['high signal confirmation is m
 
 ### top_10
 - sample_size: `8`
-- 3d: sample `8`, primary_hit `0.75`, primary_closer `0.75`, primary_mae `0.007149`, avg `-0.00378`, median `-0.005289`
-- 5d: sample `8`, primary_hit `0.25`, primary_closer `1.0`, primary_mae `0.008189`, avg `0.000795`, median `0.003214`
-- 10d: sample `8`, primary_hit `0.75`, primary_closer `0.875`, primary_mae `0.008652`, avg `-0.007622`, median `-0.007714`
-- 20d: sample `8`, primary_hit `0.625`, primary_closer `0.625`, primary_mae `0.03495`, avg `-0.011268`, median `-0.021577`
-- 60d: sample `8`, primary_hit `1.0`, primary_closer `1.0`, primary_mae `0.020727`, avg `-0.045654`, median `-0.049003`
+- 3d: sample `8`, primary_hit `0.375`, primary_closer `0.375`, primary_mae `0.038621`, avg `0.005528`, median `0.014823`
+- 5d: sample `8`, primary_hit `0.375`, primary_closer `0.375`, primary_mae `0.03761`, avg `0.002674`, median `0.013291`
+- 10d: sample `8`, primary_hit `0.625`, primary_closer `0.625`, primary_mae `0.031235`, avg `0.008798`, median `-0.005827`
+- 20d: sample `8`, primary_hit `0.75`, primary_closer `0.625`, primary_mae `0.036856`, avg `-0.021091`, median `-0.018312`
+- 60d: sample `8`, primary_hit `0.625`, primary_closer `0.5`, primary_mae `0.092132`, avg `-0.055212`, median `-0.017031`
 
 ### top_20
-- sample_size: `16`
-- 3d: sample `16`, primary_hit `0.6875`, primary_closer `0.75`, primary_mae `0.011514`, avg `-0.003395`, median `-0.007617`
-- 5d: sample `16`, primary_hit `0.5`, primary_closer `0.875`, primary_mae `0.014487`, avg `-0.004575`, median `0.000591`
-- 10d: sample `16`, primary_hit `0.5625`, primary_closer `0.6875`, primary_mae `0.017281`, avg `-0.003233`, median `-0.003297`
-- 20d: sample `16`, primary_hit `0.375`, primary_closer `0.375`, primary_mae `0.05077`, avg `0.007918`, median `0.014371`
-- 60d: sample `16`, primary_hit `0.625`, primary_closer `0.625`, primary_mae `0.064281`, avg `0.006278`, median `-0.005861`
-
-### bottom_20
 - sample_size: `16`
 - 3d: sample `16`, primary_hit `0.375`, primary_closer `0.3125`, primary_mae `0.038412`, avg `0.005767`, median `0.006067`
 - 5d: sample `16`, primary_hit `0.3125`, primary_closer `0.3125`, primary_mae `0.04275`, avg `0.011611`, median `0.01539`
 - 10d: sample `16`, primary_hit `0.4375`, primary_closer `0.5`, primary_mae `0.045822`, avg `0.020907`, median `0.011219`
 - 20d: sample `16`, primary_hit `0.5625`, primary_closer `0.4375`, primary_mae `0.076699`, avg `0.017317`, median `-0.012734`
 - 60d: sample `16`, primary_hit `0.4375`, primary_closer `0.375`, primary_mae `0.107236`, avg `0.017963`, median `0.004007`
+
+### bottom_20
+- sample_size: `16`
+- 3d: sample `16`, primary_hit `0.625`, primary_closer `0.625`, primary_mae `0.018964`, avg `-0.003305`, median `-0.004194`
+- 5d: sample `16`, primary_hit `0.625`, primary_closer `0.75`, primary_mae `0.019408`, avg `-0.004487`, median `-0.006463`
+- 10d: sample `16`, primary_hit `0.625`, primary_closer `0.8125`, primary_mae `0.02466`, avg `-0.005654`, median `-0.011819`
+- 20d: sample `16`, primary_hit `0.625`, primary_closer `0.6875`, primary_mae `0.044538`, avg `-0.006082`, median `-0.01327`
+- 60d: sample `16`, primary_hit `0.875`, primary_closer `0.875`, primary_mae `0.066999`, avg `-0.047689`, median `-0.035129`
 
 - effectiveness_question: `historical_replay_mixed_or_not_better_keep_confidence_capped`
 
@@ -260,12 +260,12 @@ Overfit warning: `{'level': 'medium', 'reasons': ['high signal confirmation is m
 - 60d: sample `80`, primary_hit `0.55`, primary_closer `0.55`, primary_mae `0.089609`, avg `-0.000947`, median `-0.006884`
 
 ### options_conflicted
-- sample_size: `0`
-- 3d: sample `0`, primary_hit `None`, primary_closer `None`, primary_mae `None`, avg `None`, median `None`
-- 5d: sample `0`, primary_hit `None`, primary_closer `None`, primary_mae `None`, avg `None`, median `None`
-- 10d: sample `0`, primary_hit `None`, primary_closer `None`, primary_mae `None`, avg `None`, median `None`
-- 20d: sample `0`, primary_hit `None`, primary_closer `None`, primary_mae `None`, avg `None`, median `None`
-- 60d: sample `0`, primary_hit `None`, primary_closer `None`, primary_mae `None`, avg `None`, median `None`
+- sample_size: `80`
+- 3d: sample `80`, primary_hit `0.525`, primary_closer `0.525`, primary_mae `0.023873`, avg `0.001469`, median `-0.003137`
+- 5d: sample `80`, primary_hit `0.5`, primary_closer `0.575`, primary_mae `0.027059`, avg `0.00117`, median `-4.9e-05`
+- 10d: sample `80`, primary_hit `0.525`, primary_closer `0.5875`, primary_mae `0.031714`, avg `0.007104`, median `-0.001965`
+- 20d: sample `80`, primary_hit `0.475`, primary_closer `0.4625`, primary_mae `0.057893`, avg `0.009366`, median `0.005521`
+- 60d: sample `80`, primary_hit `0.55`, primary_closer `0.55`, primary_mae `0.089609`, avg `-0.000947`, median `-0.006884`
 
 ### flow_confirmed
 - sample_size: `0`
