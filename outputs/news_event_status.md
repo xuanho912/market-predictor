@@ -1,10 +1,10 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-01T17:27:51.517158+00:00`
+- generated_at: `2026-12-01T21:59:23.989822+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `6`
-- event_detection_confidence: `80`
+- major_event_count: `5`
+- event_detection_confidence: `78`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
 - narrative_direction: `supports_risk_expansion`
@@ -27,6 +27,14 @@
 
 ### geopolitical_risk_escalation / risk_off
 
+- headline: UN chief calls US attack on Iran 'miscalculation,' sees deal possible - Reuters
+- source: Reuters
+- published_at: `2026-12-01T17:17:05+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
 - headline: Iran will soon carry out plans to counter US blockade, Guards' navy official says - Reuters
 - source: Reuters
 - published_at: `2026-12-01T15:55:47+00:00`
@@ -35,40 +43,24 @@
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Israel committed war crimes of murder and forcible transfer in Lebanon, UN investigation says - Reuters
+- headline: Russia wants to 'break' Ukraine as strikes hit infrastructure, Zelenskiy says - Reuters
 - source: Reuters
-- published_at: `2026-12-01T12:01:14+00:00`
+- published_at: `2026-12-01T14:45:01+00:00`
 - importance_score: `100`
 - confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Russian missile and drone strikes kill four in Kyiv - Reuters
+- headline: NATO's Rutte tells Ukraine to consider regional security after strike on Russian ship in Libya - Reuters
 - source: Reuters
-- published_at: `2026-12-01T11:31:55+00:00`
+- published_at: `2026-12-01T14:10:40+00:00`
 - importance_score: `100`
 - confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: EXCLUSIVE: UAE in advanced talks to buy $800 million BrahMos missile system from India - Reuters
+- headline: Most Gulf markets fall on naval attacks, Saudi-Houthi conflict - Reuters
 - source: Reuters
-- published_at: `2026-12-01T08:49:28+00:00`
+- published_at: `2026-12-01T13:26:54+00:00`
 - importance_score: `100`
 - confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Canada imposes sanctions on Russia's missile programme - Reuters
-- source: Reuters
-- published_at: `2026-12-01T07:20:00+00:00`
-- importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Russian strike kills a man in Ukraine's Zaporizhzhia, governor says - Reuters
-- source: Reuters
-- published_at: `2026-12-01T04:30:00+00:00`
-- importance_score: `100`
-- confidence: `medium`

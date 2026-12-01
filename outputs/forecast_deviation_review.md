@@ -1,29 +1,77 @@
 # Forecast Deviation Review
 
-Generated at: `2026-12-01T17:28:03.849994+00:00`
+Generated at: `2026-12-01T21:59:34.514468+00:00`
 
 This report reviews forecast-vs-actual deviations after horizons complete. It is not a trading, PnL or execution report.
 
 ## Summary
 
-- total_forecast_records: `476`
-- raw_forecast_rows: `476`
+- total_forecast_records: `480`
+- raw_forecast_rows: `480`
 - deduped_legacy_rows: `0`
-- completed_outcomes_reviewed: `2460`
-- material_deviation_count: `1417`
-- latest_forecast_date: `2026-11-30`
-- latest_reviewed_forecast_date: `2026-11-27`
+- completed_outcomes_reviewed: `2484`
+- material_deviation_count: `1432`
+- latest_forecast_date: `2026-12-01`
+- latest_reviewed_forecast_date: `2026-11-30`
 - latest_market_date: `2026-12-01`
-- data_freshness_status: `market_open_unconfirmed`
+- data_freshness_status: `fresh`
 - largest_absolute_error: `0.318363`
 - dominant_error_theme: `news_data_gap_limited_attribution`
 - evidence_level: `stronger_evidence`
 - validation_status: `early_evidence`
-- update_blockers: `[{'reason': 'market_open_unconfirmed', 'detail': '当前仍处于美股盘中或收盘确认前，尚未形成完整收盘数据。 当前盘中快照日期为 2026-12-01，最近完整收盘交易日为 2026-11-30；正式 baseline_v1 预测记录应等美东 16:30 后重新生成。'}]`
+- update_blockers: `[{'reason': 'no_future_market_close_yet', 'detail': 'Latest market date 2026-12-01 is not after latest forecast date 2026-12-01, so no completed 1d/3d/5d outcome can be scored yet.'}]`
 - correction_policy: `past_forecasts_are_not_rewritten_only_actuals_and_error_fields_are_backfilled`
 - model_learning_status: `lessons_ready_for_shadow_challenger`
 
 ## Latest Material Deviations
+
+### QQQ 1d from 2026-11-30
+
+- primary_scenario: `bearish_path`
+- secondary_scenario: `analog_average_path`
+- risk_scenario: `bearish_path`
+- expected_return: `-0.008361`
+- actual_return: `0.01802`
+- forecast_error: `0.026381`
+- severity: `extreme`
+- primary_hit: `False`
+- best_matching_scenario: `bounce_path`
+- likely_error_drivers: `model_underestimated_upside_or_repair, risk_off_news_overweighted_or_resolved, volatility_repair_underweighted, news_data_gap_limited_attribution`
+- underweighted_factors: `volatility_repair_underweighted`
+- overweighted_factors: `risk_off_news_or_macro_risk`
+- diagnostic_note: 实际走势强于预测，说明 risk-off 新闻可能未被价格确认、已被市场消化，或风险快速缓和。
+
+### SPY 1d from 2026-11-30
+
+- primary_scenario: `bearish_path`
+- secondary_scenario: `bounce_path`
+- risk_scenario: `bearish_path`
+- expected_return: `-0.003876`
+- actual_return: `0.008364`
+- forecast_error: `0.01224`
+- severity: `moderate`
+- primary_hit: `False`
+- best_matching_scenario: `bounce_path`
+- likely_error_drivers: `model_underestimated_upside_or_repair, risk_off_news_overweighted_or_resolved, volatility_repair_underweighted, breadth_follow_through_underweighted, news_data_gap_limited_attribution`
+- underweighted_factors: `volatility_repair_underweighted, breadth_follow_through_underweighted`
+- overweighted_factors: `risk_off_news_or_macro_risk`
+- diagnostic_note: 实际走势强于预测，说明 risk-off 新闻可能未被价格确认、已被市场消化，或风险快速缓和。
+
+### IWM 1d from 2026-11-30
+
+- primary_scenario: `bearish_path`
+- secondary_scenario: `bounce_path`
+- risk_scenario: `bearish_path`
+- expected_return: `-0.004935`
+- actual_return: `0.007017`
+- forecast_error: `0.011953`
+- severity: `moderate`
+- primary_hit: `False`
+- best_matching_scenario: `bounce_path`
+- likely_error_drivers: `model_underestimated_upside_or_repair, risk_off_news_overweighted_or_resolved, volatility_repair_underweighted, breadth_follow_through_underweighted, news_data_gap_limited_attribution`
+- underweighted_factors: `volatility_repair_underweighted, breadth_follow_through_underweighted`
+- overweighted_factors: `risk_off_news_or_macro_risk`
+- diagnostic_note: 实际走势强于预测，说明 risk-off 新闻可能未被价格确认、已被市场消化，或风险快速缓和。
 
 ### QQQ 1d from 2026-11-27
 
@@ -36,7 +84,7 @@ This report reviews forecast-vs-actual deviations after horizons complete. It is
 - severity: `large`
 - primary_hit: `False`
 - best_matching_scenario: `bounce_path`
-- likely_error_drivers: `model_underestimated_upside_or_repair, risk_off_news_overweighted_or_resolved, volatility_repair_underweighted, news_data_gap_limited_attribution, intraday_snapshot_risk`
+- likely_error_drivers: `model_underestimated_upside_or_repair, risk_off_news_overweighted_or_resolved, volatility_repair_underweighted, news_data_gap_limited_attribution`
 - underweighted_factors: `volatility_repair_underweighted`
 - overweighted_factors: `risk_off_news_or_macro_risk`
 - diagnostic_note: 实际走势强于预测，说明 risk-off 新闻可能未被价格确认、已被市场消化，或风险快速缓和。
@@ -52,8 +100,72 @@ This report reviews forecast-vs-actual deviations after horizons complete. It is
 - severity: `moderate`
 - primary_hit: `False`
 - best_matching_scenario: `bounce_path`
-- likely_error_drivers: `model_underestimated_upside_or_repair, risk_off_news_overweighted_or_resolved, volatility_repair_underweighted, breadth_follow_through_underweighted, news_data_gap_limited_attribution, intraday_snapshot_risk`
+- likely_error_drivers: `model_underestimated_upside_or_repair, risk_off_news_overweighted_or_resolved, volatility_repair_underweighted, breadth_follow_through_underweighted, news_data_gap_limited_attribution`
 - underweighted_factors: `volatility_repair_underweighted, breadth_follow_through_underweighted`
+- overweighted_factors: `risk_off_news_or_macro_risk`
+- diagnostic_note: 实际走势强于预测，说明 risk-off 新闻可能未被价格确认、已被市场消化，或风险快速缓和。
+
+### QQQ 3d from 2026-11-25
+
+- primary_scenario: `bearish_path`
+- secondary_scenario: `analog_average_path`
+- risk_scenario: `bearish_path`
+- expected_return: `-0.016807`
+- actual_return: `0.056915`
+- forecast_error: `0.073721`
+- severity: `extreme`
+- primary_hit: `False`
+- best_matching_scenario: `bounce_path`
+- likely_error_drivers: `model_underestimated_upside_or_repair, risk_off_news_overweighted_or_resolved, news_data_gap_limited_attribution`
+- underweighted_factors: ``
+- overweighted_factors: `risk_off_news_or_macro_risk`
+- diagnostic_note: 实际走势强于预测，说明 risk-off 新闻可能未被价格确认、已被市场消化，或风险快速缓和。
+
+### SPY 3d from 2026-11-25
+
+- primary_scenario: `bearish_path`
+- secondary_scenario: `analog_average_path`
+- risk_scenario: `bearish_path`
+- expected_return: `-0.021182`
+- actual_return: `0.031185`
+- forecast_error: `0.052367`
+- severity: `extreme`
+- primary_hit: `False`
+- best_matching_scenario: `bounce_path`
+- likely_error_drivers: `model_underestimated_upside_or_repair, risk_off_news_overweighted_or_resolved, news_data_gap_limited_attribution`
+- underweighted_factors: ``
+- overweighted_factors: `risk_off_news_or_macro_risk`
+- diagnostic_note: 实际走势强于预测，说明 risk-off 新闻可能未被价格确认、已被市场消化，或风险快速缓和。
+
+### IWM 3d from 2026-11-25
+
+- primary_scenario: `bearish_path`
+- secondary_scenario: `analog_average_path`
+- risk_scenario: `bearish_path`
+- expected_return: `-0.024612`
+- actual_return: `0.024733`
+- forecast_error: `0.049345`
+- severity: `extreme`
+- primary_hit: `False`
+- best_matching_scenario: `bounce_path`
+- likely_error_drivers: `model_underestimated_upside_or_repair, risk_off_news_overweighted_or_resolved, news_data_gap_limited_attribution`
+- underweighted_factors: ``
+- overweighted_factors: `risk_off_news_or_macro_risk`
+- diagnostic_note: 实际走势强于预测，说明 risk-off 新闻可能未被价格确认、已被市场消化，或风险快速缓和。
+
+### DIA 3d from 2026-11-25
+
+- primary_scenario: `bearish_path`
+- secondary_scenario: `analog_average_path`
+- risk_scenario: `bearish_path`
+- expected_return: `-0.027615`
+- actual_return: `0.01574`
+- forecast_error: `0.043355`
+- severity: `extreme`
+- primary_hit: `False`
+- best_matching_scenario: `bounce_path`
+- likely_error_drivers: `model_underestimated_upside_or_repair, risk_off_news_overweighted_or_resolved, news_data_gap_limited_attribution`
+- underweighted_factors: ``
 - overweighted_factors: `risk_off_news_or_macro_risk`
 - diagnostic_note: 实际走势强于预测，说明 risk-off 新闻可能未被价格确认、已被市场消化，或风险快速缓和。
 
@@ -68,7 +180,7 @@ This report reviews forecast-vs-actual deviations after horizons complete. It is
 - severity: `extreme`
 - primary_hit: `False`
 - best_matching_scenario: `bounce_path`
-- likely_error_drivers: `model_underestimated_upside_or_repair, risk_off_news_overweighted_or_resolved, news_data_gap_limited_attribution, intraday_snapshot_risk`
+- likely_error_drivers: `model_underestimated_upside_or_repair, risk_off_news_overweighted_or_resolved, news_data_gap_limited_attribution`
 - underweighted_factors: ``
 - overweighted_factors: `risk_off_news_or_macro_risk`
 - diagnostic_note: 实际走势强于预测，说明 risk-off 新闻可能未被价格确认、已被市场消化，或风险快速缓和。
@@ -84,7 +196,7 @@ This report reviews forecast-vs-actual deviations after horizons complete. It is
 - severity: `extreme`
 - primary_hit: `False`
 - best_matching_scenario: `bounce_path`
-- likely_error_drivers: `model_underestimated_upside_or_repair, risk_off_news_overweighted_or_resolved, news_data_gap_limited_attribution, intraday_snapshot_risk`
+- likely_error_drivers: `model_underestimated_upside_or_repair, risk_off_news_overweighted_or_resolved, news_data_gap_limited_attribution`
 - underweighted_factors: ``
 - overweighted_factors: `risk_off_news_or_macro_risk`
 - diagnostic_note: 实际走势强于预测，说明 risk-off 新闻可能未被价格确认、已被市场消化，或风险快速缓和。
@@ -100,7 +212,7 @@ This report reviews forecast-vs-actual deviations after horizons complete. It is
 - severity: `extreme`
 - primary_hit: `False`
 - best_matching_scenario: `bounce_path`
-- likely_error_drivers: `model_underestimated_upside_or_repair, risk_off_news_overweighted_or_resolved, news_data_gap_limited_attribution, intraday_snapshot_risk`
+- likely_error_drivers: `model_underestimated_upside_or_repair, risk_off_news_overweighted_or_resolved, news_data_gap_limited_attribution`
 - underweighted_factors: ``
 - overweighted_factors: `risk_off_news_or_macro_risk`
 - diagnostic_note: 实际走势强于预测，说明 risk-off 新闻可能未被价格确认、已被市场消化，或风险快速缓和。
@@ -116,7 +228,7 @@ This report reviews forecast-vs-actual deviations after horizons complete. It is
 - severity: `extreme`
 - primary_hit: `False`
 - best_matching_scenario: `bounce_path`
-- likely_error_drivers: `model_underestimated_upside_or_repair, risk_off_news_overweighted_or_resolved, news_data_gap_limited_attribution, intraday_snapshot_risk`
+- likely_error_drivers: `model_underestimated_upside_or_repair, risk_off_news_overweighted_or_resolved, news_data_gap_limited_attribution`
 - underweighted_factors: ``
 - overweighted_factors: `risk_off_news_or_macro_risk`
 - diagnostic_note: 实际走势强于预测，说明 risk-off 新闻可能未被价格确认、已被市场消化，或风险快速缓和。
@@ -132,7 +244,7 @@ This report reviews forecast-vs-actual deviations after horizons complete. It is
 - severity: `extreme`
 - primary_hit: `False`
 - best_matching_scenario: `bounce_path`
-- likely_error_drivers: `model_underestimated_upside_or_repair, risk_off_news_overweighted_or_resolved, news_data_gap_limited_attribution, intraday_snapshot_risk`
+- likely_error_drivers: `model_underestimated_upside_or_repair, risk_off_news_overweighted_or_resolved, news_data_gap_limited_attribution`
 - underweighted_factors: ``
 - overweighted_factors: `risk_off_news_or_macro_risk`
 - diagnostic_note: 实际走势强于预测，说明 risk-off 新闻可能未被价格确认、已被市场消化，或风险快速缓和。
@@ -148,7 +260,7 @@ This report reviews forecast-vs-actual deviations after horizons complete. It is
 - severity: `extreme`
 - primary_hit: `False`
 - best_matching_scenario: `bounce_path`
-- likely_error_drivers: `model_underestimated_upside_or_repair, risk_off_news_overweighted_or_resolved, news_data_gap_limited_attribution, intraday_snapshot_risk`
+- likely_error_drivers: `model_underestimated_upside_or_repair, risk_off_news_overweighted_or_resolved, news_data_gap_limited_attribution`
 - underweighted_factors: ``
 - overweighted_factors: `risk_off_news_or_macro_risk`
 - diagnostic_note: 实际走势强于预测，说明 risk-off 新闻可能未被价格确认、已被市场消化，或风险快速缓和。
@@ -164,7 +276,7 @@ This report reviews forecast-vs-actual deviations after horizons complete. It is
 - severity: `large`
 - primary_hit: `False`
 - best_matching_scenario: `analog_average_path`
-- likely_error_drivers: `model_underestimated_upside_or_repair, risk_off_news_overweighted_or_resolved, news_data_gap_limited_attribution, intraday_snapshot_risk`
+- likely_error_drivers: `model_underestimated_upside_or_repair, risk_off_news_overweighted_or_resolved, news_data_gap_limited_attribution`
 - underweighted_factors: ``
 - overweighted_factors: `risk_off_news_or_macro_risk`
 - diagnostic_note: 实际走势强于预测，说明 risk-off 新闻可能未被价格确认、已被市场消化，或风险快速缓和。
@@ -180,7 +292,7 @@ This report reviews forecast-vs-actual deviations after horizons complete. It is
 - severity: `moderate`
 - primary_hit: `False`
 - best_matching_scenario: `bounce_path`
-- likely_error_drivers: `model_underestimated_upside_or_repair, risk_off_news_overweighted_or_resolved, news_data_gap_limited_attribution, intraday_snapshot_risk`
+- likely_error_drivers: `model_underestimated_upside_or_repair, risk_off_news_overweighted_or_resolved, news_data_gap_limited_attribution`
 - underweighted_factors: ``
 - overweighted_factors: `risk_off_news_or_macro_risk`
 - diagnostic_note: 实际走势强于预测，说明 risk-off 新闻可能未被价格确认、已被市场消化，或风险快速缓和。
@@ -196,151 +308,39 @@ This report reviews forecast-vs-actual deviations after horizons complete. It is
 - severity: `moderate`
 - primary_hit: `False`
 - best_matching_scenario: `expected_path`
-- likely_error_drivers: `model_underestimated_upside_or_repair, risk_off_news_overweighted_or_resolved, news_data_gap_limited_attribution, intraday_snapshot_risk`
+- likely_error_drivers: `model_underestimated_upside_or_repair, risk_off_news_overweighted_or_resolved, news_data_gap_limited_attribution`
 - underweighted_factors: ``
 - overweighted_factors: `risk_off_news_or_macro_risk`
 - diagnostic_note: 实际走势强于预测，说明 risk-off 新闻可能未被价格确认、已被市场消化，或风险快速缓和。
 
-### IWM 3d from 2026-11-23
+### SPY 5d from 2026-11-23
 
 - primary_scenario: `bearish_path`
 - secondary_scenario: `analog_average_path`
 - risk_scenario: `bearish_path`
-- expected_return: `-0.023204`
-- actual_return: `0.030293`
-- forecast_error: `0.053497`
-- severity: `extreme`
+- expected_return: `-0.020749`
+- actual_return: `0.023204`
+- forecast_error: `0.043953`
+- severity: `large`
+- primary_hit: `False`
+- best_matching_scenario: `bounce_path`
+- likely_error_drivers: `model_underestimated_upside_or_repair, risk_off_news_overweighted_or_resolved, news_data_gap_limited_attribution`
+- underweighted_factors: ``
+- overweighted_factors: `risk_off_news_or_macro_risk`
+- diagnostic_note: 实际走势强于预测，说明 risk-off 新闻可能未被价格确认、已被市场消化，或风险快速缓和。
+
+### IWM 5d from 2026-11-23
+
+- primary_scenario: `bearish_path`
+- secondary_scenario: `analog_average_path`
+- risk_scenario: `bearish_path`
+- expected_return: `-0.006208`
+- actual_return: `0.036803`
+- forecast_error: `0.043011`
+- severity: `large`
 - primary_hit: `False`
 - best_matching_scenario: `expected_path`
-- likely_error_drivers: `model_underestimated_upside_or_repair, risk_off_news_overweighted_or_resolved, news_data_gap_limited_attribution, intraday_snapshot_risk`
-- underweighted_factors: ``
-- overweighted_factors: `risk_off_news_or_macro_risk`
-- diagnostic_note: 实际走势强于预测，说明 risk-off 新闻可能未被价格确认、已被市场消化，或风险快速缓和。
-
-### DIA 3d from 2026-11-23
-
-- primary_scenario: `bearish_path`
-- secondary_scenario: `analog_average_path`
-- risk_scenario: `bearish_path`
-- expected_return: `-0.008584`
-- actual_return: `0.0238`
-- forecast_error: `0.032384`
-- severity: `large`
-- primary_hit: `False`
-- best_matching_scenario: `bounce_path`
-- likely_error_drivers: `model_underestimated_upside_or_repair, risk_off_news_overweighted_or_resolved, news_data_gap_limited_attribution, intraday_snapshot_risk`
-- underweighted_factors: ``
-- overweighted_factors: `risk_off_news_or_macro_risk`
-- diagnostic_note: 实际走势强于预测，说明 risk-off 新闻可能未被价格确认、已被市场消化，或风险快速缓和。
-
-### SPY 3d from 2026-11-23
-
-- primary_scenario: `bearish_path`
-- secondary_scenario: `analog_average_path`
-- risk_scenario: `bearish_path`
-- expected_return: `-0.02203`
-- actual_return: `0.008348`
-- forecast_error: `0.030378`
-- severity: `large`
-- primary_hit: `False`
-- best_matching_scenario: `bounce_path`
-- likely_error_drivers: `model_underestimated_upside_or_repair, risk_off_news_overweighted_or_resolved, news_data_gap_limited_attribution, intraday_snapshot_risk`
-- underweighted_factors: ``
-- overweighted_factors: `risk_off_news_or_macro_risk`
-- diagnostic_note: 实际走势强于预测，说明 risk-off 新闻可能未被价格确认、已被市场消化，或风险快速缓和。
-
-### QQQ 1d from 2026-11-23
-
-- primary_scenario: `bearish_path`
-- secondary_scenario: `analog_average_path`
-- risk_scenario: `bearish_path`
-- expected_return: `-0.001793`
-- actual_return: `-0.019861`
-- forecast_error: `-0.018068`
-- severity: `large`
-- primary_hit: `True`
-- best_matching_scenario: `bearish_path`
-- likely_error_drivers: `model_underestimated_downside_or_failed_bounce, news_event_risk_underweighted, volatility_or_tail_risk_underweighted, breadth_conflict_underweighted, risk_off_flow_underweighted, news_data_gap_limited_attribution, intraday_snapshot_risk`
-- underweighted_factors: `news_event_risk_underweighted, volatility_or_tail_risk_underweighted, breadth_conflict_underweighted, risk_off_flow_underweighted`
-- overweighted_factors: ``
-- diagnostic_note: 实际走势弱于预测，优先检查是否低估了新闻/事件风险，或利空是否得到了价格确认。
-
-### IWM 1d from 2026-11-23
-
-- primary_scenario: `bearish_path`
-- secondary_scenario: `analog_average_path`
-- risk_scenario: `bearish_path`
-- expected_return: `-0.007735`
-- actual_return: `0.005268`
-- forecast_error: `0.013003`
-- severity: `moderate`
-- primary_hit: `False`
-- best_matching_scenario: `analog_average_path`
-- likely_error_drivers: `model_underestimated_upside_or_repair, risk_off_news_overweighted_or_resolved, news_data_gap_limited_attribution, intraday_snapshot_risk`
-- underweighted_factors: ``
-- overweighted_factors: `risk_off_news_or_macro_risk`
-- diagnostic_note: 实际走势强于预测，说明 risk-off 新闻可能未被价格确认、已被市场消化，或风险快速缓和。
-
-### DIA 1d from 2026-11-23
-
-- primary_scenario: `bearish_path`
-- secondary_scenario: `analog_average_path`
-- risk_scenario: `bearish_path`
-- expected_return: `-0.002861`
-- actual_return: `0.007947`
-- forecast_error: `0.010808`
-- severity: `moderate`
-- primary_hit: `False`
-- best_matching_scenario: `bounce_path`
-- likely_error_drivers: `model_underestimated_upside_or_repair, risk_off_news_overweighted_or_resolved, news_data_gap_limited_attribution, intraday_snapshot_risk`
-- underweighted_factors: ``
-- overweighted_factors: `risk_off_news_or_macro_risk`
-- diagnostic_note: 实际走势强于预测，说明 risk-off 新闻可能未被价格确认、已被市场消化，或风险快速缓和。
-
-### QQQ 5d from 2026-11-20
-
-- primary_scenario: `bearish_path`
-- secondary_scenario: `analog_average_path`
-- risk_scenario: `bearish_path`
-- expected_return: `-0.118236`
-- actual_return: `0.081683`
-- forecast_error: `0.199919`
-- severity: `extreme`
-- primary_hit: `False`
-- best_matching_scenario: `bounce_path`
-- likely_error_drivers: `model_underestimated_upside_or_repair, risk_off_news_overweighted_or_resolved, news_data_gap_limited_attribution, intraday_snapshot_risk`
-- underweighted_factors: ``
-- overweighted_factors: `risk_off_news_or_macro_risk`
-- diagnostic_note: 实际走势强于预测，说明 risk-off 新闻可能未被价格确认、已被市场消化，或风险快速缓和。
-
-### IWM 5d from 2026-11-20
-
-- primary_scenario: `bearish_path`
-- secondary_scenario: `analog_average_path`
-- risk_scenario: `bearish_path`
-- expected_return: `-0.065985`
-- actual_return: `0.06621`
-- forecast_error: `0.132194`
-- severity: `extreme`
-- primary_hit: `False`
-- best_matching_scenario: `bounce_path`
-- likely_error_drivers: `model_underestimated_upside_or_repair, risk_off_news_overweighted_or_resolved, news_data_gap_limited_attribution, intraday_snapshot_risk`
-- underweighted_factors: ``
-- overweighted_factors: `risk_off_news_or_macro_risk`
-- diagnostic_note: 实际走势强于预测，说明 risk-off 新闻可能未被价格确认、已被市场消化，或风险快速缓和。
-
-### SPY 5d from 2026-11-20
-
-- primary_scenario: `bearish_path`
-- secondary_scenario: `analog_average_path`
-- risk_scenario: `bearish_path`
-- expected_return: `-0.010993`
-- actual_return: `0.062495`
-- forecast_error: `0.073489`
-- severity: `extreme`
-- primary_hit: `False`
-- best_matching_scenario: `bounce_path`
-- likely_error_drivers: `model_underestimated_upside_or_repair, risk_off_news_overweighted_or_resolved, news_data_gap_limited_attribution, intraday_snapshot_risk`
+- likely_error_drivers: `model_underestimated_upside_or_repair, risk_off_news_overweighted_or_resolved, news_data_gap_limited_attribution`
 - underweighted_factors: ``
 - overweighted_factors: `risk_off_news_or_macro_risk`
 - diagnostic_note: 实际走势强于预测，说明 risk-off 新闻可能未被价格确认、已被市场消化，或风险快速缓和。
@@ -349,24 +349,23 @@ This report reviews forecast-vs-actual deviations after horizons complete. It is
 ## Model Learning Summary
 
 - status: `lessons_ready_for_shadow_challenger`
-- material_deviation_samples: `1417`
+- material_deviation_samples: `1432`
 - minimum_samples_before_weight_change: `20`
 - recommended_challenger: `challenger_v2_error_learning`
 - baseline_v1_policy: `frozen_do_not_rewrite`
 
 ### Lessons
 
-- `news_data_gap_limited_attribution` count `1417`: 新闻数据缺口会限制归因质量，需要标记而不是事后编故事。 Action: keep_observing_until_forward_sample_gate
-- `intraday_snapshot_risk` count `1417`: 盘中快照未确认时，不应冻结为正式收盘预测。 Action: keep_observing_until_forward_sample_gate
-- `model_underestimated_upside_or_repair` count `777`: 模型低估了修复/反抽强度，需要检查事件催化、波动率修复和价格确认。 Action: keep_observing_until_forward_sample_gate
-- `model_underestimated_downside_or_failed_bounce` count `640`: 模型低估了下跌延续或反抽失败风险，需要检查信用、宽度、波动率和新闻风险。 Action: keep_observing_until_forward_sample_gate
-- `news_event_risk_underweighted` count `640`: 风险新闻如果被价格确认，应提高风险路径权重。 Action: shadow-test risk_event_confirmation：risk-off 新闻得到价格确认才提高风险路径。
-- `risk_off_news_overweighted_or_resolved` count `584`: risk-off 新闻若快速缓和或未被价格确认，不应继续压低主路径。 Action: shadow-test news_decay：未被价格确认或快速缓和的 risk-off 新闻权重衰减。
-- `breadth_conflict_underweighted` count `227`: 指数上涨但内部参与不足时，失败反抽风险可能被低估。 Action: shadow-test breadth_conflict_penalty：宽度冲突提高 failed_bounce 风险。
+- `news_data_gap_limited_attribution` count `1432`: 新闻数据缺口会限制归因质量，需要标记而不是事后编故事。 Action: keep_observing_until_forward_sample_gate
+- `model_underestimated_upside_or_repair` count `791`: 模型低估了修复/反抽强度，需要检查事件催化、波动率修复和价格确认。 Action: keep_observing_until_forward_sample_gate
+- `model_underestimated_downside_or_failed_bounce` count `641`: 模型低估了下跌延续或反抽失败风险，需要检查信用、宽度、波动率和新闻风险。 Action: keep_observing_until_forward_sample_gate
+- `news_event_risk_underweighted` count `641`: 风险新闻如果被价格确认，应提高风险路径权重。 Action: shadow-test risk_event_confirmation：risk-off 新闻得到价格确认才提高风险路径。
+- `risk_off_news_overweighted_or_resolved` count `597`: risk-off 新闻若快速缓和或未被价格确认，不应继续压低主路径。 Action: shadow-test news_decay：未被价格确认或快速缓和的 risk-off 新闻权重衰减。
+- `breadth_conflict_underweighted` count `228`: 指数上涨但内部参与不足时，失败反抽风险可能被低估。 Action: shadow-test breadth_conflict_penalty：宽度冲突提高 failed_bounce 风险。
+- `volatility_repair_underweighted` count `192`: 波动率结构修复会放大短线反抽，需要进入 1d/3d/5d 权重验证。 Action: shadow-test vol_repair_boost：VIX term 修复提高短周期 bounce 权重。
 - `risk_off_flow_underweighted` count `191`: risk-off flow 与价格走弱同向时，下跌延续风险可能被低估。 Action: shadow-test flow_conflict_penalty：risk-off flow 提高 downside continuation。
-- `volatility_repair_underweighted` count `189`: 波动率结构修复会放大短线反抽，需要进入 1d/3d/5d 权重验证。 Action: shadow-test vol_repair_boost：VIX term 修复提高短周期 bounce 权重。
-- `breadth_follow_through_underweighted` count `152`: 宽度改善后的持续承接可能被低估。 Action: shadow-test breadth_follow_through：宽度改善持续两日以上才提高中期修复权重。
-- `risk_on_flow_underweighted` count `138`: risk-on flow 与成交量确认同向时，短线弹性可能被低估。 Action: shadow-test flow_confirmation_boost：risk-on flow 与成交量共振提高短线弹性。
+- `breadth_follow_through_underweighted` count `154`: 宽度改善后的持续承接可能被低估。 Action: shadow-test breadth_follow_through：宽度改善持续两日以上才提高中期修复权重。
+- `risk_on_flow_underweighted` count `139`: risk-on flow 与成交量确认同向时，短线弹性可能被低估。 Action: shadow-test flow_confirmation_boost：risk-on flow 与成交量共振提高短线弹性。
 - `volatility_or_tail_risk_underweighted` count `71`: 尾部风险或波动率重新上升时，失败反抽/风险扩散可能被低估。 Action: shadow-test tail_risk_penalty：VVIX/SKEW/VIX term 恶化时提高风险路径。
 
 ## Model Upgrade Plan
