@@ -1,10 +1,10 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-01T09:28:07.592910+00:00`
+- generated_at: `2026-12-01T10:11:22.911634+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `5`
-- event_detection_confidence: `74`
+- major_event_count: `7`
+- event_detection_confidence: `76`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
 - narrative_direction: `supports_risk_expansion`
@@ -27,6 +27,22 @@
 
 ### geopolitical_risk_escalation / risk_off
 
+- headline: Israel committed war crimes of murder and forcible transfer in Lebanon, UN investigation says - Reuters
+- source: Reuters
+- published_at: `2026-12-01T09:12:20+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: EXCLUSIVE: UAE in advanced talks to buy $800 million BrahMos missile system from India - Reuters
+- source: Reuters
+- published_at: `2026-12-01T08:49:28+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
 - headline: US strikes vessel in Caribbean, killing six - Reuters
 - source: Reuters
 - published_at: `2026-12-01T00:29:00+00:00`
@@ -39,7 +55,7 @@
 - source: Reuters
 - published_at: `2026-11-30T21:50:14+00:00`
 - importance_score: `100`
-- confidence: `high`
+- confidence: `medium`
 
 ### geopolitical_risk_escalation / risk_off
 
