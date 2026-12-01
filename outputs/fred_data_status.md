@@ -1,6 +1,6 @@
 # FRED Data Status
 
-Generated at: `2026-11-29T20:34:56.023090Z`
+Generated at: `2026-12-01T02:09:36.637491Z`
 
 ## Provider
 
@@ -8,21 +8,21 @@ Generated at: `2026-11-29T20:34:56.023090Z`
 - provider available: `True`
 - fallback used: `False`
 - rate limited: `False`
-- successful series: `IG_OAS, DGS10, HY_OAS, DGS2, DGS3MO, BAA_SPREAD, FINANCIAL_STRESS, RECESSION, DFII10`
+- successful series: `DGS3MO, HY_OAS, BAA_SPREAD, DGS10, DGS2, IG_OAS, RECESSION, DFII10, FINANCIAL_STRESS`
 - failed series: `none`
 
 ## Series
 
 | name | series_id | success | latest_date | latest_value | source | stale | error |
 |---|---|---:|---|---:|---|---:|---|
-| BAA_SPREAD | BAA10Y | True | 2026-11-24 | 1.61 | fred-api | False |  |
-| DFII10 | DFII10 | True | 2026-11-25 | 2.73 | fred-api | False |  |
-| DGS10 | DGS10 | True | 2026-11-25 | 4.85 | fred-api | False |  |
-| DGS2 | DGS2 | True | 2026-11-25 | 4.61 | fred-api | False |  |
-| DGS3MO | DGS3MO | True | 2026-11-25 | 4.34 | fred-api | False |  |
-| FINANCIAL_STRESS | STLFSI4 | True | 2026-11-20 | -0.0697 | fred-api | False |  |
-| HY_OAS | BAMLH0A0HYM2 | True | 2026-11-26 | 3.77 | fred-api | False |  |
-| IG_OAS | BAMLC0A0CM | True | 2026-11-26 | 0.99 | fred-api | False |  |
+| BAA_SPREAD | BAA10Y | True | 2026-11-27 | 1.56 | fred-api | False |  |
+| DFII10 | DFII10 | True | 2026-11-27 | 2.79 | fred-api | False |  |
+| DGS10 | DGS10 | True | 2026-11-27 | 4.94 | fred-api | False |  |
+| DGS2 | DGS2 | True | 2026-11-27 | 4.69 | fred-api | False |  |
+| DGS3MO | DGS3MO | True | 2026-11-27 | 4.35 | fred-api | False |  |
+| FINANCIAL_STRESS | STLFSI4 | True | 2026-11-20 | -0.0697 | fred-api | True |  |
+| HY_OAS | BAMLH0A0HYM2 | True | 2026-11-27 | 3.68 | fred-api | False |  |
+| IG_OAS | BAMLC0A0CM | True | 2026-11-27 | 0.97 | fred-api | False |  |
 | RECESSION | USREC | True | 2026-10-01 | 0.0 | fred-api | True |  |
 
 ## Data Completeness Effect
@@ -37,10 +37,10 @@ Generated at: `2026-11-29T20:34:56.023090Z`
 
 | symbol | edge without | edge with | primary without | primary with | risk expansion delta | failed bounce delta |
 |---|---|---|---|---|---:|---:|
-| SPY | WEAK_EDGE | RISK_WARNING | bounce_path | bounce_path | 0.2029 | 0.0868 |
-| QQQ | NO_EDGE | RISK_WARNING | bearish_path | bearish_path | 0.203 | 0.0747 |
-| IWM | WEAK_EDGE | RISK_WARNING | bounce_path | bearish_path | 0.203 | 0.0967 |
-| DIA | MODERATE_EDGE | RISK_WARNING | bounce_path | bounce_path | 0.2029 | 0.0924 |
+| SPY | MODERATE_EDGE | RISK_WARNING | bounce_path | bounce_path | 0.1477 | 0.08 |
+| QQQ | WEAK_EDGE | RISK_WARNING | bearish_path | bearish_path | 0.1476 | 0.068 |
+| IWM | WEAK_EDGE | RISK_WARNING | bearish_path | bearish_path | 0.1476 | 0.0801 |
+| DIA | MODERATE_EDGE | RISK_WARNING | bounce_path | bounce_path | 0.1477 | 0.069 |
 
 ## Warning
 

@@ -1,6 +1,6 @@
 # Model Leaderboard
 
-Generated at: `2026-11-29T20:34:55.139393+00:00`
+Generated at: `2026-12-01T02:09:35.828887+00:00`
 Active model: `baseline_v1`
 
 > This is forecast model validation, not execution guidance or portfolio accounting.
@@ -34,22 +34,22 @@ Active model: `baseline_v1`
 ### baseline_v1
 - role: `active_baseline`
 - status: `tracking`
-- total_forecasts: `468`
+- total_forecasts: `472`
 - pending_forecasts: `240`
 - promotion_status: `active_model`
 - reason: `Frozen current production model. Not a claim of high precision or stable alpha.`
 - horizon_metrics:
-  - 3d: `{'completed_count': 456, 'sample_gate': 'stronger_evidence', 'primary_hit_rate': 0.2807, 'secondary_hit_rate': 0.3092, 'primary_vs_secondary_accuracy_spread': -0.0285, 'primary_closer_than_secondary_rate': 0.3925, 'primary_mean_absolute_error': 0.018903, 'primary_median_absolute_error': 0.014677, 'secondary_mean_absolute_error': 0.015005}`
-  - 5d: `{'completed_count': 448, 'sample_gate': 'stronger_evidence', 'primary_hit_rate': 0.2679, 'secondary_hit_rate': 0.3036, 'primary_vs_secondary_accuracy_spread': -0.0357, 'primary_closer_than_secondary_rate': 0.3728, 'primary_mean_absolute_error': 0.025335, 'primary_median_absolute_error': 0.020263, 'secondary_mean_absolute_error': 0.019104}`
-  - 10d: `{'completed_count': 428, 'sample_gate': 'stronger_evidence', 'primary_hit_rate': 0.2874, 'secondary_hit_rate': 0.3061, 'primary_vs_secondary_accuracy_spread': -0.0187, 'primary_closer_than_secondary_rate': 0.3692, 'primary_mean_absolute_error': 0.034294, 'primary_median_absolute_error': 0.028799, 'secondary_mean_absolute_error': 0.026481}`
-  - 20d: `{'completed_count': 388, 'sample_gate': 'stronger_evidence', 'primary_hit_rate': 0.2268, 'secondary_hit_rate': 0.2655, 'primary_vs_secondary_accuracy_spread': -0.0387, 'primary_closer_than_secondary_rate': 0.3737, 'primary_mean_absolute_error': 0.057595, 'primary_median_absolute_error': 0.054275, 'secondary_mean_absolute_error': 0.045558}`
-  - 60d: `{'completed_count': 228, 'sample_gate': 'stronger_evidence', 'primary_hit_rate': 0.1974, 'secondary_hit_rate': 0.2325, 'primary_vs_secondary_accuracy_spread': -0.0351, 'primary_closer_than_secondary_rate': 0.3991, 'primary_mean_absolute_error': 0.083017, 'primary_median_absolute_error': 0.074244, 'secondary_mean_absolute_error': 0.067944}`
+  - 3d: `{'completed_count': 460, 'sample_gate': 'stronger_evidence', 'primary_hit_rate': 0.2783, 'secondary_hit_rate': 0.3087, 'primary_vs_secondary_accuracy_spread': -0.0304, 'primary_closer_than_secondary_rate': 0.3891, 'primary_mean_absolute_error': 0.019037, 'primary_median_absolute_error': 0.014896, 'secondary_mean_absolute_error': 0.015055}`
+  - 5d: `{'completed_count': 452, 'sample_gate': 'stronger_evidence', 'primary_hit_rate': 0.2655, 'secondary_hit_rate': 0.3009, 'primary_vs_secondary_accuracy_spread': -0.0354, 'primary_closer_than_secondary_rate': 0.3695, 'primary_mean_absolute_error': 0.026149, 'primary_median_absolute_error': 0.0204, 'secondary_mean_absolute_error': 0.019542}`
+  - 10d: `{'completed_count': 432, 'sample_gate': 'stronger_evidence', 'primary_hit_rate': 0.287, 'secondary_hit_rate': 0.3102, 'primary_vs_secondary_accuracy_spread': -0.0231, 'primary_closer_than_secondary_rate': 0.3681, 'primary_mean_absolute_error': 0.034371, 'primary_median_absolute_error': 0.028956, 'secondary_mean_absolute_error': 0.026575}`
+  - 20d: `{'completed_count': 392, 'sample_gate': 'stronger_evidence', 'primary_hit_rate': 0.227, 'secondary_hit_rate': 0.2704, 'primary_vs_secondary_accuracy_spread': -0.0434, 'primary_closer_than_secondary_rate': 0.3724, 'primary_mean_absolute_error': 0.057913, 'primary_median_absolute_error': 0.054376, 'secondary_mean_absolute_error': 0.045507}`
+  - 60d: `{'completed_count': 232, 'sample_gate': 'stronger_evidence', 'primary_hit_rate': 0.2112, 'secondary_hit_rate': 0.2284, 'primary_vs_secondary_accuracy_spread': -0.0172, 'primary_closer_than_secondary_rate': 0.4095, 'primary_mean_absolute_error': 0.082152, 'primary_median_absolute_error': 0.073612, 'secondary_mean_absolute_error': 0.069037}`
 
 ### challenger_v2_error_learning
 - role: `shadow_challenger`
 - status: `tracking`
-- total_forecasts: `452`
-- pending_forecasts: `452`
+- total_forecasts: `456`
+- pending_forecasts: `456`
 - promotion_status: `insufficient_forward_evidence`
 - reason: `Forward samples have not met promotion gates.`
 - horizon_metrics:
@@ -62,8 +62,8 @@ Active model: `baseline_v1`
 ### challenger_v2_event_reaction_overlay
 - role: `shadow_challenger`
 - status: `tracking`
-- total_forecasts: `416`
-- pending_forecasts: `416`
+- total_forecasts: `420`
+- pending_forecasts: `420`
 - promotion_status: `insufficient_forward_evidence`
 - reason: `Forward samples have not met promotion gates.`
 - horizon_metrics:
@@ -76,8 +76,8 @@ Active model: `baseline_v1`
 ### challenger_v2_options_flow
 - role: `shadow_challenger`
 - status: `tracking`
-- total_forecasts: `468`
-- pending_forecasts: `468`
+- total_forecasts: `472`
+- pending_forecasts: `472`
 - promotion_status: `insufficient_forward_evidence`
 - reason: `Forward samples have not met promotion gates.`
 - horizon_metrics:
