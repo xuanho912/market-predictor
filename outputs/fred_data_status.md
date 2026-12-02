@@ -1,6 +1,6 @@
 # FRED Data Status
 
-Generated at: `2026-12-02T17:03:05.273798Z`
+Generated at: `2026-12-02T17:56:35.821476Z`
 
 ## Provider
 
@@ -8,7 +8,7 @@ Generated at: `2026-12-02T17:03:05.273798Z`
 - provider available: `True`
 - fallback used: `False`
 - rate limited: `False`
-- successful series: `HY_OAS, DGS10, BAA_SPREAD, IG_OAS, DGS2, DGS3MO, FINANCIAL_STRESS, DFII10, RECESSION`
+- successful series: `IG_OAS, HY_OAS, BAA_SPREAD, DGS3MO, DGS10, DGS2, RECESSION, FINANCIAL_STRESS, DFII10`
 - failed series: `none`
 
 ## Series
@@ -37,10 +37,10 @@ Generated at: `2026-12-02T17:03:05.273798Z`
 
 | symbol | edge without | edge with | primary without | primary with | risk expansion delta | failed bounce delta |
 |---|---|---|---|---|---:|---:|
-| SPY | MODERATE_EDGE | WEAK_EDGE | bounce_path | bounce_path | 0.13 | 0.0744 |
-| QQQ | WEAK_EDGE | RISK_WARNING | bearish_path | bearish_path | 0.13 | 0.0634 |
-| IWM | WEAK_EDGE | RISK_WARNING | bounce_path | bearish_path | 0.1301 | 0.0623 |
-| DIA | WEAK_EDGE | RISK_WARNING | bounce_path | bearish_path | 0.13 | 0.0634 |
+| SPY | WEAK_EDGE | WEAK_EDGE | bounce_path | bearish_path | 0.13 | 0.0733 |
+| QQQ | WEAK_EDGE | RISK_WARNING | bearish_path | bearish_path | 0.1301 | 0.0634 |
+| IWM | MODERATE_EDGE | RISK_WARNING | bounce_path | bearish_path | 0.1301 | 0.0634 |
+| DIA | WEAK_EDGE | WEAK_EDGE | bounce_path | bearish_path | 0.1301 | 0.0634 |
 
 ## Warning
 

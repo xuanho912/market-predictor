@@ -1,11 +1,11 @@
 # Data Freshness Status
 
-Generated at: `2026-12-02T17:03:02.886645+00:00`
+Generated at: `2026-12-02T17:56:33.494233+00:00`
 
 ## Summary
 
 - current_date: `2026-12-02`
-- current_time_us_eastern: `2026-12-02T12:03:02.886645-05:00`
+- current_time_us_eastern: `2026-12-02T12:56:33.494233-05:00`
 - latest_market_date: `2026-12-02`
 - latest_confirmed_market_date: `2026-12-01`
 - expected_latest_trading_date: `2026-12-01`

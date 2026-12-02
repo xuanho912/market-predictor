@@ -1,9 +1,9 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-02T17:02:52.744396+00:00`
+- generated_at: `2026-12-02T17:56:22.767993+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `14`
+- major_event_count: `15`
 - event_detection_confidence: `77`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
@@ -67,6 +67,14 @@
 
 ### geopolitical_risk_escalation / risk_off
 
+- headline: Gulf oil exports edge down in November as ship attacks stay near record high - Reuters
+- source: Reuters
+- published_at: `2026-12-02T12:53:15+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
 - headline: Pope Leo decries 'racist' attacks on Palestinian churches - Reuters
 - source: Reuters
 - published_at: `2026-12-02T12:27:19+00:00`
@@ -96,11 +104,3 @@
 - published_at: `2026-12-02T10:49:20+00:00`
 - importance_score: `100`
 - confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Rubio heads to NATO amid growing frustration over US handling of Ukraine war - Reuters
-- source: Reuters
-- published_at: `2026-12-02T05:03:00+00:00`
-- importance_score: `100`
-- confidence: `medium`
