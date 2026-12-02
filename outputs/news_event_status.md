@@ -1,20 +1,20 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-01T21:59:23.989822+00:00`
+- generated_at: `2026-12-02T10:57:18.411836+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `5`
-- event_detection_confidence: `78`
+- major_event_count: `6`
+- event_detection_confidence: `76`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
 - narrative_direction: `supports_risk_expansion`
 - narrative_strength: `100`
-- price_reaction_confirmed: `False`
-- confirmation_score: `25`
+- price_reaction_confirmed: `True`
+- confirmation_score: `75`
 
 ## Dashboard Note
 
-当前新闻叙事为 geopolitics_escalation_risk_off，方向为 supports_risk_expansion，尚未被价格反应充分确认。地缘风险升级会提高尾部风险和风险扩散概率，尤其需要观察油价、VIX、美元和信用代理。
+当前新闻叙事为 geopolitics_escalation_risk_off，方向为 supports_risk_expansion，已被价格反应初步确认。地缘风险升级会提高尾部风险和风险扩散概率，尤其需要观察油价、VIX、美元和信用代理。
 
 ## Economic Calendar Risk
 
@@ -27,40 +27,48 @@
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: UN chief calls US attack on Iran 'miscalculation,' sees deal possible - Reuters
+- headline: UAE withdraws from Quad grouping set up to end war in Sudan - Reuters
 - source: Reuters
-- published_at: `2026-12-01T17:17:05+00:00`
+- published_at: `2026-12-02T09:15:07+00:00`
 - importance_score: `100`
 - confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Iran will soon carry out plans to counter US blockade, Guards' navy official says - Reuters
-- source: Reuters
-- published_at: `2026-12-01T15:55:47+00:00`
+- headline: Warren Buffett bet on Japan when few others would. It became a $20 billion triumph
+- source: CNBC
+- published_at: `2026-12-02T04:13:55+00:00`
 - importance_score: `100`
 - confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Russia wants to 'break' Ukraine as strikes hit infrastructure, Zelenskiy says - Reuters
+- headline: Oil prices rise about 1% on shipping attacks in Strait of Hormuz - Reuters
 - source: Reuters
-- published_at: `2026-12-01T14:45:01+00:00`
+- published_at: `2026-12-02T02:21:00+00:00`
 - importance_score: `100`
 - confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: NATO's Rutte tells Ukraine to consider regional security after strike on Russian ship in Libya - Reuters
+- headline: UK's Channel 4 pulls Huw Edwards documentary after criticism - Reuters
 - source: Reuters
-- published_at: `2026-12-01T14:10:40+00:00`
+- published_at: `2026-12-01T22:25:42+00:00`
 - importance_score: `100`
-- confidence: `high`
+- confidence: `medium`
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Most Gulf markets fall on naval attacks, Saudi-Houthi conflict - Reuters
+- headline: Vatican condemns Israeli settler attacks on West Bank churches - Reuters
 - source: Reuters
-- published_at: `2026-12-01T13:26:54+00:00`
+- published_at: `2026-12-01T20:26:28+00:00`
 - importance_score: `100`
-- confidence: `high`
+- confidence: `medium`
+
+### fed_dovish / risk_on
+
+- headline: APL Apollo shares rise after Tata Steel revamps deal, easing investor concerns - Reuters
+- source: Reuters
+- published_at: `2026-12-02T03:54:00+00:00`
+- importance_score: `85`
+- confidence: `medium`
