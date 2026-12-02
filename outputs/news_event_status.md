@@ -1,16 +1,16 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-02T18:10:33.211614+00:00`
+- generated_at: `2026-12-02T22:48:36.698016+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `16`
-- event_detection_confidence: `77`
+- major_event_count: `13`
+- event_detection_confidence: `78`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
 - narrative_direction: `supports_risk_expansion`
 - narrative_strength: `100`
 - price_reaction_confirmed: `False`
-- confirmation_score: `25`
+- confirmation_score: `50`
 
 ## Dashboard Note
 
@@ -27,17 +27,49 @@
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Rubio warns of Russia-Ukraine war spillover with 'unimaginable' dangers - Reuters
+- headline: Trump clears Syria to receive US military assistance in latest step towards normalising ties - Reuters
 - source: Reuters
-- published_at: `2026-12-02T17:33:48+00:00`
+- published_at: `2026-12-02T21:36:04+00:00`
 - importance_score: `100`
 - confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Trump clears Syria to receive US military assistance in latest step towards normalising ties - Reuters
+- headline: It’s not too late to buy CrowdStrike and Palo Alto. Here are 3 levels to consider
+- source: CNBC
+- published_at: `2026-12-02T20:42:27+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Iran threatens to destroy regional energy infrastructure if its own facilities are attacked - Reuters
 - source: Reuters
-- published_at: `2026-12-02T16:42:04+00:00`
+- published_at: `2026-12-02T19:03:44+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: UAE pulls out of Sudan peace group as efforts to end war falter - Reuters
+- source: Reuters
+- published_at: `2026-12-02T18:50:50+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Gulf oil exports edge down in November as ship attacks stay near record high - Reuters
+- source: Reuters
+- published_at: `2026-12-02T18:37:36+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Rubio warns of Russia-Ukraine war spillover with 'unimaginable' dangers - Reuters
+- source: Reuters
+- published_at: `2026-12-02T17:37:28+00:00`
 - importance_score: `100`
 - confidence: `high`
 
@@ -67,40 +99,8 @@
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: UAE pulls out of Sudan peace group as efforts to end war falter - Reuters
-- source: Reuters
-- published_at: `2026-12-02T14:34:17+00:00`
-- importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
 - headline: Jim Cramer's top 10 things to watch in the stock market Wednesday
 - source: CNBC
 - published_at: `2026-12-02T13:30:34+00:00`
-- importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Gulf oil exports edge down in November as ship attacks stay near record high - Reuters
-- source: Reuters
-- published_at: `2026-12-02T12:53:15+00:00`
-- importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Pope Leo decries 'racist' attacks on Palestinian churches - Reuters
-- source: Reuters
-- published_at: `2026-12-02T12:27:19+00:00`
-- importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Israel says tests of new Arrow-4 missile defence system a success - Reuters
-- source: Reuters
-- published_at: `2026-12-02T12:19:12+00:00`
 - importance_score: `100`
 - confidence: `high`
