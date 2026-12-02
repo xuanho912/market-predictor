@@ -1,6 +1,6 @@
 # High Confidence Signal Report
 
-Generated at: `2026-12-02T10:57:18.406599+00:00`
+Generated at: `2026-12-02T16:17:49.467456+00:00`
 
 This report does not confirm alpha. It checks whether higher-confidence historical analog candidates look better than lower-confidence candidates.
 
@@ -12,19 +12,19 @@ Conclusion: `confidence_not_yet_validated`
 
 ### top_10_confidence_signals
 - sample_size: `8`
-- 3d: hit_rate `0.1250`, avg `-0.0090`, median `-0.0097`, brier `0.5596`, calibration_gap `0.6716`
-- 5d: hit_rate `0.2500`, avg `-0.0127`, median `-0.0166`, brier `0.4868`, calibration_gap `0.5466`
-- 10d: hit_rate `0.1250`, avg `-0.0149`, median `-0.0120`, brier `0.5591`, calibration_gap `0.6716`
-- 20d: hit_rate `0.3750`, avg `0.0037`, median `-0.0051`, brier `0.4125`, calibration_gap `0.4216`
-- 60d: hit_rate `0.5000`, avg `0.0053`, median `-0.0185`, brier `0.3375`, calibration_gap `0.2966`
+- 3d: hit_rate `0.1250`, avg `-0.0099`, median `-0.0097`, brier `0.5629`, calibration_gap `0.6718`
+- 5d: hit_rate `0.2500`, avg `-0.0128`, median `-0.0166`, brier `0.4899`, calibration_gap `0.5468`
+- 10d: hit_rate `0.1250`, avg `-0.0153`, median `-0.0110`, brier `0.5612`, calibration_gap `0.6718`
+- 20d: hit_rate `0.3750`, avg `0.0076`, median `-0.0017`, brier `0.4137`, calibration_gap `0.4218`
+- 60d: hit_rate `0.5000`, avg `0.0182`, median `-0.0020`, brier `0.3416`, calibration_gap `0.2968`
 
 ### top_20_confidence_signals
 - sample_size: `16`
-- 3d: hit_rate `0.1875`, avg `-0.0097`, median `-0.0101`, brier `0.5130`, calibration_gap `0.5992`
-- 5d: hit_rate `0.2500`, avg `-0.0153`, median `-0.0192`, brier `0.4766`, calibration_gap `0.5367`
-- 10d: hit_rate `0.1250`, avg `-0.0146`, median `-0.0141`, brier `0.5463`, calibration_gap `0.6617`
-- 20d: hit_rate `0.4375`, avg `0.0028`, median `-0.0017`, brier `0.3692`, calibration_gap `0.3492`
-- 60d: hit_rate `0.5625`, avg `0.0127`, median `0.0034`, brier `0.2963`, calibration_gap `0.2242`
+- 3d: hit_rate `0.1250`, avg `-0.0138`, median `-0.0115`, brier `0.5459`, calibration_gap `0.6602`
+- 5d: hit_rate `0.2500`, avg `-0.0177`, median `-0.0215`, brier `0.4766`, calibration_gap `0.5352`
+- 10d: hit_rate `0.1250`, avg `-0.0133`, median `-0.0124`, brier `0.5460`, calibration_gap `0.6602`
+- 20d: hit_rate `0.4375`, avg `0.0062`, median `-0.0017`, brier `0.3696`, calibration_gap `0.3477`
+- 60d: hit_rate `0.5000`, avg `0.0076`, median `-0.0096`, brier `0.3315`, calibration_gap `0.2852`
 
 ### strong_signal_only
 - sample_size: `0`
@@ -36,11 +36,11 @@ Conclusion: `confidence_not_yet_validated`
 
 ### low_confidence_reference
 - sample_size: `16`
-- 3d: hit_rate `0.5000`, avg `0.0051`, median `-0.0005`, brier `0.2714`, calibration_gap `0.1374`
-- 5d: hit_rate `0.5625`, avg `0.0039`, median `0.0091`, brier `0.2549`, calibration_gap `0.0749`
-- 10d: hit_rate `0.3750`, avg `0.0021`, median `-0.0141`, brier `0.3029`, calibration_gap `0.2624`
-- 20d: hit_rate `0.5000`, avg `0.0216`, median `0.0067`, brier `0.2650`, calibration_gap `0.1374`
-- 60d: hit_rate `0.6875`, avg `0.0356`, median `0.0360`, brier `0.2135`, calibration_gap `-0.0501`
+- 3d: hit_rate `0.5625`, avg `0.0099`, median `0.0181`, brier `0.2542`, calibration_gap `0.0732`
+- 5d: hit_rate `0.6875`, avg `0.0160`, median `0.0279`, brier `0.2218`, calibration_gap `-0.0518`
+- 10d: hit_rate `0.5625`, avg `0.0183`, median `0.0101`, brier `0.2566`, calibration_gap `0.0732`
+- 20d: hit_rate `0.6250`, avg `0.0311`, median `0.0371`, brier `0.2358`, calibration_gap `0.0107`
+- 60d: hit_rate `0.6875`, avg `0.0425`, median `0.0638`, brier `0.2179`, calibration_gap `-0.0518`
 
 ## Interpretation
 

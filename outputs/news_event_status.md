@@ -1,20 +1,20 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-02T10:57:18.411836+00:00`
+- generated_at: `2026-12-02T16:17:49.476533+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `6`
+- major_event_count: `13`
 - event_detection_confidence: `76`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
 - narrative_direction: `supports_risk_expansion`
 - narrative_strength: `100`
-- price_reaction_confirmed: `True`
-- confirmation_score: `75`
+- price_reaction_confirmed: `False`
+- confirmation_score: `25`
 
 ## Dashboard Note
 
-当前新闻叙事为 geopolitics_escalation_risk_off，方向为 supports_risk_expansion，已被价格反应初步确认。地缘风险升级会提高尾部风险和风险扩散概率，尤其需要观察油价、VIX、美元和信用代理。
+当前新闻叙事为 geopolitics_escalation_risk_off，方向为 supports_risk_expansion，尚未被价格反应充分确认。地缘风险升级会提高尾部风险和风险扩散概率，尤其需要观察油价、VIX、美元和信用代理。
 
 ## Economic Calendar Risk
 
@@ -27,9 +27,65 @@
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: UAE withdraws from Quad grouping set up to end war in Sudan - Reuters
+- headline: Warren Buffett’s wisdom will long outlive him: ‘You’ll always get back more than you give away’
+- source: CNBC
+- published_at: `2026-12-02T15:44:05+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: UAE pulls out of Sudan peace group as efforts to end war falter - Reuters
 - source: Reuters
-- published_at: `2026-12-02T09:15:07+00:00`
+- published_at: `2026-12-02T14:34:17+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Jim Cramer's top 10 things to watch in the stock market Wednesday
+- source: CNBC
+- published_at: `2026-12-02T13:30:34+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Pope Leo decries 'racist' attacks on Palestinian churches - Reuters
+- source: Reuters
+- published_at: `2026-12-02T12:27:19+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Israel says tests of new Arrow-4 missile defence system a success - Reuters
+- source: Reuters
+- published_at: `2026-12-02T12:19:12+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Rubio warns of Russia-Ukraine war spillover with 'unimaginable' dangers - Reuters
+- source: Reuters
+- published_at: `2026-12-02T11:49:14+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Rubio warns Ukraine war ‘metastasizing’ across Europe as Russia’s neighbors tighten borders
+- source: CNBC
+- published_at: `2026-12-02T10:49:20+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Rubio heads to NATO amid growing frustration over US handling of Ukraine war - Reuters
+- source: Reuters
+- published_at: `2026-12-02T05:03:00+00:00`
 - importance_score: `100`
 - confidence: `high`
 
@@ -39,36 +95,12 @@
 - source: CNBC
 - published_at: `2026-12-02T04:13:55+00:00`
 - importance_score: `100`
-- confidence: `high`
+- confidence: `medium`
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Oil prices rise about 1% on shipping attacks in Strait of Hormuz - Reuters
+- headline: Oil extends rally as attacks on Gulf shipping mount - Reuters
 - source: Reuters
 - published_at: `2026-12-02T02:21:00+00:00`
 - importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: UK's Channel 4 pulls Huw Edwards documentary after criticism - Reuters
-- source: Reuters
-- published_at: `2026-12-01T22:25:42+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Vatican condemns Israeli settler attacks on West Bank churches - Reuters
-- source: Reuters
-- published_at: `2026-12-01T20:26:28+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
-### fed_dovish / risk_on
-
-- headline: APL Apollo shares rise after Tata Steel revamps deal, easing investor concerns - Reuters
-- source: Reuters
-- published_at: `2026-12-02T03:54:00+00:00`
-- importance_score: `85`
 - confidence: `medium`

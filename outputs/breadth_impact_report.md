@@ -1,6 +1,6 @@
 # Breadth Impact Audit
 
-Generated at: `2026-12-02T10:57:28.333707Z`
+Generated at: `2026-12-02T16:17:59.569511Z`
 
 ## Summary
 
@@ -16,10 +16,10 @@ Generated at: `2026-12-02T10:57:28.333707Z`
 
 | symbol | supports primary | conflicts primary | edge before | edge after | primary before | primary after | failed bounce delta | confirmation delta | confidence delta | reason | risk note |
 |---|---:|---:|---|---|---|---|---:|---:|---:|---|---|
-| SPY | True | False | WEAK_EDGE | WEAK_EDGE | bearish_path | bearish_path | 0.053 | 0 | 2 | SPY breadth supports bearish_path: internal resonance is mixed, support score 96%, above 20d/50d MA 51%/63%. | SPY breadth improves confidence in the primary path, but forward validation is still required. |
-| QQQ | False | True | WEAK_EDGE | RISK_WARNING | bounce_path | bearish_path | 0.2005 | -36 | -15 | QQQ breadth conflicts with bearish_path: conflict score 69%, internal resonance is surface_only. | QQQ index strength may be surface-only; failed-bounce risk should remain capped higher until participation broadens. |
-| IWM | True | False | WEAK_EDGE | RISK_WARNING | bounce_path | bounce_path | 0.0695 | 0 | 3 | IWM breadth is mixed for bounce_path: support score 63%, conflict score 48%, internal resonance is mixed. | IWM breadth is useful context but not strong enough to validate the primary path by itself. |
-| DIA | True | False | WEAK_EDGE | RISK_WARNING | bearish_path | bearish_path | 0.0802 | -9 | 0 | DIA breadth supports bearish_path: internal resonance is mixed, support score 95%, above 20d/50d MA 50%/60%. | DIA breadth improves confidence in the primary path, but forward validation is still required. |
+| SPY | True | False | WEAK_EDGE | WEAK_EDGE | bounce_path | bounce_path | 0.064 | -10 | 0 | SPY breadth supports bounce_path: internal resonance is mixed, support score 96%, above 20d/50d MA 51%/63%. | SPY breadth improves confidence in the primary path, but forward validation is still required. |
+| QQQ | False | True | WEAK_EDGE | RISK_WARNING | bounce_path | bearish_path | 0.2004 | -36 | -7 | QQQ breadth conflicts with bearish_path: conflict score 69%, internal resonance is surface_only. | QQQ index strength may be surface-only; failed-bounce risk should remain capped higher until participation broadens. |
+| IWM | True | False | WEAK_EDGE | RISK_WARNING | bearish_path | bearish_path | 0.0677 | 0 | 0 | IWM breadth supports bearish_path: internal resonance is mixed, support score 65%. | IWM breadth improves confidence in the primary path, but forward validation is still required. |
+| DIA | True | False | WEAK_EDGE | RISK_WARNING | bearish_path | bearish_path | 0.0703 | 0 | 1 | DIA breadth supports bearish_path: internal resonance is mixed, support score 95%, above 20d/50d MA 50%/60%. | DIA breadth improves confidence in the primary path, but forward validation is still required. |
 
 ## Forward Validation
 
