@@ -1,6 +1,6 @@
 # Options / Volatility Structure Status
 
-Generated at: `2026-12-02T16:17:40.586020+00:00`
+Generated at: `2026-12-02T17:02:44.189894+00:00`
 
 ## Summary
 
@@ -18,29 +18,29 @@ Generated at: `2026-12-02T16:17:40.586020+00:00`
 
 ## Market Snapshot
 
-- VIX: `18.899999618530273`
-- VIX9D: `18.649999618530273`
-- VIX3M: `20.670000076293945`
-- VIX6M: `22.299999237060547`
-- VVIX: `89.72000122070312`
+- VIX: `18.790000915527344`
+- VIX9D: `18.350000381469727`
+- VIX3M: `20.6299991607666`
+- VIX6M: `22.25`
+- VVIX: `89.69999694824219`
 - SKEW: `152.5800018310547`
 - term_structure_state: `contango`
-- volatility_reversal_score: `0.9743`
-- panic_release_score: `0.8193`
-- tail_risk_score: `0.4321`
-- option_stress_score: `0.3245`
-- failed_bounce_options_risk: `0.3149`
+- volatility_reversal_score: `0.9729`
+- panic_release_score: `0.8104`
+- tail_risk_score: `0.4306`
+- option_stress_score: `0.3211`
+- failed_bounce_options_risk: `0.3127`
 
 ## Sources
 
 | symbol | status | latest_date | latest_value | source | real_data | stale |
 |---|---|---|---:|---|---:|---:|
 | ^SKEW | available | 2026-12-01 | 152.5800018310547 | yahoo-chart | True | False |
-| ^VIX | available | 2026-12-02 | 18.899999618530273 | yahoo-chart | True | False |
-| ^VIX3M | available | 2026-12-02 | 20.670000076293945 | yahoo-chart | True | False |
-| ^VIX6M | available | 2026-12-02 | 22.299999237060547 | yahoo-chart | True | False |
-| ^VIX9D | available | 2026-12-02 | 18.649999618530273 | yahoo-chart | True | False |
-| ^VVIX | available | 2026-12-02 | 89.72000122070312 | yahoo-chart | True | False |
+| ^VIX | available | 2026-12-02 | 18.790000915527344 | yahoo-chart | True | False |
+| ^VIX3M | available | 2026-12-02 | 20.6299991607666 | yahoo-chart | True | False |
+| ^VIX6M | available | 2026-12-02 | 22.25 | yahoo-chart | True | False |
+| ^VIX9D | available | 2026-12-02 | 18.350000381469727 | yahoo-chart | True | False |
+| ^VVIX | available | 2026-12-02 | 89.69999694824219 | yahoo-chart | True | False |
 
 ## Guardrails
 

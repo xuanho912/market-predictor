@@ -1,6 +1,6 @@
 # Historical Replay Benchmark
 
-Generated at: `2026-12-02T16:18:00.951252+00:00`
+Generated at: `2026-12-02T17:03:04.265520+00:00`
 Validation type: `historical_replay`
 Status: `research_evaluation_only_not_forward_validation`
 Sample size: `80`
@@ -193,11 +193,11 @@ Overfit warning: `{'level': 'medium', 'reasons': ['primary path is not closer th
 
 ### top_20
 - sample_size: `16`
-- 3d: sample `16`, primary_hit `0.625`, primary_closer `0.375`, primary_mae `0.0173`, avg `-0.000652`, median `-0.004194`
-- 5d: sample `16`, primary_hit `0.6875`, primary_closer `0.5`, primary_mae `0.021592`, avg `-0.003565`, median `-0.012035`
-- 10d: sample `16`, primary_hit `0.625`, primary_closer `0.625`, primary_mae `0.029075`, avg `-0.007955`, median `-0.026955`
-- 20d: sample `16`, primary_hit `0.5`, primary_closer `0.5625`, primary_mae `0.068352`, avg `0.011883`, median `-0.008081`
-- 60d: sample `16`, primary_hit `0.5625`, primary_closer `0.5625`, primary_mae `0.104423`, avg `-0.000907`, median `-0.01133`
+- 3d: sample `16`, primary_hit `0.6875`, primary_closer `0.375`, primary_mae `0.015804`, avg `-0.002148`, median `-0.004194`
+- 5d: sample `16`, primary_hit `0.6875`, primary_closer `0.4375`, primary_mae `0.021888`, avg `-0.003269`, median `-0.009666`
+- 10d: sample `16`, primary_hit `0.625`, primary_closer `0.625`, primary_mae `0.029328`, avg `-0.008209`, median `-0.026955`
+- 20d: sample `16`, primary_hit `0.5`, primary_closer `0.5625`, primary_mae `0.067959`, avg `0.01149`, median `-0.008081`
+- 60d: sample `16`, primary_hit `0.5625`, primary_closer `0.5625`, primary_mae `0.102614`, avg `-0.005539`, median `-0.020081`
 
 ### bottom_20
 - sample_size: `16`

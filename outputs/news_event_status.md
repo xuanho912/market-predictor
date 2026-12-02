@@ -1,10 +1,10 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-02T16:17:49.476533+00:00`
+- generated_at: `2026-12-02T17:02:52.744396+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `13`
-- event_detection_confidence: `76`
+- major_event_count: `14`
+- event_detection_confidence: `77`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
 - narrative_direction: `supports_risk_expansion`
@@ -24,6 +24,22 @@
 - high_importance_event_count: `0`
 
 ## Major Events
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Jim Cramer: This is the ultimate takeaway from Warren Buffett's investing legacy
+- source: CNBC
+- published_at: `2026-12-02T16:31:39+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: 3 questions Salesforce must answer to get its stock moving higher again
+- source: CNBC
+- published_at: `2026-12-02T16:19:39+00:00`
+- importance_score: `100`
+- confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
 
@@ -86,21 +102,5 @@
 - headline: Rubio heads to NATO amid growing frustration over US handling of Ukraine war - Reuters
 - source: Reuters
 - published_at: `2026-12-02T05:03:00+00:00`
-- importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Warren Buffett bet on Japan when few others would. It became a $20 billion triumph
-- source: CNBC
-- published_at: `2026-12-02T04:13:55+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Oil extends rally as attacks on Gulf shipping mount - Reuters
-- source: Reuters
-- published_at: `2026-12-02T02:21:00+00:00`
 - importance_score: `100`
 - confidence: `medium`
