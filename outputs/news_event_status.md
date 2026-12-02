@@ -1,9 +1,9 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-02T17:56:22.767993+00:00`
+- generated_at: `2026-12-02T18:10:33.211614+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `15`
+- major_event_count: `16`
 - event_detection_confidence: `77`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
@@ -24,6 +24,22 @@
 - high_importance_event_count: `0`
 
 ## Major Events
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Rubio warns of Russia-Ukraine war spillover with 'unimaginable' dangers - Reuters
+- source: Reuters
+- published_at: `2026-12-02T17:33:48+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Trump clears Syria to receive US military assistance in latest step towards normalising ties - Reuters
+- source: Reuters
+- published_at: `2026-12-02T16:42:04+00:00`
+- importance_score: `100`
+- confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
 
@@ -86,21 +102,5 @@
 - headline: Israel says tests of new Arrow-4 missile defence system a success - Reuters
 - source: Reuters
 - published_at: `2026-12-02T12:19:12+00:00`
-- importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Rubio warns of Russia-Ukraine war spillover with 'unimaginable' dangers - Reuters
-- source: Reuters
-- published_at: `2026-12-02T11:49:14+00:00`
-- importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Rubio warns Ukraine war ‘metastasizing’ across Europe as Russia’s neighbors tighten borders
-- source: CNBC
-- published_at: `2026-12-02T10:49:20+00:00`
 - importance_score: `100`
 - confidence: `high`

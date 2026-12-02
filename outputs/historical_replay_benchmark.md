@@ -1,6 +1,6 @@
 # Historical Replay Benchmark
 
-Generated at: `2026-12-02T17:56:34.827754+00:00`
+Generated at: `2026-12-02T18:10:44.582407+00:00`
 Validation type: `historical_replay`
 Status: `research_evaluation_only_not_forward_validation`
 Sample size: `80`
@@ -28,8 +28,8 @@ Overfit warning: `{'level': 'medium', 'reasons': ['primary path is not closer th
 - primary_mean_absolute_error: `0.017941`
 - secondary_mean_absolute_error: `0.018685`
 - primary_error_advantage: `0.000744`
-- close_call_sample_size: `60`
-- close_call_primary_closer_rate: `0.4833`
+- close_call_sample_size: `20`
+- close_call_primary_closer_rate: `0.65`
 
 ### 5d
 - sample_size: `80`
@@ -40,8 +40,8 @@ Overfit warning: `{'level': 'medium', 'reasons': ['primary path is not closer th
 - primary_mean_absolute_error: `0.021746`
 - secondary_mean_absolute_error: `0.022253`
 - primary_error_advantage: `0.000507`
-- close_call_sample_size: `60`
-- close_call_primary_closer_rate: `0.5`
+- close_call_sample_size: `20`
+- close_call_primary_closer_rate: `0.45`
 
 ### 10d
 - sample_size: `80`
@@ -52,8 +52,8 @@ Overfit warning: `{'level': 'medium', 'reasons': ['primary path is not closer th
 - primary_mean_absolute_error: `0.032009`
 - secondary_mean_absolute_error: `0.032985`
 - primary_error_advantage: `0.000976`
-- close_call_sample_size: `60`
-- close_call_primary_closer_rate: `0.5667`
+- close_call_sample_size: `20`
+- close_call_primary_closer_rate: `0.5`
 
 ### 20d
 - sample_size: `80`
@@ -62,10 +62,10 @@ Overfit warning: `{'level': 'medium', 'reasons': ['primary path is not closer th
 - primary_vs_secondary_accuracy_spread: `0.025`
 - primary_closer_than_secondary_rate: `0.45`
 - primary_mean_absolute_error: `0.072275`
-- secondary_mean_absolute_error: `0.067802`
-- primary_error_advantage: `-0.004473`
-- close_call_sample_size: `60`
-- close_call_primary_closer_rate: `0.5167`
+- secondary_mean_absolute_error: `0.067801`
+- primary_error_advantage: `-0.004474`
+- close_call_sample_size: `20`
+- close_call_primary_closer_rate: `0.4`
 
 ### 60d
 - sample_size: `80`
@@ -76,8 +76,8 @@ Overfit warning: `{'level': 'medium', 'reasons': ['primary path is not closer th
 - primary_mean_absolute_error: `0.111223`
 - secondary_mean_absolute_error: `0.117833`
 - primary_error_advantage: `0.00661`
-- close_call_sample_size: `60`
-- close_call_primary_closer_rate: `0.55`
+- close_call_sample_size: `20`
+- close_call_primary_closer_rate: `0.6`
 
 ## Scenario Type Performance
 
@@ -201,11 +201,11 @@ Overfit warning: `{'level': 'medium', 'reasons': ['primary path is not closer th
 
 ### bottom_20
 - sample_size: `16`
-- 3d: sample `16`, primary_hit `0.25`, primary_closer `0.375`, primary_mae `0.022625`, avg `0.017446`, median `0.030615`
-- 5d: sample `16`, primary_hit `0.3125`, primary_closer `0.4375`, primary_mae `0.029216`, avg `0.018142`, median `0.028092`
-- 10d: sample `16`, primary_hit `0.5`, primary_closer `0.5`, primary_mae `0.048384`, avg `0.018212`, median `0.001766`
-- 20d: sample `16`, primary_hit `0.5`, primary_closer `0.25`, primary_mae `0.101353`, avg `0.026406`, median `0.000891`
-- 60d: sample `16`, primary_hit `0.4375`, primary_closer `0.3125`, primary_mae `0.164101`, avg `0.025077`, median `0.004007`
+- 3d: sample `16`, primary_hit `0.25`, primary_closer `0.375`, primary_mae `0.021879`, avg `0.016699`, median `0.028008`
+- 5d: sample `16`, primary_hit `0.3125`, primary_closer `0.4375`, primary_mae `0.028594`, avg `0.01752`, median `0.028092`
+- 10d: sample `16`, primary_hit `0.5`, primary_closer `0.5`, primary_mae `0.050901`, avg `0.020729`, median `0.009188`
+- 20d: sample `16`, primary_hit `0.5`, primary_closer `0.1875`, primary_mae `0.103787`, avg `0.031337`, median `0.003252`
+- 60d: sample `16`, primary_hit `0.4375`, primary_closer `0.3125`, primary_mae `0.165577`, avg `0.023601`, median `0.004007`
 
 - effectiveness_question: `historical_replay_supportive_but_not_forward_validated`
 
