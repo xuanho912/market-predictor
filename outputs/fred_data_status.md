@@ -1,6 +1,6 @@
 # FRED Data Status
 
-Generated at: `2026-12-03T15:06:29.719563Z`
+Generated at: `2026-12-03T20:38:17.832866Z`
 
 ## Provider
 
@@ -8,7 +8,7 @@ Generated at: `2026-12-03T15:06:29.719563Z`
 - provider available: `True`
 - fallback used: `False`
 - rate limited: `False`
-- successful series: `HY_OAS, DGS2, DGS3MO, IG_OAS, DGS10, BAA_SPREAD, DFII10, FINANCIAL_STRESS, RECESSION`
+- successful series: `DGS2, DGS3MO, IG_OAS, BAA_SPREAD, DGS10, HY_OAS, RECESSION, DFII10, FINANCIAL_STRESS`
 - failed series: `none`
 
 ## Series
@@ -21,8 +21,8 @@ Generated at: `2026-12-03T15:06:29.719563Z`
 | DGS2 | DGS2 | True | 2026-12-01 | 4.84 | fred-api | False |  |
 | DGS3MO | DGS3MO | True | 2026-12-01 | 4.32 | fred-api | False |  |
 | FINANCIAL_STRESS | STLFSI4 | True | 2026-11-27 | -0.143 | fred-api | False |  |
-| HY_OAS | BAMLH0A0HYM2 | True | 2026-12-01 | 3.51 | fred-api | False |  |
-| IG_OAS | BAMLC0A0CM | True | 2026-12-01 | 0.95 | fred-api | False |  |
+| HY_OAS | BAMLH0A0HYM2 | True | 2026-12-02 | 3.48 | fred-api | False |  |
+| IG_OAS | BAMLC0A0CM | True | 2026-12-02 | 0.94 | fred-api | False |  |
 | RECESSION | USREC | True | 2026-11-01 | 0.0 | fred-api | True |  |
 
 ## Data Completeness Effect
@@ -37,10 +37,10 @@ Generated at: `2026-12-03T15:06:29.719563Z`
 
 | symbol | edge without | edge with | primary without | primary with | risk expansion delta | failed bounce delta |
 |---|---|---|---|---|---:|---:|
-| SPY | MODERATE_EDGE | RISK_WARNING | bounce_path | bounce_path | 0.1425 | 0.078 |
-| QQQ | WEAK_EDGE | RISK_WARNING | bearish_path | bearish_path | 0.1425 | 0.068 |
-| IWM | MODERATE_EDGE | RISK_WARNING | bounce_path | bounce_path | 0.1424 | 0.056 |
-| DIA | MODERATE_EDGE | RISK_WARNING | bounce_path | bearish_path | 0.1425 | 0.068 |
+| SPY | MODERATE_EDGE | WEAK_EDGE | bounce_path | bounce_path | 0.1515 | 0.0809 |
+| QQQ | WEAK_EDGE | RISK_WARNING | bearish_path | bearish_path | 0.1516 | 0.0754 |
+| IWM | MODERATE_EDGE | RISK_WARNING | bounce_path | bounce_path | 0.1516 | 0.0611 |
+| DIA | MODERATE_EDGE | WEAK_EDGE | bounce_path | bounce_path | 0.1516 | 0.071 |
 
 ## Warning
 

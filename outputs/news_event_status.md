@@ -1,16 +1,16 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-03T15:06:17.270542+00:00`
+- generated_at: `2026-12-03T20:38:03.749633+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `16`
-- event_detection_confidence: `72`
+- major_event_count: `11`
+- event_detection_confidence: `75`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
 - narrative_direction: `supports_risk_expansion`
 - narrative_strength: `100`
 - price_reaction_confirmed: `True`
-- confirmation_score: `100`
+- confirmation_score: `75`
 
 ## Dashboard Note
 
@@ -24,6 +24,30 @@
 - high_importance_event_count: `0`
 
 ## Major Events
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Cyber stocks soar on new AI fears. How we view the moves in CrowdStrike and Palo Alto
+- source: CNBC
+- published_at: `2026-12-03T20:22:11+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Houthi strike kills Syrian officers deployed in Saudi mission, Syrian officials say - Reuters
+- source: Reuters
+- published_at: `2026-12-03T17:19:06+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Oil falls as investors weigh mounting supply against Gulf shipping attacks - Reuters
+- source: Reuters
+- published_at: `2026-12-03T15:55:43+00:00`
+- importance_score: `100`
+- confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
 
@@ -45,17 +69,25 @@
 
 - headline: COMMENTARY: Gulf energy giants head overseas to hedge Iran war risks - Reuters
 - source: Reuters
-- published_at: `2026-12-03T07:00:00+00:00`
+- published_at: `2026-12-03T11:01:02+00:00`
 - importance_score: `100`
 - confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Oil falls as investors weigh mounting supply against Gulf shipping attacks - Reuters
+- headline: UAE pulls out of Sudan peace group as efforts to end war falter - Reuters
 - source: Reuters
-- published_at: `2026-12-03T02:13:00+00:00`
+- published_at: `2026-12-03T07:32:42+00:00`
 - importance_score: `100`
-- confidence: `high`
+- confidence: `medium`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Four injured as shrapnel from intercepted Houthi missile hits Riyadh office tower - Reuters
+- source: Reuters
+- published_at: `2026-12-03T04:09:36+00:00`
+- importance_score: `100`
+- confidence: `medium`
 
 ### geopolitical_risk_escalation / risk_off
 
@@ -67,40 +99,8 @@
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Four injured as shrapnel from intercepted Houthi missile hits Riyadh office tower - Reuters
-- source: Reuters
-- published_at: `2026-12-02T23:29:00+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
-### geopolitical_risk_escalation / risk_off
-
 - headline: Trump clears Syria to receive US military assistance in latest step towards normalising ties - Reuters
 - source: Reuters
 - published_at: `2026-12-02T23:13:16+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: It’s not too late to buy CrowdStrike and Palo Alto. Here are 3 levels to consider
-- source: CNBC
-- published_at: `2026-12-02T20:42:27+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Lebanon extradites former Assad adviser to France over 2013 sarin attacks, sources say - Reuters
-- source: Reuters
-- published_at: `2026-12-02T19:33:26+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Iran threatens to destroy regional energy infrastructure if its own facilities are attacked - Reuters
-- source: Reuters
-- published_at: `2026-12-02T19:03:44+00:00`
 - importance_score: `100`
 - confidence: `medium`
