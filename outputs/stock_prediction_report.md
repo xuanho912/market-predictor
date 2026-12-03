@@ -1,6 +1,6 @@
 # Stock Prediction Report
 
-Generated at: `2026-12-02T22:48:49.106553+00:00`
+Generated at: `2026-12-03T03:09:30.028210+00:00`
 Model version: `stock_baseline_v1`
 
 This module extends the dashboard to watchlist stocks. It is not a trading system and does not produce execution instructions.
@@ -25,9 +25,9 @@ This module extends the dashboard to watchlist stocks. It is not a trading syste
 - primary: `stock_downside_continuation` / `32.3%`
 - secondary: `stock_failed_bounce` / `19.6%`
 - risk: `stock_event_risk` / `14.6%`
-- stock_confluence_score: `38.51` / `weak`
-- stock_alpha_score_v1: `23.5` / `weak_or_no_alpha_edge`
-- 20d_outperformance_probability: `28.3%`
+- stock_confluence_score: `38.7` / `weak`
+- stock_alpha_score_v1: `25.5` / `weak_or_no_alpha_edge`
+- 20d_outperformance_probability: `29.1%`
 - 60d_expected_return: `-4.2%`
 - risk_reward_ratio: `0.47`
 - strongest_alert: `Stock Breakdown Warning` / `WARNING` / `61.41`
@@ -54,7 +54,7 @@ This module extends the dashboard to watchlist stocks. It is not a trading syste
 - primary: `stock_failed_bounce` / `24.3%`
 - secondary: `stock_trend_repair` / `19.6%`
 - risk: `stock_downside_continuation` / `17.4%`
-- stock_confluence_score: `53.16` / `mixed`
+- stock_confluence_score: `53.19` / `mixed`
 - stock_alpha_score_v1: `17.5` / `weak_or_no_alpha_edge`
 - 20d_outperformance_probability: `52.5%`
 - 60d_expected_return: `-0.5%`
@@ -71,7 +71,7 @@ This module extends the dashboard to watchlist stocks. It is not a trading syste
 - breakdown_level: `338.15`
 - nearest_support: `408.92`
 - nearest_resistance: `427.86`
-- bounce_target_zone: `{"conservative": 436.34, "base": 436.34, "extended": 443.53, "source": "scenario_path + atr + recent_resistance", "meaning": "概率反抽情景参考区间，不是目标价承诺。", "not_trading_instruction": true}`
+- bounce_target_zone: `{"conservative": 436.35, "base": 436.35, "extended": 443.53, "source": "scenario_path + atr + recent_resistance", "meaning": "概率反抽情景参考区间，不是目标价承诺。", "not_trading_instruction": true}`
 - failed_bounce_warning_zone: `{"first_warning": 415.19, "critical_warning": 338.15, "source": "risk_path + atr + recent_support", "meaning": "跌入该区间说明失败反抽风险上升。", "not_trading_instruction": true}`
 
 ### SMR
@@ -83,7 +83,7 @@ This module extends the dashboard to watchlist stocks. It is not a trading syste
 - primary: `stock_downside_continuation` / `34.9%`
 - secondary: `stock_failed_bounce` / `18.0%`
 - risk: `stock_event_risk` / `14.4%`
-- stock_confluence_score: `41.22` / `weak`
+- stock_confluence_score: `41.4` / `weak`
 - stock_alpha_score_v1: `0` / `weak_or_no_alpha_edge`
 - 20d_outperformance_probability: `16.0%`
 - 60d_expected_return: `-4.7%`
@@ -117,7 +117,7 @@ This module extends the dashboard to watchlist stocks. It is not a trading syste
 - 20d_outperformance_probability: `51.6%`
 - 60d_expected_return: `-1.2%`
 - risk_reward_ratio: `0.52`
-- strongest_alert: `Stock Failed Bounce Risk` / `NO_ALERT` / `30.45`
+- strongest_alert: `Stock Failed Bounce Risk` / `NO_ALERT` / `30.44`
 - historical_analog_support: `weak` / samples `10`
 - validation_status: `not_yet_validated`
 

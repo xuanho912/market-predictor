@@ -1,16 +1,16 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-02T22:48:36.698016+00:00`
+- generated_at: `2026-12-03T03:09:16.353636+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `13`
-- event_detection_confidence: `78`
+- major_event_count: `15`
+- event_detection_confidence: `76`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
 - narrative_direction: `supports_risk_expansion`
 - narrative_strength: `100`
 - price_reaction_confirmed: `False`
-- confirmation_score: `50`
+- confirmation_score: `25`
 
 ## Dashboard Note
 
@@ -27,9 +27,25 @@
 
 ### geopolitical_risk_escalation / risk_off
 
+- headline: Cramer gives his take on Berkshire's 5 biggest stocks — and the conglomerate's own shares
+- source: CNBC
+- published_at: `2026-12-02T23:34:08+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Four injured as shrapnel from intercepted Houthi missile hits Riyadh office tower - Reuters
+- source: Reuters
+- published_at: `2026-12-02T23:29:00+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
 - headline: Trump clears Syria to receive US military assistance in latest step towards normalising ties - Reuters
 - source: Reuters
-- published_at: `2026-12-02T21:36:04+00:00`
+- published_at: `2026-12-02T23:13:16+00:00`
 - importance_score: `100`
 - confidence: `high`
 
@@ -86,21 +102,5 @@
 - headline: 3 questions Salesforce must answer to get its stock moving higher again
 - source: CNBC
 - published_at: `2026-12-02T16:19:39+00:00`
-- importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Warren Buffett’s wisdom will long outlive him: ‘You’ll always get back more than you give away’
-- source: CNBC
-- published_at: `2026-12-02T15:44:05+00:00`
-- importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Jim Cramer's top 10 things to watch in the stock market Wednesday
-- source: CNBC
-- published_at: `2026-12-02T13:30:34+00:00`
 - importance_score: `100`
 - confidence: `high`
