@@ -1,11 +1,11 @@
 # Data Freshness Status
 
-Generated at: `2026-12-03T21:54:00.617893+00:00`
+Generated at: `2026-12-03T22:06:49.823557+00:00`
 
 ## Summary
 
 - current_date: `2026-12-03`
-- current_time_us_eastern: `2026-12-03T16:54:00.617893-05:00`
+- current_time_us_eastern: `2026-12-03T17:06:49.823557-05:00`
 - latest_market_date: `2026-12-03`
 - latest_confirmed_market_date: `2026-12-03`
 - expected_latest_trading_date: `2026-12-03`
@@ -25,7 +25,7 @@ Generated at: `2026-12-03T21:54:00.617893+00:00`
 
 ## Provider Status
 
-- BAA_SPREAD: status=`available`, latest_date=`2026-12-01`, source=`fred-api`, stale=`False`, fallback=`False`, real_data=`True`
+- BAA_SPREAD: status=`available`, latest_date=`2026-12-02`, source=`fred-api`, stale=`False`, fallback=`False`, real_data=`True`
 - DFII10: status=`available`, latest_date=`2026-12-02`, source=`fred-api`, stale=`False`, fallback=`False`, real_data=`True`
 - DGS10: status=`available`, latest_date=`2026-12-02`, source=`fred-api`, stale=`False`, fallback=`False`, real_data=`True`
 - DGS2: status=`available`, latest_date=`2026-12-02`, source=`fred-api`, stale=`False`, fallback=`False`, real_data=`True`

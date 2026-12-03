@@ -1,6 +1,6 @@
 # Stock Prediction Report
 
-Generated at: `2026-12-03T21:54:02.104858+00:00`
+Generated at: `2026-12-03T22:06:51.807865+00:00`
 Model version: `stock_baseline_v1`
 
 This module extends the dashboard to watchlist stocks. It is not a trading system and does not produce execution instructions.
@@ -25,7 +25,7 @@ This module extends the dashboard to watchlist stocks. It is not a trading syste
 - primary: `stock_downside_continuation` / `32.9%`
 - secondary: `stock_failed_bounce` / `19.3%`
 - risk: `stock_event_risk` / `14.7%`
-- stock_confluence_score: `39.54` / `weak`
+- stock_confluence_score: `39.55` / `weak`
 - stock_alpha_score_v1: `23.5` / `weak_or_no_alpha_edge`
 - 20d_outperformance_probability: `29.9%`
 - 60d_expected_return: `-4.0%`
@@ -54,7 +54,7 @@ This module extends the dashboard to watchlist stocks. It is not a trading syste
 - primary: `stock_failed_bounce` / `23.7%`
 - secondary: `stock_trend_repair` / `21.6%`
 - risk: `stock_downside_continuation` / `17.0%`
-- stock_confluence_score: `52.66` / `mixed`
+- stock_confluence_score: `52.7` / `mixed`
 - stock_alpha_score_v1: `20.5` / `weak_or_no_alpha_edge`
 - 20d_outperformance_probability: `56.7%`
 - 60d_expected_return: `-0.3%`
@@ -83,7 +83,7 @@ This module extends the dashboard to watchlist stocks. It is not a trading syste
 - primary: `stock_downside_continuation` / `34.8%`
 - secondary: `stock_failed_bounce` / `17.6%`
 - risk: `stock_event_risk` / `12.3%`
-- stock_confluence_score: `43.57` / `weak`
+- stock_confluence_score: `43.58` / `weak`
 - stock_alpha_score_v1: `0` / `weak_or_no_alpha_edge`
 - 20d_outperformance_probability: `21.0%`
 - 60d_expected_return: `-4.1%`
@@ -117,7 +117,7 @@ This module extends the dashboard to watchlist stocks. It is not a trading syste
 - 20d_outperformance_probability: `62.9%`
 - 60d_expected_return: `-0.8%`
 - risk_reward_ratio: `0.59`
-- strongest_alert: `Stock Failed Bounce Risk` / `NO_ALERT` / `26.43`
+- strongest_alert: `Stock Failed Bounce Risk` / `NO_ALERT` / `26.42`
 - historical_analog_support: `weak` / samples `10`
 - validation_status: `not_yet_validated`
 
