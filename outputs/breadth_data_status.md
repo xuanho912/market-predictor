@@ -1,6 +1,6 @@
 # Breadth Data Status
 
-Generated at: 2026-12-03T21:10:36.159384+00:00
+Generated at: 2026-12-03T21:53:32.684116+00:00
 
 Provider available: True
 True breadth available: False
@@ -11,14 +11,14 @@ Stale data: True
 
 ## Market Internal Resonance
 
-- resonance_score: 73.33
+- resonance_score: 73.35
 - resonance_state: aligned
 - label: market_internal_resonance
 - aligned_symbols: none
 - surface_only_symbols: QQQ
 - sector_score: 80.0
-- equal_weight_vs_cap_weight_20d: 0.020736
-- small_cap_vs_large_cap_20d: 0.010107
+- equal_weight_vs_cap_weight_20d: 0.020853
+- small_cap_vs_large_cap_20d: 0.010295
 
 ## Universe Status
 
@@ -38,7 +38,7 @@ Stale data: True
 - new highs/lows 20d: 25 / 8
 - new highs/lows 52w: 5 / 0
 - improvement / deterioration / confirmation / conflict / quality: 100.0 / 43.75 / 96.5 / 33.25 / 100.0
-- internal_resonance: mixed / score 85.14 / SPY 内部信号分歧：成分股/行业有部分支持，但等权、小盘或新高新低没有完全确认。
+- internal_resonance: mixed / score 85.15 / SPY 内部信号分歧：成分股/行业有部分支持，但等权、小盘或新高新低没有完全确认。
 
 ### QQQ
 
@@ -56,7 +56,7 @@ Stale data: True
 - new highs/lows 20d: 0 / 0
 - new highs/lows 52w: 0 / 0
 - improvement / deterioration / confirmation / conflict / quality: 8.67 / 70.67 / 9.39 / 69.07 / 4.0
-- internal_resonance: surface_only / score 13.36 / QQQ 指数表面强但内部没充分跟上：confirmation 9，conflict 69，RSP/SPY 2.07%，IWM/SPY 1.01%。
+- internal_resonance: surface_only / score 13.37 / QQQ 指数表面强但内部没充分跟上：confirmation 9，conflict 69，RSP/SPY 2.09%，IWM/SPY 1.03%。
 
 ### DIA
 
@@ -74,7 +74,7 @@ Stale data: True
 - new highs/lows 20d: 2 / 0
 - new highs/lows 52w: 1 / 0
 - improvement / deterioration / confirmation / conflict / quality: 100.0 / 45.68 / 96.35 / 34.71 / 100.0
-- internal_resonance: mixed / score 82.86 / DIA 内部信号分歧：成分股/行业有部分支持，但等权、小盘或新高新低没有完全确认。
+- internal_resonance: mixed / score 82.87 / DIA 内部信号分歧：成分股/行业有部分支持，但等权、小盘或新高新低没有完全确认。
 
 ### IWM
 
@@ -91,8 +91,8 @@ Stale data: True
 - advancers / decliners / A-D ratio: None / None / None
 - new highs/lows 20d: None / None
 - new highs/lows 52w: None / None
-- improvement / deterioration / confirmation / conflict / quality: 64.54 / 52.41 / 64.41 / 48.31 / 64
-- internal_resonance: mixed / score 51.98 / IWM 内部信号分歧：成分股/行业有部分支持，但等权、小盘或新高新低没有完全确认。
+- improvement / deterioration / confirmation / conflict / quality: 64.65 / 52.32 / 64.48 / 48.24 / 64
+- internal_resonance: mixed / score 52.02 / IWM 内部信号分歧：成分股/行业有部分支持，但等权、小盘或新高新低没有完全确认。
 
 ## Notes
 

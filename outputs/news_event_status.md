@@ -1,10 +1,10 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-03T21:10:56.777783+00:00`
+- generated_at: `2026-12-03T21:53:50.511407+00:00`
 - status: `available`
 - validation_type: `daily`
 - major_event_count: `11`
-- event_detection_confidence: `75`
+- event_detection_confidence: `76`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
 - narrative_direction: `supports_risk_expansion`
@@ -24,6 +24,14 @@
 - high_importance_event_count: `0`
 
 ## Major Events
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: YouTube to pay $415 million to air the Oscars in a multiyear deal
+- source: CNBC
+- published_at: `2026-12-03T21:22:49+00:00`
+- importance_score: `100`
+- confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
 
@@ -94,13 +102,5 @@
 - headline: Cramer gives his take on Berkshire's 5 biggest stocks — and the conglomerate's own shares
 - source: CNBC
 - published_at: `2026-12-02T23:34:08+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Trump clears Syria to receive US military assistance in latest step towards normalising ties - Reuters
-- source: Reuters
-- published_at: `2026-12-02T23:13:16+00:00`
 - importance_score: `100`
 - confidence: `medium`

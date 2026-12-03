@@ -1,6 +1,6 @@
 # Stock Prediction Report
 
-Generated at: `2026-12-03T21:11:08.070689+00:00`
+Generated at: `2026-12-03T21:54:02.104858+00:00`
 Model version: `stock_baseline_v1`
 
 This module extends the dashboard to watchlist stocks. It is not a trading system and does not produce execution instructions.
@@ -25,7 +25,7 @@ This module extends the dashboard to watchlist stocks. It is not a trading syste
 - primary: `stock_downside_continuation` / `32.9%`
 - secondary: `stock_failed_bounce` / `19.3%`
 - risk: `stock_event_risk` / `14.7%`
-- stock_confluence_score: `39.51` / `weak`
+- stock_confluence_score: `39.54` / `weak`
 - stock_alpha_score_v1: `23.5` / `weak_or_no_alpha_edge`
 - 20d_outperformance_probability: `29.9%`
 - 60d_expected_return: `-4.0%`
@@ -54,7 +54,7 @@ This module extends the dashboard to watchlist stocks. It is not a trading syste
 - primary: `stock_failed_bounce` / `23.7%`
 - secondary: `stock_trend_repair` / `21.6%`
 - risk: `stock_downside_continuation` / `17.0%`
-- stock_confluence_score: `52.61` / `mixed`
+- stock_confluence_score: `52.66` / `mixed`
 - stock_alpha_score_v1: `20.5` / `weak_or_no_alpha_edge`
 - 20d_outperformance_probability: `56.7%`
 - 60d_expected_return: `-0.3%`
@@ -78,17 +78,17 @@ This module extends the dashboard to watchlist stocks. It is not a trading syste
 
 - company_name: `Nuscale Power Corp`
 - status: `available`
-- current_price: `3.90`
+- current_price: `3.91`
 - market_context: `risk_off_pressure`
-- primary: `stock_downside_continuation` / `34.9%`
+- primary: `stock_downside_continuation` / `34.8%`
 - secondary: `stock_failed_bounce` / `17.6%`
 - risk: `stock_event_risk` / `12.3%`
-- stock_confluence_score: `43.29` / `weak`
+- stock_confluence_score: `43.57` / `weak`
 - stock_alpha_score_v1: `0` / `weak_or_no_alpha_edge`
-- 20d_outperformance_probability: `20.9%`
+- 20d_outperformance_probability: `21.0%`
 - 60d_expected_return: `-4.1%`
 - risk_reward_ratio: `0.29`
-- strongest_alert: `Stock Breakdown Warning` / `HIGH_CONVICTION` / `75.38`
+- strongest_alert: `Stock Breakdown Warning` / `HIGH_CONVICTION` / `75.02`
 - historical_analog_support: `supportive` / samples `10`
 - validation_status: `not_yet_validated`
 
@@ -98,10 +98,10 @@ This module extends the dashboard to watchlist stocks. It is not a trading syste
 - trend_repair_confirmation_level: `5.60`
 - breakout_level: `5.60`
 - breakdown_level: `2.97`
-- nearest_support: `3.61`
-- nearest_resistance: `4.34`
-- bounce_target_zone: `{"conservative": 4.12, "base": 4.12, "extended": 5.89, "source": "scenario_path + atr + recent_resistance", "meaning": "概率反抽情景参考区间，不是目标价承诺。", "not_trading_instruction": true}`
-- failed_bounce_warning_zone: `{"first_warning": 3.74, "critical_warning": 2.97, "source": "risk_path + atr + recent_support", "meaning": "跌入该区间说明失败反抽风险上升。", "not_trading_instruction": true}`
+- nearest_support: `3.62`
+- nearest_resistance: `4.35`
+- bounce_target_zone: `{"conservative": 4.13, "base": 4.13, "extended": 5.89, "source": "scenario_path + atr + recent_resistance", "meaning": "概率反抽情景参考区间，不是目标价承诺。", "not_trading_instruction": true}`
+- failed_bounce_warning_zone: `{"first_warning": 3.75, "critical_warning": 2.97, "source": "risk_path + atr + recent_support", "meaning": "跌入该区间说明失败反抽风险上升。", "not_trading_instruction": true}`
 
 ### CEG
 
@@ -112,12 +112,12 @@ This module extends the dashboard to watchlist stocks. It is not a trading syste
 - primary: `stock_failed_bounce` / `24.8%`
 - secondary: `stock_downside_continuation` / `17.9%`
 - risk: `stock_event_risk` / `15.5%`
-- stock_confluence_score: `46.26` / `mixed`
+- stock_confluence_score: `46.34` / `mixed`
 - stock_alpha_score_v1: `40.5` / `weak_or_no_alpha_edge`
 - 20d_outperformance_probability: `62.9%`
 - 60d_expected_return: `-0.8%`
 - risk_reward_ratio: `0.59`
-- strongest_alert: `Stock Failed Bounce Risk` / `NO_ALERT` / `26.65`
+- strongest_alert: `Stock Failed Bounce Risk` / `NO_ALERT` / `26.43`
 - historical_analog_support: `weak` / samples `10`
 - validation_status: `not_yet_validated`
 

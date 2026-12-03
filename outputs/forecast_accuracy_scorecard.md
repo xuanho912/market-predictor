@@ -1,89 +1,89 @@
 # Forecast Accuracy Scorecard
 
-Generated at: `2026-12-03T21:11:07.403519+00:00`
+Generated at: `2026-12-03T21:54:01.217855+00:00`
 
 ## Sample Counts
 
-- total_forecasts: `484`
-- raw_forecast_rows: `484`
+- total_forecasts: `488`
+- raw_forecast_rows: `488`
 - deduped_legacy_rows: `0`
 - pending_forecasts: `240`
-- completed_1d: `480`
-- completed_3d: `472`
-- completed_5d: `464`
-- completed_10d: `444`
-- completed_20d: `404`
-- completed_60d: `244`
+- completed_1d: `484`
+- completed_3d: `476`
+- completed_5d: `468`
+- completed_10d: `448`
+- completed_20d: `408`
+- completed_60d: `248`
 - current_evidence_level: `stronger_evidence`
 - validation_warning: Forward validation evidence is accumulating; do not promote models without horizon-specific proof.
 
 ## Primary Scenario Accuracy
 
 ### 1d
-- completed_count: `480`
+- completed_count: `484`
 - sample_gate: `stronger_evidence`
-- primary_scenario_hit_rate: `0.2708`
-- primary_path_mean_absolute_error: `0.011551`
-- primary_path_median_absolute_error: `0.009306`
-- secondary_scenario_hit_rate: `0.3312`
-- primary_vs_secondary_accuracy_spread: `-0.0604`
-- primary_closer_than_secondary_rate: `0.3729`
-- close_call_primary_closer_rate: `0.346`
+- primary_scenario_hit_rate: `0.2686`
+- primary_path_mean_absolute_error: `0.011487`
+- primary_path_median_absolute_error: `0.00912`
+- secondary_scenario_hit_rate: `0.3306`
+- primary_vs_secondary_accuracy_spread: `-0.062`
+- primary_closer_than_secondary_rate: `0.3719`
+- close_call_primary_closer_rate: `0.3473`
 
 ### 3d
-- completed_count: `472`
+- completed_count: `476`
 - sample_gate: `stronger_evidence`
-- primary_scenario_hit_rate: `0.2712`
-- primary_path_mean_absolute_error: `0.019354`
-- primary_path_median_absolute_error: `0.015195`
-- secondary_scenario_hit_rate: `0.3093`
-- primary_vs_secondary_accuracy_spread: `-0.0381`
-- primary_closer_than_secondary_rate: `0.3814`
-- close_call_primary_closer_rate: `0.4267`
+- primary_scenario_hit_rate: `0.2689`
+- primary_path_mean_absolute_error: `0.019415`
+- primary_path_median_absolute_error: `0.015278`
+- secondary_scenario_hit_rate: `0.3109`
+- primary_vs_secondary_accuracy_spread: `-0.042`
+- primary_closer_than_secondary_rate: `0.3782`
+- close_call_primary_closer_rate: `0.4231`
 
 ### 5d
-- completed_count: `464`
+- completed_count: `468`
 - sample_gate: `stronger_evidence`
-- primary_scenario_hit_rate: `0.2651`
-- primary_path_mean_absolute_error: `0.0262`
-- primary_path_median_absolute_error: `0.0204`
-- secondary_scenario_hit_rate: `0.2974`
-- primary_vs_secondary_accuracy_spread: `-0.0323`
-- primary_closer_than_secondary_rate: `0.3685`
+- primary_scenario_hit_rate: `0.2628`
+- primary_path_mean_absolute_error: `0.026427`
+- primary_path_median_absolute_error: `0.020493`
+- secondary_scenario_hit_rate: `0.297`
+- primary_vs_secondary_accuracy_spread: `-0.0342`
+- primary_closer_than_secondary_rate: `0.3654`
 - close_call_primary_closer_rate: `0.3783`
 
 ### 10d
-- completed_count: `444`
+- completed_count: `448`
 - sample_gate: `stronger_evidence`
-- primary_scenario_hit_rate: `0.2838`
-- primary_path_mean_absolute_error: `0.033895`
-- primary_path_median_absolute_error: `0.028495`
-- secondary_scenario_hit_rate: `0.3108`
-- primary_vs_secondary_accuracy_spread: `-0.027`
-- primary_closer_than_secondary_rate: `0.3694`
+- primary_scenario_hit_rate: `0.2812`
+- primary_path_mean_absolute_error: `0.034051`
+- primary_path_median_absolute_error: `0.028799`
+- secondary_scenario_hit_rate: `0.3125`
+- primary_vs_secondary_accuracy_spread: `-0.0312`
+- primary_closer_than_secondary_rate: `0.3661`
 - close_call_primary_closer_rate: `0.345`
 
 ### 20d
-- completed_count: `404`
+- completed_count: `408`
 - sample_gate: `stronger_evidence`
-- primary_scenario_hit_rate: `0.2351`
-- primary_path_mean_absolute_error: `0.056899`
-- primary_path_median_absolute_error: `0.054073`
-- secondary_scenario_hit_rate: `0.2698`
-- primary_vs_secondary_accuracy_spread: `-0.0347`
-- primary_closer_than_secondary_rate: `0.3812`
-- close_call_primary_closer_rate: `0.4009`
+- primary_scenario_hit_rate: `0.2353`
+- primary_path_mean_absolute_error: `0.057162`
+- primary_path_median_absolute_error: `0.054137`
+- secondary_scenario_hit_rate: `0.2745`
+- primary_vs_secondary_accuracy_spread: `-0.0392`
+- primary_closer_than_secondary_rate: `0.3799`
+- close_call_primary_closer_rate: `0.3953`
 
 ### 60d
-- completed_count: `244`
+- completed_count: `248`
 - sample_gate: `stronger_evidence`
-- primary_scenario_hit_rate: `0.2295`
-- primary_path_mean_absolute_error: `0.08031`
-- primary_path_median_absolute_error: `0.070618`
-- secondary_scenario_hit_rate: `0.2213`
-- primary_vs_secondary_accuracy_spread: `0.0082`
-- primary_closer_than_secondary_rate: `0.4303`
-- close_call_primary_closer_rate: `0.4797`
+- primary_scenario_hit_rate: `0.2419`
+- primary_path_mean_absolute_error: `0.079756`
+- primary_path_median_absolute_error: `0.070011`
+- secondary_scenario_hit_rate: `0.2177`
+- primary_vs_secondary_accuracy_spread: `0.0242`
+- primary_closer_than_secondary_rate: `0.4395`
+- close_call_primary_closer_rate: `0.4867`
 
 ## Core Questions
 

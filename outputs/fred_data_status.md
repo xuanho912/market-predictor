@@ -1,6 +1,6 @@
 # FRED Data Status
 
-Generated at: `2026-12-03T21:11:08.368171Z`
+Generated at: `2026-12-03T21:54:02.525671Z`
 
 ## Provider
 
@@ -8,7 +8,7 @@ Generated at: `2026-12-03T21:11:08.368171Z`
 - provider available: `True`
 - fallback used: `False`
 - rate limited: `False`
-- successful series: `IG_OAS, BAA_SPREAD, HY_OAS, DGS3MO, DGS10, DGS2, RECESSION, FINANCIAL_STRESS, DFII10`
+- successful series: `IG_OAS, HY_OAS, BAA_SPREAD, DGS3MO, DGS2, DGS10, FINANCIAL_STRESS, RECESSION, DFII10`
 - failed series: `none`
 
 ## Series
@@ -16,10 +16,10 @@ Generated at: `2026-12-03T21:11:08.368171Z`
 | name | series_id | success | latest_date | latest_value | source | stale | error |
 |---|---|---:|---|---:|---|---:|---|
 | BAA_SPREAD | BAA10Y | True | 2026-12-01 | 1.56 | fred-api | False |  |
-| DFII10 | DFII10 | True | 2026-12-01 | 2.88 | fred-api | False |  |
-| DGS10 | DGS10 | True | 2026-12-01 | 5.06 | fred-api | False |  |
-| DGS2 | DGS2 | True | 2026-12-01 | 4.84 | fred-api | False |  |
-| DGS3MO | DGS3MO | True | 2026-12-01 | 4.32 | fred-api | False |  |
+| DFII10 | DFII10 | True | 2026-12-02 | 2.91 | fred-api | False |  |
+| DGS10 | DGS10 | True | 2026-12-02 | 5.07 | fred-api | False |  |
+| DGS2 | DGS2 | True | 2026-12-02 | 4.86 | fred-api | False |  |
+| DGS3MO | DGS3MO | True | 2026-12-02 | 4.33 | fred-api | False |  |
 | FINANCIAL_STRESS | STLFSI4 | True | 2026-11-27 | -0.143 | fred-api | False |  |
 | HY_OAS | BAMLH0A0HYM2 | True | 2026-12-02 | 3.48 | fred-api | False |  |
 | IG_OAS | BAMLC0A0CM | True | 2026-12-02 | 0.94 | fred-api | False |  |
@@ -37,10 +37,10 @@ Generated at: `2026-12-03T21:11:08.368171Z`
 
 | symbol | edge without | edge with | primary without | primary with | risk expansion delta | failed bounce delta |
 |---|---|---|---|---|---:|---:|
-| SPY | MODERATE_EDGE | WEAK_EDGE | bounce_path | bounce_path | 0.1516 | 0.0809 |
-| QQQ | WEAK_EDGE | RISK_WARNING | bearish_path | bearish_path | 0.1516 | 0.0754 |
-| IWM | MODERATE_EDGE | RISK_WARNING | bounce_path | bounce_path | 0.1516 | 0.0501 |
-| DIA | MODERATE_EDGE | WEAK_EDGE | bounce_path | bounce_path | 0.1515 | 0.0809 |
+| SPY | MODERATE_EDGE | WEAK_EDGE | bounce_path | bounce_path | 0.1541 | 0.0818 |
+| QQQ | WEAK_EDGE | RISK_WARNING | bearish_path | bearish_path | 0.1542 | 0.0763 |
+| IWM | MODERATE_EDGE | RISK_WARNING | bounce_path | bounce_path | 0.1542 | 0.062 |
+| DIA | MODERATE_EDGE | WEAK_EDGE | bounce_path | bounce_path | 0.1541 | 0.0818 |
 
 ## Warning
 
