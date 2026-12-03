@@ -1,8 +1,8 @@
 {
   "disclaimer": "Confluence is a forecast-confirmation layer, not a trading signal or execution recommendation.",
-  "generated_at": "2026-12-03T20:38:15.449686+00:00",
+  "generated_at": "2026-12-03T21:11:06.928912+00:00",
   "summary": {
-    "average_confluence_score": 44.5,
+    "average_confluence_score": 45.0,
     "mixed_or_no_edge_symbols": [
       "DIA",
       "IWM",
@@ -60,7 +60,7 @@
         {
           "detail": "路径分歧较大，不宜给强结论。",
           "name": "主次路径差距小",
-          "score": 6.94,
+          "score": 6.64,
           "source": "scenario_gap"
         }
       ],
@@ -89,21 +89,21 @@
       ],
       "not_trading_advice": "This is forecast confirmation only, not a buy/sell/entry/exit or position-sizing recommendation.",
       "primary_label": "失败反抽情景",
-      "primary_probability": 0.3441,
+      "primary_probability": 0.3418,
       "primary_scenario": "bearish_path",
-      "probability_gap": 0.0694,
+      "probability_gap": 0.0664,
       "related_price_levels": {
         "primary_confirmation_level": {
           "confidence": "medium",
           "distance_pct": 0.0038,
           "meaning": "若价格突破或收在该价位上方，说明主路径正在兑现；这不是操作建议。",
-          "price": 513.29,
+          "price": 513.68,
           "source": "primary_path_5d + recent_5d_high + realized_volatility_band",
           "source_type": "simulated_path"
         },
         "primary_invalidation_level": {
           "confidence": "medium",
-          "distance_pct": -0.0592,
+          "distance_pct": -0.0599,
           "meaning": "若价格跌破或收在该价位下方，主路径可信度下降，风险路径权重上升。",
           "price": 481.08,
           "source": "recent_10d_low + lower_confidence_band_3d + realized_volatility_band",
@@ -113,20 +113,20 @@
           "confidence": "medium",
           "distance_pct": -0.0607,
           "meaning": "若价格跌破该价位，失败反抽 / 下跌延续路径开始接管。",
-          "price": 480.32,
+          "price": 480.69,
           "source": "risk_path_10d + recent_20d_low + lower_confidence_band_20d",
           "source_type": "simulated_path"
         },
         "trend_reversal_confirmation_level": {
           "confidence": "medium",
-          "distance_pct": 0.0256,
+          "distance_pct": 0.0248,
           "meaning": "若价格突破该价位，趋势修复概率上升；仍需后续前向验证。",
           "price": 524.44,
           "source": "primary_path_20d + recent_20d_high + 20d_or_50d_moving_average",
           "source_type": "price_structure"
         }
       },
-      "secondary_probability": 0.2747,
+      "secondary_probability": 0.2754,
       "secondary_scenario": "bounce_path",
       "strong_conclusion_allowed": false,
       "supporting_evidence": [
@@ -179,27 +179,21 @@
           "source": "price"
         },
         {
-          "detail": "重大 risk-off 新闻提高风险路径权重。",
-          "name": "risk_off_news_event",
-          "score": 48,
-          "source": "signal_confirmation"
-        },
-        {
           "detail": "指数路径与内部参与度存在冲突。",
           "name": "宽度冲突",
           "score": 48,
           "source": "breadth"
         },
         {
-          "detail": "Credit proxy is deteriorating.",
-          "name": "credit deterioration",
-          "score": 14,
+          "detail": "重大 risk-off 新闻提高风险路径权重。",
+          "name": "risk_off_news_event",
+          "score": 38,
           "source": "signal_confirmation"
         },
         {
-          "detail": "Failed-bounce/downside continuation risk is elevated.",
-          "name": "failed bounce risk",
-          "score": 13,
+          "detail": "Credit proxy is deteriorating.",
+          "name": "credit deterioration",
+          "score": 14,
           "source": "signal_confirmation"
         },
         {
@@ -217,16 +211,16 @@
         {
           "detail": "路径分歧较大，不宜给强结论。",
           "name": "主次路径差距小",
-          "score": 4.06,
+          "score": 1.87,
           "source": "scenario_gap"
         }
       ],
       "confluence_level": "mixed",
-      "confluence_score": 48,
-      "confluence_summary": "IWM 当前多源共振为 mixed（48/100），主导路径为 failed_bounce。支持来自 signal_confirmation、signal_confirmation、signal_confirmation、signal_confirmation；冲突来自 signal_confirmation、signal_confirmation、signal_confirmation；仍缺 options、options、flow。",
+      "confluence_score": 50,
+      "confluence_summary": "IWM 当前多源共振为 mixed（50/100），主导路径为 failed_bounce。支持来自 signal_confirmation、signal_confirmation、signal_confirmation、signal_confirmation；冲突来自 signal_confirmation、signal_confirmation、signal_confirmation；仍缺 options、options、flow。",
       "dominant_path": "failed_bounce",
       "edge_status": "{'market_edge_status': 'RISK_WARNING', 'has_usable_prediction_edge_today': False, 'conditions': {'data_completeness_ge_80': True, 'signal_confirmation_ge_70': False, 'historical_analog_not_conflicting': True, 'confidence_score_ge_65': True, 'current_regime_identified': True, 'macro_event_risk_not_high': False, 'credit_volatility_no_strong_conflict': True, 'market_internals_not_surface_only': True, 'options_structure_not_missing': True, 'flow_proxy_not_conflicting': True}, 'passed_conditions': 8, 'summary': '重大 risk-off 新闻已被价格反应确认，风险路径权重上升；这不是交易建议。', 'no_edge_note': '', 'risk_warning': True}",
-      "key_conflict_count": 4,
+      "key_conflict_count": 3,
       "missing_evidence": [
         {
           "detail": "Put/call ratio is not connected.",
@@ -246,21 +240,21 @@
       ],
       "not_trading_advice": "This is forecast confirmation only, not a buy/sell/entry/exit or position-sizing recommendation.",
       "primary_label": "失败反抽情景",
-      "primary_probability": 0.3154,
+      "primary_probability": 0.3097,
       "primary_scenario": "bearish_path",
-      "probability_gap": 0.0406,
+      "probability_gap": 0.0187,
       "related_price_levels": {
         "primary_confirmation_level": {
           "confidence": "medium",
           "distance_pct": 0.0042,
           "meaning": "若价格突破或收在该价位上方，说明主路径正在兑现；这不是操作建议。",
-          "price": 277.75,
+          "price": 277.86,
           "source": "primary_path_5d + recent_5d_high + realized_volatility_band",
           "source_type": "simulated_path"
         },
         "primary_invalidation_level": {
           "confidence": "medium",
-          "distance_pct": -0.0722,
+          "distance_pct": -0.0726,
           "meaning": "若价格跌破或收在该价位下方，主路径可信度下降，风险路径权重上升。",
           "price": 256.61,
           "source": "recent_10d_low + lower_confidence_band_3d + realized_volatility_band",
@@ -268,7 +262,7 @@
         },
         "risk_scenario_activation_level": {
           "confidence": "medium",
-          "distance_pct": -0.0722,
+          "distance_pct": -0.0726,
           "meaning": "若价格跌破该价位，失败反抽 / 下跌延续路径开始接管。",
           "price": 256.61,
           "source": "risk_path_10d + recent_20d_low + lower_confidence_band_20d",
@@ -276,14 +270,14 @@
         },
         "trend_reversal_confirmation_level": {
           "confidence": "medium",
-          "distance_pct": 0.0235,
+          "distance_pct": 0.0231,
           "meaning": "若价格突破该价位，趋势修复概率上升；仍需后续前向验证。",
           "price": 283.09,
           "source": "primary_path_20d + recent_20d_high + 20d_or_50d_moving_average",
           "source_type": "price_structure"
         }
       },
-      "secondary_probability": 0.2748,
+      "secondary_probability": 0.291,
       "secondary_scenario": "bounce_path",
       "strong_conclusion_allowed": false,
       "supporting_evidence": [
@@ -415,21 +409,21 @@
       ],
       "not_trading_advice": "This is forecast confirmation only, not a buy/sell/entry/exit or position-sizing recommendation.",
       "primary_label": "失败反抽情景",
-      "primary_probability": 0.383,
+      "primary_probability": 0.3826,
       "primary_scenario": "bearish_path",
-      "probability_gap": 0.1409,
+      "probability_gap": 0.1399,
       "related_price_levels": {
         "primary_confirmation_level": {
           "confidence": "medium",
           "distance_pct": 0.0074,
           "meaning": "若价格突破或收在该价位上方，说明主路径正在兑现；这不是操作建议。",
-          "price": 676.99,
+          "price": 677.12,
           "source": "primary_path_5d + recent_5d_high + realized_volatility_band",
           "source_type": "simulated_path"
         },
         "primary_invalidation_level": {
           "confidence": "medium",
-          "distance_pct": -0.0946,
+          "distance_pct": -0.0948,
           "meaning": "若价格跌破或收在该价位下方，主路径可信度下降，风险路径权重上升。",
           "price": 608.45,
           "source": "recent_10d_low + lower_confidence_band_3d + realized_volatility_band",
@@ -437,7 +431,7 @@
         },
         "risk_scenario_activation_level": {
           "confidence": "medium",
-          "distance_pct": -0.0946,
+          "distance_pct": -0.0948,
           "meaning": "若价格跌破该价位，失败反抽 / 下跌延续路径开始接管。",
           "price": 608.45,
           "source": "risk_path_10d + recent_20d_low + lower_confidence_band_20d",
@@ -445,14 +439,14 @@
         },
         "trend_reversal_confirmation_level": {
           "confidence": "medium",
-          "distance_pct": 0.0417,
+          "distance_pct": 0.0415,
           "meaning": "若价格突破该价位，趋势修复概率上升；仍需后续前向验证。",
           "price": 700.03,
           "source": "primary_path_20d + recent_20d_high + 20d_or_50d_moving_average",
           "source_type": "price_structure"
         }
       },
-      "secondary_probability": 0.2421,
+      "secondary_probability": 0.2427,
       "secondary_scenario": "analog_average_path",
       "strong_conclusion_allowed": false,
       "supporting_evidence": [
@@ -475,9 +469,9 @@
           "source": "credit"
         },
         {
-          "detail": "primary-secondary gap 14.1%",
+          "detail": "primary-secondary gap 14.0%",
           "name": "主次路径差距可观察",
-          "score": 14.09,
+          "score": 13.99,
           "source": "scenario_gap"
         },
         {
@@ -555,7 +549,7 @@
         {
           "detail": "路径分歧较大，不宜给强结论。",
           "name": "主次路径差距小",
-          "score": 6.44,
+          "score": 6.31,
           "source": "scenario_gap"
         }
       ],
@@ -584,21 +578,21 @@
       ],
       "not_trading_advice": "This is forecast confirmation only, not a buy/sell/entry/exit or position-sizing recommendation.",
       "primary_label": "失败反抽情景",
-      "primary_probability": 0.3412,
+      "primary_probability": 0.34,
       "primary_scenario": "bearish_path",
-      "probability_gap": 0.0644,
+      "probability_gap": 0.0631,
       "related_price_levels": {
         "primary_confirmation_level": {
           "confidence": "medium",
           "distance_pct": 0.0045,
           "meaning": "若价格突破或收在该价位上方，说明主路径正在兑现；这不是操作建议。",
-          "price": 742.01,
+          "price": 742.57,
           "source": "primary_path_5d + recent_5d_high + realized_volatility_band",
           "source_type": "simulated_path"
         },
         "primary_invalidation_level": {
           "confidence": "medium",
-          "distance_pct": -0.0662,
+          "distance_pct": -0.0669,
           "meaning": "若价格跌破或收在该价位下方，主路径可信度下降，风险路径权重上升。",
           "price": 689.81,
           "source": "recent_10d_low + lower_confidence_band_3d + realized_volatility_band",
@@ -606,7 +600,7 @@
         },
         "risk_scenario_activation_level": {
           "confidence": "medium",
-          "distance_pct": -0.0662,
+          "distance_pct": -0.0669,
           "meaning": "若价格跌破该价位，失败反抽 / 下跌延续路径开始接管。",
           "price": 689.81,
           "source": "risk_path_10d + recent_20d_low + lower_confidence_band_20d",
@@ -614,14 +608,14 @@
         },
         "trend_reversal_confirmation_level": {
           "confidence": "medium",
-          "distance_pct": 0.0285,
+          "distance_pct": 0.0278,
           "meaning": "若价格突破该价位，趋势修复概率上升；仍需后续前向验证。",
           "price": 759.81,
           "source": "primary_path_20d + recent_20d_high + 20d_or_50d_moving_average",
           "source_type": "price_structure"
         }
       },
-      "secondary_probability": 0.2768,
+      "secondary_probability": 0.2769,
       "secondary_scenario": "bounce_path",
       "strong_conclusion_allowed": false,
       "supporting_evidence": [
