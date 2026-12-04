@@ -1,9 +1,9 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-04T04:49:59.925535+00:00`
+- generated_at: `2026-12-04T10:48:26.119479+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `7`
+- major_event_count: `6`
 - event_detection_confidence: `73`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
@@ -27,11 +27,27 @@
 
 ### geopolitical_risk_escalation / risk_off
 
+- headline: How an Omani smugglers' cove became front line in Iran's war on shipping - Reuters
+- source: Reuters
+- published_at: `2026-12-04T07:46:27+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
 - headline: YouTube to pay $415 million to air the Oscars in a multiyear deal
 - source: CNBC
 - published_at: `2026-12-03T21:22:49+00:00`
 - importance_score: `100`
-- confidence: `high`
+- confidence: `medium`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Oil settles $2 per barrel lower as market weighs mounting supply and Gulf tanker attacks - Reuters
+- source: Reuters
+- published_at: `2026-12-03T20:39:48+00:00`
+- importance_score: `100`
+- confidence: `medium`
 
 ### geopolitical_risk_escalation / risk_off
 
@@ -39,7 +55,7 @@
 - source: CNBC
 - published_at: `2026-12-03T20:22:11+00:00`
 - importance_score: `100`
-- confidence: `high`
+- confidence: `medium`
 
 ### geopolitical_risk_escalation / risk_off
 
@@ -47,36 +63,12 @@
 - source: Reuters
 - published_at: `2026-12-03T17:19:06+00:00`
 - importance_score: `100`
-- confidence: `high`
+- confidence: `medium`
 
 ### geopolitical_risk_escalation / risk_off
 
 - headline: Apple was one of Warren Buffett's best investments. Here's what made it special
 - source: CNBC
 - published_at: `2026-12-03T13:40:08+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: What will happen to Warren Buffett’s $158 billion fortune?
-- source: CNBC
-- published_at: `2026-12-03T12:41:11+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: COMMENTARY: Gulf energy giants head overseas to hedge Iran war risks - Reuters
-- source: Reuters
-- published_at: `2026-12-03T11:01:02+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: UAE pulls out of Sudan peace group as efforts to end war falter - Reuters
-- source: Reuters
-- published_at: `2026-12-03T07:32:42+00:00`
 - importance_score: `100`
 - confidence: `medium`
