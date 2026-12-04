@@ -1,16 +1,16 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-04T02:10:49.287391+00:00`
+- generated_at: `2026-12-04T04:49:59.925535+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `11`
+- major_event_count: `7`
 - event_detection_confidence: `73`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
 - narrative_direction: `supports_risk_expansion`
 - narrative_strength: `100`
 - price_reaction_confirmed: `True`
-- confirmation_score: `75`
+- confirmation_score: `100`
 
 ## Dashboard Note
 
@@ -30,14 +30,6 @@
 - headline: YouTube to pay $415 million to air the Oscars in a multiyear deal
 - source: CNBC
 - published_at: `2026-12-03T21:22:49+00:00`
-- importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Oil settles $2 per barrel lower as market weighs mounting supply and Gulf tanker attacks - Reuters
-- source: Reuters
-- published_at: `2026-12-03T20:39:48+00:00`
 - importance_score: `100`
 - confidence: `high`
 
@@ -86,21 +78,5 @@
 - headline: UAE pulls out of Sudan peace group as efforts to end war falter - Reuters
 - source: Reuters
 - published_at: `2026-12-03T07:32:42+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Four injured as shrapnel from intercepted Houthi missile hits Riyadh office tower - Reuters
-- source: Reuters
-- published_at: `2026-12-03T04:09:36+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Cramer gives his take on Berkshire's 5 biggest stocks — and the conglomerate's own shares
-- source: CNBC
-- published_at: `2026-12-02T23:34:08+00:00`
 - importance_score: `100`
 - confidence: `medium`
