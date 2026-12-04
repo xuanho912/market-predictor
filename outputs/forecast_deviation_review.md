@@ -1,6 +1,6 @@
 # Forecast Deviation Review
 
-Generated at: `2026-12-03T22:06:51.182245+00:00`
+Generated at: `2026-12-04T02:11:00.416154+00:00`
 
 This report reviews forecast-vs-actual deviations after horizons complete. It is not a trading, PnL or execution report.
 

@@ -1,6 +1,6 @@
 # Stock Prediction Report
 
-Generated at: `2026-12-03T22:06:51.807865+00:00`
+Generated at: `2026-12-04T02:11:00.926654+00:00`
 Model version: `stock_baseline_v1`
 
 This module extends the dashboard to watchlist stocks. It is not a trading system and does not produce execution instructions.
@@ -25,7 +25,7 @@ This module extends the dashboard to watchlist stocks. It is not a trading syste
 - primary: `stock_downside_continuation` / `32.9%`
 - secondary: `stock_failed_bounce` / `19.3%`
 - risk: `stock_event_risk` / `14.7%`
-- stock_confluence_score: `39.55` / `weak`
+- stock_confluence_score: `38.2` / `weak`
 - stock_alpha_score_v1: `23.5` / `weak_or_no_alpha_edge`
 - 20d_outperformance_probability: `29.9%`
 - 60d_expected_return: `-4.0%`
@@ -54,7 +54,7 @@ This module extends the dashboard to watchlist stocks. It is not a trading syste
 - primary: `stock_failed_bounce` / `23.7%`
 - secondary: `stock_trend_repair` / `21.6%`
 - risk: `stock_downside_continuation` / `17.0%`
-- stock_confluence_score: `52.7` / `mixed`
+- stock_confluence_score: `51.06` / `mixed`
 - stock_alpha_score_v1: `20.5` / `weak_or_no_alpha_edge`
 - 20d_outperformance_probability: `56.7%`
 - 60d_expected_return: `-0.3%`
@@ -66,11 +66,11 @@ This module extends the dashboard to watchlist stocks. It is not a trading syste
 - primary_confirmation_level: `433.46`
 - primary_invalidation_level: `338.15`
 - risk_scenario_activation_level: `338.15`
-- trend_repair_confirmation_level: `430.49`
+- trend_repair_confirmation_level: `430.50`
 - breakout_level: `433.46`
 - breakdown_level: `338.15`
 - nearest_support: `409.29`
-- nearest_resistance: `430.49`
+- nearest_resistance: `430.50`
 - bounce_target_zone: `{"conservative": 436.36, "base": 436.36, "extended": 445.96, "source": "scenario_path + atr + recent_resistance", "meaning": "概率反抽情景参考区间，不是目标价承诺。", "not_trading_instruction": true}`
 - failed_bounce_warning_zone: `{"first_warning": 415.48, "critical_warning": 338.15, "source": "risk_path + atr + recent_support", "meaning": "跌入该区间说明失败反抽风险上升。", "not_trading_instruction": true}`
 
@@ -83,7 +83,7 @@ This module extends the dashboard to watchlist stocks. It is not a trading syste
 - primary: `stock_downside_continuation` / `34.8%`
 - secondary: `stock_failed_bounce` / `17.6%`
 - risk: `stock_event_risk` / `12.3%`
-- stock_confluence_score: `43.58` / `weak`
+- stock_confluence_score: `38.92` / `weak`
 - stock_alpha_score_v1: `0` / `weak_or_no_alpha_edge`
 - 20d_outperformance_probability: `21.0%`
 - 60d_expected_return: `-4.1%`
@@ -112,13 +112,13 @@ This module extends the dashboard to watchlist stocks. It is not a trading syste
 - primary: `stock_failed_bounce` / `24.8%`
 - secondary: `stock_downside_continuation` / `17.9%`
 - risk: `stock_event_risk` / `15.5%`
-- stock_confluence_score: `46.34` / `mixed`
+- stock_confluence_score: `43.25` / `weak`
 - stock_alpha_score_v1: `40.5` / `weak_or_no_alpha_edge`
 - 20d_outperformance_probability: `62.9%`
 - 60d_expected_return: `-0.8%`
 - risk_reward_ratio: `0.59`
-- strongest_alert: `Stock Failed Bounce Risk` / `NO_ALERT` / `26.42`
-- historical_analog_support: `weak` / samples `10`
+- strongest_alert: `Stock Failed Bounce Risk` / `NO_ALERT` / `29.92`
+- historical_analog_support: `conflicting` / samples `10`
 - validation_status: `not_yet_validated`
 
 - primary_confirmation_level: `284.97`
@@ -127,7 +127,7 @@ This module extends the dashboard to watchlist stocks. It is not a trading syste
 - trend_repair_confirmation_level: `284.97`
 - breakout_level: `284.97`
 - breakdown_level: `230.53`
-- nearest_support: `253.89`
+- nearest_support: `253.88`
 - nearest_resistance: `277.92`
-- bounce_target_zone: `{"conservative": 270.71, "base": 270.71, "extended": 294.58, "source": "scenario_path + atr + recent_resistance", "meaning": "概率反抽情景参考区间，不是目标价承诺。", "not_trading_instruction": true}`
+- bounce_target_zone: `{"conservative": 270.71, "base": 270.71, "extended": 294.59, "source": "scenario_path + atr + recent_resistance", "meaning": "概率反抽情景参考区间，不是目标价承诺。", "not_trading_instruction": true}`
 - failed_bounce_warning_zone: `{"first_warning": 258.09, "critical_warning": 230.53, "source": "risk_path + atr + recent_support", "meaning": "跌入该区间说明失败反抽风险上升。", "not_trading_instruction": true}`

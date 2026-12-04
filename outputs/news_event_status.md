@@ -1,10 +1,10 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-03T22:06:38.065461+00:00`
+- generated_at: `2026-12-04T02:10:49.287391+00:00`
 - status: `available`
 - validation_type: `daily`
 - major_event_count: `11`
-- event_detection_confidence: `76`
+- event_detection_confidence: `73`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
 - narrative_direction: `supports_risk_expansion`
@@ -35,6 +35,14 @@
 
 ### geopolitical_risk_escalation / risk_off
 
+- headline: Oil settles $2 per barrel lower as market weighs mounting supply and Gulf tanker attacks - Reuters
+- source: Reuters
+- published_at: `2026-12-03T20:39:48+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
 - headline: Cyber stocks soar on new AI fears. How we view the moves in CrowdStrike and Palo Alto
 - source: CNBC
 - published_at: `2026-12-03T20:22:11+00:00`
@@ -51,19 +59,11 @@
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Oil falls as investors weigh mounting supply against Gulf shipping attacks - Reuters
-- source: Reuters
-- published_at: `2026-12-03T15:55:43+00:00`
-- importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
 - headline: Apple was one of Warren Buffett's best investments. Here's what made it special
 - source: CNBC
 - published_at: `2026-12-03T13:40:08+00:00`
 - importance_score: `100`
-- confidence: `high`
+- confidence: `medium`
 
 ### geopolitical_risk_escalation / risk_off
 
@@ -71,7 +71,7 @@
 - source: CNBC
 - published_at: `2026-12-03T12:41:11+00:00`
 - importance_score: `100`
-- confidence: `high`
+- confidence: `medium`
 
 ### geopolitical_risk_escalation / risk_off
 
@@ -79,7 +79,7 @@
 - source: Reuters
 - published_at: `2026-12-03T11:01:02+00:00`
 - importance_score: `100`
-- confidence: `high`
+- confidence: `medium`
 
 ### geopolitical_risk_escalation / risk_off
 
