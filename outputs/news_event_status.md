@@ -1,10 +1,10 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-04T11:21:05.607898+00:00`
+- generated_at: `2026-12-04T11:31:45.729893+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `5`
-- event_detection_confidence: `74`
+- major_event_count: `7`
+- event_detection_confidence: `71`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
 - narrative_direction: `supports_risk_expansion`
@@ -24,14 +24,6 @@
 - high_importance_event_count: `0`
 
 ## Major Events
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: How an Omani smugglers' cove became front line in Iran's war on shipping - Reuters
-- source: Reuters
-- published_at: `2026-12-04T07:46:27+00:00`
-- importance_score: `100`
-- confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
 
@@ -62,5 +54,29 @@
 - headline: Houthi strike kills Syrian officers deployed in Saudi mission, Syrian officials say - Reuters
 - source: Reuters
 - published_at: `2026-12-03T17:19:06+00:00`
+- importance_score: `100`
+- confidence: `medium`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Apple was one of Warren Buffett's best investments. Here's what made it special
+- source: CNBC
+- published_at: `2026-12-03T13:40:08+00:00`
+- importance_score: `100`
+- confidence: `medium`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: What will happen to Warren Buffett’s $158 billion fortune?
+- source: CNBC
+- published_at: `2026-12-03T12:41:11+00:00`
+- importance_score: `100`
+- confidence: `medium`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: COMMENTARY: Gulf energy giants head overseas to hedge Iran war risks - Reuters
+- source: Reuters
+- published_at: `2026-12-03T11:01:02+00:00`
 - importance_score: `100`
 - confidence: `medium`
