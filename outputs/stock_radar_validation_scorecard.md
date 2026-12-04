@@ -1,6 +1,6 @@
 # Stock Radar Validation Scorecard
 
-Generated at: `2026-12-04T11:31:58.605901+00:00`
+Generated at: `2026-12-04T20:54:42.240753+00:00`
 
 - total_records: `489`
 - completed_next_day_samples: `0`

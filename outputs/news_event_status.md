@@ -1,16 +1,16 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-04T11:31:45.729893+00:00`
+- generated_at: `2026-12-04T20:54:29.816650+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `7`
-- event_detection_confidence: `71`
+- major_event_count: `3`
+- event_detection_confidence: `77`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
 - narrative_direction: `supports_risk_expansion`
 - narrative_strength: `100`
 - price_reaction_confirmed: `True`
-- confirmation_score: `100`
+- confirmation_score: `75`
 
 ## Dashboard Note
 
@@ -27,56 +27,24 @@
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: YouTube to pay $415 million to air the Oscars in a multiyear deal
+- headline: Schwab, Fidelity tax-aware long-short account changes push some wealthy clients toward rivals
 - source: CNBC
-- published_at: `2026-12-03T21:22:49+00:00`
+- published_at: `2026-12-04T15:35:21+00:00`
 - importance_score: `100`
-- confidence: `medium`
+- confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Oil settles $2 per barrel lower as market weighs mounting supply and Gulf tanker attacks - Reuters
+- headline: How an Omani smugglers' cove became front line in Iran's war on shipping - Reuters
 - source: Reuters
-- published_at: `2026-12-03T20:39:48+00:00`
+- published_at: `2026-12-04T12:22:02+00:00`
 - importance_score: `100`
-- confidence: `medium`
+- confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Cyber stocks soar on new AI fears. How we view the moves in CrowdStrike and Palo Alto
+- headline: Jensen Huang’s brutal congressional hearing was just the start for Nvidia. Here’s what comes next
 - source: CNBC
-- published_at: `2026-12-03T20:22:11+00:00`
+- published_at: `2026-12-04T12:01:29+00:00`
 - importance_score: `100`
-- confidence: `medium`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Houthi strike kills Syrian officers deployed in Saudi mission, Syrian officials say - Reuters
-- source: Reuters
-- published_at: `2026-12-03T17:19:06+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Apple was one of Warren Buffett's best investments. Here's what made it special
-- source: CNBC
-- published_at: `2026-12-03T13:40:08+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: What will happen to Warren Buffett’s $158 billion fortune?
-- source: CNBC
-- published_at: `2026-12-03T12:41:11+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: COMMENTARY: Gulf energy giants head overseas to hedge Iran war risks - Reuters
-- source: Reuters
-- published_at: `2026-12-03T11:01:02+00:00`
-- importance_score: `100`
-- confidence: `medium`
+- confidence: `high`
