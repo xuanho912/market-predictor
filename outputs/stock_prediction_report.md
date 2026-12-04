@@ -1,6 +1,6 @@
 # Stock Prediction Report
 
-Generated at: `2026-12-04T10:48:38.684033+00:00`
+Generated at: `2026-12-04T11:21:17.310902+00:00`
 Model version: `stock_baseline_v1`
 
 This module extends the dashboard to watchlist stocks. It is not a trading system and does not produce execution instructions.
@@ -109,15 +109,15 @@ This module extends the dashboard to watchlist stocks. It is not a trading syste
 - status: `available`
 - current_price: `263.50`
 - market_context: `risk_off_pressure`
-- primary: `stock_failed_bounce` / `24.8%`
-- secondary: `stock_downside_continuation` / `17.9%`
-- risk: `stock_event_risk` / `15.5%`
-- stock_confluence_score: `46.69` / `mixed`
-- stock_alpha_score_v1: `40.5` / `weak_or_no_alpha_edge`
-- 20d_outperformance_probability: `62.9%`
-- 60d_expected_return: `-0.8%`
-- risk_reward_ratio: `0.59`
-- strongest_alert: `Stock Failed Bounce Risk` / `NO_ALERT` / `26.4`
+- primary: `stock_failed_bounce` / `23.9%`
+- secondary: `stock_downside_continuation` / `19.1%`
+- risk: `stock_event_risk` / `12.4%`
+- stock_confluence_score: `46.96` / `mixed`
+- stock_alpha_score_v1: `45.5` / `weak_or_no_alpha_edge`
+- 20d_outperformance_probability: `64.9%`
+- 60d_expected_return: `-0.6%`
+- risk_reward_ratio: `0.62`
+- strongest_alert: `Stock Failed Bounce Risk` / `NO_ALERT` / `26.27`
 - historical_analog_support: `weak` / samples `10`
 - validation_status: `not_yet_validated`
 

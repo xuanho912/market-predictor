@@ -1,10 +1,10 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-04T10:48:26.119479+00:00`
+- generated_at: `2026-12-04T11:21:05.607898+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `6`
-- event_detection_confidence: `73`
+- major_event_count: `5`
+- event_detection_confidence: `74`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
 - narrative_direction: `supports_risk_expansion`
@@ -62,13 +62,5 @@
 - headline: Houthi strike kills Syrian officers deployed in Saudi mission, Syrian officials say - Reuters
 - source: Reuters
 - published_at: `2026-12-03T17:19:06+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Apple was one of Warren Buffett's best investments. Here's what made it special
-- source: CNBC
-- published_at: `2026-12-03T13:40:08+00:00`
 - importance_score: `100`
 - confidence: `medium`
