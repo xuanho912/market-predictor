@@ -11478,7 +11478,7 @@
       "evidence_note": "Forward-only sample gate has opened; compare breadth-supported buckets against conflicted buckets before raising confidence.",
       "status": "forward_ready"
     },
-    "generated_at": "2026-12-05T04:15:19.557635Z",
+    "generated_at": "2026-12-05T09:10:40.263563Z",
     "notes": [
       "This audit compares the same run with true breadth provider disabled vs enabled.",
       "The audit does not change Alpha v1 and does not prove tradable alpha.",
@@ -11636,7 +11636,7 @@
   },
   "breadth_status": {
     "cache_root": "data/breadth_cache",
-    "generated_at": "2026-12-05T04:14:53.262467+00:00",
+    "generated_at": "2026-12-05T09:10:11.016707+00:00",
     "provider": "true_breadth_provider",
     "sector_participation_proxy": {
       "data_note": "Sector ETF proxy, not constituent-level sector breadth.",
@@ -12165,7 +12165,7 @@
   },
   "confluence_score": {
     "disclaimer": "Confluence is a forecast-confirmation layer, not a trading signal or execution recommendation.",
-    "generated_at": "2026-12-05T04:15:19.565345+00:00",
+    "generated_at": "2026-12-05T09:10:40.271344+00:00",
     "summary": {
       "average_confluence_score": 52.5,
       "mixed_or_no_edge_symbols": [
@@ -12903,11 +12903,11 @@
     "affected_symbols": [],
     "can_append_forecast_record": true,
     "can_backfill_completed_outcomes": true,
-    "current_date": "2026-12-04",
-    "current_time_us_eastern": "2026-12-04T23:15:19.565863-05:00",
-    "data_freshness_status": "fresh",
+    "current_date": "2026-12-05",
+    "current_time_us_eastern": "2026-12-05T04:10:40.271862-05:00",
+    "data_freshness_status": "market_closed",
     "expected_latest_trading_date": "2026-12-04",
-    "generated_at": "2026-12-05T04:15:19.565863+00:00",
+    "generated_at": "2026-12-05T09:10:40.271862+00:00",
     "guardrails": [
       "If status is stale or provider_failed, the dashboard must not present the snapshot as a current-day forecast.",
       "If status is market_open_unconfirmed, the snapshot is intraday only and must not append a baseline forecast record.",
@@ -12916,7 +12916,7 @@
       "Synthetic data is never allowed to create a live forecast signal."
     ],
     "is_latest_trading_day": true,
-    "is_today_us_market_trading_day": true,
+    "is_today_us_market_trading_day": false,
     "last_successful_core_market_update": "2026-12-04",
     "last_successful_update": "2026-12-04",
     "latest_confirmed_market_date": "2026-12-04",
@@ -13838,7 +13838,7 @@
     },
     "stale_days": 0,
     "version": "data_freshness_gate_v3",
-    "warning_message": "核心行情已更新至最新应有交易日 2026-12-04。 部分辅助数据源使用缓存或存在 stale 标记，但核心 SPY/QQQ/IWM/DIA 行情已到最新应有交易日。"
+    "warning_message": "美股当前没有新的完整交易日，使用最近完成交易日 2026-12-04 的数据。 当前美东时间 2026-12-05 04:10。"
   },
   "data_quality_report": {
     "as_of": "2026-12-04",
@@ -13954,7 +13954,7 @@
         "status": "available"
       }
     },
-    "generated_at": "2026-12-05T04:15:09.452338+00:00",
+    "generated_at": "2026-12-05T09:10:30.151676+00:00",
     "notes": [
       "Flow / positioning is proxy-only unless a true fund-flow, CFTC, dealer-positioning or prime-brokerage feed is explicitly connected.",
       "Macro event risk uses rule-based calendar fallback until a real economic calendar is connected.",
@@ -14866,7 +14866,7 @@
         "symbol": "macro_event_calendar"
       },
       "news_event_provider": {
-        "event_detection_confidence": 78,
+        "event_detection_confidence": 75,
         "fallback_used": false,
         "latest_date": "2026-12-04",
         "major_event_count": 5,
@@ -14997,7 +14997,7 @@
       "can_append_forecast_record": true,
       "data_completeness_score": 87.0,
       "data_completeness_score_before_news_event": 85.0,
-      "data_freshness_status": "fresh",
+      "data_freshness_status": "market_closed",
       "data_source_status": "real_core_with_proxies",
       "expected_latest_trading_date": "2026-12-04",
       "fallback_used": true,
@@ -15081,17 +15081,17 @@
       "fred_rate_limited": false,
       "fred_required": true,
       "fred_successful_series": [
-        "DGS10",
-        "HY_OAS",
-        "DGS3MO",
-        "BAA_SPREAD",
         "IG_OAS",
+        "BAA_SPREAD",
         "DGS2",
+        "DGS10",
+        "DGS3MO",
+        "DFII10",
         "RECESSION",
-        "FINANCIAL_STRESS",
-        "DFII10"
+        "HY_OAS",
+        "FINANCIAL_STRESS"
       ],
-      "freshness_warning_message": "核心行情已更新至最新应有交易日 2026-12-04。 部分辅助数据源使用缓存或存在 stale 标记，但核心 SPY/QQQ/IWM/DIA 行情已到最新应有交易日。",
+      "freshness_warning_message": "美股当前没有新的完整交易日，使用最近完成交易日 2026-12-04 的数据。 当前美东时间 2026-12-05 04:10。",
       "gamma_available": false,
       "gamma_exposure_available": false,
       "latest_confirmed_market_date": "2026-12-04",
@@ -15120,10 +15120,10 @@
       ],
       "news_event": {
         "available": true,
-        "event_detection_confidence": 78,
+        "event_detection_confidence": 75,
         "event_risk_level": "high",
         "headline_count": 40,
-        "last_update": "2026-12-05T04:15:09.459376+00:00",
+        "last_update": "2026-12-05T09:10:30.158460+00:00",
         "major_event_count": 5,
         "missing_reason": null,
         "news_direction": "risk_off",
@@ -15175,7 +15175,7 @@
   },
   "event_refresh": false,
   "feature_snapshot_v2": {
-    "generated_at": "2026-12-05T04:15:09.440097+00:00",
+    "generated_at": "2026-12-05T09:10:30.141334+00:00",
     "symbols": {
       "DIA": {
         "breadth": {
@@ -15214,13 +15214,13 @@
           "rsi_14": 40.131651641627506
         },
         "rates_liquidity": {
-          "liquidity_stress_proxy": 0.48680777836399397,
+          "liquidity_stress_proxy": 0.4868077640588792,
           "real_yield_proxy": "not_available",
           "ten_year_minus_three_month": "not_available",
           "ten_year_minus_two_year": "not_available",
-          "ten_year_yield_proxy": 5.022000312805176,
+          "ten_year_yield_proxy": 5.021999835968018,
           "tlt_return_20d": -0.01733184625480355,
-          "tnx_change_20d": 0.18500041961669922,
+          "tnx_change_20d": 0.18499994277954102,
           "two_year_yield": "not_available",
           "uup_return_20d": 0.03769018498313814
         },
@@ -15272,13 +15272,13 @@
           "rsi_14": 48.065787054407096
         },
         "rates_liquidity": {
-          "liquidity_stress_proxy": 0.48680777836399397,
+          "liquidity_stress_proxy": 0.4868077640588792,
           "real_yield_proxy": "not_available",
           "ten_year_minus_three_month": "not_available",
           "ten_year_minus_two_year": "not_available",
-          "ten_year_yield_proxy": 5.022000312805176,
+          "ten_year_yield_proxy": 5.021999835968018,
           "tlt_return_20d": -0.01733184625480355,
-          "tnx_change_20d": 0.18500041961669922,
+          "tnx_change_20d": 0.18499994277954102,
           "two_year_yield": "not_available",
           "uup_return_20d": 0.03769018498313814
         },
@@ -15330,13 +15330,13 @@
           "rsi_14": 43.621060120475036
         },
         "rates_liquidity": {
-          "liquidity_stress_proxy": 0.48680777836399397,
+          "liquidity_stress_proxy": 0.4868077640588792,
           "real_yield_proxy": "not_available",
           "ten_year_minus_three_month": "not_available",
           "ten_year_minus_two_year": "not_available",
-          "ten_year_yield_proxy": 5.022000312805176,
+          "ten_year_yield_proxy": 5.021999835968018,
           "tlt_return_20d": -0.01733184625480355,
-          "tnx_change_20d": 0.18500041961669922,
+          "tnx_change_20d": 0.18499994277954102,
           "two_year_yield": "not_available",
           "uup_return_20d": 0.03769018498313814
         },
@@ -15388,13 +15388,13 @@
           "rsi_14": 40.376309995714706
         },
         "rates_liquidity": {
-          "liquidity_stress_proxy": 0.48680777836399397,
+          "liquidity_stress_proxy": 0.4868077640588792,
           "real_yield_proxy": "not_available",
           "ten_year_minus_three_month": "not_available",
           "ten_year_minus_two_year": "not_available",
-          "ten_year_yield_proxy": 5.022000312805176,
+          "ten_year_yield_proxy": 5.021999835968018,
           "tlt_return_20d": -0.01733184625480355,
-          "tnx_change_20d": 0.18500041961669922,
+          "tnx_change_20d": 0.18499994277954102,
           "two_year_yield": "not_available",
           "uup_return_20d": 0.03769018498313814
         },
@@ -15413,7 +15413,7 @@
     "version": "market_intelligence_engine_v2_features"
   },
   "feature_snapshot_v3": {
-    "generated_at": "2026-12-05T04:15:09.445749+00:00",
+    "generated_at": "2026-12-05T09:10:30.145740+00:00",
     "symbols": {
       "DIA": {
         "breadth": {
@@ -15573,11 +15573,11 @@
           "news_item_count": 40,
           "news_risk_score": 0.35,
           "top_headlines": [
-            "US F-16 fighter jet goes down near Iran, Trump says pilot 'in great shape' - Reuters",
-            "Iranian president says Iran is ready for dialogue with US - Reuters",
             "Saudi Arabia says it destroyed ballistic missile launched by Yemen's Houthis towards Riyadh region - Reuters",
-            "Militants take hostages at Barrick mining project in Pakistan - Reuters",
-            "Former Trump adviser John Bolton sentenced to six months in prison in classified documents case - Reuters"
+            "Former Trump adviser John Bolton sentenced to six months in prison in classified documents case - Reuters",
+            "CFTC finalizes rules for reviewing prediction-market event contracts",
+            "Qatar's emir, Trump discuss regional diplomacy, maritime security and Gaza - Reuters",
+            "What to know about Fort Hood shooter Nidal Hasan's execution in US - Reuters"
           ]
         },
         "price": {
@@ -15809,11 +15809,11 @@
           "news_item_count": 40,
           "news_risk_score": 0.35,
           "top_headlines": [
-            "US F-16 fighter jet goes down near Iran, Trump says pilot 'in great shape' - Reuters",
-            "Iranian president says Iran is ready for dialogue with US - Reuters",
             "Saudi Arabia says it destroyed ballistic missile launched by Yemen's Houthis towards Riyadh region - Reuters",
-            "Militants take hostages at Barrick mining project in Pakistan - Reuters",
-            "Former Trump adviser John Bolton sentenced to six months in prison in classified documents case - Reuters"
+            "Former Trump adviser John Bolton sentenced to six months in prison in classified documents case - Reuters",
+            "CFTC finalizes rules for reviewing prediction-market event contracts",
+            "Qatar's emir, Trump discuss regional diplomacy, maritime security and Gaza - Reuters",
+            "What to know about Fort Hood shooter Nidal Hasan's execution in US - Reuters"
           ]
         },
         "price": {
@@ -16045,11 +16045,11 @@
           "news_item_count": 40,
           "news_risk_score": 0.35,
           "top_headlines": [
-            "US F-16 fighter jet goes down near Iran, Trump says pilot 'in great shape' - Reuters",
-            "Iranian president says Iran is ready for dialogue with US - Reuters",
             "Saudi Arabia says it destroyed ballistic missile launched by Yemen's Houthis towards Riyadh region - Reuters",
-            "Militants take hostages at Barrick mining project in Pakistan - Reuters",
-            "Former Trump adviser John Bolton sentenced to six months in prison in classified documents case - Reuters"
+            "Former Trump adviser John Bolton sentenced to six months in prison in classified documents case - Reuters",
+            "CFTC finalizes rules for reviewing prediction-market event contracts",
+            "Qatar's emir, Trump discuss regional diplomacy, maritime security and Gaza - Reuters",
+            "What to know about Fort Hood shooter Nidal Hasan's execution in US - Reuters"
           ]
         },
         "price": {
@@ -16281,11 +16281,11 @@
           "news_item_count": 40,
           "news_risk_score": 0.35,
           "top_headlines": [
-            "US F-16 fighter jet goes down near Iran, Trump says pilot 'in great shape' - Reuters",
-            "Iranian president says Iran is ready for dialogue with US - Reuters",
             "Saudi Arabia says it destroyed ballistic missile launched by Yemen's Houthis towards Riyadh region - Reuters",
-            "Militants take hostages at Barrick mining project in Pakistan - Reuters",
-            "Former Trump adviser John Bolton sentenced to six months in prison in classified documents case - Reuters"
+            "Former Trump adviser John Bolton sentenced to six months in prison in classified documents case - Reuters",
+            "CFTC finalizes rules for reviewing prediction-market event contracts",
+            "Qatar's emir, Trump discuss regional diplomacy, maritime security and Gaza - Reuters",
+            "What to know about Fort Hood shooter Nidal Hasan's execution in US - Reuters"
           ]
         },
         "price": {
@@ -16363,7 +16363,7 @@
     "version": "market_intelligence_engine_v3_features"
   },
   "flow_positioning_status": {
-    "generated_at": "2026-12-05T04:14:59.752605+00:00",
+    "generated_at": "2026-12-05T09:10:18.912353+00:00",
     "latest_date": "2026-12-04",
     "provider": "flow_positioning_proxy",
     "sources": {
@@ -16814,7 +16814,7 @@
     ]
   },
   "flow_status": {
-    "generated_at": "2026-12-05T04:14:59.752605+00:00",
+    "generated_at": "2026-12-05T09:10:18.912353+00:00",
     "latest_date": "2026-12-04",
     "provider": "flow_positioning_proxy",
     "sources": {
@@ -18555,7 +18555,7 @@
       "primary_beats_secondary": "primary_path_not_better_than_secondary"
     },
     "current_evidence_level": "stronger_evidence",
-    "generated_at": "2026-12-05T04:15:20.169651+00:00",
+    "generated_at": "2026-12-05T09:10:40.868960+00:00",
     "guardrails": [
       "This scorecard validates probabilistic forecast paths, not trades.",
       "Forecast records are immutable except for future-outcome backfill fields.",
@@ -18671,7 +18671,7 @@
       "volatility_or_tail_risk_underweighted": 73,
       "volatility_repair_underweighted": 204
     },
-    "generated_at": "2026-12-05T04:15:20.572262+00:00",
+    "generated_at": "2026-12-05T09:10:41.254805+00:00",
     "guardrails": [
       "This is forecast error attribution, not a trading or PnL report.",
       "Attribution is diagnostic and probabilistic; it is not proof of causality.",
@@ -22467,7 +22467,7 @@
     "summary": {
       "completed_outcomes_reviewed": 2556,
       "correction_policy": "past_forecasts_are_not_rewritten_only_actuals_and_error_fields_are_backfilled",
-      "data_freshness_status": "fresh",
+      "data_freshness_status": "market_closed",
       "deduped_legacy_rows": 0,
       "dominant_error_theme": "news_data_gap_limited_attribution",
       "evidence_level": "stronger_evidence",
@@ -22599,7 +22599,7 @@
     },
     "dominant_error_theme": "news_data_gap_limited_attribution",
     "evidence_level": "stronger_evidence",
-    "generated_at": "2026-12-05T04:15:20.603247+00:00",
+    "generated_at": "2026-12-05T09:10:41.284528+00:00",
     "global_learning_status": "shadow_challenger_queue_ready",
     "guardrails": [
       "This queue does not change baseline_v1 or Alpha v1.",
@@ -22629,7 +22629,7 @@
       "5d": 472,
       "60d": 252
     },
-    "generated_at": "2026-12-05T04:15:20.066611+00:00",
+    "generated_at": "2026-12-05T09:10:40.769192+00:00",
     "immutability_note": "Forecast fields are write-once by forecast_id. Backfill may update only actual_return, best_matching_scenario, primary_hit, path_error and status fields.",
     "max_confirmed_market_date": "2026-12-04",
     "new_records_considered": 4,
@@ -22643,7 +22643,7 @@
   "forecast_price_levels": {
     "as_of": "2026-12-04",
     "disclaimer": "Forecast price levels are probabilistic scenario points derived from simulated paths, recent price structure and volatility bands. They are not execution instructions, risk-control rules, or guaranteed target prices.",
-    "generated_at": "2026-12-05T04:15:19.561723Z",
+    "generated_at": "2026-12-05T09:10:40.267776Z",
     "symbols": {
       "DIA": {
         "current_price": 507.55999755859375,
@@ -24386,7 +24386,7 @@
     "version": "forecast_price_levels_v1"
   },
   "forecast_records": {
-    "generated_at": "2026-12-05T04:15:20.120625+00:00",
+    "generated_at": "2026-12-05T09:10:40.821721+00:00",
     "records": [
       {
         "actual_return_10d": 0.01680114442,
@@ -94209,7 +94209,7 @@
       }
     ],
     "data_completeness_score": 87.0,
-    "data_freshness_status": "fresh",
+    "data_freshness_status": "market_closed",
     "expected_latest_trading_date": "2026-12-04",
     "forward_completed_samples": {
       "10d": 452,
@@ -94219,7 +94219,7 @@
       "5d": 472,
       "60d": 252
     },
-    "generated_at": "2026-12-05T04:15:20.603178+00:00",
+    "generated_at": "2026-12-05T09:10:41.284466+00:00",
     "guardrails": [
       "This gate does not modify Alpha v1 threshold, baseline_v1 or historical forecast records.",
       "This is forecast reliability assessment, not trading advice.",
@@ -96096,7 +96096,7 @@
     },
     "forward_completed_sample_size": 248,
     "forward_validation_notice": "Forward samples have started to mature, but alpha status remains research-only until stability is proven.",
-    "generated_at": "2026-12-05T04:15:09.456359+00:00",
+    "generated_at": "2026-12-05T09:10:30.155562+00:00",
     "internal_resonance_forward_validation": {
       "aligned_internal_resonance": {
         "by_horizon": {
@@ -97027,7 +97027,7 @@
       }
     },
     "conclusion": "confidence_not_yet_validated",
-    "generated_at": "2026-12-05T04:15:09.451767+00:00",
+    "generated_at": "2026-12-05T09:10:30.151098+00:00",
     "high_confidence_better_than_low_confidence": false,
     "high_vs_low_comparison_by_horizon": {
       "10d": false,
@@ -99438,7 +99438,7 @@
       "note": "Historical replay cannot upgrade alpha or confidence until forward validation samples mature.",
       "sample_gate": "stronger_evidence"
     },
-    "generated_at": "2026-12-05T04:15:20.601173+00:00",
+    "generated_at": "2026-12-05T09:10:41.282626+00:00",
     "guardrails": [
       "Historical replay is research evaluation only and cannot replace daily forward validation.",
       "Historical replay results must not be described as confirmed alpha.",
@@ -100967,7 +100967,7 @@
   },
   "market_alerts": {
     "disclaimer": "Market alerts are forecast warnings and scenario-confirmation notes only. They are not trading signals or buy/sell/entry/exit guidance.",
-    "generated_at": "2026-12-05T04:15:19.565793+00:00",
+    "generated_at": "2026-12-05T09:10:40.271785+00:00",
     "summary": {
       "alert_count_by_level": {
         "EXTREME": 0,
@@ -104123,7 +104123,7 @@
           "status": "available"
         }
       },
-      "generated_at": "2026-12-05T04:15:09.439284+00:00",
+      "generated_at": "2026-12-05T09:10:30.140607+00:00",
       "notes": [
         "price/volatility/credit/rates/liquidity currently use public market proxies.",
         "options breadth macro flow are not treated as available unless real feeds are connected.",
@@ -104259,7 +104259,7 @@
       }
     },
     "feature_snapshot_v2": {
-      "generated_at": "2026-12-05T04:15:09.440097+00:00",
+      "generated_at": "2026-12-05T09:10:30.141334+00:00",
       "symbols": {
         "DIA": {
           "breadth": {
@@ -104298,13 +104298,13 @@
             "rsi_14": 40.131651641627506
           },
           "rates_liquidity": {
-            "liquidity_stress_proxy": 0.48680777836399397,
+            "liquidity_stress_proxy": 0.4868077640588792,
             "real_yield_proxy": "not_available",
             "ten_year_minus_three_month": "not_available",
             "ten_year_minus_two_year": "not_available",
-            "ten_year_yield_proxy": 5.022000312805176,
+            "ten_year_yield_proxy": 5.021999835968018,
             "tlt_return_20d": -0.01733184625480355,
-            "tnx_change_20d": 0.18500041961669922,
+            "tnx_change_20d": 0.18499994277954102,
             "two_year_yield": "not_available",
             "uup_return_20d": 0.03769018498313814
           },
@@ -104356,13 +104356,13 @@
             "rsi_14": 48.065787054407096
           },
           "rates_liquidity": {
-            "liquidity_stress_proxy": 0.48680777836399397,
+            "liquidity_stress_proxy": 0.4868077640588792,
             "real_yield_proxy": "not_available",
             "ten_year_minus_three_month": "not_available",
             "ten_year_minus_two_year": "not_available",
-            "ten_year_yield_proxy": 5.022000312805176,
+            "ten_year_yield_proxy": 5.021999835968018,
             "tlt_return_20d": -0.01733184625480355,
-            "tnx_change_20d": 0.18500041961669922,
+            "tnx_change_20d": 0.18499994277954102,
             "two_year_yield": "not_available",
             "uup_return_20d": 0.03769018498313814
           },
@@ -104414,13 +104414,13 @@
             "rsi_14": 43.621060120475036
           },
           "rates_liquidity": {
-            "liquidity_stress_proxy": 0.48680777836399397,
+            "liquidity_stress_proxy": 0.4868077640588792,
             "real_yield_proxy": "not_available",
             "ten_year_minus_three_month": "not_available",
             "ten_year_minus_two_year": "not_available",
-            "ten_year_yield_proxy": 5.022000312805176,
+            "ten_year_yield_proxy": 5.021999835968018,
             "tlt_return_20d": -0.01733184625480355,
-            "tnx_change_20d": 0.18500041961669922,
+            "tnx_change_20d": 0.18499994277954102,
             "two_year_yield": "not_available",
             "uup_return_20d": 0.03769018498313814
           },
@@ -104472,13 +104472,13 @@
             "rsi_14": 40.376309995714706
           },
           "rates_liquidity": {
-            "liquidity_stress_proxy": 0.48680777836399397,
+            "liquidity_stress_proxy": 0.4868077640588792,
             "real_yield_proxy": "not_available",
             "ten_year_minus_three_month": "not_available",
             "ten_year_minus_two_year": "not_available",
-            "ten_year_yield_proxy": 5.022000312805176,
+            "ten_year_yield_proxy": 5.021999835968018,
             "tlt_return_20d": -0.01733184625480355,
-            "tnx_change_20d": 0.18500041961669922,
+            "tnx_change_20d": 0.18499994277954102,
             "two_year_yield": "not_available",
             "uup_return_20d": 0.03769018498313814
           },
@@ -104496,7 +104496,7 @@
       },
       "version": "market_intelligence_engine_v2_features"
     },
-    "generated_at": "2026-12-05T04:15:09.440569+00:00",
+    "generated_at": "2026-12-05T09:10:30.141738+00:00",
     "model_confidence_by_symbol": {
       "DIA": {
         "components": {
@@ -104693,7 +104693,7 @@
           "status": "available"
         }
       },
-      "generated_at": "2026-12-05T04:15:09.449047+00:00",
+      "generated_at": "2026-12-05T09:10:30.148420+00:00",
       "notes": [
         "Flow / positioning is proxy-only unless a true fund-flow, CFTC, dealer-positioning or prime-brokerage feed is explicitly connected.",
         "Macro event risk uses rule-based calendar fallback until a real economic calendar is connected.",
@@ -105822,7 +105822,7 @@
       }
     },
     "feature_snapshot_v3": {
-      "generated_at": "2026-12-05T04:15:09.445749+00:00",
+      "generated_at": "2026-12-05T09:10:30.145740+00:00",
       "symbols": {
         "DIA": {
           "breadth": {
@@ -105982,11 +105982,11 @@
             "news_item_count": 40,
             "news_risk_score": 0.35,
             "top_headlines": [
-              "US F-16 fighter jet goes down near Iran, Trump says pilot 'in great shape' - Reuters",
-              "Iranian president says Iran is ready for dialogue with US - Reuters",
               "Saudi Arabia says it destroyed ballistic missile launched by Yemen's Houthis towards Riyadh region - Reuters",
-              "Militants take hostages at Barrick mining project in Pakistan - Reuters",
-              "Former Trump adviser John Bolton sentenced to six months in prison in classified documents case - Reuters"
+              "Former Trump adviser John Bolton sentenced to six months in prison in classified documents case - Reuters",
+              "CFTC finalizes rules for reviewing prediction-market event contracts",
+              "Qatar's emir, Trump discuss regional diplomacy, maritime security and Gaza - Reuters",
+              "What to know about Fort Hood shooter Nidal Hasan's execution in US - Reuters"
             ]
           },
           "price": {
@@ -106218,11 +106218,11 @@
             "news_item_count": 40,
             "news_risk_score": 0.35,
             "top_headlines": [
-              "US F-16 fighter jet goes down near Iran, Trump says pilot 'in great shape' - Reuters",
-              "Iranian president says Iran is ready for dialogue with US - Reuters",
               "Saudi Arabia says it destroyed ballistic missile launched by Yemen's Houthis towards Riyadh region - Reuters",
-              "Militants take hostages at Barrick mining project in Pakistan - Reuters",
-              "Former Trump adviser John Bolton sentenced to six months in prison in classified documents case - Reuters"
+              "Former Trump adviser John Bolton sentenced to six months in prison in classified documents case - Reuters",
+              "CFTC finalizes rules for reviewing prediction-market event contracts",
+              "Qatar's emir, Trump discuss regional diplomacy, maritime security and Gaza - Reuters",
+              "What to know about Fort Hood shooter Nidal Hasan's execution in US - Reuters"
             ]
           },
           "price": {
@@ -106454,11 +106454,11 @@
             "news_item_count": 40,
             "news_risk_score": 0.35,
             "top_headlines": [
-              "US F-16 fighter jet goes down near Iran, Trump says pilot 'in great shape' - Reuters",
-              "Iranian president says Iran is ready for dialogue with US - Reuters",
               "Saudi Arabia says it destroyed ballistic missile launched by Yemen's Houthis towards Riyadh region - Reuters",
-              "Militants take hostages at Barrick mining project in Pakistan - Reuters",
-              "Former Trump adviser John Bolton sentenced to six months in prison in classified documents case - Reuters"
+              "Former Trump adviser John Bolton sentenced to six months in prison in classified documents case - Reuters",
+              "CFTC finalizes rules for reviewing prediction-market event contracts",
+              "Qatar's emir, Trump discuss regional diplomacy, maritime security and Gaza - Reuters",
+              "What to know about Fort Hood shooter Nidal Hasan's execution in US - Reuters"
             ]
           },
           "price": {
@@ -106690,11 +106690,11 @@
             "news_item_count": 40,
             "news_risk_score": 0.35,
             "top_headlines": [
-              "US F-16 fighter jet goes down near Iran, Trump says pilot 'in great shape' - Reuters",
-              "Iranian president says Iran is ready for dialogue with US - Reuters",
               "Saudi Arabia says it destroyed ballistic missile launched by Yemen's Houthis towards Riyadh region - Reuters",
-              "Militants take hostages at Barrick mining project in Pakistan - Reuters",
-              "Former Trump adviser John Bolton sentenced to six months in prison in classified documents case - Reuters"
+              "Former Trump adviser John Bolton sentenced to six months in prison in classified documents case - Reuters",
+              "CFTC finalizes rules for reviewing prediction-market event contracts",
+              "Qatar's emir, Trump discuss regional diplomacy, maritime security and Gaza - Reuters",
+              "What to know about Fort Hood shooter Nidal Hasan's execution in US - Reuters"
             ]
           },
           "price": {
@@ -106807,18 +106807,18 @@
       "fred_missing": false,
       "fred_rate_limited": false,
       "fred_successful_series": [
-        "DGS10",
-        "HY_OAS",
-        "DGS3MO",
-        "BAA_SPREAD",
         "IG_OAS",
+        "BAA_SPREAD",
         "DGS2",
+        "DGS10",
+        "DGS3MO",
+        "DFII10",
         "RECESSION",
-        "FINANCIAL_STRESS",
-        "DFII10"
+        "HY_OAS",
+        "FINANCIAL_STRESS"
       ]
     },
-    "generated_at": "2026-12-05T04:15:09.451781+00:00",
+    "generated_at": "2026-12-05T09:10:30.151112+00:00",
     "high_confidence_signal_report": {
       "by_bucket": {
         "low_confidence_reference": {
@@ -107432,7 +107432,7 @@
         }
       },
       "conclusion": "confidence_not_yet_validated",
-      "generated_at": "2026-12-05T04:15:09.451767+00:00",
+      "generated_at": "2026-12-05T09:10:30.151098+00:00",
       "high_confidence_better_than_low_confidence": false,
       "high_vs_low_comparison_by_horizon": {
         "10d": false,
@@ -108215,7 +108215,7 @@
         "evidence_note": "Forward-only sample gate has opened; compare breadth-supported buckets against conflicted buckets before raising confidence.",
         "status": "forward_ready"
       },
-      "generated_at": "2026-12-05T04:15:19.557635Z",
+      "generated_at": "2026-12-05T09:10:40.263563Z",
       "notes": [
         "This audit compares the same run with true breadth provider disabled vs enabled.",
         "The audit does not change Alpha v1 and does not prove tradable alpha.",
@@ -108485,7 +108485,7 @@
           "status": "available"
         }
       },
-      "generated_at": "2026-12-05T04:15:09.452338+00:00",
+      "generated_at": "2026-12-05T09:10:30.151676+00:00",
       "notes": [
         "Flow / positioning is proxy-only unless a true fund-flow, CFTC, dealer-positioning or prime-brokerage feed is explicitly connected.",
         "Macro event risk uses rule-based calendar fallback until a real economic calendar is connected.",
@@ -109397,7 +109397,7 @@
           "symbol": "macro_event_calendar"
         },
         "news_event_provider": {
-          "event_detection_confidence": 78,
+          "event_detection_confidence": 75,
           "fallback_used": false,
           "latest_date": "2026-12-04",
           "major_event_count": 5,
@@ -109528,7 +109528,7 @@
         "can_append_forecast_record": true,
         "data_completeness_score": 87.0,
         "data_completeness_score_before_news_event": 85.0,
-        "data_freshness_status": "fresh",
+        "data_freshness_status": "market_closed",
         "data_source_status": "real_core_with_proxies",
         "expected_latest_trading_date": "2026-12-04",
         "fallback_used": true,
@@ -109612,17 +109612,17 @@
         "fred_rate_limited": false,
         "fred_required": true,
         "fred_successful_series": [
-          "DGS10",
-          "HY_OAS",
-          "DGS3MO",
-          "BAA_SPREAD",
           "IG_OAS",
+          "BAA_SPREAD",
           "DGS2",
+          "DGS10",
+          "DGS3MO",
+          "DFII10",
           "RECESSION",
-          "FINANCIAL_STRESS",
-          "DFII10"
+          "HY_OAS",
+          "FINANCIAL_STRESS"
         ],
-        "freshness_warning_message": "核心行情已更新至最新应有交易日 2026-12-04。 部分辅助数据源使用缓存或存在 stale 标记，但核心 SPY/QQQ/IWM/DIA 行情已到最新应有交易日。",
+        "freshness_warning_message": "美股当前没有新的完整交易日，使用最近完成交易日 2026-12-04 的数据。 当前美东时间 2026-12-05 04:10。",
         "gamma_available": false,
         "gamma_exposure_available": false,
         "latest_confirmed_market_date": "2026-12-04",
@@ -109651,10 +109651,10 @@
         ],
         "news_event": {
           "available": true,
-          "event_detection_confidence": 78,
+          "event_detection_confidence": 75,
           "event_risk_level": "high",
           "headline_count": 40,
-          "last_update": "2026-12-05T04:15:09.459376+00:00",
+          "last_update": "2026-12-05T09:10:30.158460+00:00",
           "major_event_count": 5,
           "missing_reason": null,
           "news_direction": "risk_off",
@@ -109865,18 +109865,18 @@
       "fallback_used": false,
       "rate_limited": false,
       "successful_series": [
-        "DGS10",
-        "HY_OAS",
-        "DGS3MO",
-        "BAA_SPREAD",
         "IG_OAS",
+        "BAA_SPREAD",
         "DGS2",
+        "DGS10",
+        "DGS3MO",
+        "DFII10",
         "RECESSION",
-        "FINANCIAL_STRESS",
-        "DFII10"
+        "HY_OAS",
+        "FINANCIAL_STRESS"
       ]
     },
-    "generated_at": "2026-12-05T04:15:09.459361+00:00",
+    "generated_at": "2026-12-05T09:10:30.158449+00:00",
     "high_confidence_edge_report": {
       "breadth_forward_validation": {
         "bounce_with_breadth_support": {
@@ -111327,7 +111327,7 @@
       },
       "forward_completed_sample_size": 248,
       "forward_validation_notice": "Forward samples have started to mature, but alpha status remains research-only until stability is proven.",
-      "generated_at": "2026-12-05T04:15:09.456359+00:00",
+      "generated_at": "2026-12-05T09:10:30.155562+00:00",
       "internal_resonance_forward_validation": {
         "aligned_internal_resonance": {
           "by_horizon": {
@@ -111742,9 +111742,9 @@
         "source": "finnhub",
         "status": "failed"
       },
-      "event_detection_confidence": 78,
+      "event_detection_confidence": 75,
       "event_risk_level": "high",
-      "generated_at": "2026-12-05T04:15:09.459376+00:00",
+      "generated_at": "2026-12-05T09:10:30.158460+00:00",
       "limits": [
         "News/event intelligence is an explanatory forecast input, not a standalone forecast model.",
         "Headline classification is rules-based and must be forward validated before it can raise model confidence materially.",
@@ -111765,14 +111765,14 @@
             "TLT"
           ],
           "confidence": "high",
-          "confidence_score": 96,
+          "confidence_score": 94,
           "detected_event_conditions": [
             "geopolitical_risk_escalation"
           ],
           "event_type": "geopolitical_risk_escalation",
           "expected_horizon": "intraday-5d",
           "expected_market_direction": "risk_off",
-          "freshness_score": 87,
+          "freshness_score": 76,
           "headline": "Saudi Arabia says it destroyed ballistic missile launched by Yemen's Houthis towards Riyadh region - Reuters",
           "importance_score": 100,
           "narrative": "geopolitics_escalation_risk_off",
@@ -111791,15 +111791,15 @@
             "UUP",
             "TLT"
           ],
-          "confidence": "high",
-          "confidence_score": 75,
+          "confidence": "medium",
+          "confidence_score": 72,
           "detected_event_conditions": [
             "geopolitical_risk_escalation"
           ],
           "event_type": "geopolitical_risk_escalation",
           "expected_horizon": "intraday-5d",
           "expected_market_direction": "risk_off",
-          "freshness_score": 75,
+          "freshness_score": 63,
           "headline": "Madagascar court issues international warrant for ex-president - Reuters",
           "importance_score": 100,
           "narrative": "geopolitics_escalation_risk_off",
@@ -111819,14 +111819,14 @@
             "TLT"
           ],
           "confidence": "medium",
-          "confidence_score": 74,
+          "confidence_score": 71,
           "detected_event_conditions": [
             "geopolitical_risk_escalation"
           ],
           "event_type": "geopolitical_risk_escalation",
           "expected_horizon": "intraday-5d",
           "expected_market_direction": "risk_off",
-          "freshness_score": 70,
+          "freshness_score": 58,
           "headline": "Schwab, Fidelity tax-aware long-short account changes push some wealthy clients toward rivals",
           "importance_score": 100,
           "narrative": "geopolitics_escalation_risk_off",
@@ -111846,14 +111846,14 @@
             "TLT"
           ],
           "confidence": "medium",
-          "confidence_score": 72,
+          "confidence_score": 69,
           "detected_event_conditions": [
             "geopolitical_risk_escalation"
           ],
           "event_type": "geopolitical_risk_escalation",
           "expected_horizon": "intraday-5d",
           "expected_market_direction": "risk_off",
-          "freshness_score": 62,
+          "freshness_score": 50,
           "headline": "How an Omani smugglers' cove became front line in Iran's war on shipping - Reuters",
           "importance_score": 100,
           "narrative": "geopolitics_escalation_risk_off",
@@ -111873,14 +111873,14 @@
             "TLT"
           ],
           "confidence": "medium",
-          "confidence_score": 72,
+          "confidence_score": 69,
           "detected_event_conditions": [
             "geopolitical_risk_escalation"
           ],
           "event_type": "geopolitical_risk_escalation",
           "expected_horizon": "intraday-5d",
           "expected_market_direction": "risk_off",
-          "freshness_score": 61,
+          "freshness_score": 49,
           "headline": "Jensen Huang’s brutal congressional hearing was just the start for Nvidia. Here’s what comes next",
           "importance_score": 100,
           "narrative": "geopolitics_escalation_risk_off",
@@ -111921,7 +111921,7 @@
             "source": "Reuters"
           },
           {
-            "confidence": "high",
+            "confidence": "medium",
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
@@ -112131,7 +112131,7 @@
       "price_reaction_confirmation": {
         "asset_reaction_summary": {
           "avg_equity_1d_return": -0.0132,
-          "avg_equity_futures_1d_return": -0.0134,
+          "avg_equity_futures_1d_return": -0.0131,
           "confirmed_checks": [
             "股票ETF或股指期货下跌",
             "VIX 上升",
@@ -112147,7 +112147,7 @@
             "美元走强"
           ],
           "hyg_lqd_1d_relative_return": -0.0024,
-          "oil_proxy_1d_return": -0.0134,
+          "oil_proxy_1d_return": -0.0129,
           "oil_proxy_symbols_used": [
             "USO",
             "CL=F"
@@ -114097,7 +114097,7 @@
         "primary_mean_absolute_error": 0.041192
       }
     },
-    "generated_at": "2026-12-05T04:15:20.780659+00:00",
+    "generated_at": "2026-12-05T09:10:41.449836+00:00",
     "guardrails": [
       "Alpha v1 threshold remains frozen at 0.32534311.",
       "Baseline v1 records are immutable except realized-outcome backfills.",
@@ -114921,7 +114921,7 @@
   },
   "model_promotion_status": {
     "active_model_version": "baseline_v1",
-    "generated_at": "2026-12-05T04:15:20.780738+00:00",
+    "generated_at": "2026-12-05T09:10:41.449918+00:00",
     "guardrails": [
       "Alpha v1 threshold remains frozen at 0.32534311.",
       "Baseline v1 records are immutable except realized-outcome backfills.",
@@ -115093,9 +115093,9 @@
       "source": "finnhub",
       "status": "failed"
     },
-    "event_detection_confidence": 78,
+    "event_detection_confidence": 75,
     "event_risk_level": "high",
-    "generated_at": "2026-12-05T04:15:09.459376+00:00",
+    "generated_at": "2026-12-05T09:10:30.158460+00:00",
     "limits": [
       "News/event intelligence is an explanatory forecast input, not a standalone forecast model.",
       "Headline classification is rules-based and must be forward validated before it can raise model confidence materially.",
@@ -115116,14 +115116,14 @@
           "TLT"
         ],
         "confidence": "high",
-        "confidence_score": 96,
+        "confidence_score": 94,
         "detected_event_conditions": [
           "geopolitical_risk_escalation"
         ],
         "event_type": "geopolitical_risk_escalation",
         "expected_horizon": "intraday-5d",
         "expected_market_direction": "risk_off",
-        "freshness_score": 87,
+        "freshness_score": 76,
         "headline": "Saudi Arabia says it destroyed ballistic missile launched by Yemen's Houthis towards Riyadh region - Reuters",
         "importance_score": 100,
         "narrative": "geopolitics_escalation_risk_off",
@@ -115142,15 +115142,15 @@
           "UUP",
           "TLT"
         ],
-        "confidence": "high",
-        "confidence_score": 75,
+        "confidence": "medium",
+        "confidence_score": 72,
         "detected_event_conditions": [
           "geopolitical_risk_escalation"
         ],
         "event_type": "geopolitical_risk_escalation",
         "expected_horizon": "intraday-5d",
         "expected_market_direction": "risk_off",
-        "freshness_score": 75,
+        "freshness_score": 63,
         "headline": "Madagascar court issues international warrant for ex-president - Reuters",
         "importance_score": 100,
         "narrative": "geopolitics_escalation_risk_off",
@@ -115170,14 +115170,14 @@
           "TLT"
         ],
         "confidence": "medium",
-        "confidence_score": 74,
+        "confidence_score": 71,
         "detected_event_conditions": [
           "geopolitical_risk_escalation"
         ],
         "event_type": "geopolitical_risk_escalation",
         "expected_horizon": "intraday-5d",
         "expected_market_direction": "risk_off",
-        "freshness_score": 70,
+        "freshness_score": 58,
         "headline": "Schwab, Fidelity tax-aware long-short account changes push some wealthy clients toward rivals",
         "importance_score": 100,
         "narrative": "geopolitics_escalation_risk_off",
@@ -115197,14 +115197,14 @@
           "TLT"
         ],
         "confidence": "medium",
-        "confidence_score": 72,
+        "confidence_score": 69,
         "detected_event_conditions": [
           "geopolitical_risk_escalation"
         ],
         "event_type": "geopolitical_risk_escalation",
         "expected_horizon": "intraday-5d",
         "expected_market_direction": "risk_off",
-        "freshness_score": 62,
+        "freshness_score": 50,
         "headline": "How an Omani smugglers' cove became front line in Iran's war on shipping - Reuters",
         "importance_score": 100,
         "narrative": "geopolitics_escalation_risk_off",
@@ -115224,14 +115224,14 @@
           "TLT"
         ],
         "confidence": "medium",
-        "confidence_score": 72,
+        "confidence_score": 69,
         "detected_event_conditions": [
           "geopolitical_risk_escalation"
         ],
         "event_type": "geopolitical_risk_escalation",
         "expected_horizon": "intraday-5d",
         "expected_market_direction": "risk_off",
-        "freshness_score": 61,
+        "freshness_score": 49,
         "headline": "Jensen Huang’s brutal congressional hearing was just the start for Nvidia. Here’s what comes next",
         "importance_score": 100,
         "narrative": "geopolitics_escalation_risk_off",
@@ -115272,7 +115272,7 @@
           "source": "Reuters"
         },
         {
-          "confidence": "high",
+          "confidence": "medium",
           "detected_event_conditions": [
             "geopolitical_risk_escalation"
           ],
@@ -115482,7 +115482,7 @@
     "price_reaction_confirmation": {
       "asset_reaction_summary": {
         "avg_equity_1d_return": -0.0132,
-        "avg_equity_futures_1d_return": -0.0134,
+        "avg_equity_futures_1d_return": -0.0131,
         "confirmed_checks": [
           "股票ETF或股指期货下跌",
           "VIX 上升",
@@ -115498,7 +115498,7 @@
           "美元走强"
         ],
         "hyg_lqd_1d_relative_return": -0.0024,
-        "oil_proxy_1d_return": -0.0134,
+        "oil_proxy_1d_return": -0.0129,
         "oil_proxy_symbols_used": [
           "USO",
           "CL=F"
@@ -115607,7 +115607,7 @@
     "version": "news_event_intelligence_v1"
   },
   "options_status": {
-    "generated_at": "2026-12-05T04:14:59.747383+00:00",
+    "generated_at": "2026-12-05T09:10:18.907528+00:00",
     "market": {
       "failed_bounce_options_risk": 0.4801,
       "gamma_exposure": null,
@@ -115897,11 +115897,11 @@
       "affected_symbols": [],
       "can_append_forecast_record": true,
       "can_backfill_completed_outcomes": true,
-      "current_date": "2026-12-04",
-      "current_time_us_eastern": "2026-12-04T23:15:19.565863-05:00",
-      "data_freshness_status": "fresh",
+      "current_date": "2026-12-05",
+      "current_time_us_eastern": "2026-12-05T04:10:40.271862-05:00",
+      "data_freshness_status": "market_closed",
       "expected_latest_trading_date": "2026-12-04",
-      "generated_at": "2026-12-05T04:15:19.565863+00:00",
+      "generated_at": "2026-12-05T09:10:40.271862+00:00",
       "guardrails": [
         "If status is stale or provider_failed, the dashboard must not present the snapshot as a current-day forecast.",
         "If status is market_open_unconfirmed, the snapshot is intraday only and must not append a baseline forecast record.",
@@ -115910,7 +115910,7 @@
         "Synthetic data is never allowed to create a live forecast signal."
       ],
       "is_latest_trading_day": true,
-      "is_today_us_market_trading_day": true,
+      "is_today_us_market_trading_day": false,
       "last_successful_core_market_update": "2026-12-04",
       "last_successful_update": "2026-12-04",
       "latest_confirmed_market_date": "2026-12-04",
@@ -116832,7 +116832,7 @@
       },
       "stale_days": 0,
       "version": "data_freshness_gate_v3",
-      "warning_message": "核心行情已更新至最新应有交易日 2026-12-04。 部分辅助数据源使用缓存或存在 stale 标记，但核心 SPY/QQQ/IWM/DIA 行情已到最新应有交易日。"
+      "warning_message": "美股当前没有新的完整交易日，使用最近完成交易日 2026-12-04 的数据。 当前美东时间 2026-12-05 04:10。"
     },
     "data_quality_summary": {
       "average_breadth_quality_score": 67.0,
@@ -116856,7 +116856,7 @@
       "can_append_forecast_record": true,
       "data_completeness_score": 87.0,
       "data_completeness_score_before_news_event": 85.0,
-      "data_freshness_status": "fresh",
+      "data_freshness_status": "market_closed",
       "data_source_status": "real_core_with_proxies",
       "expected_latest_trading_date": "2026-12-04",
       "fallback_used": true,
@@ -116940,17 +116940,17 @@
       "fred_rate_limited": false,
       "fred_required": true,
       "fred_successful_series": [
-        "DGS10",
-        "HY_OAS",
-        "DGS3MO",
-        "BAA_SPREAD",
         "IG_OAS",
+        "BAA_SPREAD",
         "DGS2",
+        "DGS10",
+        "DGS3MO",
+        "DFII10",
         "RECESSION",
-        "FINANCIAL_STRESS",
-        "DFII10"
+        "HY_OAS",
+        "FINANCIAL_STRESS"
       ],
-      "freshness_warning_message": "核心行情已更新至最新应有交易日 2026-12-04。 部分辅助数据源使用缓存或存在 stale 标记，但核心 SPY/QQQ/IWM/DIA 行情已到最新应有交易日。",
+      "freshness_warning_message": "美股当前没有新的完整交易日，使用最近完成交易日 2026-12-04 的数据。 当前美东时间 2026-12-05 04:10。",
       "gamma_available": false,
       "gamma_exposure_available": false,
       "latest_confirmed_market_date": "2026-12-04",
@@ -116979,10 +116979,10 @@
       ],
       "news_event": {
         "available": true,
-        "event_detection_confidence": 78,
+        "event_detection_confidence": 75,
         "event_risk_level": "high",
         "headline_count": 40,
-        "last_update": "2026-12-05T04:15:09.459376+00:00",
+        "last_update": "2026-12-05T09:10:30.158460+00:00",
         "major_event_count": 5,
         "missing_reason": null,
         "news_direction": "risk_off",
@@ -117243,7 +117243,7 @@
             "source": "Reuters"
           },
           {
-            "confidence": "high",
+            "confidence": "medium",
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
@@ -117453,7 +117453,7 @@
       "price_reaction_confirmation": {
         "asset_reaction_summary": {
           "avg_equity_1d_return": -0.0132,
-          "avg_equity_futures_1d_return": -0.0134,
+          "avg_equity_futures_1d_return": -0.0131,
           "confirmed_checks": [
             "股票ETF或股指期货下跌",
             "VIX 上升",
@@ -117469,7 +117469,7 @@
             "美元走强"
           ],
           "hyg_lqd_1d_relative_return": -0.0024,
-          "oil_proxy_1d_return": -0.0134,
+          "oil_proxy_1d_return": -0.0129,
           "oil_proxy_symbols_used": [
             "USO",
             "CL=F"
@@ -118855,13 +118855,13 @@
             "rsi_14": 40.131651641627506
           },
           "rates_liquidity": {
-            "liquidity_stress_proxy": 0.48680777836399397,
+            "liquidity_stress_proxy": 0.4868077640588792,
             "real_yield_proxy": "not_available",
             "ten_year_minus_three_month": "not_available",
             "ten_year_minus_two_year": "not_available",
-            "ten_year_yield_proxy": 5.022000312805176,
+            "ten_year_yield_proxy": 5.021999835968018,
             "tlt_return_20d": -0.01733184625480355,
-            "tnx_change_20d": 0.18500041961669922,
+            "tnx_change_20d": 0.18499994277954102,
             "two_year_yield": "not_available",
             "uup_return_20d": 0.03769018498313814
           },
@@ -119034,11 +119034,11 @@
             "news_item_count": 40,
             "news_risk_score": 0.35,
             "top_headlines": [
-              "US F-16 fighter jet goes down near Iran, Trump says pilot 'in great shape' - Reuters",
-              "Iranian president says Iran is ready for dialogue with US - Reuters",
               "Saudi Arabia says it destroyed ballistic missile launched by Yemen's Houthis towards Riyadh region - Reuters",
-              "Militants take hostages at Barrick mining project in Pakistan - Reuters",
-              "Former Trump adviser John Bolton sentenced to six months in prison in classified documents case - Reuters"
+              "Former Trump adviser John Bolton sentenced to six months in prison in classified documents case - Reuters",
+              "CFTC finalizes rules for reviewing prediction-market event contracts",
+              "Qatar's emir, Trump discuss regional diplomacy, maritime security and Gaza - Reuters",
+              "What to know about Fort Hood shooter Nidal Hasan's execution in US - Reuters"
             ]
           },
           "price": {
@@ -119921,9 +119921,9 @@
             }
           },
           "stress_inputs": {
-            "combined_market_stress": 0.5223386950553595,
+            "combined_market_stress": 0.5223386914790807,
             "credit_deterioration_score": 0.06759869202406038,
-            "liquidity_stress_proxy": 0.48680777836399397,
+            "liquidity_stress_proxy": 0.4868077640588792,
             "oversold_score": 0.3385128270306704,
             "vix_percentile": 0.8452380952380952
           },
@@ -119976,14 +119976,14 @@
                 "TLT"
               ],
               "confidence": "high",
-              "confidence_score": 96,
+              "confidence_score": 94,
               "detected_event_conditions": [
                 "geopolitical_risk_escalation"
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 87,
+              "freshness_score": 76,
               "headline": "Saudi Arabia says it destroyed ballistic missile launched by Yemen's Houthis towards Riyadh region - Reuters",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
@@ -120002,15 +120002,15 @@
                 "UUP",
                 "TLT"
               ],
-              "confidence": "high",
-              "confidence_score": 75,
+              "confidence": "medium",
+              "confidence_score": 72,
               "detected_event_conditions": [
                 "geopolitical_risk_escalation"
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 75,
+              "freshness_score": 63,
               "headline": "Madagascar court issues international warrant for ex-president - Reuters",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
@@ -120030,14 +120030,14 @@
                 "TLT"
               ],
               "confidence": "medium",
-              "confidence_score": 74,
+              "confidence_score": 71,
               "detected_event_conditions": [
                 "geopolitical_risk_escalation"
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 70,
+              "freshness_score": 58,
               "headline": "Schwab, Fidelity tax-aware long-short account changes push some wealthy clients toward rivals",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
@@ -120057,14 +120057,14 @@
                 "TLT"
               ],
               "confidence": "medium",
-              "confidence_score": 72,
+              "confidence_score": 69,
               "detected_event_conditions": [
                 "geopolitical_risk_escalation"
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 62,
+              "freshness_score": 50,
               "headline": "How an Omani smugglers' cove became front line in Iran's war on shipping - Reuters",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
@@ -120084,14 +120084,14 @@
                 "TLT"
               ],
               "confidence": "medium",
-              "confidence_score": 72,
+              "confidence_score": 69,
               "detected_event_conditions": [
                 "geopolitical_risk_escalation"
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 61,
+              "freshness_score": 49,
               "headline": "Jensen Huang’s brutal congressional hearing was just the start for Nvidia. Here’s what comes next",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
@@ -120132,7 +120132,7 @@
                 "source": "Reuters"
               },
               {
-                "confidence": "high",
+                "confidence": "medium",
                 "detected_event_conditions": [
                   "geopolitical_risk_escalation"
                 ],
@@ -120221,7 +120221,7 @@
           "price_reaction_confirmation": {
             "asset_reaction_summary": {
               "avg_equity_1d_return": -0.0132,
-              "avg_equity_futures_1d_return": -0.0134,
+              "avg_equity_futures_1d_return": -0.0131,
               "confirmed_checks": [
                 "股票ETF或股指期货下跌",
                 "VIX 上升",
@@ -120237,7 +120237,7 @@
                 "美元走强"
               ],
               "hyg_lqd_1d_relative_return": -0.0024,
-              "oil_proxy_1d_return": -0.0134,
+              "oil_proxy_1d_return": -0.0129,
               "oil_proxy_symbols_used": [
                 "USO",
                 "CL=F"
@@ -121291,13 +121291,13 @@
             "rsi_14": 48.065787054407096
           },
           "rates_liquidity": {
-            "liquidity_stress_proxy": 0.48680777836399397,
+            "liquidity_stress_proxy": 0.4868077640588792,
             "real_yield_proxy": "not_available",
             "ten_year_minus_three_month": "not_available",
             "ten_year_minus_two_year": "not_available",
-            "ten_year_yield_proxy": 5.022000312805176,
+            "ten_year_yield_proxy": 5.021999835968018,
             "tlt_return_20d": -0.01733184625480355,
-            "tnx_change_20d": 0.18500041961669922,
+            "tnx_change_20d": 0.18499994277954102,
             "two_year_yield": "not_available",
             "uup_return_20d": 0.03769018498313814
           },
@@ -121470,11 +121470,11 @@
             "news_item_count": 40,
             "news_risk_score": 0.35,
             "top_headlines": [
-              "US F-16 fighter jet goes down near Iran, Trump says pilot 'in great shape' - Reuters",
-              "Iranian president says Iran is ready for dialogue with US - Reuters",
               "Saudi Arabia says it destroyed ballistic missile launched by Yemen's Houthis towards Riyadh region - Reuters",
-              "Militants take hostages at Barrick mining project in Pakistan - Reuters",
-              "Former Trump adviser John Bolton sentenced to six months in prison in classified documents case - Reuters"
+              "Former Trump adviser John Bolton sentenced to six months in prison in classified documents case - Reuters",
+              "CFTC finalizes rules for reviewing prediction-market event contracts",
+              "Qatar's emir, Trump discuss regional diplomacy, maritime security and Gaza - Reuters",
+              "What to know about Fort Hood shooter Nidal Hasan's execution in US - Reuters"
             ]
           },
           "price": {
@@ -122317,9 +122317,9 @@
             }
           },
           "stress_inputs": {
-            "combined_market_stress": 0.5223386950553595,
+            "combined_market_stress": 0.5223386914790807,
             "credit_deterioration_score": 0.06759869202406038,
-            "liquidity_stress_proxy": 0.48680777836399397,
+            "liquidity_stress_proxy": 0.4868077640588792,
             "oversold_score": 0.01330288237486088,
             "vix_percentile": 0.8452380952380952
           },
@@ -122373,14 +122373,14 @@
                 "TLT"
               ],
               "confidence": "high",
-              "confidence_score": 96,
+              "confidence_score": 94,
               "detected_event_conditions": [
                 "geopolitical_risk_escalation"
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 87,
+              "freshness_score": 76,
               "headline": "Saudi Arabia says it destroyed ballistic missile launched by Yemen's Houthis towards Riyadh region - Reuters",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
@@ -122399,15 +122399,15 @@
                 "UUP",
                 "TLT"
               ],
-              "confidence": "high",
-              "confidence_score": 75,
+              "confidence": "medium",
+              "confidence_score": 72,
               "detected_event_conditions": [
                 "geopolitical_risk_escalation"
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 75,
+              "freshness_score": 63,
               "headline": "Madagascar court issues international warrant for ex-president - Reuters",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
@@ -122427,14 +122427,14 @@
                 "TLT"
               ],
               "confidence": "medium",
-              "confidence_score": 74,
+              "confidence_score": 71,
               "detected_event_conditions": [
                 "geopolitical_risk_escalation"
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 70,
+              "freshness_score": 58,
               "headline": "Schwab, Fidelity tax-aware long-short account changes push some wealthy clients toward rivals",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
@@ -122454,14 +122454,14 @@
                 "TLT"
               ],
               "confidence": "medium",
-              "confidence_score": 72,
+              "confidence_score": 69,
               "detected_event_conditions": [
                 "geopolitical_risk_escalation"
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 62,
+              "freshness_score": 50,
               "headline": "How an Omani smugglers' cove became front line in Iran's war on shipping - Reuters",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
@@ -122481,14 +122481,14 @@
                 "TLT"
               ],
               "confidence": "medium",
-              "confidence_score": 72,
+              "confidence_score": 69,
               "detected_event_conditions": [
                 "geopolitical_risk_escalation"
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 61,
+              "freshness_score": 49,
               "headline": "Jensen Huang’s brutal congressional hearing was just the start for Nvidia. Here’s what comes next",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
@@ -122529,7 +122529,7 @@
                 "source": "Reuters"
               },
               {
-                "confidence": "high",
+                "confidence": "medium",
                 "detected_event_conditions": [
                   "geopolitical_risk_escalation"
                 ],
@@ -122618,7 +122618,7 @@
           "price_reaction_confirmation": {
             "asset_reaction_summary": {
               "avg_equity_1d_return": -0.0132,
-              "avg_equity_futures_1d_return": -0.0134,
+              "avg_equity_futures_1d_return": -0.0131,
               "confirmed_checks": [
                 "股票ETF或股指期货下跌",
                 "VIX 上升",
@@ -122634,7 +122634,7 @@
                 "美元走强"
               ],
               "hyg_lqd_1d_relative_return": -0.0024,
-              "oil_proxy_1d_return": -0.0134,
+              "oil_proxy_1d_return": -0.0129,
               "oil_proxy_symbols_used": [
                 "USO",
                 "CL=F"
@@ -123740,13 +123740,13 @@
             "rsi_14": 43.621060120475036
           },
           "rates_liquidity": {
-            "liquidity_stress_proxy": 0.48680777836399397,
+            "liquidity_stress_proxy": 0.4868077640588792,
             "real_yield_proxy": "not_available",
             "ten_year_minus_three_month": "not_available",
             "ten_year_minus_two_year": "not_available",
-            "ten_year_yield_proxy": 5.022000312805176,
+            "ten_year_yield_proxy": 5.021999835968018,
             "tlt_return_20d": -0.01733184625480355,
-            "tnx_change_20d": 0.18500041961669922,
+            "tnx_change_20d": 0.18499994277954102,
             "two_year_yield": "not_available",
             "uup_return_20d": 0.03769018498313814
           },
@@ -123919,11 +123919,11 @@
             "news_item_count": 40,
             "news_risk_score": 0.35,
             "top_headlines": [
-              "US F-16 fighter jet goes down near Iran, Trump says pilot 'in great shape' - Reuters",
-              "Iranian president says Iran is ready for dialogue with US - Reuters",
               "Saudi Arabia says it destroyed ballistic missile launched by Yemen's Houthis towards Riyadh region - Reuters",
-              "Militants take hostages at Barrick mining project in Pakistan - Reuters",
-              "Former Trump adviser John Bolton sentenced to six months in prison in classified documents case - Reuters"
+              "Former Trump adviser John Bolton sentenced to six months in prison in classified documents case - Reuters",
+              "CFTC finalizes rules for reviewing prediction-market event contracts",
+              "Qatar's emir, Trump discuss regional diplomacy, maritime security and Gaza - Reuters",
+              "What to know about Fort Hood shooter Nidal Hasan's execution in US - Reuters"
             ]
           },
           "price": {
@@ -124824,9 +124824,9 @@
             }
           },
           "stress_inputs": {
-            "combined_market_stress": 0.5223386950553595,
+            "combined_market_stress": 0.5223386914790807,
             "credit_deterioration_score": 0.06759869202406038,
-            "liquidity_stress_proxy": 0.48680777836399397,
+            "liquidity_stress_proxy": 0.4868077640588792,
             "oversold_score": 0.4708040832972363,
             "vix_percentile": 0.8452380952380952
           },
@@ -124881,14 +124881,14 @@
                 "TLT"
               ],
               "confidence": "high",
-              "confidence_score": 96,
+              "confidence_score": 94,
               "detected_event_conditions": [
                 "geopolitical_risk_escalation"
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 87,
+              "freshness_score": 76,
               "headline": "Saudi Arabia says it destroyed ballistic missile launched by Yemen's Houthis towards Riyadh region - Reuters",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
@@ -124907,15 +124907,15 @@
                 "UUP",
                 "TLT"
               ],
-              "confidence": "high",
-              "confidence_score": 75,
+              "confidence": "medium",
+              "confidence_score": 72,
               "detected_event_conditions": [
                 "geopolitical_risk_escalation"
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 75,
+              "freshness_score": 63,
               "headline": "Madagascar court issues international warrant for ex-president - Reuters",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
@@ -124935,14 +124935,14 @@
                 "TLT"
               ],
               "confidence": "medium",
-              "confidence_score": 74,
+              "confidence_score": 71,
               "detected_event_conditions": [
                 "geopolitical_risk_escalation"
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 70,
+              "freshness_score": 58,
               "headline": "Schwab, Fidelity tax-aware long-short account changes push some wealthy clients toward rivals",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
@@ -124962,14 +124962,14 @@
                 "TLT"
               ],
               "confidence": "medium",
-              "confidence_score": 72,
+              "confidence_score": 69,
               "detected_event_conditions": [
                 "geopolitical_risk_escalation"
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 62,
+              "freshness_score": 50,
               "headline": "How an Omani smugglers' cove became front line in Iran's war on shipping - Reuters",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
@@ -124989,14 +124989,14 @@
                 "TLT"
               ],
               "confidence": "medium",
-              "confidence_score": 72,
+              "confidence_score": 69,
               "detected_event_conditions": [
                 "geopolitical_risk_escalation"
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 61,
+              "freshness_score": 49,
               "headline": "Jensen Huang’s brutal congressional hearing was just the start for Nvidia. Here’s what comes next",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
@@ -125037,7 +125037,7 @@
                 "source": "Reuters"
               },
               {
-                "confidence": "high",
+                "confidence": "medium",
                 "detected_event_conditions": [
                   "geopolitical_risk_escalation"
                 ],
@@ -125126,7 +125126,7 @@
           "price_reaction_confirmation": {
             "asset_reaction_summary": {
               "avg_equity_1d_return": -0.0132,
-              "avg_equity_futures_1d_return": -0.0134,
+              "avg_equity_futures_1d_return": -0.0131,
               "confirmed_checks": [
                 "股票ETF或股指期货下跌",
                 "VIX 上升",
@@ -125142,7 +125142,7 @@
                 "美元走强"
               ],
               "hyg_lqd_1d_relative_return": -0.0024,
-              "oil_proxy_1d_return": -0.0134,
+              "oil_proxy_1d_return": -0.0129,
               "oil_proxy_symbols_used": [
                 "USO",
                 "CL=F"
@@ -126285,13 +126285,13 @@
             "rsi_14": 40.376309995714706
           },
           "rates_liquidity": {
-            "liquidity_stress_proxy": 0.48680777836399397,
+            "liquidity_stress_proxy": 0.4868077640588792,
             "real_yield_proxy": "not_available",
             "ten_year_minus_three_month": "not_available",
             "ten_year_minus_two_year": "not_available",
-            "ten_year_yield_proxy": 5.022000312805176,
+            "ten_year_yield_proxy": 5.021999835968018,
             "tlt_return_20d": -0.01733184625480355,
-            "tnx_change_20d": 0.18500041961669922,
+            "tnx_change_20d": 0.18499994277954102,
             "two_year_yield": "not_available",
             "uup_return_20d": 0.03769018498313814
           },
@@ -126464,11 +126464,11 @@
             "news_item_count": 40,
             "news_risk_score": 0.35,
             "top_headlines": [
-              "US F-16 fighter jet goes down near Iran, Trump says pilot 'in great shape' - Reuters",
-              "Iranian president says Iran is ready for dialogue with US - Reuters",
               "Saudi Arabia says it destroyed ballistic missile launched by Yemen's Houthis towards Riyadh region - Reuters",
-              "Militants take hostages at Barrick mining project in Pakistan - Reuters",
-              "Former Trump adviser John Bolton sentenced to six months in prison in classified documents case - Reuters"
+              "Former Trump adviser John Bolton sentenced to six months in prison in classified documents case - Reuters",
+              "CFTC finalizes rules for reviewing prediction-market event contracts",
+              "Qatar's emir, Trump discuss regional diplomacy, maritime security and Gaza - Reuters",
+              "What to know about Fort Hood shooter Nidal Hasan's execution in US - Reuters"
             ]
           },
           "price": {
@@ -127351,9 +127351,9 @@
             }
           },
           "stress_inputs": {
-            "combined_market_stress": 0.5223386950553595,
+            "combined_market_stress": 0.5223386914790807,
             "credit_deterioration_score": 0.06759869202406038,
-            "liquidity_stress_proxy": 0.48680777836399397,
+            "liquidity_stress_proxy": 0.4868077640588792,
             "oversold_score": 0.3813690970740591,
             "vix_percentile": 0.8452380952380952
           },
@@ -127406,14 +127406,14 @@
                 "TLT"
               ],
               "confidence": "high",
-              "confidence_score": 96,
+              "confidence_score": 94,
               "detected_event_conditions": [
                 "geopolitical_risk_escalation"
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 87,
+              "freshness_score": 76,
               "headline": "Saudi Arabia says it destroyed ballistic missile launched by Yemen's Houthis towards Riyadh region - Reuters",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
@@ -127432,15 +127432,15 @@
                 "UUP",
                 "TLT"
               ],
-              "confidence": "high",
-              "confidence_score": 75,
+              "confidence": "medium",
+              "confidence_score": 72,
               "detected_event_conditions": [
                 "geopolitical_risk_escalation"
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 75,
+              "freshness_score": 63,
               "headline": "Madagascar court issues international warrant for ex-president - Reuters",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
@@ -127460,14 +127460,14 @@
                 "TLT"
               ],
               "confidence": "medium",
-              "confidence_score": 74,
+              "confidence_score": 71,
               "detected_event_conditions": [
                 "geopolitical_risk_escalation"
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 70,
+              "freshness_score": 58,
               "headline": "Schwab, Fidelity tax-aware long-short account changes push some wealthy clients toward rivals",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
@@ -127487,14 +127487,14 @@
                 "TLT"
               ],
               "confidence": "medium",
-              "confidence_score": 72,
+              "confidence_score": 69,
               "detected_event_conditions": [
                 "geopolitical_risk_escalation"
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 62,
+              "freshness_score": 50,
               "headline": "How an Omani smugglers' cove became front line in Iran's war on shipping - Reuters",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
@@ -127514,14 +127514,14 @@
                 "TLT"
               ],
               "confidence": "medium",
-              "confidence_score": 72,
+              "confidence_score": 69,
               "detected_event_conditions": [
                 "geopolitical_risk_escalation"
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 61,
+              "freshness_score": 49,
               "headline": "Jensen Huang’s brutal congressional hearing was just the start for Nvidia. Here’s what comes next",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
@@ -127562,7 +127562,7 @@
                 "source": "Reuters"
               },
               {
-                "confidence": "high",
+                "confidence": "medium",
                 "detected_event_conditions": [
                   "geopolitical_risk_escalation"
                 ],
@@ -127651,7 +127651,7 @@
           "price_reaction_confirmation": {
             "asset_reaction_summary": {
               "avg_equity_1d_return": -0.0132,
-              "avg_equity_futures_1d_return": -0.0134,
+              "avg_equity_futures_1d_return": -0.0131,
               "confirmed_checks": [
                 "股票ETF或股指期货下跌",
                 "VIX 上升",
@@ -127667,7 +127667,7 @@
                 "美元走强"
               ],
               "hyg_lqd_1d_relative_return": -0.0024,
-              "oil_proxy_1d_return": -0.0134,
+              "oil_proxy_1d_return": -0.0129,
               "oil_proxy_symbols_used": [
                 "USO",
                 "CL=F"
@@ -128525,7 +128525,7 @@
   },
   "price_volume_structure": {
     "disclaimer": "K线和成交量结构只用于预测确认，不是交易信号、买卖建议或仓位建议。",
-    "generated_at": "2026-12-05T04:15:19.561733+00:00",
+    "generated_at": "2026-12-05T09:10:40.267786+00:00",
     "summary": {
       "average_price_structure_score": 20.0,
       "average_volume_confirmation_score": 41.0,
@@ -129306,11 +129306,11 @@
       "affected_symbols": [],
       "can_append_forecast_record": true,
       "can_backfill_completed_outcomes": true,
-      "current_date": "2026-12-04",
-      "current_time_us_eastern": "2026-12-04T23:15:19.565863-05:00",
-      "data_freshness_status": "fresh",
+      "current_date": "2026-12-05",
+      "current_time_us_eastern": "2026-12-05T04:10:40.271862-05:00",
+      "data_freshness_status": "market_closed",
       "expected_latest_trading_date": "2026-12-04",
-      "generated_at": "2026-12-05T04:15:19.565863+00:00",
+      "generated_at": "2026-12-05T09:10:40.271862+00:00",
       "guardrails": [
         "If status is stale or provider_failed, the dashboard must not present the snapshot as a current-day forecast.",
         "If status is market_open_unconfirmed, the snapshot is intraday only and must not append a baseline forecast record.",
@@ -129319,7 +129319,7 @@
         "Synthetic data is never allowed to create a live forecast signal."
       ],
       "is_latest_trading_day": true,
-      "is_today_us_market_trading_day": true,
+      "is_today_us_market_trading_day": false,
       "last_successful_core_market_update": "2026-12-04",
       "last_successful_update": "2026-12-04",
       "latest_confirmed_market_date": "2026-12-04",
@@ -130241,7 +130241,7 @@
       },
       "stale_days": 0,
       "version": "data_freshness_gate_v3",
-      "warning_message": "核心行情已更新至最新应有交易日 2026-12-04。 部分辅助数据源使用缓存或存在 stale 标记，但核心 SPY/QQQ/IWM/DIA 行情已到最新应有交易日。"
+      "warning_message": "美股当前没有新的完整交易日，使用最近完成交易日 2026-12-04 的数据。 当前美东时间 2026-12-05 04:10。"
     },
     "data_quality_summary": {
       "average_breadth_quality_score": 67.0,
@@ -130265,7 +130265,7 @@
       "can_append_forecast_record": true,
       "data_completeness_score": 87.0,
       "data_completeness_score_before_news_event": 85.0,
-      "data_freshness_status": "fresh",
+      "data_freshness_status": "market_closed",
       "data_source_status": "real_core_with_proxies",
       "expected_latest_trading_date": "2026-12-04",
       "fallback_used": true,
@@ -130349,17 +130349,17 @@
       "fred_rate_limited": false,
       "fred_required": true,
       "fred_successful_series": [
-        "DGS10",
-        "HY_OAS",
-        "DGS3MO",
-        "BAA_SPREAD",
         "IG_OAS",
+        "BAA_SPREAD",
         "DGS2",
+        "DGS10",
+        "DGS3MO",
+        "DFII10",
         "RECESSION",
-        "FINANCIAL_STRESS",
-        "DFII10"
+        "HY_OAS",
+        "FINANCIAL_STRESS"
       ],
-      "freshness_warning_message": "核心行情已更新至最新应有交易日 2026-12-04。 部分辅助数据源使用缓存或存在 stale 标记，但核心 SPY/QQQ/IWM/DIA 行情已到最新应有交易日。",
+      "freshness_warning_message": "美股当前没有新的完整交易日，使用最近完成交易日 2026-12-04 的数据。 当前美东时间 2026-12-05 04:10。",
       "gamma_available": false,
       "gamma_exposure_available": false,
       "latest_confirmed_market_date": "2026-12-04",
@@ -130388,10 +130388,10 @@
       ],
       "news_event": {
         "available": true,
-        "event_detection_confidence": 78,
+        "event_detection_confidence": 75,
         "event_risk_level": "high",
         "headline_count": 40,
-        "last_update": "2026-12-05T04:15:09.459376+00:00",
+        "last_update": "2026-12-05T09:10:30.158460+00:00",
         "major_event_count": 5,
         "missing_reason": null,
         "news_direction": "risk_off",
@@ -130486,7 +130486,7 @@
             "source": "Reuters"
           },
           {
-            "confidence": "high",
+            "confidence": "medium",
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
@@ -130696,7 +130696,7 @@
       "price_reaction_confirmation": {
         "asset_reaction_summary": {
           "avg_equity_1d_return": -0.0132,
-          "avg_equity_futures_1d_return": -0.0134,
+          "avg_equity_futures_1d_return": -0.0131,
           "confirmed_checks": [
             "股票ETF或股指期货下跌",
             "VIX 上升",
@@ -130712,7 +130712,7 @@
             "美元走强"
           ],
           "hyg_lqd_1d_relative_return": -0.0024,
-          "oil_proxy_1d_return": -0.0134,
+          "oil_proxy_1d_return": -0.0129,
           "oil_proxy_symbols_used": [
             "USO",
             "CL=F"
@@ -131610,11 +131610,11 @@
             "news_item_count": 40,
             "news_risk_score": 0.35,
             "top_headlines": [
-              "US F-16 fighter jet goes down near Iran, Trump says pilot 'in great shape' - Reuters",
-              "Iranian president says Iran is ready for dialogue with US - Reuters",
               "Saudi Arabia says it destroyed ballistic missile launched by Yemen's Houthis towards Riyadh region - Reuters",
-              "Militants take hostages at Barrick mining project in Pakistan - Reuters",
-              "Former Trump adviser John Bolton sentenced to six months in prison in classified documents case - Reuters"
+              "Former Trump adviser John Bolton sentenced to six months in prison in classified documents case - Reuters",
+              "CFTC finalizes rules for reviewing prediction-market event contracts",
+              "Qatar's emir, Trump discuss regional diplomacy, maritime security and Gaza - Reuters",
+              "What to know about Fort Hood shooter Nidal Hasan's execution in US - Reuters"
             ]
           },
           "price": {
@@ -132945,9 +132945,9 @@
             }
           },
           "stress_inputs": {
-            "combined_market_stress": 0.5223386950553595,
+            "combined_market_stress": 0.5223386914790807,
             "credit_deterioration_score": 0.06759869202406038,
-            "liquidity_stress_proxy": 0.48680777836399397,
+            "liquidity_stress_proxy": 0.4868077640588792,
             "oversold_score": 0.3385128270306704,
             "vix_percentile": 0.8452380952380952
           },
@@ -133000,14 +133000,14 @@
                 "TLT"
               ],
               "confidence": "high",
-              "confidence_score": 96,
+              "confidence_score": 94,
               "detected_event_conditions": [
                 "geopolitical_risk_escalation"
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 87,
+              "freshness_score": 76,
               "headline": "Saudi Arabia says it destroyed ballistic missile launched by Yemen's Houthis towards Riyadh region - Reuters",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
@@ -133026,15 +133026,15 @@
                 "UUP",
                 "TLT"
               ],
-              "confidence": "high",
-              "confidence_score": 75,
+              "confidence": "medium",
+              "confidence_score": 72,
               "detected_event_conditions": [
                 "geopolitical_risk_escalation"
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 75,
+              "freshness_score": 63,
               "headline": "Madagascar court issues international warrant for ex-president - Reuters",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
@@ -133054,14 +133054,14 @@
                 "TLT"
               ],
               "confidence": "medium",
-              "confidence_score": 74,
+              "confidence_score": 71,
               "detected_event_conditions": [
                 "geopolitical_risk_escalation"
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 70,
+              "freshness_score": 58,
               "headline": "Schwab, Fidelity tax-aware long-short account changes push some wealthy clients toward rivals",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
@@ -133081,14 +133081,14 @@
                 "TLT"
               ],
               "confidence": "medium",
-              "confidence_score": 72,
+              "confidence_score": 69,
               "detected_event_conditions": [
                 "geopolitical_risk_escalation"
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 62,
+              "freshness_score": 50,
               "headline": "How an Omani smugglers' cove became front line in Iran's war on shipping - Reuters",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
@@ -133108,14 +133108,14 @@
                 "TLT"
               ],
               "confidence": "medium",
-              "confidence_score": 72,
+              "confidence_score": 69,
               "detected_event_conditions": [
                 "geopolitical_risk_escalation"
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 61,
+              "freshness_score": 49,
               "headline": "Jensen Huang’s brutal congressional hearing was just the start for Nvidia. Here’s what comes next",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
@@ -133156,7 +133156,7 @@
                 "source": "Reuters"
               },
               {
-                "confidence": "high",
+                "confidence": "medium",
                 "detected_event_conditions": [
                   "geopolitical_risk_escalation"
                 ],
@@ -133245,7 +133245,7 @@
           "price_reaction_confirmation": {
             "asset_reaction_summary": {
               "avg_equity_1d_return": -0.0132,
-              "avg_equity_futures_1d_return": -0.0134,
+              "avg_equity_futures_1d_return": -0.0131,
               "confirmed_checks": [
                 "股票ETF或股指期货下跌",
                 "VIX 上升",
@@ -133261,7 +133261,7 @@
                 "美元走强"
               ],
               "hyg_lqd_1d_relative_return": -0.0024,
-              "oil_proxy_1d_return": -0.0134,
+              "oil_proxy_1d_return": -0.0129,
               "oil_proxy_symbols_used": [
                 "USO",
                 "CL=F"
@@ -135722,11 +135722,11 @@
             "news_item_count": 40,
             "news_risk_score": 0.35,
             "top_headlines": [
-              "US F-16 fighter jet goes down near Iran, Trump says pilot 'in great shape' - Reuters",
-              "Iranian president says Iran is ready for dialogue with US - Reuters",
               "Saudi Arabia says it destroyed ballistic missile launched by Yemen's Houthis towards Riyadh region - Reuters",
-              "Militants take hostages at Barrick mining project in Pakistan - Reuters",
-              "Former Trump adviser John Bolton sentenced to six months in prison in classified documents case - Reuters"
+              "Former Trump adviser John Bolton sentenced to six months in prison in classified documents case - Reuters",
+              "CFTC finalizes rules for reviewing prediction-market event contracts",
+              "Qatar's emir, Trump discuss regional diplomacy, maritime security and Gaza - Reuters",
+              "What to know about Fort Hood shooter Nidal Hasan's execution in US - Reuters"
             ]
           },
           "price": {
@@ -137017,9 +137017,9 @@
             }
           },
           "stress_inputs": {
-            "combined_market_stress": 0.5223386950553595,
+            "combined_market_stress": 0.5223386914790807,
             "credit_deterioration_score": 0.06759869202406038,
-            "liquidity_stress_proxy": 0.48680777836399397,
+            "liquidity_stress_proxy": 0.4868077640588792,
             "oversold_score": 0.01330288237486088,
             "vix_percentile": 0.8452380952380952
           },
@@ -137073,14 +137073,14 @@
                 "TLT"
               ],
               "confidence": "high",
-              "confidence_score": 96,
+              "confidence_score": 94,
               "detected_event_conditions": [
                 "geopolitical_risk_escalation"
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 87,
+              "freshness_score": 76,
               "headline": "Saudi Arabia says it destroyed ballistic missile launched by Yemen's Houthis towards Riyadh region - Reuters",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
@@ -137099,15 +137099,15 @@
                 "UUP",
                 "TLT"
               ],
-              "confidence": "high",
-              "confidence_score": 75,
+              "confidence": "medium",
+              "confidence_score": 72,
               "detected_event_conditions": [
                 "geopolitical_risk_escalation"
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 75,
+              "freshness_score": 63,
               "headline": "Madagascar court issues international warrant for ex-president - Reuters",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
@@ -137127,14 +137127,14 @@
                 "TLT"
               ],
               "confidence": "medium",
-              "confidence_score": 74,
+              "confidence_score": 71,
               "detected_event_conditions": [
                 "geopolitical_risk_escalation"
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 70,
+              "freshness_score": 58,
               "headline": "Schwab, Fidelity tax-aware long-short account changes push some wealthy clients toward rivals",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
@@ -137154,14 +137154,14 @@
                 "TLT"
               ],
               "confidence": "medium",
-              "confidence_score": 72,
+              "confidence_score": 69,
               "detected_event_conditions": [
                 "geopolitical_risk_escalation"
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 62,
+              "freshness_score": 50,
               "headline": "How an Omani smugglers' cove became front line in Iran's war on shipping - Reuters",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
@@ -137181,14 +137181,14 @@
                 "TLT"
               ],
               "confidence": "medium",
-              "confidence_score": 72,
+              "confidence_score": 69,
               "detected_event_conditions": [
                 "geopolitical_risk_escalation"
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 61,
+              "freshness_score": 49,
               "headline": "Jensen Huang’s brutal congressional hearing was just the start for Nvidia. Here’s what comes next",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
@@ -137229,7 +137229,7 @@
                 "source": "Reuters"
               },
               {
-                "confidence": "high",
+                "confidence": "medium",
                 "detected_event_conditions": [
                   "geopolitical_risk_escalation"
                 ],
@@ -137318,7 +137318,7 @@
           "price_reaction_confirmation": {
             "asset_reaction_summary": {
               "avg_equity_1d_return": -0.0132,
-              "avg_equity_futures_1d_return": -0.0134,
+              "avg_equity_futures_1d_return": -0.0131,
               "confirmed_checks": [
                 "股票ETF或股指期货下跌",
                 "VIX 上升",
@@ -137334,7 +137334,7 @@
                 "美元走强"
               ],
               "hyg_lqd_1d_relative_return": -0.0024,
-              "oil_proxy_1d_return": -0.0134,
+              "oil_proxy_1d_return": -0.0129,
               "oil_proxy_symbols_used": [
                 "USO",
                 "CL=F"
@@ -139848,11 +139848,11 @@
             "news_item_count": 40,
             "news_risk_score": 0.35,
             "top_headlines": [
-              "US F-16 fighter jet goes down near Iran, Trump says pilot 'in great shape' - Reuters",
-              "Iranian president says Iran is ready for dialogue with US - Reuters",
               "Saudi Arabia says it destroyed ballistic missile launched by Yemen's Houthis towards Riyadh region - Reuters",
-              "Militants take hostages at Barrick mining project in Pakistan - Reuters",
-              "Former Trump adviser John Bolton sentenced to six months in prison in classified documents case - Reuters"
+              "Former Trump adviser John Bolton sentenced to six months in prison in classified documents case - Reuters",
+              "CFTC finalizes rules for reviewing prediction-market event contracts",
+              "Qatar's emir, Trump discuss regional diplomacy, maritime security and Gaza - Reuters",
+              "What to know about Fort Hood shooter Nidal Hasan's execution in US - Reuters"
             ]
           },
           "price": {
@@ -141201,9 +141201,9 @@
             }
           },
           "stress_inputs": {
-            "combined_market_stress": 0.5223386950553595,
+            "combined_market_stress": 0.5223386914790807,
             "credit_deterioration_score": 0.06759869202406038,
-            "liquidity_stress_proxy": 0.48680777836399397,
+            "liquidity_stress_proxy": 0.4868077640588792,
             "oversold_score": 0.4708040832972363,
             "vix_percentile": 0.8452380952380952
           },
@@ -141258,14 +141258,14 @@
                 "TLT"
               ],
               "confidence": "high",
-              "confidence_score": 96,
+              "confidence_score": 94,
               "detected_event_conditions": [
                 "geopolitical_risk_escalation"
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 87,
+              "freshness_score": 76,
               "headline": "Saudi Arabia says it destroyed ballistic missile launched by Yemen's Houthis towards Riyadh region - Reuters",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
@@ -141284,15 +141284,15 @@
                 "UUP",
                 "TLT"
               ],
-              "confidence": "high",
-              "confidence_score": 75,
+              "confidence": "medium",
+              "confidence_score": 72,
               "detected_event_conditions": [
                 "geopolitical_risk_escalation"
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 75,
+              "freshness_score": 63,
               "headline": "Madagascar court issues international warrant for ex-president - Reuters",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
@@ -141312,14 +141312,14 @@
                 "TLT"
               ],
               "confidence": "medium",
-              "confidence_score": 74,
+              "confidence_score": 71,
               "detected_event_conditions": [
                 "geopolitical_risk_escalation"
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 70,
+              "freshness_score": 58,
               "headline": "Schwab, Fidelity tax-aware long-short account changes push some wealthy clients toward rivals",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
@@ -141339,14 +141339,14 @@
                 "TLT"
               ],
               "confidence": "medium",
-              "confidence_score": 72,
+              "confidence_score": 69,
               "detected_event_conditions": [
                 "geopolitical_risk_escalation"
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 62,
+              "freshness_score": 50,
               "headline": "How an Omani smugglers' cove became front line in Iran's war on shipping - Reuters",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
@@ -141366,14 +141366,14 @@
                 "TLT"
               ],
               "confidence": "medium",
-              "confidence_score": 72,
+              "confidence_score": 69,
               "detected_event_conditions": [
                 "geopolitical_risk_escalation"
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 61,
+              "freshness_score": 49,
               "headline": "Jensen Huang’s brutal congressional hearing was just the start for Nvidia. Here’s what comes next",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
@@ -141414,7 +141414,7 @@
                 "source": "Reuters"
               },
               {
-                "confidence": "high",
+                "confidence": "medium",
                 "detected_event_conditions": [
                   "geopolitical_risk_escalation"
                 ],
@@ -141503,7 +141503,7 @@
           "price_reaction_confirmation": {
             "asset_reaction_summary": {
               "avg_equity_1d_return": -0.0132,
-              "avg_equity_futures_1d_return": -0.0134,
+              "avg_equity_futures_1d_return": -0.0131,
               "confirmed_checks": [
                 "股票ETF或股指期货下跌",
                 "VIX 上升",
@@ -141519,7 +141519,7 @@
                 "美元走强"
               ],
               "hyg_lqd_1d_relative_return": -0.0024,
-              "oil_proxy_1d_return": -0.0134,
+              "oil_proxy_1d_return": -0.0129,
               "oil_proxy_symbols_used": [
                 "USO",
                 "CL=F"
@@ -144070,11 +144070,11 @@
             "news_item_count": 40,
             "news_risk_score": 0.35,
             "top_headlines": [
-              "US F-16 fighter jet goes down near Iran, Trump says pilot 'in great shape' - Reuters",
-              "Iranian president says Iran is ready for dialogue with US - Reuters",
               "Saudi Arabia says it destroyed ballistic missile launched by Yemen's Houthis towards Riyadh region - Reuters",
-              "Militants take hostages at Barrick mining project in Pakistan - Reuters",
-              "Former Trump adviser John Bolton sentenced to six months in prison in classified documents case - Reuters"
+              "Former Trump adviser John Bolton sentenced to six months in prison in classified documents case - Reuters",
+              "CFTC finalizes rules for reviewing prediction-market event contracts",
+              "Qatar's emir, Trump discuss regional diplomacy, maritime security and Gaza - Reuters",
+              "What to know about Fort Hood shooter Nidal Hasan's execution in US - Reuters"
             ]
           },
           "price": {
@@ -145405,9 +145405,9 @@
             }
           },
           "stress_inputs": {
-            "combined_market_stress": 0.5223386950553595,
+            "combined_market_stress": 0.5223386914790807,
             "credit_deterioration_score": 0.06759869202406038,
-            "liquidity_stress_proxy": 0.48680777836399397,
+            "liquidity_stress_proxy": 0.4868077640588792,
             "oversold_score": 0.3813690970740591,
             "vix_percentile": 0.8452380952380952
           },
@@ -145460,14 +145460,14 @@
                 "TLT"
               ],
               "confidence": "high",
-              "confidence_score": 96,
+              "confidence_score": 94,
               "detected_event_conditions": [
                 "geopolitical_risk_escalation"
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 87,
+              "freshness_score": 76,
               "headline": "Saudi Arabia says it destroyed ballistic missile launched by Yemen's Houthis towards Riyadh region - Reuters",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
@@ -145486,15 +145486,15 @@
                 "UUP",
                 "TLT"
               ],
-              "confidence": "high",
-              "confidence_score": 75,
+              "confidence": "medium",
+              "confidence_score": 72,
               "detected_event_conditions": [
                 "geopolitical_risk_escalation"
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 75,
+              "freshness_score": 63,
               "headline": "Madagascar court issues international warrant for ex-president - Reuters",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
@@ -145514,14 +145514,14 @@
                 "TLT"
               ],
               "confidence": "medium",
-              "confidence_score": 74,
+              "confidence_score": 71,
               "detected_event_conditions": [
                 "geopolitical_risk_escalation"
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 70,
+              "freshness_score": 58,
               "headline": "Schwab, Fidelity tax-aware long-short account changes push some wealthy clients toward rivals",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
@@ -145541,14 +145541,14 @@
                 "TLT"
               ],
               "confidence": "medium",
-              "confidence_score": 72,
+              "confidence_score": 69,
               "detected_event_conditions": [
                 "geopolitical_risk_escalation"
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 62,
+              "freshness_score": 50,
               "headline": "How an Omani smugglers' cove became front line in Iran's war on shipping - Reuters",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
@@ -145568,14 +145568,14 @@
                 "TLT"
               ],
               "confidence": "medium",
-              "confidence_score": 72,
+              "confidence_score": 69,
               "detected_event_conditions": [
                 "geopolitical_risk_escalation"
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 61,
+              "freshness_score": 49,
               "headline": "Jensen Huang’s brutal congressional hearing was just the start for Nvidia. Here’s what comes next",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
@@ -145616,7 +145616,7 @@
                 "source": "Reuters"
               },
               {
-                "confidence": "high",
+                "confidence": "medium",
                 "detected_event_conditions": [
                   "geopolitical_risk_escalation"
                 ],
@@ -145705,7 +145705,7 @@
           "price_reaction_confirmation": {
             "asset_reaction_summary": {
               "avg_equity_1d_return": -0.0132,
-              "avg_equity_futures_1d_return": -0.0134,
+              "avg_equity_futures_1d_return": -0.0131,
               "confirmed_checks": [
                 "股票ETF或股指期货下跌",
                 "VIX 上升",
@@ -145721,7 +145721,7 @@
                 "美元走强"
               ],
               "hyg_lqd_1d_relative_return": -0.0024,
-              "oil_proxy_1d_return": -0.0134,
+              "oil_proxy_1d_return": -0.0129,
               "oil_proxy_symbols_used": [
                 "USO",
                 "CL=F"
@@ -147871,7 +147871,7 @@
       },
       "version": "stock_data_provider_v1"
     },
-    "generated_at": "2026-12-05T04:15:21.093754+00:00",
+    "generated_at": "2026-12-05T09:10:41.736266+00:00",
     "guardrails": [
       "This is a probabilistic stock forecast module, not a trading system.",
       "Missing fundamentals, earnings, company news and single-stock options are labeled missing, not inferred.",
@@ -147960,7 +147960,7 @@
         },
         "question": "high final_radar_score 是否真的对应更大次日 range？"
       },
-      "generated_at": "2026-12-05T04:15:21.146931+00:00",
+      "generated_at": "2026-12-05T09:10:41.789038+00:00",
       "not_validated_warning": "not_enough_forward_samples",
       "pending_records": 493,
       "risk_score_effectiveness": {
@@ -148142,9 +148142,9 @@
               }
             ],
             "major_company_headline": "Constellation Energy Stock: Is CEG Underperforming the Utility Sector?",
-            "news_count_24h": 3,
+            "news_count_24h": 2,
             "news_count_72h": 12,
-            "news_risk_score": 44.0,
+            "news_risk_score": 36.0,
             "news_sentiment": "neutral"
           },
           "price_trend": {
@@ -150172,7 +150172,7 @@
             "news_event": {
               "evidence": "公司新闻源已接入",
               "reason": "Constellation Energy Stock: Is CEG Underperforming the Utility Sector?",
-              "score": 59.08,
+              "score": 56.52,
               "status": "neutral"
             },
             "options_volatility": {
@@ -150207,7 +150207,7 @@
             }
           },
           "requires_multi_source_confirmation": true,
-          "stock_confluence_score": 38.21,
+          "stock_confluence_score": 38.02,
           "summary": "个股强判断必须先通过大盘风险背景，再通过板块/行业过滤，最后才看个股价格、成交量、相对强弱、波动率、新闻/事件和历史相似共振。",
           "supporting_evidence": [
             "基础财务指标偏支持"
@@ -150287,55 +150287,55 @@
             "event_risk_flag": "high",
             "headlines": [
               {
-                "datetime": 1796434489,
-                "headline": "Nvidia delays quarterly report over Huang’s affair",
+                "datetime": 1796457002,
+                "headline": "Is It Too Late for SpaceX Stock to Make You a Millionaire?",
                 "source": "Yahoo",
-                "url": "https://finnhub.io/api/news?id=dafcfc045137d73bc3e110eb67c1afc1462f24ee31897e5a2f3703a52656406a"
+                "url": "https://finnhub.io/api/news?id=f9ab1dce72fdb2cf6b002d7a69d3ba7d49fa8c2f67e632ceb9151b422c19e8fa"
               },
               {
-                "datetime": 1796434471,
-                "headline": "Nvidia delays SEC quarterly report as it probes Huang's affairs",
+                "datetime": 1796454882,
+                "headline": "3 AI Infrastructure Stocks for Investors Seeking Alternatives to Nvidia Stock",
                 "source": "Yahoo",
-                "url": "https://finnhub.io/api/news?id=ba6f4af217d9bb919da870490f140ab4ef74a22e7c8f1585e489b6bd07e48c46"
+                "url": "https://finnhub.io/api/news?id=5c42049fa0e67f0133806ada0f541b6eaf8bd578b51e40660405e99b910353a8"
               },
               {
-                "datetime": 1796434148,
-                "headline": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+                "datetime": 1796454790,
+                "headline": "3 Australian Undervalued Tech Stocks For December 2026",
                 "source": "Yahoo",
-                "url": "https://finnhub.io/api/news?id=aa8f6a552be031bfbaa26ada48304326002be81a05d74c85203e55152f46cd1a"
+                "url": "https://finnhub.io/api/news?id=b4c35e7eeff9acaa43135f72c9fd9d0230c0fa8e707aa818a6cbfd1a7621167c"
               },
               {
-                "datetime": 1796434106,
-                "headline": "Nebius Group (NBIS) is Losing Big Ahead of This Crucial Event",
+                "datetime": 1796453702,
+                "headline": "Nvidia Stock Is Down More Than 40%. Is It Time to Load Up?",
                 "source": "Yahoo",
-                "url": "https://finnhub.io/api/news?id=789a9e0bae2194834a0d4d564d8026106a9b65efb1b511d123f0cfe551c5b735"
+                "url": "https://finnhub.io/api/news?id=02440def362f6c745a3e221db3af05e08425b34ca5405014905624c68e2e9800"
               },
               {
-                "datetime": 1796433602,
-                "headline": "Is a Japan-Style Downturn Possible in the U.S.?",
+                "datetime": 1796452506,
+                "headline": "Jensen Huang Says He Communicates With Trump, Howard Lutnick As His Two Primary White House Contacts",
                 "source": "Yahoo",
-                "url": "https://finnhub.io/api/news?id=2af4926adbbd187d0aee74566864f754aecb803cac60bd88eb3996ccc11e40b5"
+                "url": "https://finnhub.io/api/news?id=63fb501bca9616722ae1ec79fad4c11d495e705729613b19b2ea5f329eac6d36"
               },
               {
-                "datetime": 1796432100,
-                "headline": "Review & Preview: Endless Volatility",
+                "datetime": 1796446539,
+                "headline": "Jensen Huang Reveals Nvidia’s New Chip-Tracking Technology Is Monitoring 100K GPUs Amid China Smuggling Concerns",
                 "source": "Yahoo",
-                "url": "https://finnhub.io/api/news?id=7fa8c08b3d209408434412b45f7f66e15a8fb43cac0e0759f944798092999aff"
+                "url": "https://finnhub.io/api/news?id=a09039e52a782c39b8d34cf370bb993ebd8265c8a88eca58105271f5a7a034ca"
               },
               {
-                "datetime": 1796431882,
-                "headline": "NVDA Stock Drops After-Hours: Nvidia’s Jensen Huang On Another Capitol Hill Hot Seat Next Week",
+                "datetime": 1796444001,
+                "headline": "3 AI Chip Stocks Investors May Watch After Nvidia Control Weakness Disclosure",
                 "source": "Yahoo",
-                "url": "https://finnhub.io/api/news?id=2778508ad43a85992c85ada42c8bc8f94766f5d4c219583ddfc271107da6f8af"
+                "url": "https://finnhub.io/api/news?id=2fae9cec2845e816104a9eb72a5977b1f45b8730d0cd355590958252d5b3d5f5"
               },
               {
-                "datetime": 1796431061,
-                "headline": "Nvidia Says No Issues In Older Earnings Reports, Yet ‘Material Weaknesses’ Hold Up Q3 Filing",
+                "datetime": 1796440475,
+                "headline": "3 AI Infrastructure Stocks Investors Are Watching Beyond Nvidia Stock",
                 "source": "Yahoo",
-                "url": "https://finnhub.io/api/news?id=fad13944588ef8068e3d33cf60f3c06a6199a9dffb50b3b2167ca8100cd9eeeb"
+                "url": "https://finnhub.io/api/news?id=f3a649a05292175ac93e11055b8e102b3d8e978f7b72bcd27358b20b5c40d56d"
               }
             ],
-            "major_company_headline": "Nvidia delays quarterly report over Huang’s affair",
+            "major_company_headline": "Is It Too Late for SpaceX Stock to Make You a Millionaire?",
             "news_count_24h": 20,
             "news_count_72h": 20,
             "news_risk_score": 100.0,
@@ -152196,7 +152196,7 @@
           "components": {
             "catalyst": {
               "evidence": [
-                "公司新闻已接入: Nvidia delays quarterly report over Huang’s affair",
+                "公司新闻已接入: Is It Too Late for SpaceX Stock to Make You a Millionaire?",
                 "增长数据具备 EPS 上修叙事基础"
               ],
               "max_points": 10,
@@ -152310,7 +152310,7 @@
           },
           "thesis": {
             "capital_confirmation": "资金确认不足或仍需观察",
-            "catalyst": "Nvidia delays quarterly report over Huang’s affair",
+            "catalyst": "Is It Too Late for SpaceX Stock to Make You a Millionaire?",
             "expectation_gap": [
               "收入增长较强，具备正向预期差基础",
               "EPS 增长较强，可能支持盈利上修叙事"
@@ -152543,9 +152543,9 @@
               }
             ],
             "major_company_headline": "NuScale Power Made $281,000 Last Quarter. Here's Why the Stock Is Valued at $1.7 Billion.",
-            "news_count_24h": 4,
-            "news_count_72h": 8,
-            "news_risk_score": 88.0,
+            "news_count_24h": 3,
+            "news_count_72h": 6,
+            "news_risk_score": 80.0,
             "news_sentiment": "negative"
           },
           "price_trend": {
@@ -154576,8 +154576,8 @@
             },
             "news_event": {
               "evidence": "公司新闻或财报事件风险上升",
-              "reason": "risk_score=88.0; earnings_date=None",
-              "score": 55.16,
+              "reason": "risk_score=80.0; earnings_date=None",
+              "score": 52.6,
               "status": "conflicting"
             },
             "options_volatility": {
@@ -154612,7 +154612,7 @@
             }
           },
           "requires_multi_source_confirmation": true,
-          "stock_confluence_score": 42.85,
+          "stock_confluence_score": 42.66,
           "summary": "个股强判断必须先通过大盘风险背景，再通过板块/行业过滤，最后才看个股价格、成交量、相对强弱、波动率、新闻/事件和历史相似共振。",
           "supporting_evidence": [
             "历史相似结构支持主路径"
@@ -154691,6 +154691,18 @@
             "event_risk_flag": "high",
             "headlines": [
               {
+                "datetime": 1796452117,
+                "headline": "Elon Musk agrees Bitcoin can recover from crash",
+                "source": "Yahoo",
+                "url": "https://finnhub.io/api/news?id=08bf6919a7fdb34a0c6d0fa63cf1911b18f12b0dd6d15f037b7ac2925771e9b8"
+              },
+              {
+                "datetime": 1796447984,
+                "headline": "Musk’s Terafab Could Need 100 EUV Machines. ASML Sees It as “Too Ambitious.” Here’s the Upside if It Isn’t",
+                "source": "Yahoo",
+                "url": "https://finnhub.io/api/news?id=787b77ccd804f72c428c9de990a191aa236f5b369e65a0352e27149c015ea189"
+              },
+              {
                 "datetime": 1796433094,
                 "headline": "Musk Says Taxi Life Is Hard. That's Exactly Why Cybercab Might Work.",
                 "source": "Yahoo",
@@ -154725,21 +154737,9 @@
                 "headline": "Elon Musk says AI and robot companies will be ‘bigger than the US economy’ — and Tesla shares 'will be worth a lot’",
                 "source": "Yahoo",
                 "url": "https://finnhub.io/api/news?id=5baae2cf8bec54732ced1caa264f98abb18ee0b2679dea65b5a34730afaddcfb"
-              },
-              {
-                "datetime": 1796425088,
-                "headline": "S&P 500, Nasdaq End Lower Amid Nvidia Weakness, While Quantum Security Risks Weigh On Bitcoin —  NVDA, TSLA, IBM, ANT In Focus",
-                "source": "Yahoo",
-                "url": "https://finnhub.io/api/news?id=cf3153a64c2245f177d96aea2b918b6be95aed7f2b61a01d7ca654d62aeb87c4"
-              },
-              {
-                "datetime": 1796421432,
-                "headline": "Anthropic Overtakes Tesla, Hitting $1.7 Trillion Market Cap: But Still Trails SpaceX",
-                "source": "Yahoo",
-                "url": "https://finnhub.io/api/news?id=ee1c614953385e062ae7d611abd48e9de28eae738d14e1ac1587f6496a2d8c10"
               }
             ],
-            "major_company_headline": "Musk Says Taxi Life Is Hard. That's Exactly Why Cybercab Might Work.",
+            "major_company_headline": "Elon Musk agrees Bitcoin can recover from crash",
             "news_count_24h": 20,
             "news_count_72h": 20,
             "news_risk_score": 100.0,
@@ -156591,7 +156591,7 @@
           "components": {
             "catalyst": {
               "evidence": [
-                "公司新闻已接入: Musk Says Taxi Life Is Hard. That's Exactly Why Cybercab Might Work.",
+                "公司新闻已接入: Elon Musk agrees Bitcoin can recover from crash",
                 "新闻情绪偏正"
               ],
               "max_points": 10,
@@ -156710,7 +156710,7 @@
           },
           "thesis": {
             "capital_confirmation": "资金/技术确认较强",
-            "catalyst": "Musk Says Taxi Life Is Hard. That's Exactly Why Cybercab Might Work.",
+            "catalyst": "Elon Musk agrees Bitcoin can recover from crash",
             "expectation_gap": [
               "暂未看到明确正向预期差证据"
             ],
@@ -156848,7 +156848,7 @@
         "top_candidate": "TSLA",
         "validation_status": "not_yet_validated"
       },
-      "generated_at": "2026-12-05T04:15:21.130435+00:00",
+      "generated_at": "2026-12-05T09:10:41.772704+00:00",
       "model_version": "stock_baseline_v1",
       "notes": [
         "This radar ranks next-day high-elasticity forecast candidates, not trade recommendations.",
@@ -156957,7 +156957,7 @@
           "candidate_type": "downside_continuation",
           "catalyst_score": 64.04,
           "company_name": "Nuscale Power Corp",
-          "confluence_score": 42.85,
+          "confluence_score": 42.66,
           "data_missing": [
             "single_stock_options"
           ],
@@ -156974,7 +156974,7 @@
             "mid": 3.54,
             "range_pct": 0.1011
           },
-          "final_radar_score": 57.81,
+          "final_radar_score": 57.79,
           "forecast_date": "2026-12-04",
           "invalidation_level": 2.97,
           "last_close": 3.559999942779541,
@@ -157042,7 +157042,7 @@
           "candidate_type": "failed_bounce_risk",
           "catalyst_score": 62.57,
           "company_name": "Constellation Energy Corp",
-          "confluence_score": 38.21,
+          "confluence_score": 38.02,
           "data_missing": [
             "single_stock_options"
           ],
@@ -157059,7 +157059,7 @@
             "mid": 247.64,
             "range_pct": 0.0496
           },
-          "final_radar_score": 56.6,
+          "final_radar_score": 56.58,
           "forecast_date": "2026-12-04",
           "invalidation_level": 230.53,
           "last_close": 248.0500030517578,
@@ -157285,7 +157285,7 @@
       },
       "question": "high final_radar_score 是否真的对应更大次日 range？"
     },
-    "generated_at": "2026-12-05T04:15:21.146931+00:00",
+    "generated_at": "2026-12-05T09:10:41.789038+00:00",
     "not_validated_warning": "not_enough_forward_samples",
     "pending_records": 493,
     "risk_score_effectiveness": {
@@ -157357,7 +157357,7 @@
       "top_candidate": "TSLA",
       "validation_status": "not_yet_validated"
     },
-    "generated_at": "2026-12-05T04:15:21.130435+00:00",
+    "generated_at": "2026-12-05T09:10:41.772704+00:00",
     "model_version": "stock_baseline_v1",
     "notes": [
       "This radar ranks next-day high-elasticity forecast candidates, not trade recommendations.",
@@ -157466,7 +157466,7 @@
         "candidate_type": "downside_continuation",
         "catalyst_score": 64.04,
         "company_name": "Nuscale Power Corp",
-        "confluence_score": 42.85,
+        "confluence_score": 42.66,
         "data_missing": [
           "single_stock_options"
         ],
@@ -157483,7 +157483,7 @@
           "mid": 3.54,
           "range_pct": 0.1011
         },
-        "final_radar_score": 57.81,
+        "final_radar_score": 57.79,
         "forecast_date": "2026-12-04",
         "invalidation_level": 2.97,
         "last_close": 3.559999942779541,
@@ -157551,7 +157551,7 @@
         "candidate_type": "failed_bounce_risk",
         "catalyst_score": 62.57,
         "company_name": "Constellation Energy Corp",
-        "confluence_score": 38.21,
+        "confluence_score": 38.02,
         "data_missing": [
           "single_stock_options"
         ],
@@ -157568,7 +157568,7 @@
           "mid": 247.64,
           "range_pct": 0.0496
         },
-        "final_radar_score": 56.6,
+        "final_radar_score": 56.58,
         "forecast_date": "2026-12-04",
         "invalidation_level": 230.53,
         "last_close": 248.0500030517578,
