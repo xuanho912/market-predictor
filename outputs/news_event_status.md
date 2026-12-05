@@ -1,10 +1,10 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-04T20:54:29.816650+00:00`
+- generated_at: `2026-12-05T02:34:07.474536+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `3`
-- event_detection_confidence: `77`
+- major_event_count: `6`
+- event_detection_confidence: `79`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
 - narrative_direction: `supports_risk_expansion`
@@ -27,10 +27,34 @@
 
 ### geopolitical_risk_escalation / risk_off
 
+- headline: Saudi Arabia says it destroyed ballistic missile launched by Yemen's Houthis towards Riyadh region - Reuters
+- source: Reuters
+- published_at: `2026-12-04T23:00:32+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Madagascar court issues international warrant for ex-president - Reuters
+- source: Reuters
+- published_at: `2026-12-04T17:45:43+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
 - headline: Schwab, Fidelity tax-aware long-short account changes push some wealthy clients toward rivals
 - source: CNBC
 - published_at: `2026-12-04T15:35:21+00:00`
 - importance_score: `100`
+- confidence: `high`
+
+### oil_shock_relief / risk_on
+
+- headline: Oil falls after US employment declines, crude inventories build - Reuters
+- source: Reuters
+- published_at: `2026-12-04T20:16:22+00:00`
+- importance_score: `92`
 - confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
@@ -39,7 +63,7 @@
 - source: Reuters
 - published_at: `2026-12-04T12:22:02+00:00`
 - importance_score: `100`
-- confidence: `high`
+- confidence: `medium`
 
 ### geopolitical_risk_escalation / risk_off
 
@@ -47,4 +71,4 @@
 - source: CNBC
 - published_at: `2026-12-04T12:01:29+00:00`
 - importance_score: `100`
-- confidence: `high`
+- confidence: `medium`
