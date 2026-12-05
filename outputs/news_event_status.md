@@ -1,6 +1,6 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-05T03:56:15.785562+00:00`
+- generated_at: `2026-12-05T04:15:09.459376+00:00`
 - status: `available`
 - validation_type: `daily`
 - major_event_count: `5`
