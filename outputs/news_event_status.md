@@ -1,6 +1,6 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-05T09:10:30.158460+00:00`
+- generated_at: `2026-12-05T12:39:10.227289+00:00`
 - status: `available`
 - validation_type: `daily`
 - major_event_count: `5`
@@ -24,6 +24,14 @@
 - high_importance_event_count: `0`
 
 ## Major Events
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable' - Reuters
+- source: Reuters
+- published_at: `2026-12-05T08:52:09+00:00`
+- importance_score: `100`
+- confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
 
@@ -51,16 +59,8 @@
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: How an Omani smugglers' cove became front line in Iran's war on shipping - Reuters
+- headline: India's Swara Baby Products' $86 million IPO gets bids for only 66% shares on final day - Reuters
 - source: Reuters
-- published_at: `2026-12-04T12:22:02+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Jensen Huang’s brutal congressional hearing was just the start for Nvidia. Here’s what comes next
-- source: CNBC
-- published_at: `2026-12-04T12:01:29+00:00`
+- published_at: `2026-12-04T14:18:08+00:00`
 - importance_score: `100`
 - confidence: `medium`

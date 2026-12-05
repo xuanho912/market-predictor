@@ -5,10 +5,10 @@
     "can_append_forecast_record": true,
     "can_backfill_completed_outcomes": true,
     "current_date": "2026-12-05",
-    "current_time_us_eastern": "2026-12-05T04:10:40.271862-05:00",
+    "current_time_us_eastern": "2026-12-05T07:39:21.204699-05:00",
     "data_freshness_status": "market_closed",
     "expected_latest_trading_date": "2026-12-04",
-    "generated_at": "2026-12-05T09:10:40.271862+00:00",
+    "generated_at": "2026-12-05T12:39:21.204699+00:00",
     "guardrails": [
       "If status is stale or provider_failed, the dashboard must not present the snapshot as a current-day forecast.",
       "If status is market_open_unconfirmed, the snapshot is intraday only and must not append a baseline forecast record.",
@@ -939,7 +939,7 @@
     },
     "stale_days": 0,
     "version": "data_freshness_gate_v3",
-    "warning_message": "美股当前没有新的完整交易日，使用最近完成交易日 2026-12-04 的数据。 当前美东时间 2026-12-05 04:10。"
+    "warning_message": "美股当前没有新的完整交易日，使用最近完成交易日 2026-12-04 的数据。 当前美东时间 2026-12-05 07:39。"
   },
   "data_quality_summary": {
     "average_breadth_quality_score": 67.0,
@@ -1047,17 +1047,17 @@
     "fred_rate_limited": false,
     "fred_required": true,
     "fred_successful_series": [
+      "DGS2",
       "IG_OAS",
       "BAA_SPREAD",
-      "DGS2",
       "DGS10",
       "DGS3MO",
-      "DFII10",
-      "RECESSION",
       "HY_OAS",
-      "FINANCIAL_STRESS"
+      "FINANCIAL_STRESS",
+      "DFII10",
+      "RECESSION"
     ],
-    "freshness_warning_message": "美股当前没有新的完整交易日，使用最近完成交易日 2026-12-04 的数据。 当前美东时间 2026-12-05 04:10。",
+    "freshness_warning_message": "美股当前没有新的完整交易日，使用最近完成交易日 2026-12-04 的数据。 当前美东时间 2026-12-05 07:39。",
     "gamma_available": false,
     "gamma_exposure_available": false,
     "latest_confirmed_market_date": "2026-12-04",
@@ -1089,7 +1089,7 @@
       "event_detection_confidence": 75,
       "event_risk_level": "high",
       "headline_count": 40,
-      "last_update": "2026-12-05T09:10:30.158460+00:00",
+      "last_update": "2026-12-05T12:39:10.227289+00:00",
       "major_event_count": 5,
       "missing_reason": null,
       "news_direction": "risk_off",
@@ -1178,6 +1178,18 @@
           ],
           "event_type": "geopolitical_risk_escalation",
           "expected_market_direction": "risk_off",
+          "headline": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable' - Reuters",
+          "importance_score": 100,
+          "published_at": "2026-12-05T08:52:09+00:00",
+          "source": "Reuters"
+        },
+        {
+          "confidence": "high",
+          "detected_event_conditions": [
+            "geopolitical_risk_escalation"
+          ],
+          "event_type": "geopolitical_risk_escalation",
+          "expected_market_direction": "risk_off",
           "headline": "Saudi Arabia says it destroyed ballistic missile launched by Yemen's Houthis towards Riyadh region - Reuters",
           "importance_score": 100,
           "published_at": "2026-12-04T23:00:32+00:00",
@@ -1214,22 +1226,10 @@
           ],
           "event_type": "geopolitical_risk_escalation",
           "expected_market_direction": "risk_off",
-          "headline": "How an Omani smugglers' cove became front line in Iran's war on shipping - Reuters",
+          "headline": "India's Swara Baby Products' $86 million IPO gets bids for only 66% shares on final day - Reuters",
           "importance_score": 100,
-          "published_at": "2026-12-04T12:22:02+00:00",
+          "published_at": "2026-12-04T14:18:08+00:00",
           "source": "Reuters"
-        },
-        {
-          "confidence": "medium",
-          "detected_event_conditions": [
-            "geopolitical_risk_escalation"
-          ],
-          "event_type": "geopolitical_risk_escalation",
-          "expected_market_direction": "risk_off",
-          "headline": "Jensen Huang’s brutal congressional hearing was just the start for Nvidia. Here’s what comes next",
-          "importance_score": 100,
-          "published_at": "2026-12-04T12:01:29+00:00",
-          "source": "CNBC"
         }
       ]
     },
@@ -2308,11 +2308,11 @@
           "news_item_count": 40,
           "news_risk_score": 0.35,
           "top_headlines": [
-            "Saudi Arabia says it destroyed ballistic missile launched by Yemen's Houthis towards Riyadh region - Reuters",
-            "Former Trump adviser John Bolton sentenced to six months in prison in classified documents case - Reuters",
-            "CFTC finalizes rules for reviewing prediction-market event contracts",
-            "Qatar's emir, Trump discuss regional diplomacy, maritime security and Gaza - Reuters",
-            "What to know about Fort Hood shooter Nidal Hasan's execution in US - Reuters"
+            "Jensen Huang’s drubbing in Washington has open-source AI developers on edge",
+            "Militants kill 5 at Barrick's Pakistan gold mine, foreign hostages held, 950 rescued - Reuters",
+            "Iran's military blames friendly fire for US F-16 crash, Mehr retracts claim Iran downed jet - Reuters",
+            "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable' - Reuters",
+            "US F-16 pilot in good condition after fighter downed near Iran, US military says - Reuters"
           ]
         },
         "price": {
@@ -3698,14 +3698,41 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 94,
+            "confidence_score": 79,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 76,
+            "freshness_score": 91,
+            "headline": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable' - Reuters",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
+            "provider": "finnhub",
+            "published_at": "2026-12-05T08:52:09+00:00",
+            "source": "Reuters"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
+            ],
+            "confidence": "high",
+            "confidence_score": 91,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
+            "expected_market_direction": "risk_off",
+            "freshness_score": 67,
             "headline": "Saudi Arabia says it destroyed ballistic missile launched by Yemen's Houthis towards Riyadh region - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -3725,73 +3752,19 @@
               "TLT"
             ],
             "confidence": "medium",
-            "confidence_score": 72,
+            "confidence_score": 70,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 63,
+            "freshness_score": 55,
             "headline": "Madagascar court issues international warrant for ex-president - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
             "published_at": "2026-12-04T17:45:43+00:00",
-            "source": "Reuters"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "medium",
-            "confidence_score": 71,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 58,
-            "headline": "Schwab, Fidelity tax-aware long-short account changes push some wealthy clients toward rivals",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-04T15:35:21+00:00",
-            "source": "CNBC"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "medium",
-            "confidence_score": 69,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 50,
-            "headline": "How an Omani smugglers' cove became front line in Iran's war on shipping - Reuters",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-04T12:22:02+00:00",
             "source": "Reuters"
           },
           {
@@ -3814,12 +3787,39 @@
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
             "freshness_score": 49,
-            "headline": "Jensen Huang’s brutal congressional hearing was just the start for Nvidia. Here’s what comes next",
+            "headline": "Schwab, Fidelity tax-aware long-short account changes push some wealthy clients toward rivals",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
-            "published_at": "2026-12-04T12:01:29+00:00",
+            "published_at": "2026-12-04T15:35:21+00:00",
             "source": "CNBC"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
+            ],
+            "confidence": "medium",
+            "confidence_score": 68,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
+            "expected_market_direction": "risk_off",
+            "freshness_score": 46,
+            "headline": "India's Swara Baby Products' $86 million IPO gets bids for only 66% shares on final day - Reuters",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
+            "provider": "finnhub",
+            "published_at": "2026-12-04T14:18:08+00:00",
+            "source": "Reuters"
           }
         ],
         "market_narrative": {
@@ -3841,6 +3841,18 @@
           "narrative_strength": 100,
           "summary": "地缘风险升级会提高尾部风险和风险扩散概率，尤其需要观察油价、VIX、美元和信用代理。",
           "supporting_headlines": [
+            {
+              "confidence": "high",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
+              "headline": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable' - Reuters",
+              "importance_score": 100,
+              "published_at": "2026-12-05T08:52:09+00:00",
+              "source": "Reuters"
+            },
             {
               "confidence": "high",
               "detected_event_conditions": [
@@ -3884,22 +3896,10 @@
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_market_direction": "risk_off",
-              "headline": "How an Omani smugglers' cove became front line in Iran's war on shipping - Reuters",
+              "headline": "India's Swara Baby Products' $86 million IPO gets bids for only 66% shares on final day - Reuters",
               "importance_score": 100,
-              "published_at": "2026-12-04T12:22:02+00:00",
+              "published_at": "2026-12-04T14:18:08+00:00",
               "source": "Reuters"
-            },
-            {
-              "confidence": "medium",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "Jensen Huang’s brutal congressional hearing was just the start for Nvidia. Here’s what comes next",
-              "importance_score": 100,
-              "published_at": "2026-12-04T12:01:29+00:00",
-              "source": "CNBC"
             }
           ]
         },
@@ -6420,11 +6420,11 @@
           "news_item_count": 40,
           "news_risk_score": 0.35,
           "top_headlines": [
-            "Saudi Arabia says it destroyed ballistic missile launched by Yemen's Houthis towards Riyadh region - Reuters",
-            "Former Trump adviser John Bolton sentenced to six months in prison in classified documents case - Reuters",
-            "CFTC finalizes rules for reviewing prediction-market event contracts",
-            "Qatar's emir, Trump discuss regional diplomacy, maritime security and Gaza - Reuters",
-            "What to know about Fort Hood shooter Nidal Hasan's execution in US - Reuters"
+            "Jensen Huang’s drubbing in Washington has open-source AI developers on edge",
+            "Militants kill 5 at Barrick's Pakistan gold mine, foreign hostages held, 950 rescued - Reuters",
+            "Iran's military blames friendly fire for US F-16 crash, Mehr retracts claim Iran downed jet - Reuters",
+            "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable' - Reuters",
+            "US F-16 pilot in good condition after fighter downed near Iran, US military says - Reuters"
           ]
         },
         "price": {
@@ -7771,14 +7771,41 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 94,
+            "confidence_score": 79,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 76,
+            "freshness_score": 91,
+            "headline": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable' - Reuters",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
+            "provider": "finnhub",
+            "published_at": "2026-12-05T08:52:09+00:00",
+            "source": "Reuters"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
+            ],
+            "confidence": "high",
+            "confidence_score": 91,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
+            "expected_market_direction": "risk_off",
+            "freshness_score": 67,
             "headline": "Saudi Arabia says it destroyed ballistic missile launched by Yemen's Houthis towards Riyadh region - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -7798,73 +7825,19 @@
               "TLT"
             ],
             "confidence": "medium",
-            "confidence_score": 72,
+            "confidence_score": 70,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 63,
+            "freshness_score": 55,
             "headline": "Madagascar court issues international warrant for ex-president - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
             "published_at": "2026-12-04T17:45:43+00:00",
-            "source": "Reuters"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "medium",
-            "confidence_score": 71,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 58,
-            "headline": "Schwab, Fidelity tax-aware long-short account changes push some wealthy clients toward rivals",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-04T15:35:21+00:00",
-            "source": "CNBC"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "medium",
-            "confidence_score": 69,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 50,
-            "headline": "How an Omani smugglers' cove became front line in Iran's war on shipping - Reuters",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-04T12:22:02+00:00",
             "source": "Reuters"
           },
           {
@@ -7887,12 +7860,39 @@
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
             "freshness_score": 49,
-            "headline": "Jensen Huang’s brutal congressional hearing was just the start for Nvidia. Here’s what comes next",
+            "headline": "Schwab, Fidelity tax-aware long-short account changes push some wealthy clients toward rivals",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
-            "published_at": "2026-12-04T12:01:29+00:00",
+            "published_at": "2026-12-04T15:35:21+00:00",
             "source": "CNBC"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
+            ],
+            "confidence": "medium",
+            "confidence_score": 68,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
+            "expected_market_direction": "risk_off",
+            "freshness_score": 46,
+            "headline": "India's Swara Baby Products' $86 million IPO gets bids for only 66% shares on final day - Reuters",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
+            "provider": "finnhub",
+            "published_at": "2026-12-04T14:18:08+00:00",
+            "source": "Reuters"
           }
         ],
         "market_narrative": {
@@ -7914,6 +7914,18 @@
           "narrative_strength": 100,
           "summary": "地缘风险升级会提高尾部风险和风险扩散概率，尤其需要观察油价、VIX、美元和信用代理。",
           "supporting_headlines": [
+            {
+              "confidence": "high",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
+              "headline": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable' - Reuters",
+              "importance_score": 100,
+              "published_at": "2026-12-05T08:52:09+00:00",
+              "source": "Reuters"
+            },
             {
               "confidence": "high",
               "detected_event_conditions": [
@@ -7957,22 +7969,10 @@
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_market_direction": "risk_off",
-              "headline": "How an Omani smugglers' cove became front line in Iran's war on shipping - Reuters",
+              "headline": "India's Swara Baby Products' $86 million IPO gets bids for only 66% shares on final day - Reuters",
               "importance_score": 100,
-              "published_at": "2026-12-04T12:22:02+00:00",
+              "published_at": "2026-12-04T14:18:08+00:00",
               "source": "Reuters"
-            },
-            {
-              "confidence": "medium",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "Jensen Huang’s brutal congressional hearing was just the start for Nvidia. Here’s what comes next",
-              "importance_score": 100,
-              "published_at": "2026-12-04T12:01:29+00:00",
-              "source": "CNBC"
             }
           ]
         },
@@ -10546,11 +10546,11 @@
           "news_item_count": 40,
           "news_risk_score": 0.35,
           "top_headlines": [
-            "Saudi Arabia says it destroyed ballistic missile launched by Yemen's Houthis towards Riyadh region - Reuters",
-            "Former Trump adviser John Bolton sentenced to six months in prison in classified documents case - Reuters",
-            "CFTC finalizes rules for reviewing prediction-market event contracts",
-            "Qatar's emir, Trump discuss regional diplomacy, maritime security and Gaza - Reuters",
-            "What to know about Fort Hood shooter Nidal Hasan's execution in US - Reuters"
+            "Jensen Huang’s drubbing in Washington has open-source AI developers on edge",
+            "Militants kill 5 at Barrick's Pakistan gold mine, foreign hostages held, 950 rescued - Reuters",
+            "Iran's military blames friendly fire for US F-16 crash, Mehr retracts claim Iran downed jet - Reuters",
+            "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable' - Reuters",
+            "US F-16 pilot in good condition after fighter downed near Iran, US military says - Reuters"
           ]
         },
         "price": {
@@ -11956,14 +11956,41 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 94,
+            "confidence_score": 79,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 76,
+            "freshness_score": 91,
+            "headline": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable' - Reuters",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
+            "provider": "finnhub",
+            "published_at": "2026-12-05T08:52:09+00:00",
+            "source": "Reuters"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
+            ],
+            "confidence": "high",
+            "confidence_score": 91,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
+            "expected_market_direction": "risk_off",
+            "freshness_score": 67,
             "headline": "Saudi Arabia says it destroyed ballistic missile launched by Yemen's Houthis towards Riyadh region - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -11983,73 +12010,19 @@
               "TLT"
             ],
             "confidence": "medium",
-            "confidence_score": 72,
+            "confidence_score": 70,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 63,
+            "freshness_score": 55,
             "headline": "Madagascar court issues international warrant for ex-president - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
             "published_at": "2026-12-04T17:45:43+00:00",
-            "source": "Reuters"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "medium",
-            "confidence_score": 71,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 58,
-            "headline": "Schwab, Fidelity tax-aware long-short account changes push some wealthy clients toward rivals",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-04T15:35:21+00:00",
-            "source": "CNBC"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "medium",
-            "confidence_score": 69,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 50,
-            "headline": "How an Omani smugglers' cove became front line in Iran's war on shipping - Reuters",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-04T12:22:02+00:00",
             "source": "Reuters"
           },
           {
@@ -12072,12 +12045,39 @@
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
             "freshness_score": 49,
-            "headline": "Jensen Huang’s brutal congressional hearing was just the start for Nvidia. Here’s what comes next",
+            "headline": "Schwab, Fidelity tax-aware long-short account changes push some wealthy clients toward rivals",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
-            "published_at": "2026-12-04T12:01:29+00:00",
+            "published_at": "2026-12-04T15:35:21+00:00",
             "source": "CNBC"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
+            ],
+            "confidence": "medium",
+            "confidence_score": 68,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
+            "expected_market_direction": "risk_off",
+            "freshness_score": 46,
+            "headline": "India's Swara Baby Products' $86 million IPO gets bids for only 66% shares on final day - Reuters",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
+            "provider": "finnhub",
+            "published_at": "2026-12-04T14:18:08+00:00",
+            "source": "Reuters"
           }
         ],
         "market_narrative": {
@@ -12099,6 +12099,18 @@
           "narrative_strength": 100,
           "summary": "地缘风险升级会提高尾部风险和风险扩散概率，尤其需要观察油价、VIX、美元和信用代理。",
           "supporting_headlines": [
+            {
+              "confidence": "high",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
+              "headline": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable' - Reuters",
+              "importance_score": 100,
+              "published_at": "2026-12-05T08:52:09+00:00",
+              "source": "Reuters"
+            },
             {
               "confidence": "high",
               "detected_event_conditions": [
@@ -12142,22 +12154,10 @@
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_market_direction": "risk_off",
-              "headline": "How an Omani smugglers' cove became front line in Iran's war on shipping - Reuters",
+              "headline": "India's Swara Baby Products' $86 million IPO gets bids for only 66% shares on final day - Reuters",
               "importance_score": 100,
-              "published_at": "2026-12-04T12:22:02+00:00",
+              "published_at": "2026-12-04T14:18:08+00:00",
               "source": "Reuters"
-            },
-            {
-              "confidence": "medium",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "Jensen Huang’s brutal congressional hearing was just the start for Nvidia. Here’s what comes next",
-              "importance_score": 100,
-              "published_at": "2026-12-04T12:01:29+00:00",
-              "source": "CNBC"
             }
           ]
         },
@@ -14768,11 +14768,11 @@
           "news_item_count": 40,
           "news_risk_score": 0.35,
           "top_headlines": [
-            "Saudi Arabia says it destroyed ballistic missile launched by Yemen's Houthis towards Riyadh region - Reuters",
-            "Former Trump adviser John Bolton sentenced to six months in prison in classified documents case - Reuters",
-            "CFTC finalizes rules for reviewing prediction-market event contracts",
-            "Qatar's emir, Trump discuss regional diplomacy, maritime security and Gaza - Reuters",
-            "What to know about Fort Hood shooter Nidal Hasan's execution in US - Reuters"
+            "Jensen Huang’s drubbing in Washington has open-source AI developers on edge",
+            "Militants kill 5 at Barrick's Pakistan gold mine, foreign hostages held, 950 rescued - Reuters",
+            "Iran's military blames friendly fire for US F-16 crash, Mehr retracts claim Iran downed jet - Reuters",
+            "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable' - Reuters",
+            "US F-16 pilot in good condition after fighter downed near Iran, US military says - Reuters"
           ]
         },
         "price": {
@@ -16158,14 +16158,41 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 94,
+            "confidence_score": 79,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 76,
+            "freshness_score": 91,
+            "headline": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable' - Reuters",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
+            "provider": "finnhub",
+            "published_at": "2026-12-05T08:52:09+00:00",
+            "source": "Reuters"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
+            ],
+            "confidence": "high",
+            "confidence_score": 91,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
+            "expected_market_direction": "risk_off",
+            "freshness_score": 67,
             "headline": "Saudi Arabia says it destroyed ballistic missile launched by Yemen's Houthis towards Riyadh region - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -16185,73 +16212,19 @@
               "TLT"
             ],
             "confidence": "medium",
-            "confidence_score": 72,
+            "confidence_score": 70,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 63,
+            "freshness_score": 55,
             "headline": "Madagascar court issues international warrant for ex-president - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
             "published_at": "2026-12-04T17:45:43+00:00",
-            "source": "Reuters"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "medium",
-            "confidence_score": 71,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 58,
-            "headline": "Schwab, Fidelity tax-aware long-short account changes push some wealthy clients toward rivals",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-04T15:35:21+00:00",
-            "source": "CNBC"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "medium",
-            "confidence_score": 69,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 50,
-            "headline": "How an Omani smugglers' cove became front line in Iran's war on shipping - Reuters",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-04T12:22:02+00:00",
             "source": "Reuters"
           },
           {
@@ -16274,12 +16247,39 @@
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
             "freshness_score": 49,
-            "headline": "Jensen Huang’s brutal congressional hearing was just the start for Nvidia. Here’s what comes next",
+            "headline": "Schwab, Fidelity tax-aware long-short account changes push some wealthy clients toward rivals",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
-            "published_at": "2026-12-04T12:01:29+00:00",
+            "published_at": "2026-12-04T15:35:21+00:00",
             "source": "CNBC"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
+            ],
+            "confidence": "medium",
+            "confidence_score": 68,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
+            "expected_market_direction": "risk_off",
+            "freshness_score": 46,
+            "headline": "India's Swara Baby Products' $86 million IPO gets bids for only 66% shares on final day - Reuters",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
+            "provider": "finnhub",
+            "published_at": "2026-12-04T14:18:08+00:00",
+            "source": "Reuters"
           }
         ],
         "market_narrative": {
@@ -16301,6 +16301,18 @@
           "narrative_strength": 100,
           "summary": "地缘风险升级会提高尾部风险和风险扩散概率，尤其需要观察油价、VIX、美元和信用代理。",
           "supporting_headlines": [
+            {
+              "confidence": "high",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
+              "headline": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable' - Reuters",
+              "importance_score": 100,
+              "published_at": "2026-12-05T08:52:09+00:00",
+              "source": "Reuters"
+            },
             {
               "confidence": "high",
               "detected_event_conditions": [
@@ -16344,22 +16356,10 @@
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_market_direction": "risk_off",
-              "headline": "How an Omani smugglers' cove became front line in Iran's war on shipping - Reuters",
+              "headline": "India's Swara Baby Products' $86 million IPO gets bids for only 66% shares on final day - Reuters",
               "importance_score": 100,
-              "published_at": "2026-12-04T12:22:02+00:00",
+              "published_at": "2026-12-04T14:18:08+00:00",
               "source": "Reuters"
-            },
-            {
-              "confidence": "medium",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "Jensen Huang’s brutal congressional hearing was just the start for Nvidia. Here’s what comes next",
-              "importance_score": 100,
-              "published_at": "2026-12-04T12:01:29+00:00",
-              "source": "CNBC"
             }
           ]
         },
