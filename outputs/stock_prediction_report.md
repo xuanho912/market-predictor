@@ -1,6 +1,6 @@
 # Stock Prediction Report
 
-Generated at: `2026-12-05T12:39:22.984067+00:00`
+Generated at: `2026-12-05T20:33:15.367490+00:00`
 Model version: `stock_baseline_v1`
 
 This module extends the dashboard to watchlist stocks. It is not a trading system and does not produce execution instructions.
@@ -25,9 +25,9 @@ This module extends the dashboard to watchlist stocks. It is not a trading syste
 - primary: `stock_downside_continuation` / `31.7%`
 - secondary: `stock_failed_bounce` / `21.4%`
 - risk: `stock_event_risk` / `14.2%`
-- stock_confluence_score: `44.27` / `weak`
-- stock_alpha_score_v1: `23.5` / `weak_or_no_alpha_edge`
-- 20d_outperformance_probability: `27.6%`
+- stock_confluence_score: `44.45` / `weak`
+- stock_alpha_score_v1: `25.5` / `weak_or_no_alpha_edge`
+- 20d_outperformance_probability: `28.4%`
 - 60d_expected_return: `-4.4%`
 - risk_reward_ratio: `0.4`
 - strongest_alert: `Stock Breakdown Warning` / `WARNING` / `70.69`
@@ -80,15 +80,15 @@ This module extends the dashboard to watchlist stocks. It is not a trading syste
 - status: `available`
 - current_price: `3.56`
 - market_context: `risk_off_pressure`
-- primary: `stock_downside_continuation` / `32.6%`
-- secondary: `stock_failed_bounce` / `18.6%`
-- risk: `stock_event_risk` / `15.1%`
-- stock_confluence_score: `42.66` / `weak`
+- primary: `stock_downside_continuation` / `34.2%`
+- secondary: `stock_failed_bounce` / `17.6%`
+- risk: `stock_event_risk` / `12.8%`
+- stock_confluence_score: `45.29` / `mixed`
 - stock_alpha_score_v1: `0` / `weak_or_no_alpha_edge`
 - 20d_outperformance_probability: `21.8%`
 - 60d_expected_return: `-4.5%`
-- risk_reward_ratio: `0.32`
-- strongest_alert: `Stock Breakdown Warning` / `HIGH_CONVICTION` / `82.93`
+- risk_reward_ratio: `0.33`
+- strongest_alert: `Stock Breakdown Warning` / `HIGH_CONVICTION` / `83.88`
 - historical_analog_support: `supportive` / samples `10`
 - validation_status: `not_yet_validated`
 
@@ -112,7 +112,7 @@ This module extends the dashboard to watchlist stocks. It is not a trading syste
 - primary: `stock_failed_bounce` / `23.5%`
 - secondary: `stock_downside_continuation` / `21.3%`
 - risk: `stock_event_risk` / `12.6%`
-- stock_confluence_score: `37.84` / `weak`
+- stock_confluence_score: `37.65` / `weak`
 - stock_alpha_score_v1: `31.5` / `weak_or_no_alpha_edge`
 - 20d_outperformance_probability: `53.9%`
 - 60d_expected_return: `-1.1%`

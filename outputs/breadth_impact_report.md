@@ -1,6 +1,6 @@
 # Breadth Impact Audit
 
-Generated at: `2026-12-05T12:39:21.194674Z`
+Generated at: `2026-12-05T20:33:14.083326Z`
 
 ## Summary
 
@@ -17,7 +17,7 @@ Generated at: `2026-12-05T12:39:21.194674Z`
 | symbol | supports primary | conflicts primary | edge before | edge after | primary before | primary after | failed bounce delta | confirmation delta | confidence delta | reason | risk note |
 |---|---:|---:|---|---|---|---|---:|---:|---:|---|---|
 | SPY | True | False | MODERATE_EDGE | MODERATE_EDGE | bounce_path | bounce_path | 0.0486 | 0 | 9 | SPY breadth supports bounce_path: internal resonance is mixed, support score 96%, above 20d/50d MA 56%/63%. | SPY breadth improves confidence in the primary path, but forward validation is still required. |
-| QQQ | False | True | MODERATE_EDGE | RISK_WARNING | bounce_path | bearish_path | 0.2016 | -37 | -16 | QQQ breadth conflicts with bearish_path: conflict score 69%, internal resonance is surface_only. | QQQ index strength may be surface-only; failed-bounce risk should remain capped higher until participation broadens. |
+| QQQ | False | True | MODERATE_EDGE | RISK_WARNING | bounce_path | bearish_path | 0.2016 | -37 | -15 | QQQ breadth conflicts with bearish_path: conflict score 69%, internal resonance is surface_only. | QQQ index strength may be surface-only; failed-bounce risk should remain capped higher until participation broadens. |
 | IWM | True | False | MODERATE_EDGE | MODERATE_EDGE | bounce_path | bounce_path | 0.0523 | 0 | 4 | IWM breadth is mixed for bounce_path: support score 64%, conflict score 36%, internal resonance is mixed. | IWM breadth is useful context but not strong enough to validate the primary path by itself. |
 | DIA | True | False | MODERATE_EDGE | MODERATE_EDGE | bounce_path | bounce_path | 0.0506 | 0 | 9 | DIA breadth supports bounce_path: internal resonance is mixed, support score 96%, above 20d/50d MA 53%/60%. | DIA breadth improves confidence in the primary path, but forward validation is still required. |
 

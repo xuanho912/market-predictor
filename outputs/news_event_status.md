@@ -1,9 +1,9 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-05T12:39:10.227289+00:00`
+- generated_at: `2026-12-05T20:33:02.648166+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `5`
+- major_event_count: `3`
 - event_detection_confidence: `75`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
@@ -27,17 +27,17 @@
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable' - Reuters
+- headline: Australian, South African nationals among eight killed in Pakistan's Barrick's gold mine attack - Reuters
 - source: Reuters
-- published_at: `2026-12-05T08:52:09+00:00`
+- published_at: `2026-12-05T18:58:12+00:00`
 - importance_score: `100`
 - confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Saudi Arabia says it destroyed ballistic missile launched by Yemen's Houthis towards Riyadh region - Reuters
+- headline: UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable' - Reuters
 - source: Reuters
-- published_at: `2026-12-04T23:00:32+00:00`
+- published_at: `2026-12-05T14:03:48+00:00`
 - importance_score: `100`
 - confidence: `high`
 
@@ -46,21 +46,5 @@
 - headline: Madagascar court issues international warrant for ex-president - Reuters
 - source: Reuters
 - published_at: `2026-12-04T17:45:43+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Schwab, Fidelity tax-aware long-short account changes push some wealthy clients toward rivals
-- source: CNBC
-- published_at: `2026-12-04T15:35:21+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: India's Swara Baby Products' $86 million IPO gets bids for only 66% shares on final day - Reuters
-- source: Reuters
-- published_at: `2026-12-04T14:18:08+00:00`
 - importance_score: `100`
 - confidence: `medium`
