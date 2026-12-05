@@ -1,9 +1,9 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-05T02:34:07.474536+00:00`
+- generated_at: `2026-12-05T03:03:02.472772+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `6`
+- major_event_count: `5`
 - event_detection_confidence: `79`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
@@ -47,14 +47,6 @@
 - source: CNBC
 - published_at: `2026-12-04T15:35:21+00:00`
 - importance_score: `100`
-- confidence: `high`
-
-### oil_shock_relief / risk_on
-
-- headline: Oil falls after US employment declines, crude inventories build - Reuters
-- source: Reuters
-- published_at: `2026-12-04T20:16:22+00:00`
-- importance_score: `92`
 - confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
