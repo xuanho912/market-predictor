@@ -1,6 +1,6 @@
 # Stock Prediction Report
 
-Generated at: `2026-12-05T20:33:15.367490+00:00`
+Generated at: `2026-12-06T20:34:54.629124+00:00`
 Model version: `stock_baseline_v1`
 
 This module extends the dashboard to watchlist stocks. It is not a trading system and does not produce execution instructions.
@@ -25,9 +25,9 @@ This module extends the dashboard to watchlist stocks. It is not a trading syste
 - primary: `stock_downside_continuation` / `31.7%`
 - secondary: `stock_failed_bounce` / `21.4%`
 - risk: `stock_event_risk` / `14.2%`
-- stock_confluence_score: `44.45` / `weak`
-- stock_alpha_score_v1: `25.5` / `weak_or_no_alpha_edge`
-- 20d_outperformance_probability: `28.4%`
+- stock_confluence_score: `44.27` / `weak`
+- stock_alpha_score_v1: `23.5` / `weak_or_no_alpha_edge`
+- 20d_outperformance_probability: `27.6%`
 - 60d_expected_return: `-4.4%`
 - risk_reward_ratio: `0.4`
 - strongest_alert: `Stock Breakdown Warning` / `WARNING` / `70.69`
@@ -109,15 +109,15 @@ This module extends the dashboard to watchlist stocks. It is not a trading syste
 - status: `available`
 - current_price: `248.05`
 - market_context: `risk_off_pressure`
-- primary: `stock_failed_bounce` / `23.5%`
-- secondary: `stock_downside_continuation` / `21.3%`
-- risk: `stock_event_risk` / `12.6%`
-- stock_confluence_score: `37.65` / `weak`
-- stock_alpha_score_v1: `31.5` / `weak_or_no_alpha_edge`
-- 20d_outperformance_probability: `53.9%`
-- 60d_expected_return: `-1.1%`
-- risk_reward_ratio: `0.58`
-- strongest_alert: `Stock Failed Bounce Risk` / `NO_ALERT` / `25.26`
+- primary: `stock_failed_bounce` / `24.4%`
+- secondary: `stock_downside_continuation` / `20.0%`
+- risk: `stock_event_risk` / `15.7%`
+- stock_confluence_score: `37.97` / `weak`
+- stock_alpha_score_v1: `26.5` / `weak_or_no_alpha_edge`
+- 20d_outperformance_probability: `51.9%`
+- 60d_expected_return: `-1.3%`
+- risk_reward_ratio: `0.54`
+- strongest_alert: `Stock Failed Bounce Risk` / `NO_ALERT` / `25.36`
 - historical_analog_support: `weak` / samples `10`
 - validation_status: `not_yet_validated`
 

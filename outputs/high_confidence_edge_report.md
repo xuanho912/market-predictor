@@ -1,6 +1,6 @@
 # High Confidence Edge Report
 
-Generated at: `2026-12-05T20:33:02.645692+00:00`
+Generated at: `2026-12-06T20:34:42.124924+00:00`
 
 Status: `historical_proxy_and_forward_pending`
 Sample size: `80`
@@ -176,20 +176,20 @@ Conclusion: `not_enough_strong_edge_samples`
 - evidence_note: `Forward sample gate has opened; compare aligned internals against surface-only cases before raising confidence.`
 
 ### aligned_internal_resonance
-- sample_size: `0`
-- 3d: sample `0`, hit `None`, avg `None`, median `None`, mae `None`
-- 5d: sample `0`, hit `None`, avg `None`, median `None`, mae `None`
-- 10d: sample `0`, hit `None`, avg `None`, median `None`, mae `None`
-- 20d: sample `0`, hit `None`, avg `None`, median `None`, mae `None`
-- 60d: sample `0`, hit `None`, avg `None`, median `None`, mae `None`
+- sample_size: `20`
+- 3d: sample `20`, hit `0.5`, avg `0.000127`, median `0.003757`, mae `0.018214`
+- 5d: sample `20`, hit `0.4`, avg `-0.007183`, median `-0.007994`, mae `0.021795`
+- 10d: sample `20`, hit `0.3`, avg `-0.007771`, median `-0.009359`, mae `0.020659`
+- 20d: sample `20`, hit `0.55`, avg `0.01775`, median `0.021759`, mae `0.041214`
+- 60d: sample `20`, hit `0.8`, avg `0.06514`, median `0.099838`, mae `0.089299`
 
 ### mixed_internal_resonance
-- sample_size: `60`
-- 3d: sample `60`, hit `0.4833`, avg `-0.001414`, median `-0.001299`, mae `0.020425`
-- 5d: sample `60`, hit `0.45`, avg `-0.005987`, median `-0.00697`, mae `0.024704`
-- 10d: sample `60`, hit `0.3833`, avg `-0.008724`, median `-0.009882`, mae `0.030152`
-- 20d: sample `60`, hit `0.5167`, avg `0.005859`, median `0.001125`, mae `0.046623`
-- 60d: sample `60`, hit `0.65`, avg `0.016815`, median `0.040393`, mae `0.088334`
+- sample_size: `40`
+- 3d: sample `40`, hit `0.475`, avg `-0.002185`, median `-0.002755`, mae `0.02153`
+- 5d: sample `40`, hit `0.475`, avg `-0.005389`, median `-0.002769`, mae `0.026158`
+- 10d: sample `40`, hit `0.425`, avg `-0.009201`, median `-0.011506`, mae `0.034898`
+- 20d: sample `40`, hit `0.5`, avg `-8.7e-05`, median `0.000245`, mae `0.049328`
+- 60d: sample `40`, hit `0.575`, avg `-0.007348`, median `0.009227`, mae `0.087851`
 
 ### surface_only_strength
 - sample_size: `20`
@@ -200,12 +200,12 @@ Conclusion: `not_enough_strong_edge_samples`
 - 60d: sample `20`, hit `0.45`, avg `-0.034775`, median `-0.131315`, mae `0.187765`
 
 ### bounce_with_internal_resonance
-- sample_size: `0`
-- 3d: sample `0`, hit `None`, avg `None`, median `None`, mae `None`
-- 5d: sample `0`, hit `None`, avg `None`, median `None`, mae `None`
-- 10d: sample `0`, hit `None`, avg `None`, median `None`, mae `None`
-- 20d: sample `0`, hit `None`, avg `None`, median `None`, mae `None`
-- 60d: sample `0`, hit `None`, avg `None`, median `None`, mae `None`
+- sample_size: `20`
+- 3d: sample `20`, hit `0.5`, avg `0.000127`, median `0.003757`, mae `0.018214`
+- 5d: sample `20`, hit `0.4`, avg `-0.007183`, median `-0.007994`, mae `0.021795`
+- 10d: sample `20`, hit `0.3`, avg `-0.007771`, median `-0.009359`, mae `0.020659`
+- 20d: sample `20`, hit `0.55`, avg `0.01775`, median `0.021759`, mae `0.041214`
+- 60d: sample `20`, hit `0.8`, avg `0.06514`, median `0.099838`, mae `0.089299`
 
 ### bounce_surface_only
 - sample_size: `0`

@@ -1,6 +1,6 @@
 # Breadth Data Status
 
-Generated at: 2026-12-05T20:32:48.009051+00:00
+Generated at: 2026-12-06T20:34:22.491984+00:00
 
 Provider available: True
 True breadth available: False
@@ -11,10 +11,10 @@ Stale data: True
 
 ## Market Internal Resonance
 
-- resonance_score: 74.1
-- resonance_state: aligned
-- label: market_internal_resonance
-- aligned_symbols: none
+- resonance_score: 69.33
+- resonance_state: mixed
+- label: partial_resonance
+- aligned_symbols: SPY
 - surface_only_symbols: QQQ
 - sector_score: 76.0
 - equal_weight_vs_cap_weight_20d: 0.02013
@@ -26,19 +26,19 @@ Stale data: True
 
 - status: available
 - source: wikipedia-sp500
-- latest_date: 2026-12-02
+- latest_date: 2026-12-04
 - true_breadth: True
 - proxy: False
 - constituents used / expected: 503 / 503
 - coverage_ratio: 1.0
 - stale_constituents: False
 - stale_price_data: False
-- percent_above_20d / 50d / 200d: 0.5646 / 0.6295 / 0.582
-- advancers / decliners / A-D ratio: 186 / 316 / 0.5886
-- new highs/lows 20d: 25 / 8
-- new highs/lows 52w: 5 / 0
-- improvement / deterioration / confirmation / conflict / quality: 100.0 / 43.75 / 96.5 / 33.25 / 100.0
-- internal_resonance: mixed / score 85.19 / SPY 内部信号分歧：成分股/行业有部分支持，但等权、小盘或新高新低没有完全确认。
+- percent_above_20d / 50d / 200d: 0.6501 / 0.6454 / 0.604
+- advancers / decliners / A-D ratio: 299 / 203 / 1.4729
+- new highs/lows 20d: 78 / 13
+- new highs/lows 52w: 25 / 0
+- improvement / deterioration / confirmation / conflict / quality: 100.0 / 40.09 / 96.79 / 30.46 / 100.0
+- internal_resonance: aligned / score 78.58 / SPY 内部共振：成分股 20d 上方比例 65%，行业参与 80%，confirmation 97 高于 conflict 30。
 
 ### QQQ
 
@@ -62,19 +62,19 @@ Stale data: True
 
 - status: available
 - source: static-dow30-list
-- latest_date: 2026-12-02
+- latest_date: 2026-12-04
 - true_breadth: True
 - proxy: False
 - constituents used / expected: 30 / 30
 - coverage_ratio: 1.0
 - stale_constituents: False
 - stale_price_data: False
-- percent_above_20d / 50d / 200d: 0.5333 / 0.6 / 0.6333
-- advancers / decliners / A-D ratio: 11 / 19 / 0.5789
-- new highs/lows 20d: 2 / 0
-- new highs/lows 52w: 1 / 0
-- improvement / deterioration / confirmation / conflict / quality: 100.0 / 45.68 / 96.35 / 34.71 / 100.0
-- internal_resonance: mixed / score 82.91 / DIA 内部信号分歧：成分股/行业有部分支持，但等权、小盘或新高新低没有完全确认。
+- percent_above_20d / 50d / 200d: 0.6 / 0.6 / 0.6333
+- advancers / decliners / A-D ratio: 16 / 14 / 1.1429
+- new highs/lows 20d: 4 / 1
+- new highs/lows 52w: 2 / 0
+- improvement / deterioration / confirmation / conflict / quality: 100.0 / 45.82 / 96.33 / 34.82 / 100.0
+- internal_resonance: mixed / score 75.21 / DIA 内部信号分歧：成分股/行业有部分支持，但等权、小盘或新高新低没有完全确认。
 
 ### IWM
 
