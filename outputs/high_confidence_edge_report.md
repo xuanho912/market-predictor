@@ -1,6 +1,6 @@
 # High Confidence Edge Report
 
-Generated at: `2026-12-08T06:49:08.628827+00:00`
+Generated at: `2026-12-08T07:16:27.522005+00:00`
 
 Status: `historical_proxy_and_forward_pending`
 Sample size: `80`
@@ -123,12 +123,12 @@ Conclusion: `not_enough_strong_edge_samples`
 - 60d: sample `0`, hit `None`, avg `None`, median `None`, mae `None`
 
 ### breadth_confirmed_reversal_signals
-- sample_size: `20`
-- 3d: sample `20`, hit `0.5`, avg `-0.001868`, median `0.003757`, mae `0.019142`
-- 5d: sample `20`, hit `0.4`, avg `-0.007318`, median `-0.00697`, mae `0.019407`
-- 10d: sample `20`, hit `0.35`, avg `-0.004792`, median `-0.006017`, mae `0.02042`
-- 20d: sample `20`, hit `0.5`, avg `0.018224`, median `0.016745`, mae `0.043853`
-- 60d: sample `20`, hit `0.7`, avg `0.054698`, median `0.099512`, mae `0.083579`
+- sample_size: `0`
+- 3d: sample `0`, hit `None`, avg `None`, median `None`, mae `None`
+- 5d: sample `0`, hit `None`, avg `None`, median `None`, mae `None`
+- 10d: sample `0`, hit `None`, avg `None`, median `None`, mae `None`
+- 20d: sample `0`, hit `None`, avg `None`, median `None`, mae `None`
+- 60d: sample `0`, hit `None`, avg `None`, median `None`, mae `None`
 
 ### breadth_conflicted_reversal_signals
 - sample_size: `0`
@@ -155,12 +155,12 @@ Conclusion: `not_enough_strong_edge_samples`
 - 60d: sample `0`, hit `None`, avg `None`, median `None`, mae `None`
 
 ### trend_reversal_with_breadth_support
-- sample_size: `20`
-- 3d: sample `20`, hit `0.5`, avg `-0.001868`, median `0.003757`, mae `0.019142`
-- 5d: sample `20`, hit `0.4`, avg `-0.007318`, median `-0.00697`, mae `0.019407`
-- 10d: sample `20`, hit `0.35`, avg `-0.004792`, median `-0.006017`, mae `0.02042`
-- 20d: sample `20`, hit `0.5`, avg `0.018224`, median `0.016745`, mae `0.043853`
-- 60d: sample `20`, hit `0.7`, avg `0.054698`, median `0.099512`, mae `0.083579`
+- sample_size: `0`
+- 3d: sample `0`, hit `None`, avg `None`, median `None`, mae `None`
+- 5d: sample `0`, hit `None`, avg `None`, median `None`, mae `None`
+- 10d: sample `0`, hit `None`, avg `None`, median `None`, mae `None`
+- 20d: sample `0`, hit `None`, avg `None`, median `None`, mae `None`
+- 60d: sample `0`, hit `None`, avg `None`, median `None`, mae `None`
 
 ### failed_bounce_risk_with_breadth_conflict
 - sample_size: `20`

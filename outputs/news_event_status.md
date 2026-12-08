@@ -1,10 +1,10 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-08T06:49:08.630767+00:00`
+- generated_at: `2026-12-08T07:16:27.525061+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `6`
-- event_detection_confidence: `75`
+- major_event_count: `5`
+- event_detection_confidence: `76`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
 - narrative_direction: `supports_risk_expansion`
@@ -25,12 +25,20 @@
 
 ## Major Events
 
+### geopolitical_risk_escalation / risk_off
+
+- headline: Pentagon moves forward on 33 wind farm agreements it had held up - Reuters
+- source: Reuters
+- published_at: `2026-12-07T22:47:28+00:00`
+- importance_score: `100`
+- confidence: `high`
+
 ### geopolitical_risk_easing / risk_on
 
 - headline: China pledges to modernise factories as US trade truce nears expiry - Reuters
 - source: Reuters
 - published_at: `2026-12-08T00:47:09+00:00`
-- importance_score: `99`
+- importance_score: `98`
 - confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
@@ -54,21 +62,5 @@
 - headline: More than 100 states sign declaration to uphold rules of war amid rising global violations - Reuters
 - source: Reuters
 - published_at: `2026-12-07T18:53:45+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Ovintiv strikes $1.2 billion deal for CSV Midstream assets - Reuters
-- source: Reuters
-- published_at: `2026-12-07T15:24:06+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: South Korean battery maker LGES resumes some production after cyberattack - Reuters
-- source: Reuters
-- published_at: `2026-12-07T15:15:20+00:00`
 - importance_score: `100`
 - confidence: `medium`

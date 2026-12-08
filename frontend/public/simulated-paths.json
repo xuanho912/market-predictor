@@ -10,10 +10,10 @@
     "can_append_forecast_record": false,
     "can_backfill_completed_outcomes": true,
     "current_date": "2026-12-08",
-    "current_time_us_eastern": "2026-12-08T01:49:18.705311-05:00",
+    "current_time_us_eastern": "2026-12-08T02:16:37.631837-05:00",
     "data_freshness_status": "market_open_unconfirmed",
     "expected_latest_trading_date": "2026-12-07",
-    "generated_at": "2026-12-08T06:49:18.705311+00:00",
+    "generated_at": "2026-12-08T07:16:37.631837+00:00",
     "guardrails": [
       "If status is stale or provider_failed, the dashboard must not present the snapshot as a current-day forecast.",
       "If status is market_open_unconfirmed, the snapshot is intraday only and must not append a baseline forecast record.",
@@ -728,37 +728,37 @@
       "finnhub_quote_IWM": {
         "fallback_used": false,
         "latest_date": null,
-        "missing_data": true,
-        "point_in_time_safe": false,
-        "real_data": false,
-        "rows": 0,
+        "missing_data": false,
+        "point_in_time_safe": true,
+        "real_data": true,
+        "rows": 1,
         "source": "finnhub",
-        "stale_data": false,
-        "status": "rate_limited",
+        "stale_data": true,
+        "status": "stale",
         "symbol": "finnhub_quote_IWM"
       },
       "finnhub_quote_QQQ": {
         "fallback_used": false,
         "latest_date": null,
-        "missing_data": true,
-        "point_in_time_safe": false,
-        "real_data": false,
-        "rows": 0,
+        "missing_data": false,
+        "point_in_time_safe": true,
+        "real_data": true,
+        "rows": 1,
         "source": "finnhub",
-        "stale_data": false,
-        "status": "rate_limited",
+        "stale_data": true,
+        "status": "stale",
         "symbol": "finnhub_quote_QQQ"
       },
       "finnhub_quote_SPY": {
         "fallback_used": false,
         "latest_date": null,
-        "missing_data": true,
-        "point_in_time_safe": false,
-        "real_data": false,
-        "rows": 0,
+        "missing_data": false,
+        "point_in_time_safe": true,
+        "real_data": true,
+        "rows": 1,
         "source": "finnhub",
-        "stale_data": false,
-        "status": "rate_limited",
+        "stale_data": true,
+        "status": "stale",
         "symbol": "finnhub_quote_SPY"
       },
       "finnhub_rates_data": {
@@ -974,7 +974,7 @@
     "fallback_used": true,
     "finnhub_available": true,
     "finnhub_missing": false,
-    "finnhub_rate_limited": true,
+    "finnhub_rate_limited": false,
     "flow_available": true,
     "flow_provider_status": "proxy",
     "flow_proxy_only": true,
@@ -997,8 +997,8 @@
           "primary_scenario_with_fred": "bearish_path",
           "primary_scenario_without_fred": "bounce_path",
           "risk_expansion_delta": 0.142,
-          "risk_expansion_with_fred": 0.6541,
-          "risk_expansion_without_fred": 0.5121
+          "risk_expansion_with_fred": 0.6562,
+          "risk_expansion_without_fred": 0.5142
         },
         "IWM": {
           "edge_status_changed": true,
@@ -1010,9 +1010,9 @@
           "primary_scenario_changed": false,
           "primary_scenario_with_fred": "bearish_path",
           "primary_scenario_without_fred": "bearish_path",
-          "risk_expansion_delta": 0.1421,
-          "risk_expansion_with_fred": 0.6636,
-          "risk_expansion_without_fred": 0.5215
+          "risk_expansion_delta": 0.142,
+          "risk_expansion_with_fred": 0.6656,
+          "risk_expansion_without_fred": 0.5236
         },
         "QQQ": {
           "edge_status_changed": true,
@@ -1024,9 +1024,9 @@
           "primary_scenario_changed": false,
           "primary_scenario_with_fred": "bearish_path",
           "primary_scenario_without_fred": "bearish_path",
-          "risk_expansion_delta": 0.142,
-          "risk_expansion_with_fred": 0.712,
-          "risk_expansion_without_fred": 0.57
+          "risk_expansion_delta": 0.1421,
+          "risk_expansion_with_fred": 0.7141,
+          "risk_expansion_without_fred": 0.572
         },
         "SPY": {
           "edge_status_changed": true,
@@ -1039,8 +1039,8 @@
           "primary_scenario_with_fred": "bounce_path",
           "primary_scenario_without_fred": "bounce_path",
           "risk_expansion_delta": 0.1421,
-          "risk_expansion_with_fred": 0.6612,
-          "risk_expansion_without_fred": 0.5191
+          "risk_expansion_with_fred": 0.6633,
+          "risk_expansion_without_fred": 0.5212
         }
       },
       "target_85_met_with_fred": true
@@ -1052,15 +1052,15 @@
     "fred_rate_limited": false,
     "fred_required": true,
     "fred_successful_series": [
-      "IG_OAS",
       "HY_OAS",
-      "BAA_SPREAD",
-      "DGS10",
       "DGS2",
       "DGS3MO",
-      "FINANCIAL_STRESS",
+      "IG_OAS",
+      "DGS10",
+      "DFII10",
+      "BAA_SPREAD",
       "RECESSION",
-      "DFII10"
+      "FINANCIAL_STRESS"
     ],
     "freshness_warning_message": "当前仍处于美股盘中或收盘确认前，尚未形成完整收盘数据。 当前盘中快照日期为 2026-12-07，最近完整收盘交易日为 2026-12-07；正式 baseline_v1 预测记录应等美东 16:30 后重新生成。",
     "gamma_available": false,
@@ -1070,9 +1070,6 @@
     "latest_market_date": "2026-12-07",
     "missing_data": true,
     "missing_key_sources": [
-      "finnhub_quote_SPY",
-      "finnhub_quote_QQQ",
-      "finnhub_quote_IWM",
       "finnhub_candle_SPY",
       "finnhub_candle_QQQ",
       "finnhub_candle_IWM",
@@ -1094,11 +1091,11 @@
     ],
     "news_event": {
       "available": true,
-      "event_detection_confidence": 75,
+      "event_detection_confidence": 76,
       "event_risk_level": "high",
       "headline_count": 40,
-      "last_update": "2026-12-08T06:49:08.630767+00:00",
-      "major_event_count": 6,
+      "last_update": "2026-12-08T07:16:27.525061+00:00",
+      "major_event_count": 5,
       "missing_reason": null,
       "news_direction": "risk_off",
       "news_event_partial": false,
@@ -1109,7 +1106,7 @@
     },
     "news_event_available": true,
     "news_event_event_risk_level": "high",
-    "news_event_major_count": 6,
+    "news_event_major_count": 5,
     "news_event_missing_reason": null,
     "news_event_narrative": "geopolitics_escalation_risk_off",
     "news_event_partial": false,
@@ -1159,7 +1156,7 @@
       "status": "failed"
     },
     "event_risk_level": "high",
-    "major_event_count": 6,
+    "major_event_count": 5,
     "market_narrative": {
       "affected_scenarios": [
         "bearish_path"
@@ -1179,7 +1176,7 @@
           "event_type": "geopolitical_risk_easing",
           "expected_market_direction": "risk_on",
           "headline": "China pledges to modernise factories as US trade truce nears expiry - Reuters",
-          "importance_score": 99,
+          "importance_score": 98,
           "published_at": "2026-12-08T00:47:09+00:00",
           "source": "Reuters"
         }
@@ -1192,6 +1189,18 @@
       "narrative_strength": 100,
       "summary": "地缘风险升级会提高尾部风险和风险扩散概率，尤其需要观察油价、VIX、美元和信用代理。",
       "supporting_headlines": [
+        {
+          "confidence": "high",
+          "detected_event_conditions": [
+            "geopolitical_risk_escalation"
+          ],
+          "event_type": "geopolitical_risk_escalation",
+          "expected_market_direction": "risk_off",
+          "headline": "Pentagon moves forward on 33 wind farm agreements it had held up - Reuters",
+          "importance_score": 100,
+          "published_at": "2026-12-07T22:47:28+00:00",
+          "source": "Reuters"
+        },
         {
           "confidence": "high",
           "detected_event_conditions": [
@@ -1227,30 +1236,6 @@
           "importance_score": 100,
           "published_at": "2026-12-07T18:53:45+00:00",
           "source": "Reuters"
-        },
-        {
-          "confidence": "medium",
-          "detected_event_conditions": [
-            "geopolitical_risk_escalation"
-          ],
-          "event_type": "geopolitical_risk_escalation",
-          "expected_market_direction": "risk_off",
-          "headline": "Ovintiv strikes $1.2 billion deal for CSV Midstream assets - Reuters",
-          "importance_score": 100,
-          "published_at": "2026-12-07T15:24:06+00:00",
-          "source": "Reuters"
-        },
-        {
-          "confidence": "medium",
-          "detected_event_conditions": [
-            "geopolitical_risk_escalation"
-          ],
-          "event_type": "geopolitical_risk_escalation",
-          "expected_market_direction": "risk_off",
-          "headline": "South Korean battery maker LGES resumes some production after cyberattack - Reuters",
-          "importance_score": 100,
-          "published_at": "2026-12-07T15:15:20+00:00",
-          "source": "Reuters"
         }
       ]
     },
@@ -1260,14 +1245,14 @@
       "direction": "supports_risk_expansion",
       "event_risk_level": "high",
       "macro_event_risk_flag": false,
-      "major_event_count": 6,
+      "major_event_count": 5,
       "not_a_trading_signal": true,
       "price_reaction_confirmed": true,
       "symbols": {
         "DIA": {
-          "after_primary_probability": 0.3375,
+          "after_primary_probability": 0.3377,
           "after_primary_scenario": "bearish_path",
-          "before_primary_probability": 0.2958,
+          "before_primary_probability": 0.2959,
           "before_primary_scenario": "bearish_path",
           "confirmation_delta": -6.5,
           "impact": "supports_primary",
@@ -1295,15 +1280,15 @@
             "risk_expansion_predictor": 0.0348,
             "trend_reversal_predictor": 0.0
           },
-          "primary_probability_delta": 0.0417,
+          "primary_probability_delta": 0.0418,
           "primary_scenario_changed": false,
           "reason": "risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay",
           "validation_type": "daily"
         },
         "IWM": {
-          "after_primary_probability": 0.3569,
+          "after_primary_probability": 0.357,
           "after_primary_scenario": "bearish_path",
-          "before_primary_probability": 0.3158,
+          "before_primary_probability": 0.3159,
           "before_primary_scenario": "bearish_path",
           "confirmation_delta": -6.5,
           "impact": "supports_primary",
@@ -1337,9 +1322,9 @@
           "validation_type": "daily"
         },
         "QQQ": {
-          "after_primary_probability": 0.4778,
+          "after_primary_probability": 0.4779,
           "after_primary_scenario": "bearish_path",
-          "before_primary_probability": 0.4409,
+          "before_primary_probability": 0.441,
           "before_primary_scenario": "bearish_path",
           "confirmation_delta": -6.5,
           "impact": "supports_primary",
@@ -1373,7 +1358,7 @@
           "validation_type": "daily"
         },
         "SPY": {
-          "after_primary_probability": 0.3327,
+          "after_primary_probability": 0.3328,
           "after_primary_scenario": "bearish_path",
           "before_primary_probability": 0.3141,
           "before_primary_scenario": "bounce_path",
@@ -1403,7 +1388,7 @@
             "risk_expansion_predictor": 0.0348,
             "trend_reversal_predictor": 0.0
           },
-          "primary_probability_delta": 0.0186,
+          "primary_probability_delta": 0.0187,
           "primary_scenario_changed": true,
           "reason": "risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay",
           "validation_type": "daily"
@@ -1415,7 +1400,7 @@
     "price_reaction_confirmation": {
       "asset_reaction_summary": {
         "avg_equity_1d_return": -0.0118,
-        "avg_equity_futures_1d_return": 0.0038,
+        "avg_equity_futures_1d_return": 0.0042,
         "confirmed_checks": [
           "股票ETF或股指期货下跌",
           "VIX 上升",
@@ -1431,7 +1416,7 @@
           "美元走强"
         ],
         "hyg_lqd_1d_relative_return": -0.0022,
-        "oil_proxy_1d_return": -0.0127,
+        "oil_proxy_1d_return": -0.0148,
         "oil_proxy_symbols_used": [
           "USO",
           "CL=F"
@@ -1589,12 +1574,12 @@
         "alert_status_by_type": {
           "Bottoming Setup Alert": {
             "alert_level": "NO_ALERT",
-            "alert_score": 7,
+            "alert_score": 8,
             "confidence": "low"
           },
           "Bounce Setup Alert": {
             "alert_level": "WATCH",
-            "alert_score": 48,
+            "alert_score": 49,
             "confidence": "low"
           },
           "Failed Bounce Alert": {
@@ -1604,7 +1589,7 @@
           },
           "Risk Expansion Alert": {
             "alert_level": "WARNING",
-            "alert_score": 63,
+            "alert_score": 64,
             "confidence": "medium"
           },
           "Trend Repair Alert": {
@@ -1615,8 +1600,8 @@
         },
         "alpha_v1_threshold_unchanged": 0.32534311,
         "confluence_level": "mixed",
-        "confluence_score": 49,
-        "daily_market_summary_shadow": "IWM shadow evidence: strongest alert is Failed Bounce Alert; confluence is mixed at 49/100. This evidence is for forecast validation and challenger comparison only.",
+        "confluence_score": 50,
+        "daily_market_summary_shadow": "IWM shadow evidence: strongest alert is Failed Bounce Alert; confluence is mixed at 50/100. This evidence is for forecast validation and challenger comparison only.",
         "does_not_override_baseline_v1": true,
         "does_not_rewrite_forecast_records": true,
         "dominant_path_shadow": "failed_bounce",
@@ -1960,11 +1945,11 @@
   "status_note": "当前仍处于美股盘中或收盘确认前，尚未形成完整收盘数据。 当前盘中快照日期为 2026-12-07，最近完整收盘交易日为 2026-12-07；正式 baseline_v1 预测记录应等美东 16:30 后重新生成。",
   "symbols": {
     "DIA": {
-      "analog_path_weight": 0.227,
+      "analog_path_weight": 0.2269,
       "as_of": "2026-12-07",
       "base_path_weight": 0.1799,
-      "bearish_path_weight": 0.3375,
-      "bounce_path_weight": 0.2556,
+      "bearish_path_weight": 0.3377,
+      "bounce_path_weight": 0.2555,
       "bounce_probability": 0.57070947,
       "confluence": {
         "conflicting_evidence": [
@@ -2024,9 +2009,9 @@
         ],
         "not_trading_advice": "This is forecast confirmation only, not a buy/sell/entry/exit or position-sizing recommendation.",
         "primary_label": "失败反抽情景",
-        "primary_probability": 0.3375,
+        "primary_probability": 0.3377,
         "primary_scenario": "bearish_path",
-        "probability_gap": 0.0819,
+        "probability_gap": 0.0822,
         "related_price_levels": {
           "primary_confirmation_level": {
             "confidence": "medium",
@@ -2061,7 +2046,7 @@
             "source_type": "price_structure"
           }
         },
-        "secondary_probability": 0.2556,
+        "secondary_probability": 0.2555,
         "secondary_scenario": "bounce_path",
         "strong_conclusion_allowed": false,
         "supporting_evidence": [
@@ -2104,7 +2089,7 @@
           {
             "detail": "primary-secondary gap 8.2%",
             "name": "主次路径差距可观察",
-            "score": 8.19,
+            "score": 8.22,
             "source": "scenario_gap"
           }
         ],
@@ -2216,10 +2201,10 @@
           "ig_oas_20d_change": 0.009999999999999898
         },
         "daily_market_brief": {
-          "brief": "Finnhub quote 504.42; news risk 20%; macro event risk flagged; rates pressure 31%.",
+          "brief": "Finnhub quote 504.42; news risk 25%; macro event risk flagged; rates pressure 31%.",
           "finnhub_quote_available": true,
           "macro_event_risk_flag": true,
-          "news_risk_score": 0.2,
+          "news_risk_score": 0.25,
           "rates_pressure_score": 0.3125628614006404,
           "symbol": "DIA"
         },
@@ -2286,12 +2271,12 @@
         "news": {
           "market_news_status": "available",
           "news_item_count": 40,
-          "news_risk_score": 0.2,
+          "news_risk_score": 0.25,
           "top_headlines": [
+            "Israel's Eisenkot seeks to expand support after announcing new government - Reuters",
             "US senator blasts Nvidia donation for Trump ballroom as 'pay-to-play scheme' - Reuters",
             "China's trade surplus hits record $1.16 trillion as AI demand powers exports - Reuters",
             "As shutdown approaches, US House and Senate split over how to keep federal agencies afloat - Reuters",
-            "Israel's Eisenkot seeks to expand support after announcing new government - Reuters",
             "China pledges to modernise factories as US trade truce nears expiry - Reuters"
           ]
         },
@@ -2380,7 +2365,7 @@
             "primary_scenario": "bearish_path",
             "primary_scenario_label": "风险路径",
             "primary_scenario_price": 493.32,
-            "probability_of_reaching_primary_price": 0.3375,
+            "probability_of_reaching_primary_price": 0.3377,
             "risk_scenario": "bearish_path",
             "risk_scenario_label": "风险路径",
             "risk_scenario_price": 493.32,
@@ -2401,7 +2386,7 @@
             "primary_scenario": "bearish_path",
             "primary_scenario_label": "风险路径",
             "primary_scenario_price": 500.83,
-            "probability_of_reaching_primary_price": 0.3375,
+            "probability_of_reaching_primary_price": 0.3377,
             "risk_scenario": "bearish_path",
             "risk_scenario_label": "风险路径",
             "risk_scenario_price": 500.83,
@@ -2422,7 +2407,7 @@
             "primary_scenario": "bearish_path",
             "primary_scenario_label": "风险路径",
             "primary_scenario_price": 491.04,
-            "probability_of_reaching_primary_price": 0.3375,
+            "probability_of_reaching_primary_price": 0.3377,
             "risk_scenario": "bearish_path",
             "risk_scenario_label": "风险路径",
             "risk_scenario_price": 491.04,
@@ -2443,7 +2428,7 @@
             "primary_scenario": "bearish_path",
             "primary_scenario_label": "风险路径",
             "primary_scenario_price": 505.51,
-            "probability_of_reaching_primary_price": 0.3375,
+            "probability_of_reaching_primary_price": 0.3377,
             "risk_scenario": "bearish_path",
             "risk_scenario_label": "风险路径",
             "risk_scenario_price": 505.51,
@@ -2464,7 +2449,7 @@
             "primary_scenario": "bearish_path",
             "primary_scenario_label": "风险路径",
             "primary_scenario_price": 503.62,
-            "probability_of_reaching_primary_price": 0.3375,
+            "probability_of_reaching_primary_price": 0.3377,
             "risk_scenario": "bearish_path",
             "risk_scenario_label": "风险路径",
             "risk_scenario_price": 503.62,
@@ -2485,7 +2470,7 @@
             "primary_scenario": "bearish_path",
             "primary_scenario_label": "风险路径",
             "primary_scenario_price": 506.01,
-            "probability_of_reaching_primary_price": 0.3375,
+            "probability_of_reaching_primary_price": 0.3377,
             "risk_scenario": "bearish_path",
             "risk_scenario_label": "风险路径",
             "risk_scenario_price": 506.01,
@@ -2505,7 +2490,7 @@
             "lower_confidence_price": 493.32,
             "not_guaranteed_forecast": true,
             "primary_scenario_price": 493.32,
-            "probability_of_reaching_primary_price": 0.3375,
+            "probability_of_reaching_primary_price": 0.3377,
             "risk_scenario_price": 493.32,
             "secondary_scenario_price": 508.09,
             "source": "simulated_path",
@@ -2519,7 +2504,7 @@
             "lower_confidence_price": 500.83,
             "not_guaranteed_forecast": true,
             "primary_scenario_price": 500.83,
-            "probability_of_reaching_primary_price": 0.3375,
+            "probability_of_reaching_primary_price": 0.3377,
             "risk_scenario_price": 500.83,
             "secondary_scenario_price": 503.75,
             "source": "simulated_path",
@@ -2533,7 +2518,7 @@
             "lower_confidence_price": 491.04,
             "not_guaranteed_forecast": true,
             "primary_scenario_price": 491.04,
-            "probability_of_reaching_primary_price": 0.3375,
+            "probability_of_reaching_primary_price": 0.3377,
             "risk_scenario_price": 491.04,
             "secondary_scenario_price": 531.65,
             "source": "simulated_path",
@@ -2547,7 +2532,7 @@
             "lower_confidence_price": 503.08,
             "not_guaranteed_forecast": true,
             "primary_scenario_price": 505.51,
-            "probability_of_reaching_primary_price": 0.3375,
+            "probability_of_reaching_primary_price": 0.3377,
             "risk_scenario_price": 505.51,
             "secondary_scenario_price": 506.01,
             "source": "simulated_path",
@@ -2561,7 +2546,7 @@
             "lower_confidence_price": 503.24,
             "not_guaranteed_forecast": true,
             "primary_scenario_price": 503.62,
-            "probability_of_reaching_primary_price": 0.3375,
+            "probability_of_reaching_primary_price": 0.3377,
             "risk_scenario_price": 503.62,
             "secondary_scenario_price": 506.92,
             "source": "simulated_path",
@@ -2575,7 +2560,7 @@
             "lower_confidence_price": 506.01,
             "not_guaranteed_forecast": true,
             "primary_scenario_price": 506.01,
-            "probability_of_reaching_primary_price": 0.3375,
+            "probability_of_reaching_primary_price": 0.3377,
             "risk_scenario_price": 506.01,
             "secondary_scenario_price": 548.35,
             "source": "simulated_path",
@@ -2679,10 +2664,10 @@
             "price": 495.8,
             "source": "price_structure"
           },
-          "primary_probability": 0.3375,
+          "primary_probability": 0.3377,
           "primary_scenario": "bearish_path",
-          "probability_gap": 0.0819,
-          "risk_probability": 0.227,
+          "probability_gap": 0.0822,
+          "risk_probability": 0.2269,
           "risk_scenario_activation_level": {
             "condition": "若价格跌破该价位，失败反抽 / 下跌延续路径开始接管。",
             "distance_from_current": -23.34,
@@ -2696,7 +2681,7 @@
             "price": 481.08,
             "source": "simulated_path"
           },
-          "secondary_probability": 0.2556,
+          "secondary_probability": 0.2555,
           "trend_reversal_confirmation_level": {
             "condition": "若价格突破该价位，趋势修复概率上升；仍需后续前向验证。",
             "distance_from_current": 20.02,
@@ -2729,11 +2714,11 @@
           "source": "price_structure",
           "status": "available"
         },
-        "primary_probability": 0.3375,
+        "primary_probability": 0.3377,
         "primary_scenario": "bearish_path",
-        "risk_probability": 0.227,
+        "risk_probability": 0.2269,
         "risk_scenario": "analog_average_path",
-        "secondary_probability": 0.2556,
+        "secondary_probability": 0.2555,
         "secondary_scenario": "bounce_path",
         "source_note": "Derived from existing simulated paths, recent price structure and realized-volatility bands.",
         "summary": {
@@ -3619,7 +3604,7 @@
           "flow_quality": 1.0,
           "internal_resonance": 0.6992,
           "options_quality": 0.92,
-          "predictor_consistency": 0.8217,
+          "predictor_consistency": 0.8196,
           "prior_confidence": 0.72,
           "signal_confirmation": 0.44
         },
@@ -3653,6 +3638,33 @@
               "IWM",
               "DIA",
               "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
+            ],
+            "confidence": "high",
+            "confidence_score": 77,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
+            "expected_market_direction": "risk_off",
+            "freshness_score": 80,
+            "headline": "Pentagon moves forward on 33 wind farm agreements it had held up - Reuters",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
+            "provider": "finnhub",
+            "published_at": "2026-12-07T22:47:28+00:00",
+            "source": "Reuters"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
               "HYG",
               "LQD",
               "USO",
@@ -3669,9 +3681,9 @@
             "event_type": "geopolitical_risk_easing",
             "expected_horizon": "1d-5d",
             "expected_market_direction": "risk_on",
-            "freshness_score": 86,
+            "freshness_score": 84,
             "headline": "China pledges to modernise factories as US trade truce nears expiry - Reuters",
-            "importance_score": 99,
+            "importance_score": 98,
             "narrative": "geopolitics_easing_risk_on",
             "provider": "finnhub",
             "published_at": "2026-12-08T00:47:09+00:00",
@@ -3689,14 +3701,14 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 77,
+            "confidence_score": 76,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 80,
+            "freshness_score": 79,
             "headline": "Hemp, Iran War, food stamps: what is in play as Congress weighs 'mega bill' to avert shutdown - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -3723,7 +3735,7 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 74,
+            "freshness_score": 73,
             "headline": "Bodies of foreigners killed in Barrick mine attack in Pakistan flown to Karachi - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -3750,66 +3762,12 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 71,
+            "freshness_score": 70,
             "headline": "More than 100 states sign declaration to uphold rules of war amid rising global violations - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
             "published_at": "2026-12-07T18:53:45+00:00",
-            "source": "Reuters"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "medium",
-            "confidence_score": 72,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 63,
-            "headline": "Ovintiv strikes $1.2 billion deal for CSV Midstream assets - Reuters",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-07T15:24:06+00:00",
-            "source": "Reuters"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "medium",
-            "confidence_score": 72,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 63,
-            "headline": "South Korean battery maker LGES resumes some production after cyberattack - Reuters",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-07T15:15:20+00:00",
             "source": "Reuters"
           }
         ],
@@ -3832,7 +3790,7 @@
               "event_type": "geopolitical_risk_easing",
               "expected_market_direction": "risk_on",
               "headline": "China pledges to modernise factories as US trade truce nears expiry - Reuters",
-              "importance_score": 99,
+              "importance_score": 98,
               "published_at": "2026-12-08T00:47:09+00:00",
               "source": "Reuters"
             }
@@ -3845,6 +3803,18 @@
           "narrative_strength": 100,
           "summary": "地缘风险升级会提高尾部风险和风险扩散概率，尤其需要观察油价、VIX、美元和信用代理。",
           "supporting_headlines": [
+            {
+              "confidence": "high",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
+              "headline": "Pentagon moves forward on 33 wind farm agreements it had held up - Reuters",
+              "importance_score": 100,
+              "published_at": "2026-12-07T22:47:28+00:00",
+              "source": "Reuters"
+            },
             {
               "confidence": "high",
               "detected_event_conditions": [
@@ -3880,38 +3850,14 @@
               "importance_score": 100,
               "published_at": "2026-12-07T18:53:45+00:00",
               "source": "Reuters"
-            },
-            {
-              "confidence": "medium",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "Ovintiv strikes $1.2 billion deal for CSV Midstream assets - Reuters",
-              "importance_score": 100,
-              "published_at": "2026-12-07T15:24:06+00:00",
-              "source": "Reuters"
-            },
-            {
-              "confidence": "medium",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "South Korean battery maker LGES resumes some production after cyberattack - Reuters",
-              "importance_score": 100,
-              "published_at": "2026-12-07T15:15:20+00:00",
-              "source": "Reuters"
             }
           ]
         },
         "news_direction": "risk_off",
         "prediction_logic_effect": {
-          "after_primary_probability": 0.3375,
+          "after_primary_probability": 0.3377,
           "after_primary_scenario": "bearish_path",
-          "before_primary_probability": 0.2958,
+          "before_primary_probability": 0.2959,
           "before_primary_scenario": "bearish_path",
           "confirmation_delta": -6.5,
           "impact": "supports_primary",
@@ -3939,7 +3885,7 @@
             "risk_expansion_predictor": 0.0348,
             "trend_reversal_predictor": 0.0
           },
-          "primary_probability_delta": 0.0417,
+          "primary_probability_delta": 0.0418,
           "primary_scenario_changed": false,
           "reason": "risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay",
           "validation_type": "daily"
@@ -3947,7 +3893,7 @@
         "price_reaction_confirmation": {
           "asset_reaction_summary": {
             "avg_equity_1d_return": -0.0118,
-            "avg_equity_futures_1d_return": 0.0038,
+            "avg_equity_futures_1d_return": 0.0042,
             "confirmed_checks": [
               "股票ETF或股指期货下跌",
               "VIX 上升",
@@ -3963,7 +3909,7 @@
               "美元走强"
             ],
             "hyg_lqd_1d_relative_return": -0.0022,
-            "oil_proxy_1d_return": -0.0127,
+            "oil_proxy_1d_return": -0.0148,
             "oil_proxy_symbols_used": [
               "USO",
               "CL=F"
@@ -4014,10 +3960,10 @@
         "基准情景：使用相似样本平均路径；所有路径都是概率情景，不是确定预测。"
       ],
       "path_weight_model": {
-        "analog_path_weight": 0.227,
+        "analog_path_weight": 0.2269,
         "base_path_weight": 0.1799,
-        "bearish_path_weight": 0.3375,
-        "bounce_path_weight": 0.2556,
+        "bearish_path_weight": 0.3377,
+        "bounce_path_weight": 0.2555,
         "low_confidence_simulation": true,
         "news_event_overlay_applied": true,
         "news_event_overlay_note": "risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay",
@@ -4043,12 +3989,12 @@
           "news_event_direction": "supports_risk_expansion",
           "news_event_macro_risk": 0.0,
           "news_event_price_confirmed": 1.0,
-          "news_risk": 0.2,
+          "news_risk": 0.25,
           "options_quality": 0.92,
           "options_stress": 0.6353,
           "panic_release": 0.4913,
           "rates_pressure": 0.3126,
-          "risk_expansion": 0.6541,
+          "risk_expansion": 0.6562,
           "signal_agreement": 0.63,
           "signal_confirmation": 0.44,
           "tail_risk": 0.6096,
@@ -5316,7 +5262,7 @@
           "failed_bounce_risk": 0.390690339576131,
           "historical_support": "supportive",
           "market_edge_status": "WEAK_EDGE",
-          "risk_expansion_probability": 0.6933,
+          "risk_expansion_probability": 0.6973,
           "trend_reversal_probability": 0.5629,
           "up_probability": 0.643316559011594
         },
@@ -5375,7 +5321,7 @@
           "failed_bounce_risk": 0.390690339576131,
           "historical_support": "supportive",
           "market_edge_status": "WEAK_EDGE",
-          "risk_expansion_probability": 0.6933,
+          "risk_expansion_probability": 0.6973,
           "trend_reversal_probability": 0.5629,
           "up_probability": 0.6686945275702141
         }
@@ -5476,7 +5422,7 @@
           "best_horizon": "20d-60d",
           "breadth_quality": 1.0,
           "breadth_risk": 0.4053,
-          "confidence": 0.7607,
+          "confidence": 0.7621,
           "credit_risk": 0.5355,
           "crowding_proxy_score": 0.1341,
           "failed_bounce_options_risk": 0.6046,
@@ -5502,8 +5448,8 @@
             "news_event_overlay:+0.035"
           ],
           "options_quality": 0.92,
-          "probability": 0.6889,
-          "risk_expansion_probability": 0.6889,
+          "probability": 0.691,
+          "risk_expansion_probability": 0.691,
           "tail_risk_score": 0.6096,
           "term_structure_state": "normal",
           "volatility_risk": 0.6353
@@ -5642,7 +5588,7 @@
           "best_horizon": "20d-60d",
           "breadth_quality": 1.0,
           "breadth_risk": 0.4053,
-          "confidence": 0.7607,
+          "confidence": 0.7621,
           "credit_risk": 0.5355,
           "crowding_proxy_score": 0.1341,
           "failed_bounce_options_risk": 0.6046,
@@ -5668,8 +5614,8 @@
             "news_event_overlay:+0.035"
           ],
           "options_quality": 0.92,
-          "probability": 0.6889,
-          "risk_expansion_probability": 0.6889,
+          "probability": 0.691,
+          "risk_expansion_probability": 0.691,
           "tail_risk_score": 0.6096,
           "term_structure_state": "normal",
           "volatility_risk": 0.6353
@@ -5729,21 +5675,21 @@
         {
           "name": "Bounce case",
           "name_cn": "反弹情景",
-          "probability_weight": 0.2556,
+          "probability_weight": 0.2555,
           "return_20d": 0.05398974047602576,
           "summary_cn": "如果 Alpha v1 信号继续有效，路径更接近历史上较好的反抽样本。"
         },
         {
           "name": "Bearish case",
           "name_cn": "失败反弹情景",
-          "probability_weight": 0.3375,
+          "probability_weight": 0.3377,
           "return_20d": -0.026535234305709345,
           "summary_cn": "如果波动和信用代理恶化，路径更接近历史上较差的一组样本。"
         },
         {
           "name": "Historical analog case",
           "name_cn": "历史相似情景",
-          "probability_weight": 0.227,
+          "probability_weight": 0.2269,
           "return_20d": 0.022953904927166403,
           "summary_cn": "只看最相似历史样本后的实际表现，不做确定性预测。"
         }
@@ -5754,15 +5700,15 @@
             "confidence": "low",
             "expected_horizon": "3d-10d",
             "label": "失败反抽情景",
-            "probability": 0.3375,
-            "reason": "Downside/Risk predictors 为 48%/65%，若波动率、信用或价格低点恶化，反抽会失败。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay.",
+            "probability": 0.3377,
+            "reason": "Downside/Risk predictors 为 48%/66%，若波动率、信用或价格低点恶化，反抽会失败。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay.",
             "scenario": "bearish_path"
           },
           {
             "confidence": "low",
             "expected_horizon": "10d-20d",
             "label": "反抽情景",
-            "probability": 0.2556,
+            "probability": 0.2555,
             "reason": "Bounce Predictor 51%，多源确认 44/100，20d/60d historical support 为 supportive。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay.",
             "scenario": "bounce_path"
           },
@@ -5770,7 +5716,7 @@
             "confidence": "low",
             "expected_horizon": "20d-60d",
             "label": "历史均值情景",
-            "probability": 0.227,
+            "probability": 0.2269,
             "reason": "历史相似样本质量 high，样本数 20，中期支持 supportive。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay.",
             "scenario": "analog_average_path"
           },
@@ -5790,12 +5736,12 @@
           "confidence": "low",
           "expected_horizon": "3d-10d",
           "label": "失败反抽情景",
-          "probability": 0.3375,
-          "reason": "Downside/Risk predictors 为 48%/65%，若波动率、信用或价格低点恶化，反抽会失败。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay.",
+          "probability": 0.3377,
+          "reason": "Downside/Risk predictors 为 48%/66%，若波动率、信用或价格低点恶化，反抽会失败。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay.",
           "scenario": "bearish_path"
         },
         "primary_scenario": "bearish_path",
-        "primary_secondary_gap": 0.0819,
+        "primary_secondary_gap": 0.0822,
         "primary_to_secondary_switch_conditions": [
           "VIX 与新闻方向背离",
           "HYG/LQD 转弱",
@@ -5804,15 +5750,15 @@
           "DIA 重新站上主路径确认价",
           "第二路径 bounce_path 获得多源确认"
         ],
-        "probability_gap": 0.0819,
+        "probability_gap": 0.0822,
         "ranking_note": "Scenario ranking includes a bounded News/Event overlay when a major event or macro calendar risk is detected. It is probabilistic, not deterministic.",
         "risk_scenario": "bearish_path",
-        "scenario_probability": 0.3375,
+        "scenario_probability": 0.3377,
         "secondary": {
           "confidence": "low",
           "expected_horizon": "10d-20d",
           "label": "反抽情景",
-          "probability": 0.2556,
+          "probability": 0.2555,
           "reason": "Bounce Predictor 51%，多源确认 44/100，20d/60d historical support 为 supportive。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay.",
           "scenario": "bounce_path"
         },
@@ -5829,16 +5775,16 @@
           "confidence": "low",
           "expected_horizon": "20d-60d",
           "label": "历史均值情景",
-          "probability": 0.227,
+          "probability": 0.2269,
           "reason": "历史相似样本质量 high，样本数 20，中期支持 supportive。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay.",
           "scenario": "analog_average_path"
         }
       },
       "scenario_weights": {
         "base_scenario": 0.1799,
-        "bearish_scenario": 0.3375,
-        "bounce_scenario": 0.2556,
-        "historical_analog_average": 0.227
+        "bearish_scenario": 0.3377,
+        "bounce_scenario": 0.2555,
+        "historical_analog_average": 0.2269
       },
       "shadow_evidence_v1": {
         "alert_status_by_type": {
@@ -6113,7 +6059,7 @@
       "analog_path_weight": 0.2346,
       "as_of": "2026-12-07",
       "base_path_weight": 0.1885,
-      "bearish_path_weight": 0.3569,
+      "bearish_path_weight": 0.357,
       "bounce_path_weight": 0.2199,
       "bounce_probability": 0.40434541,
       "confluence": {
@@ -6156,8 +6102,8 @@
           }
         ],
         "confluence_level": "mixed",
-        "confluence_score": 49,
-        "confluence_summary": "IWM 当前多源共振为 mixed（49/100），主导路径为 failed_bounce。支持来自 signal_confirmation、signal_confirmation、signal_confirmation、price；冲突来自 signal_confirmation、signal_confirmation、signal_confirmation；仍缺 options、options、flow。",
+        "confluence_score": 50,
+        "confluence_summary": "IWM 当前多源共振为 mixed（50/100），主导路径为 failed_bounce。支持来自 signal_confirmation、signal_confirmation、signal_confirmation、price；冲突来自 signal_confirmation、signal_confirmation、signal_confirmation；仍缺 options、options、flow。",
         "dominant_path": "failed_bounce",
         "edge_status": "{'market_edge_status': 'RISK_WARNING', 'has_usable_prediction_edge_today': False, 'conditions': {'data_completeness_ge_80': True, 'signal_confirmation_ge_70': False, 'historical_analog_not_conflicting': True, 'confidence_score_ge_65': False, 'current_regime_identified': True, 'macro_event_risk_not_high': False, 'credit_volatility_no_strong_conflict': True, 'market_internals_not_surface_only': True, 'options_structure_not_missing': True, 'flow_proxy_not_conflicting': True}, 'passed_conditions': 7, 'summary': '重大 risk-off 新闻已被价格反应确认，风险路径权重上升；这不是交易建议。', 'no_edge_note': '', 'risk_warning': True}",
         "key_conflict_count": 2,
@@ -6180,9 +6126,9 @@
         ],
         "not_trading_advice": "This is forecast confirmation only, not a buy/sell/entry/exit or position-sizing recommendation.",
         "primary_label": "失败反抽情景",
-        "primary_probability": 0.3569,
+        "primary_probability": 0.357,
         "primary_scenario": "bearish_path",
-        "probability_gap": 0.1223,
+        "probability_gap": 0.1224,
         "related_price_levels": {
           "primary_confirmation_level": {
             "confidence": "medium",
@@ -6248,7 +6194,7 @@
           {
             "detail": "primary-secondary gap 12.2%",
             "name": "主次路径差距可观察",
-            "score": 12.23,
+            "score": 12.24,
             "source": "scenario_gap"
           },
           {
@@ -6378,21 +6324,21 @@
           "ig_oas_20d_change": 0.009999999999999898
         },
         "daily_market_brief": {
-          "brief": "Finnhub quote unavailable; news risk 20%; macro event risk flagged; rates pressure 31%.",
-          "finnhub_quote_available": false,
+          "brief": "Finnhub quote 271.44; news risk 25%; macro event risk flagged; rates pressure 31%.",
+          "finnhub_quote_available": true,
           "macro_event_risk_flag": true,
-          "news_risk_score": 0.2,
+          "news_risk_score": 0.25,
           "rates_pressure_score": 0.3125628614006404,
           "symbol": "IWM"
         },
         "finnhub": {
           "candle_status": "failed",
           "news_sentiment_status": "failed",
-          "quote_change_percent": null,
-          "quote_previous_close": null,
-          "quote_price": null,
+          "quote_change_percent": -1.5809,
+          "quote_previous_close": 275.8,
+          "quote_price": 271.44,
           "quote_source": "finnhub",
-          "quote_status": "rate_limited",
+          "quote_status": "available",
           "sentiment_score": null
         },
         "flow_positioning_proxy": {
@@ -6448,12 +6394,12 @@
         "news": {
           "market_news_status": "available",
           "news_item_count": 40,
-          "news_risk_score": 0.2,
+          "news_risk_score": 0.25,
           "top_headlines": [
+            "Israel's Eisenkot seeks to expand support after announcing new government - Reuters",
             "US senator blasts Nvidia donation for Trump ballroom as 'pay-to-play scheme' - Reuters",
             "China's trade surplus hits record $1.16 trillion as AI demand powers exports - Reuters",
             "As shutdown approaches, US House and Senate split over how to keep federal agencies afloat - Reuters",
-            "Israel's Eisenkot seeks to expand support after announcing new government - Reuters",
             "China pledges to modernise factories as US trade truce nears expiry - Reuters"
           ]
         },
@@ -6542,7 +6488,7 @@
             "primary_scenario": "bearish_path",
             "primary_scenario_label": "风险路径",
             "primary_scenario_price": 266.09,
-            "probability_of_reaching_primary_price": 0.3569,
+            "probability_of_reaching_primary_price": 0.357,
             "risk_scenario": "bearish_path",
             "risk_scenario_label": "风险路径",
             "risk_scenario_price": 266.09,
@@ -6563,7 +6509,7 @@
             "primary_scenario": "bearish_path",
             "primary_scenario_label": "风险路径",
             "primary_scenario_price": 267.75,
-            "probability_of_reaching_primary_price": 0.3569,
+            "probability_of_reaching_primary_price": 0.357,
             "risk_scenario": "bearish_path",
             "risk_scenario_label": "风险路径",
             "risk_scenario_price": 267.75,
@@ -6584,7 +6530,7 @@
             "primary_scenario": "bearish_path",
             "primary_scenario_label": "风险路径",
             "primary_scenario_price": 253.17,
-            "probability_of_reaching_primary_price": 0.3569,
+            "probability_of_reaching_primary_price": 0.357,
             "risk_scenario": "bearish_path",
             "risk_scenario_label": "风险路径",
             "risk_scenario_price": 253.17,
@@ -6605,7 +6551,7 @@
             "primary_scenario": "bearish_path",
             "primary_scenario_label": "风险路径",
             "primary_scenario_price": 266.72,
-            "probability_of_reaching_primary_price": 0.3569,
+            "probability_of_reaching_primary_price": 0.357,
             "risk_scenario": "bearish_path",
             "risk_scenario_label": "风险路径",
             "risk_scenario_price": 266.72,
@@ -6626,7 +6572,7 @@
             "primary_scenario": "bearish_path",
             "primary_scenario_label": "风险路径",
             "primary_scenario_price": 267.5,
-            "probability_of_reaching_primary_price": 0.3569,
+            "probability_of_reaching_primary_price": 0.357,
             "risk_scenario": "bearish_path",
             "risk_scenario_label": "风险路径",
             "risk_scenario_price": 267.5,
@@ -6647,7 +6593,7 @@
             "primary_scenario": "bearish_path",
             "primary_scenario_label": "风险路径",
             "primary_scenario_price": 245.47,
-            "probability_of_reaching_primary_price": 0.3569,
+            "probability_of_reaching_primary_price": 0.357,
             "risk_scenario": "bearish_path",
             "risk_scenario_label": "风险路径",
             "risk_scenario_price": 245.47,
@@ -6667,7 +6613,7 @@
             "lower_confidence_price": 266.09,
             "not_guaranteed_forecast": true,
             "primary_scenario_price": 266.09,
-            "probability_of_reaching_primary_price": 0.3569,
+            "probability_of_reaching_primary_price": 0.357,
             "risk_scenario_price": 266.09,
             "secondary_scenario_price": 273.13,
             "source": "simulated_path",
@@ -6681,7 +6627,7 @@
             "lower_confidence_price": 267.75,
             "not_guaranteed_forecast": true,
             "primary_scenario_price": 267.75,
-            "probability_of_reaching_primary_price": 0.3569,
+            "probability_of_reaching_primary_price": 0.357,
             "risk_scenario_price": 267.75,
             "secondary_scenario_price": 270.28,
             "source": "simulated_path",
@@ -6695,7 +6641,7 @@
             "lower_confidence_price": 253.17,
             "not_guaranteed_forecast": true,
             "primary_scenario_price": 253.17,
-            "probability_of_reaching_primary_price": 0.3569,
+            "probability_of_reaching_primary_price": 0.357,
             "risk_scenario_price": 253.17,
             "secondary_scenario_price": 274.71,
             "source": "simulated_path",
@@ -6709,7 +6655,7 @@
             "lower_confidence_price": 266.72,
             "not_guaranteed_forecast": true,
             "primary_scenario_price": 266.72,
-            "probability_of_reaching_primary_price": 0.3569,
+            "probability_of_reaching_primary_price": 0.357,
             "risk_scenario_price": 266.72,
             "secondary_scenario_price": 270.99,
             "source": "simulated_path",
@@ -6723,7 +6669,7 @@
             "lower_confidence_price": 267.5,
             "not_guaranteed_forecast": true,
             "primary_scenario_price": 267.5,
-            "probability_of_reaching_primary_price": 0.3569,
+            "probability_of_reaching_primary_price": 0.357,
             "risk_scenario_price": 267.5,
             "secondary_scenario_price": 271.67,
             "source": "simulated_path",
@@ -6737,7 +6683,7 @@
             "lower_confidence_price": 245.47,
             "not_guaranteed_forecast": true,
             "primary_scenario_price": 245.47,
-            "probability_of_reaching_primary_price": 0.3569,
+            "probability_of_reaching_primary_price": 0.357,
             "risk_scenario_price": 245.47,
             "secondary_scenario_price": 275.61,
             "source": "simulated_path",
@@ -6841,9 +6787,9 @@
             "price": 265.74,
             "source": "confluence"
           },
-          "primary_probability": 0.3569,
+          "primary_probability": 0.357,
           "primary_scenario": "bearish_path",
-          "probability_gap": 0.1223,
+          "probability_gap": 0.1224,
           "risk_probability": 0.2199,
           "risk_scenario_activation_level": {
             "condition": "若价格跌破该价位，失败反抽 / 下跌延续路径开始接管。",
@@ -6891,7 +6837,7 @@
           "source": "price_structure",
           "status": "available"
         },
-        "primary_probability": 0.3569,
+        "primary_probability": 0.357,
         "primary_scenario": "bearish_path",
         "risk_probability": 0.2199,
         "risk_scenario": "bounce_path",
@@ -7177,7 +7123,7 @@
               "IWM"
             ],
             "alert_level": "WARNING",
-            "alert_score": 63,
+            "alert_score": 64,
             "alert_type": "Risk Expansion Alert",
             "confidence": "medium",
             "conflicting_evidence": [],
@@ -7274,7 +7220,7 @@
               "IWM"
             ],
             "alert_level": "WATCH",
-            "alert_score": 48,
+            "alert_score": 49,
             "alert_type": "Bounce Setup Alert",
             "confidence": "low",
             "conflicting_evidence": [
@@ -7446,7 +7392,7 @@
               "IWM"
             ],
             "alert_level": "NO_ALERT",
-            "alert_score": 7,
+            "alert_score": 8,
             "alert_type": "Bottoming Setup Alert",
             "confidence": "low",
             "conflicting_evidence": [
@@ -7780,7 +7726,7 @@
           "flow_quality": 1.0,
           "internal_resonance": 0.4959,
           "options_quality": 0.92,
-          "predictor_consistency": 0.7197,
+          "predictor_consistency": 0.7177,
           "prior_confidence": 0.68,
           "signal_confirmation": 0.44
         },
@@ -7815,6 +7761,33 @@
               "IWM",
               "DIA",
               "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
+            ],
+            "confidence": "high",
+            "confidence_score": 77,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
+            "expected_market_direction": "risk_off",
+            "freshness_score": 80,
+            "headline": "Pentagon moves forward on 33 wind farm agreements it had held up - Reuters",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
+            "provider": "finnhub",
+            "published_at": "2026-12-07T22:47:28+00:00",
+            "source": "Reuters"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
               "HYG",
               "LQD",
               "USO",
@@ -7831,9 +7804,9 @@
             "event_type": "geopolitical_risk_easing",
             "expected_horizon": "1d-5d",
             "expected_market_direction": "risk_on",
-            "freshness_score": 86,
+            "freshness_score": 84,
             "headline": "China pledges to modernise factories as US trade truce nears expiry - Reuters",
-            "importance_score": 99,
+            "importance_score": 98,
             "narrative": "geopolitics_easing_risk_on",
             "provider": "finnhub",
             "published_at": "2026-12-08T00:47:09+00:00",
@@ -7851,14 +7824,14 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 77,
+            "confidence_score": 76,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 80,
+            "freshness_score": 79,
             "headline": "Hemp, Iran War, food stamps: what is in play as Congress weighs 'mega bill' to avert shutdown - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -7885,7 +7858,7 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 74,
+            "freshness_score": 73,
             "headline": "Bodies of foreigners killed in Barrick mine attack in Pakistan flown to Karachi - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -7912,66 +7885,12 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 71,
+            "freshness_score": 70,
             "headline": "More than 100 states sign declaration to uphold rules of war amid rising global violations - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
             "published_at": "2026-12-07T18:53:45+00:00",
-            "source": "Reuters"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "medium",
-            "confidence_score": 72,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 63,
-            "headline": "Ovintiv strikes $1.2 billion deal for CSV Midstream assets - Reuters",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-07T15:24:06+00:00",
-            "source": "Reuters"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "medium",
-            "confidence_score": 72,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 63,
-            "headline": "South Korean battery maker LGES resumes some production after cyberattack - Reuters",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-07T15:15:20+00:00",
             "source": "Reuters"
           }
         ],
@@ -7994,7 +7913,7 @@
               "event_type": "geopolitical_risk_easing",
               "expected_market_direction": "risk_on",
               "headline": "China pledges to modernise factories as US trade truce nears expiry - Reuters",
-              "importance_score": 99,
+              "importance_score": 98,
               "published_at": "2026-12-08T00:47:09+00:00",
               "source": "Reuters"
             }
@@ -8007,6 +7926,18 @@
           "narrative_strength": 100,
           "summary": "地缘风险升级会提高尾部风险和风险扩散概率，尤其需要观察油价、VIX、美元和信用代理。",
           "supporting_headlines": [
+            {
+              "confidence": "high",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
+              "headline": "Pentagon moves forward on 33 wind farm agreements it had held up - Reuters",
+              "importance_score": 100,
+              "published_at": "2026-12-07T22:47:28+00:00",
+              "source": "Reuters"
+            },
             {
               "confidence": "high",
               "detected_event_conditions": [
@@ -8042,38 +7973,14 @@
               "importance_score": 100,
               "published_at": "2026-12-07T18:53:45+00:00",
               "source": "Reuters"
-            },
-            {
-              "confidence": "medium",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "Ovintiv strikes $1.2 billion deal for CSV Midstream assets - Reuters",
-              "importance_score": 100,
-              "published_at": "2026-12-07T15:24:06+00:00",
-              "source": "Reuters"
-            },
-            {
-              "confidence": "medium",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "South Korean battery maker LGES resumes some production after cyberattack - Reuters",
-              "importance_score": 100,
-              "published_at": "2026-12-07T15:15:20+00:00",
-              "source": "Reuters"
             }
           ]
         },
         "news_direction": "risk_off",
         "prediction_logic_effect": {
-          "after_primary_probability": 0.3569,
+          "after_primary_probability": 0.357,
           "after_primary_scenario": "bearish_path",
-          "before_primary_probability": 0.3158,
+          "before_primary_probability": 0.3159,
           "before_primary_scenario": "bearish_path",
           "confirmation_delta": -6.5,
           "impact": "supports_primary",
@@ -8109,7 +8016,7 @@
         "price_reaction_confirmation": {
           "asset_reaction_summary": {
             "avg_equity_1d_return": -0.0118,
-            "avg_equity_futures_1d_return": 0.0038,
+            "avg_equity_futures_1d_return": 0.0042,
             "confirmed_checks": [
               "股票ETF或股指期货下跌",
               "VIX 上升",
@@ -8125,7 +8032,7 @@
               "美元走强"
             ],
             "hyg_lqd_1d_relative_return": -0.0022,
-            "oil_proxy_1d_return": -0.0127,
+            "oil_proxy_1d_return": -0.0148,
             "oil_proxy_symbols_used": [
               "USO",
               "CL=F"
@@ -8178,7 +8085,7 @@
       "path_weight_model": {
         "analog_path_weight": 0.2346,
         "base_path_weight": 0.1885,
-        "bearish_path_weight": 0.3569,
+        "bearish_path_weight": 0.357,
         "bounce_path_weight": 0.2199,
         "low_confidence_simulation": true,
         "news_event_overlay_applied": true,
@@ -8205,12 +8112,12 @@
           "news_event_direction": "supports_risk_expansion",
           "news_event_macro_risk": 0.0,
           "news_event_price_confirmed": 1.0,
-          "news_risk": 0.2,
+          "news_risk": 0.25,
           "options_quality": 0.92,
           "options_stress": 0.6353,
           "panic_release": 0.4913,
           "rates_pressure": 0.3126,
-          "risk_expansion": 0.6636,
+          "risk_expansion": 0.6656,
           "signal_agreement": 0.54,
           "signal_confirmation": 0.44,
           "tail_risk": 0.6096,
@@ -9478,7 +9385,7 @@
           "failed_bounce_risk": 0.5550947337449325,
           "historical_support": "supportive",
           "market_edge_status": "WEAK_EDGE",
-          "risk_expansion_probability": 0.7095,
+          "risk_expansion_probability": 0.7135,
           "trend_reversal_probability": 0.4464,
           "up_probability": 0.5839045344788403
         },
@@ -9537,7 +9444,7 @@
           "failed_bounce_risk": 0.5550947337449325,
           "historical_support": "supportive",
           "market_edge_status": "WEAK_EDGE",
-          "risk_expansion_probability": 0.7095,
+          "risk_expansion_probability": 0.7135,
           "trend_reversal_probability": 0.4464,
           "up_probability": 0.587736770891717
         }
@@ -9638,7 +9545,7 @@
           "best_horizon": "20d-60d",
           "breadth_quality": 0.64,
           "breadth_risk": 0.447,
-          "confidence": 0.7663,
+          "confidence": 0.7677,
           "credit_risk": 0.5355,
           "crowding_proxy_score": 0.0981,
           "failed_bounce_options_risk": 0.6046,
@@ -9664,8 +9571,8 @@
             "news_event_overlay:+0.035"
           ],
           "options_quality": 0.92,
-          "probability": 0.6984,
-          "risk_expansion_probability": 0.6984,
+          "probability": 0.7004,
+          "risk_expansion_probability": 0.7004,
           "tail_risk_score": 0.6096,
           "term_structure_state": "normal",
           "volatility_risk": 0.6353
@@ -9804,7 +9711,7 @@
           "best_horizon": "20d-60d",
           "breadth_quality": 0.64,
           "breadth_risk": 0.447,
-          "confidence": 0.7663,
+          "confidence": 0.7677,
           "credit_risk": 0.5355,
           "crowding_proxy_score": 0.0981,
           "failed_bounce_options_risk": 0.6046,
@@ -9830,8 +9737,8 @@
             "news_event_overlay:+0.035"
           ],
           "options_quality": 0.92,
-          "probability": 0.6984,
-          "risk_expansion_probability": 0.6984,
+          "probability": 0.7004,
+          "risk_expansion_probability": 0.7004,
           "tail_risk_score": 0.6096,
           "term_structure_state": "normal",
           "volatility_risk": 0.6353
@@ -9898,7 +9805,7 @@
         {
           "name": "Bearish case",
           "name_cn": "失败反弹情景",
-          "probability_weight": 0.3569,
+          "probability_weight": 0.357,
           "return_20d": -0.0673142362578204,
           "summary_cn": "如果波动和信用代理恶化，路径更接近历史上较差的一组样本。"
         },
@@ -9916,8 +9823,8 @@
             "confidence": "low",
             "expected_horizon": "3d-10d",
             "label": "失败反抽情景",
-            "probability": 0.3569,
-            "reason": "Downside/Risk predictors 为 51%/66%，若波动率、信用或价格低点恶化，反抽会失败。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay.",
+            "probability": 0.357,
+            "reason": "Downside/Risk predictors 为 51%/67%，若波动率、信用或价格低点恶化，反抽会失败。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay.",
             "scenario": "bearish_path"
           },
           {
@@ -9952,12 +9859,12 @@
           "confidence": "low",
           "expected_horizon": "3d-10d",
           "label": "失败反抽情景",
-          "probability": 0.3569,
-          "reason": "Downside/Risk predictors 为 51%/66%，若波动率、信用或价格低点恶化，反抽会失败。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay.",
+          "probability": 0.357,
+          "reason": "Downside/Risk predictors 为 51%/67%，若波动率、信用或价格低点恶化，反抽会失败。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay.",
           "scenario": "bearish_path"
         },
         "primary_scenario": "bearish_path",
-        "primary_secondary_gap": 0.1223,
+        "primary_secondary_gap": 0.1224,
         "primary_to_secondary_switch_conditions": [
           "VIX 与新闻方向背离",
           "HYG/LQD 转弱",
@@ -9966,10 +9873,10 @@
           "IWM 重新站上主路径确认价",
           "第二路径 analog_average_path 获得多源确认"
         ],
-        "probability_gap": 0.1223,
+        "probability_gap": 0.1224,
         "ranking_note": "Scenario ranking includes a bounded News/Event overlay when a major event or macro calendar risk is detected. It is probabilistic, not deterministic.",
         "risk_scenario": "bearish_path",
-        "scenario_probability": 0.3569,
+        "scenario_probability": 0.357,
         "secondary": {
           "confidence": "low",
           "expected_horizon": "20d-60d",
@@ -9998,7 +9905,7 @@
       },
       "scenario_weights": {
         "base_scenario": 0.1885,
-        "bearish_scenario": 0.3569,
+        "bearish_scenario": 0.357,
         "bounce_scenario": 0.2199,
         "historical_analog_average": 0.2346
       },
@@ -10006,12 +9913,12 @@
         "alert_status_by_type": {
           "Bottoming Setup Alert": {
             "alert_level": "NO_ALERT",
-            "alert_score": 7,
+            "alert_score": 8,
             "confidence": "low"
           },
           "Bounce Setup Alert": {
             "alert_level": "WATCH",
-            "alert_score": 48,
+            "alert_score": 49,
             "confidence": "low"
           },
           "Failed Bounce Alert": {
@@ -10021,7 +9928,7 @@
           },
           "Risk Expansion Alert": {
             "alert_level": "WARNING",
-            "alert_score": 63,
+            "alert_score": 64,
             "confidence": "medium"
           },
           "Trend Repair Alert": {
@@ -10032,8 +9939,8 @@
         },
         "alpha_v1_threshold_unchanged": 0.32534311,
         "confluence_level": "mixed",
-        "confluence_score": 49,
-        "daily_market_summary_shadow": "IWM shadow evidence: strongest alert is Failed Bounce Alert; confluence is mixed at 49/100. This evidence is for forecast validation and challenger comparison only.",
+        "confluence_score": 50,
+        "daily_market_summary_shadow": "IWM shadow evidence: strongest alert is Failed Bounce Alert; confluence is mixed at 50/100. This evidence is for forecast validation and challenger comparison only.",
         "does_not_override_baseline_v1": true,
         "does_not_rewrite_forecast_records": true,
         "dominant_path_shadow": "failed_bounce",
@@ -10277,11 +10184,11 @@
       "trend_reversal_probability": 0.3767226338432834
     },
     "QQQ": {
-      "analog_path_weight": 0.2008,
+      "analog_path_weight": 0.2007,
       "as_of": "2026-12-07",
       "base_path_weight": 0.1876,
-      "bearish_path_weight": 0.4778,
-      "bounce_path_weight": 0.1338,
+      "bearish_path_weight": 0.4779,
+      "bounce_path_weight": 0.1337,
       "bounce_probability": 0.38471703,
       "confluence": {
         "conflicting_evidence": [
@@ -10377,9 +10284,9 @@
         ],
         "not_trading_advice": "This is forecast confirmation only, not a buy/sell/entry/exit or position-sizing recommendation.",
         "primary_label": "失败反抽情景",
-        "primary_probability": 0.4778,
+        "primary_probability": 0.4779,
         "primary_scenario": "bearish_path",
-        "probability_gap": 0.277,
+        "probability_gap": 0.2772,
         "related_price_levels": {
           "primary_confirmation_level": {
             "confidence": "medium",
@@ -10414,7 +10321,7 @@
             "source_type": "price_structure"
           }
         },
-        "secondary_probability": 0.2008,
+        "secondary_probability": 0.2007,
         "secondary_scenario": "analog_average_path",
         "strong_conclusion_allowed": false,
         "supporting_evidence": [
@@ -10445,7 +10352,7 @@
           {
             "detail": "primary-secondary gap 27.7%",
             "name": "主次路径差距可观察",
-            "score": 27.7,
+            "score": 27.72,
             "source": "scenario_gap"
           },
           {
@@ -10563,21 +10470,21 @@
           "ig_oas_20d_change": 0.009999999999999898
         },
         "daily_market_brief": {
-          "brief": "Finnhub quote unavailable; news risk 20%; macro event risk flagged; rates pressure 31%.",
-          "finnhub_quote_available": false,
+          "brief": "Finnhub quote 644.16; news risk 25%; macro event risk flagged; rates pressure 31%.",
+          "finnhub_quote_available": true,
           "macro_event_risk_flag": true,
-          "news_risk_score": 0.2,
+          "news_risk_score": 0.25,
           "rates_pressure_score": 0.3125628614006404,
           "symbol": "QQQ"
         },
         "finnhub": {
           "candle_status": "failed",
           "news_sentiment_status": "failed",
-          "quote_change_percent": null,
-          "quote_previous_close": null,
-          "quote_price": null,
+          "quote_change_percent": -1.5663,
+          "quote_previous_close": 654.41,
+          "quote_price": 644.16,
           "quote_source": "finnhub",
-          "quote_status": "rate_limited",
+          "quote_status": "available",
           "sentiment_score": null
         },
         "flow_positioning_proxy": {
@@ -10633,12 +10540,12 @@
         "news": {
           "market_news_status": "available",
           "news_item_count": 40,
-          "news_risk_score": 0.2,
+          "news_risk_score": 0.25,
           "top_headlines": [
+            "Israel's Eisenkot seeks to expand support after announcing new government - Reuters",
             "US senator blasts Nvidia donation for Trump ballroom as 'pay-to-play scheme' - Reuters",
             "China's trade surplus hits record $1.16 trillion as AI demand powers exports - Reuters",
             "As shutdown approaches, US House and Senate split over how to keep federal agencies afloat - Reuters",
-            "Israel's Eisenkot seeks to expand support after announcing new government - Reuters",
             "China pledges to modernise factories as US trade truce nears expiry - Reuters"
           ]
         },
@@ -10727,7 +10634,7 @@
             "primary_scenario": "bearish_path",
             "primary_scenario_label": "风险路径",
             "primary_scenario_price": 637.75,
-            "probability_of_reaching_primary_price": 0.4778,
+            "probability_of_reaching_primary_price": 0.4779,
             "risk_scenario": "bearish_path",
             "risk_scenario_label": "风险路径",
             "risk_scenario_price": 637.75,
@@ -10748,7 +10655,7 @@
             "primary_scenario": "bearish_path",
             "primary_scenario_label": "风险路径",
             "primary_scenario_price": 641.45,
-            "probability_of_reaching_primary_price": 0.4778,
+            "probability_of_reaching_primary_price": 0.4779,
             "risk_scenario": "bearish_path",
             "risk_scenario_label": "风险路径",
             "risk_scenario_price": 641.45,
@@ -10769,7 +10676,7 @@
             "primary_scenario": "bearish_path",
             "primary_scenario_label": "风险路径",
             "primary_scenario_price": 598.72,
-            "probability_of_reaching_primary_price": 0.4778,
+            "probability_of_reaching_primary_price": 0.4779,
             "risk_scenario": "bearish_path",
             "risk_scenario_label": "风险路径",
             "risk_scenario_price": 598.72,
@@ -10790,7 +10697,7 @@
             "primary_scenario": "bearish_path",
             "primary_scenario_label": "风险路径",
             "primary_scenario_price": 651.2,
-            "probability_of_reaching_primary_price": 0.4778,
+            "probability_of_reaching_primary_price": 0.4779,
             "risk_scenario": "bearish_path",
             "risk_scenario_label": "风险路径",
             "risk_scenario_price": 651.2,
@@ -10811,7 +10718,7 @@
             "primary_scenario": "bearish_path",
             "primary_scenario_label": "风险路径",
             "primary_scenario_price": 658.9,
-            "probability_of_reaching_primary_price": 0.4778,
+            "probability_of_reaching_primary_price": 0.4779,
             "risk_scenario": "bearish_path",
             "risk_scenario_label": "风险路径",
             "risk_scenario_price": 658.9,
@@ -10832,7 +10739,7 @@
             "primary_scenario": "bearish_path",
             "primary_scenario_label": "风险路径",
             "primary_scenario_price": 640.31,
-            "probability_of_reaching_primary_price": 0.4778,
+            "probability_of_reaching_primary_price": 0.4779,
             "risk_scenario": "bearish_path",
             "risk_scenario_label": "风险路径",
             "risk_scenario_price": 640.31,
@@ -10852,7 +10759,7 @@
             "lower_confidence_price": 637.75,
             "not_guaranteed_forecast": true,
             "primary_scenario_price": 637.75,
-            "probability_of_reaching_primary_price": 0.4778,
+            "probability_of_reaching_primary_price": 0.4779,
             "risk_scenario_price": 637.75,
             "secondary_scenario_price": 650.86,
             "source": "simulated_path",
@@ -10866,7 +10773,7 @@
             "lower_confidence_price": 641.45,
             "not_guaranteed_forecast": true,
             "primary_scenario_price": 641.45,
-            "probability_of_reaching_primary_price": 0.4778,
+            "probability_of_reaching_primary_price": 0.4779,
             "risk_scenario_price": 641.45,
             "secondary_scenario_price": 643.39,
             "source": "simulated_path",
@@ -10880,7 +10787,7 @@
             "lower_confidence_price": 598.72,
             "not_guaranteed_forecast": true,
             "primary_scenario_price": 598.72,
-            "probability_of_reaching_primary_price": 0.4778,
+            "probability_of_reaching_primary_price": 0.4779,
             "risk_scenario_price": 598.72,
             "secondary_scenario_price": 648.68,
             "source": "simulated_path",
@@ -10894,7 +10801,7 @@
             "lower_confidence_price": 649.1,
             "not_guaranteed_forecast": true,
             "primary_scenario_price": 651.2,
-            "probability_of_reaching_primary_price": 0.4778,
+            "probability_of_reaching_primary_price": 0.4779,
             "risk_scenario_price": 651.2,
             "secondary_scenario_price": 649.1,
             "source": "simulated_path",
@@ -10908,7 +10815,7 @@
             "lower_confidence_price": 654.45,
             "not_guaranteed_forecast": true,
             "primary_scenario_price": 658.9,
-            "probability_of_reaching_primary_price": 0.4778,
+            "probability_of_reaching_primary_price": 0.4779,
             "risk_scenario_price": 658.9,
             "secondary_scenario_price": 654.45,
             "source": "simulated_path",
@@ -10922,7 +10829,7 @@
             "lower_confidence_price": 640.31,
             "not_guaranteed_forecast": true,
             "primary_scenario_price": 640.31,
-            "probability_of_reaching_primary_price": 0.4778,
+            "probability_of_reaching_primary_price": 0.4779,
             "risk_scenario_price": 640.31,
             "secondary_scenario_price": 643.96,
             "source": "simulated_path",
@@ -11026,9 +10933,9 @@
             "price": 633.93,
             "source": "price_structure"
           },
-          "primary_probability": 0.4778,
+          "primary_probability": 0.4779,
           "primary_scenario": "bearish_path",
-          "probability_gap": 0.277,
+          "probability_gap": 0.2772,
           "risk_probability": 0.1876,
           "risk_scenario_activation_level": {
             "condition": "若价格跌破该价位，失败反抽 / 下跌延续路径开始接管。",
@@ -11043,7 +10950,7 @@
             "price": 598.72,
             "source": "simulated_path"
           },
-          "secondary_probability": 0.2008,
+          "secondary_probability": 0.2007,
           "trend_reversal_confirmation_level": {
             "condition": "若价格突破该价位，趋势修复概率上升；仍需后续前向验证。",
             "distance_from_current": 52.13,
@@ -11076,11 +10983,11 @@
           "source": "price_structure",
           "status": "available"
         },
-        "primary_probability": 0.4778,
+        "primary_probability": 0.4779,
         "primary_scenario": "bearish_path",
         "risk_probability": 0.1876,
         "risk_scenario": "expected_path",
-        "secondary_probability": 0.2008,
+        "secondary_probability": 0.2007,
         "secondary_scenario": "analog_average_path",
         "source_note": "Derived from existing simulated paths, recent price structure and realized-volatility bands.",
         "summary": {
@@ -11933,7 +11840,7 @@
           "flow_quality": 1.0,
           "internal_resonance": 0.2371,
           "options_quality": 0.92,
-          "predictor_consistency": 0.4778,
+          "predictor_consistency": 0.4757,
           "prior_confidence": 0.55,
           "signal_confirmation": 0.0
         },
@@ -11968,6 +11875,33 @@
               "IWM",
               "DIA",
               "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
+            ],
+            "confidence": "high",
+            "confidence_score": 77,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
+            "expected_market_direction": "risk_off",
+            "freshness_score": 80,
+            "headline": "Pentagon moves forward on 33 wind farm agreements it had held up - Reuters",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
+            "provider": "finnhub",
+            "published_at": "2026-12-07T22:47:28+00:00",
+            "source": "Reuters"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
               "HYG",
               "LQD",
               "USO",
@@ -11984,9 +11918,9 @@
             "event_type": "geopolitical_risk_easing",
             "expected_horizon": "1d-5d",
             "expected_market_direction": "risk_on",
-            "freshness_score": 86,
+            "freshness_score": 84,
             "headline": "China pledges to modernise factories as US trade truce nears expiry - Reuters",
-            "importance_score": 99,
+            "importance_score": 98,
             "narrative": "geopolitics_easing_risk_on",
             "provider": "finnhub",
             "published_at": "2026-12-08T00:47:09+00:00",
@@ -12004,14 +11938,14 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 77,
+            "confidence_score": 76,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 80,
+            "freshness_score": 79,
             "headline": "Hemp, Iran War, food stamps: what is in play as Congress weighs 'mega bill' to avert shutdown - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -12038,7 +11972,7 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 74,
+            "freshness_score": 73,
             "headline": "Bodies of foreigners killed in Barrick mine attack in Pakistan flown to Karachi - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -12065,66 +11999,12 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 71,
+            "freshness_score": 70,
             "headline": "More than 100 states sign declaration to uphold rules of war amid rising global violations - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
             "published_at": "2026-12-07T18:53:45+00:00",
-            "source": "Reuters"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "medium",
-            "confidence_score": 72,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 63,
-            "headline": "Ovintiv strikes $1.2 billion deal for CSV Midstream assets - Reuters",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-07T15:24:06+00:00",
-            "source": "Reuters"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "medium",
-            "confidence_score": 72,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 63,
-            "headline": "South Korean battery maker LGES resumes some production after cyberattack - Reuters",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-07T15:15:20+00:00",
             "source": "Reuters"
           }
         ],
@@ -12147,7 +12027,7 @@
               "event_type": "geopolitical_risk_easing",
               "expected_market_direction": "risk_on",
               "headline": "China pledges to modernise factories as US trade truce nears expiry - Reuters",
-              "importance_score": 99,
+              "importance_score": 98,
               "published_at": "2026-12-08T00:47:09+00:00",
               "source": "Reuters"
             }
@@ -12160,6 +12040,18 @@
           "narrative_strength": 100,
           "summary": "地缘风险升级会提高尾部风险和风险扩散概率，尤其需要观察油价、VIX、美元和信用代理。",
           "supporting_headlines": [
+            {
+              "confidence": "high",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
+              "headline": "Pentagon moves forward on 33 wind farm agreements it had held up - Reuters",
+              "importance_score": 100,
+              "published_at": "2026-12-07T22:47:28+00:00",
+              "source": "Reuters"
+            },
             {
               "confidence": "high",
               "detected_event_conditions": [
@@ -12195,38 +12087,14 @@
               "importance_score": 100,
               "published_at": "2026-12-07T18:53:45+00:00",
               "source": "Reuters"
-            },
-            {
-              "confidence": "medium",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "Ovintiv strikes $1.2 billion deal for CSV Midstream assets - Reuters",
-              "importance_score": 100,
-              "published_at": "2026-12-07T15:24:06+00:00",
-              "source": "Reuters"
-            },
-            {
-              "confidence": "medium",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "South Korean battery maker LGES resumes some production after cyberattack - Reuters",
-              "importance_score": 100,
-              "published_at": "2026-12-07T15:15:20+00:00",
-              "source": "Reuters"
             }
           ]
         },
         "news_direction": "risk_off",
         "prediction_logic_effect": {
-          "after_primary_probability": 0.4778,
+          "after_primary_probability": 0.4779,
           "after_primary_scenario": "bearish_path",
-          "before_primary_probability": 0.4409,
+          "before_primary_probability": 0.441,
           "before_primary_scenario": "bearish_path",
           "confirmation_delta": -6.5,
           "impact": "supports_primary",
@@ -12262,7 +12130,7 @@
         "price_reaction_confirmation": {
           "asset_reaction_summary": {
             "avg_equity_1d_return": -0.0118,
-            "avg_equity_futures_1d_return": 0.0038,
+            "avg_equity_futures_1d_return": 0.0042,
             "confirmed_checks": [
               "股票ETF或股指期货下跌",
               "VIX 上升",
@@ -12278,7 +12146,7 @@
               "美元走强"
             ],
             "hyg_lqd_1d_relative_return": -0.0022,
-            "oil_proxy_1d_return": -0.0127,
+            "oil_proxy_1d_return": -0.0148,
             "oil_proxy_symbols_used": [
               "USO",
               "CL=F"
@@ -12329,10 +12197,10 @@
         "基准情景：使用相似样本平均路径；所有路径都是概率情景，不是确定预测。"
       ],
       "path_weight_model": {
-        "analog_path_weight": 0.2008,
+        "analog_path_weight": 0.2007,
         "base_path_weight": 0.1876,
-        "bearish_path_weight": 0.4778,
-        "bounce_path_weight": 0.1338,
+        "bearish_path_weight": 0.4779,
+        "bounce_path_weight": 0.1337,
         "low_confidence_simulation": true,
         "news_event_overlay_applied": true,
         "news_event_overlay_note": "risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay",
@@ -12358,12 +12226,12 @@
           "news_event_direction": "supports_risk_expansion",
           "news_event_macro_risk": 0.0,
           "news_event_price_confirmed": 1.0,
-          "news_risk": 0.2,
+          "news_risk": 0.25,
           "options_quality": 0.92,
           "options_stress": 0.6353,
           "panic_release": 0.4913,
           "rates_pressure": 0.3126,
-          "risk_expansion": 0.712,
+          "risk_expansion": 0.7141,
           "signal_agreement": 0.23,
           "signal_confirmation": 0.0,
           "tail_risk": 0.6096,
@@ -13631,7 +13499,7 @@
           "failed_bounce_risk": 0.5362270197571182,
           "historical_support": "supportive",
           "market_edge_status": "NO_EDGE",
-          "risk_expansion_probability": 0.779,
+          "risk_expansion_probability": 0.783,
           "trend_reversal_probability": 0.1641,
           "up_probability": 0.578184175777483
         },
@@ -13690,7 +13558,7 @@
           "failed_bounce_risk": 0.6362270197571182,
           "historical_support": "weak",
           "market_edge_status": "NO_EDGE",
-          "risk_expansion_probability": 0.779,
+          "risk_expansion_probability": 0.783,
           "trend_reversal_probability": 0.1641,
           "up_probability": 0.45677977787861535
         }
@@ -13801,7 +13669,7 @@
           "best_horizon": "20d-60d",
           "breadth_quality": 0.04,
           "breadth_risk": 0.6907,
-          "confidence": 0.7906,
+          "confidence": 0.792,
           "credit_risk": 0.5355,
           "crowding_proxy_score": 0.1023,
           "failed_bounce_options_risk": 0.6046,
@@ -13827,8 +13695,8 @@
             "news_event_overlay:+0.035"
           ],
           "options_quality": 0.92,
-          "probability": 0.7468,
-          "risk_expansion_probability": 0.7468,
+          "probability": 0.7489,
+          "risk_expansion_probability": 0.7489,
           "tail_risk_score": 0.6096,
           "term_structure_state": "normal",
           "volatility_risk": 0.6353
@@ -13977,7 +13845,7 @@
           "best_horizon": "20d-60d",
           "breadth_quality": 0.04,
           "breadth_risk": 0.6907,
-          "confidence": 0.7906,
+          "confidence": 0.792,
           "credit_risk": 0.5355,
           "crowding_proxy_score": 0.1023,
           "failed_bounce_options_risk": 0.6046,
@@ -14003,8 +13871,8 @@
             "news_event_overlay:+0.035"
           ],
           "options_quality": 0.92,
-          "probability": 0.7468,
-          "risk_expansion_probability": 0.7468,
+          "probability": 0.7489,
+          "risk_expansion_probability": 0.7489,
           "tail_risk_score": 0.6096,
           "term_structure_state": "normal",
           "volatility_risk": 0.6353
@@ -14064,21 +13932,21 @@
         {
           "name": "Bounce case",
           "name_cn": "反弹情景",
-          "probability_weight": 0.1338,
+          "probability_weight": 0.1337,
           "return_20d": 0.08642515986587367,
           "summary_cn": "如果 Alpha v1 信号继续有效，路径更接近历史上较好的反抽样本。"
         },
         {
           "name": "Bearish case",
           "name_cn": "失败反弹情景",
-          "probability_weight": 0.4778,
+          "probability_weight": 0.4779,
           "return_20d": -0.07053755526668082,
           "summary_cn": "如果波动和信用代理恶化，路径更接近历史上较差的一组样本。"
         },
         {
           "name": "Historical analog case",
           "name_cn": "历史相似情景",
-          "probability_weight": 0.2008,
+          "probability_weight": 0.2007,
           "return_20d": 0.007018345186876657,
           "summary_cn": "只看最相似历史样本后的实际表现，不做确定性预测。"
         }
@@ -14089,7 +13957,7 @@
             "confidence": "low",
             "expected_horizon": "3d-10d",
             "label": "失败反抽情景",
-            "probability": 0.4778,
+            "probability": 0.4779,
             "reason": "Downside/Risk predictors 为 60%/71%，若波动率、信用或价格低点恶化，反抽会失败。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay.",
             "scenario": "bearish_path"
           },
@@ -14097,7 +13965,7 @@
             "confidence": "low",
             "expected_horizon": "20d-60d",
             "label": "历史均值情景",
-            "probability": 0.2008,
+            "probability": 0.2007,
             "reason": "历史相似样本质量 high，样本数 20，中期支持 weak。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay.",
             "scenario": "analog_average_path"
           },
@@ -14113,7 +13981,7 @@
             "confidence": "low",
             "expected_horizon": "10d-20d",
             "label": "反抽情景",
-            "probability": 0.1338,
+            "probability": 0.1337,
             "reason": "Bounce Predictor 20%，多源确认 0/100，20d/60d historical support 为 weak。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay.",
             "scenario": "bounce_path"
           }
@@ -14125,12 +13993,12 @@
           "confidence": "low",
           "expected_horizon": "3d-10d",
           "label": "失败反抽情景",
-          "probability": 0.4778,
+          "probability": 0.4779,
           "reason": "Downside/Risk predictors 为 60%/71%，若波动率、信用或价格低点恶化，反抽会失败。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay.",
           "scenario": "bearish_path"
         },
         "primary_scenario": "bearish_path",
-        "primary_secondary_gap": 0.277,
+        "primary_secondary_gap": 0.2772,
         "primary_to_secondary_switch_conditions": [
           "VIX 与新闻方向背离",
           "HYG/LQD 转弱",
@@ -14139,15 +14007,15 @@
           "QQQ 重新站上主路径确认价",
           "第二路径 analog_average_path 获得多源确认"
         ],
-        "probability_gap": 0.277,
+        "probability_gap": 0.2772,
         "ranking_note": "Scenario ranking includes a bounded News/Event overlay when a major event or macro calendar risk is detected. It is probabilistic, not deterministic.",
         "risk_scenario": "bearish_path",
-        "scenario_probability": 0.4778,
+        "scenario_probability": 0.4779,
         "secondary": {
           "confidence": "low",
           "expected_horizon": "20d-60d",
           "label": "历史均值情景",
-          "probability": 0.2008,
+          "probability": 0.2007,
           "reason": "历史相似样本质量 high，样本数 20，中期支持 weak。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay.",
           "scenario": "analog_average_path"
         },
@@ -14171,9 +14039,9 @@
       },
       "scenario_weights": {
         "base_scenario": 0.1876,
-        "bearish_scenario": 0.4778,
-        "bounce_scenario": 0.1338,
-        "historical_analog_average": 0.2008
+        "bearish_scenario": 0.4779,
+        "bounce_scenario": 0.1337,
+        "historical_analog_average": 0.2007
       },
       "shadow_evidence_v1": {
         "alert_status_by_type": {
@@ -14465,10 +14333,10 @@
       "trend_reversal_probability": 0.3555777235933091
     },
     "SPY": {
-      "analog_path_weight": 0.2254,
+      "analog_path_weight": 0.2253,
       "as_of": "2026-12-07",
       "base_path_weight": 0.1565,
-      "bearish_path_weight": 0.3327,
+      "bearish_path_weight": 0.3328,
       "bounce_path_weight": 0.2854,
       "bounce_probability": 0.59293002,
       "confluence": {
@@ -14512,7 +14380,7 @@
           {
             "detail": "路径分歧较大，不宜给强结论。",
             "name": "主次路径差距小",
-            "score": 4.73,
+            "score": 4.74,
             "source": "scenario_gap"
           }
         ],
@@ -14541,9 +14409,9 @@
         ],
         "not_trading_advice": "This is forecast confirmation only, not a buy/sell/entry/exit or position-sizing recommendation.",
         "primary_label": "失败反抽情景",
-        "primary_probability": 0.3327,
+        "primary_probability": 0.3328,
         "primary_scenario": "bearish_path",
-        "probability_gap": 0.0473,
+        "probability_gap": 0.0474,
         "related_price_levels": {
           "primary_confirmation_level": {
             "confidence": "medium",
@@ -14721,21 +14589,21 @@
           "ig_oas_20d_change": 0.009999999999999898
         },
         "daily_market_brief": {
-          "brief": "Finnhub quote unavailable; news risk 20%; macro event risk flagged; rates pressure 31%.",
-          "finnhub_quote_available": false,
+          "brief": "Finnhub quote 721.14; news risk 25%; macro event risk flagged; rates pressure 31%.",
+          "finnhub_quote_available": true,
           "macro_event_risk_flag": true,
-          "news_risk_score": 0.2,
+          "news_risk_score": 0.25,
           "rates_pressure_score": 0.3125628614006404,
           "symbol": "SPY"
         },
         "finnhub": {
           "candle_status": "failed",
           "news_sentiment_status": "failed",
-          "quote_change_percent": null,
-          "quote_previous_close": null,
-          "quote_price": null,
+          "quote_change_percent": -0.9532,
+          "quote_previous_close": 728.08,
+          "quote_price": 721.14,
           "quote_source": "finnhub",
-          "quote_status": "rate_limited",
+          "quote_status": "available",
           "sentiment_score": null
         },
         "flow_positioning_proxy": {
@@ -14791,12 +14659,12 @@
         "news": {
           "market_news_status": "available",
           "news_item_count": 40,
-          "news_risk_score": 0.2,
+          "news_risk_score": 0.25,
           "top_headlines": [
+            "Israel's Eisenkot seeks to expand support after announcing new government - Reuters",
             "US senator blasts Nvidia donation for Trump ballroom as 'pay-to-play scheme' - Reuters",
             "China's trade surplus hits record $1.16 trillion as AI demand powers exports - Reuters",
             "As shutdown approaches, US House and Senate split over how to keep federal agencies afloat - Reuters",
-            "Israel's Eisenkot seeks to expand support after announcing new government - Reuters",
             "China pledges to modernise factories as US trade truce nears expiry - Reuters"
           ]
         },
@@ -14885,7 +14753,7 @@
             "primary_scenario": "bearish_path",
             "primary_scenario_label": "风险路径",
             "primary_scenario_price": 705.21,
-            "probability_of_reaching_primary_price": 0.3327,
+            "probability_of_reaching_primary_price": 0.3328,
             "risk_scenario": "bearish_path",
             "risk_scenario_label": "风险路径",
             "risk_scenario_price": 705.21,
@@ -14906,7 +14774,7 @@
             "primary_scenario": "bearish_path",
             "primary_scenario_label": "风险路径",
             "primary_scenario_price": 713.39,
-            "probability_of_reaching_primary_price": 0.3327,
+            "probability_of_reaching_primary_price": 0.3328,
             "risk_scenario": "bearish_path",
             "risk_scenario_label": "风险路径",
             "risk_scenario_price": 713.39,
@@ -14927,7 +14795,7 @@
             "primary_scenario": "bearish_path",
             "primary_scenario_label": "风险路径",
             "primary_scenario_price": 689.22,
-            "probability_of_reaching_primary_price": 0.3327,
+            "probability_of_reaching_primary_price": 0.3328,
             "risk_scenario": "bearish_path",
             "risk_scenario_label": "风险路径",
             "risk_scenario_price": 689.22,
@@ -14948,7 +14816,7 @@
             "primary_scenario": "bearish_path",
             "primary_scenario_label": "风险路径",
             "primary_scenario_price": 714.8,
-            "probability_of_reaching_primary_price": 0.3327,
+            "probability_of_reaching_primary_price": 0.3328,
             "risk_scenario": "bearish_path",
             "risk_scenario_label": "风险路径",
             "risk_scenario_price": 714.8,
@@ -14969,7 +14837,7 @@
             "primary_scenario": "bearish_path",
             "primary_scenario_label": "风险路径",
             "primary_scenario_price": 711.79,
-            "probability_of_reaching_primary_price": 0.3327,
+            "probability_of_reaching_primary_price": 0.3328,
             "risk_scenario": "bearish_path",
             "risk_scenario_label": "风险路径",
             "risk_scenario_price": 711.79,
@@ -14990,7 +14858,7 @@
             "primary_scenario": "bearish_path",
             "primary_scenario_label": "风险路径",
             "primary_scenario_price": 707.16,
-            "probability_of_reaching_primary_price": 0.3327,
+            "probability_of_reaching_primary_price": 0.3328,
             "risk_scenario": "bearish_path",
             "risk_scenario_label": "风险路径",
             "risk_scenario_price": 707.16,
@@ -15010,7 +14878,7 @@
             "lower_confidence_price": 705.21,
             "not_guaranteed_forecast": true,
             "primary_scenario_price": 705.21,
-            "probability_of_reaching_primary_price": 0.3327,
+            "probability_of_reaching_primary_price": 0.3328,
             "risk_scenario_price": 705.21,
             "secondary_scenario_price": 730.97,
             "source": "simulated_path",
@@ -15024,7 +14892,7 @@
             "lower_confidence_price": 713.39,
             "not_guaranteed_forecast": true,
             "primary_scenario_price": 713.39,
-            "probability_of_reaching_primary_price": 0.3327,
+            "probability_of_reaching_primary_price": 0.3328,
             "risk_scenario_price": 713.39,
             "secondary_scenario_price": 718.4,
             "source": "simulated_path",
@@ -15038,7 +14906,7 @@
             "lower_confidence_price": 689.22,
             "not_guaranteed_forecast": true,
             "primary_scenario_price": 689.22,
-            "probability_of_reaching_primary_price": 0.3327,
+            "probability_of_reaching_primary_price": 0.3328,
             "risk_scenario_price": 689.22,
             "secondary_scenario_price": 777.09,
             "source": "simulated_path",
@@ -15052,7 +14920,7 @@
             "lower_confidence_price": 714.8,
             "not_guaranteed_forecast": true,
             "primary_scenario_price": 714.8,
-            "probability_of_reaching_primary_price": 0.3327,
+            "probability_of_reaching_primary_price": 0.3328,
             "risk_scenario_price": 714.8,
             "secondary_scenario_price": 718.07,
             "source": "simulated_path",
@@ -15066,7 +14934,7 @@
             "lower_confidence_price": 711.79,
             "not_guaranteed_forecast": true,
             "primary_scenario_price": 711.79,
-            "probability_of_reaching_primary_price": 0.3327,
+            "probability_of_reaching_primary_price": 0.3328,
             "risk_scenario_price": 711.79,
             "secondary_scenario_price": 716.89,
             "source": "simulated_path",
@@ -15080,7 +14948,7 @@
             "lower_confidence_price": 707.16,
             "not_guaranteed_forecast": true,
             "primary_scenario_price": 707.16,
-            "probability_of_reaching_primary_price": 0.3327,
+            "probability_of_reaching_primary_price": 0.3328,
             "risk_scenario_price": 707.16,
             "secondary_scenario_price": 820.71,
             "source": "simulated_path",
@@ -15184,10 +15052,10 @@
             "price": 714.8,
             "source": "confluence"
           },
-          "primary_probability": 0.3327,
+          "primary_probability": 0.3328,
           "primary_scenario": "bearish_path",
-          "probability_gap": 0.0473,
-          "risk_probability": 0.2254,
+          "probability_gap": 0.0474,
+          "risk_probability": 0.2253,
           "risk_scenario_activation_level": {
             "condition": "若价格跌破该价位，失败反抽 / 下跌延续路径开始接管。",
             "distance_from_current": -31.92,
@@ -15234,9 +15102,9 @@
           "source": "price_structure",
           "status": "available"
         },
-        "primary_probability": 0.3327,
+        "primary_probability": 0.3328,
         "primary_scenario": "bearish_path",
-        "risk_probability": 0.2254,
+        "risk_probability": 0.2253,
         "risk_scenario": "analog_average_path",
         "secondary_probability": 0.2854,
         "secondary_scenario": "bounce_path",
@@ -16133,7 +16001,7 @@
           "flow_quality": 1.0,
           "internal_resonance": 0.7302,
           "options_quality": 0.92,
-          "predictor_consistency": 0.8425,
+          "predictor_consistency": 0.8406,
           "prior_confidence": 0.71,
           "signal_confirmation": 0.54
         },
@@ -16167,6 +16035,33 @@
               "IWM",
               "DIA",
               "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
+            ],
+            "confidence": "high",
+            "confidence_score": 77,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
+            "expected_market_direction": "risk_off",
+            "freshness_score": 80,
+            "headline": "Pentagon moves forward on 33 wind farm agreements it had held up - Reuters",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
+            "provider": "finnhub",
+            "published_at": "2026-12-07T22:47:28+00:00",
+            "source": "Reuters"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
               "HYG",
               "LQD",
               "USO",
@@ -16183,9 +16078,9 @@
             "event_type": "geopolitical_risk_easing",
             "expected_horizon": "1d-5d",
             "expected_market_direction": "risk_on",
-            "freshness_score": 86,
+            "freshness_score": 84,
             "headline": "China pledges to modernise factories as US trade truce nears expiry - Reuters",
-            "importance_score": 99,
+            "importance_score": 98,
             "narrative": "geopolitics_easing_risk_on",
             "provider": "finnhub",
             "published_at": "2026-12-08T00:47:09+00:00",
@@ -16203,14 +16098,14 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 77,
+            "confidence_score": 76,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 80,
+            "freshness_score": 79,
             "headline": "Hemp, Iran War, food stamps: what is in play as Congress weighs 'mega bill' to avert shutdown - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -16237,7 +16132,7 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 74,
+            "freshness_score": 73,
             "headline": "Bodies of foreigners killed in Barrick mine attack in Pakistan flown to Karachi - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -16264,66 +16159,12 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 71,
+            "freshness_score": 70,
             "headline": "More than 100 states sign declaration to uphold rules of war amid rising global violations - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
             "published_at": "2026-12-07T18:53:45+00:00",
-            "source": "Reuters"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "medium",
-            "confidence_score": 72,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 63,
-            "headline": "Ovintiv strikes $1.2 billion deal for CSV Midstream assets - Reuters",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-07T15:24:06+00:00",
-            "source": "Reuters"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "medium",
-            "confidence_score": 72,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 63,
-            "headline": "South Korean battery maker LGES resumes some production after cyberattack - Reuters",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-07T15:15:20+00:00",
             "source": "Reuters"
           }
         ],
@@ -16346,7 +16187,7 @@
               "event_type": "geopolitical_risk_easing",
               "expected_market_direction": "risk_on",
               "headline": "China pledges to modernise factories as US trade truce nears expiry - Reuters",
-              "importance_score": 99,
+              "importance_score": 98,
               "published_at": "2026-12-08T00:47:09+00:00",
               "source": "Reuters"
             }
@@ -16359,6 +16200,18 @@
           "narrative_strength": 100,
           "summary": "地缘风险升级会提高尾部风险和风险扩散概率，尤其需要观察油价、VIX、美元和信用代理。",
           "supporting_headlines": [
+            {
+              "confidence": "high",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
+              "headline": "Pentagon moves forward on 33 wind farm agreements it had held up - Reuters",
+              "importance_score": 100,
+              "published_at": "2026-12-07T22:47:28+00:00",
+              "source": "Reuters"
+            },
             {
               "confidence": "high",
               "detected_event_conditions": [
@@ -16394,36 +16247,12 @@
               "importance_score": 100,
               "published_at": "2026-12-07T18:53:45+00:00",
               "source": "Reuters"
-            },
-            {
-              "confidence": "medium",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "Ovintiv strikes $1.2 billion deal for CSV Midstream assets - Reuters",
-              "importance_score": 100,
-              "published_at": "2026-12-07T15:24:06+00:00",
-              "source": "Reuters"
-            },
-            {
-              "confidence": "medium",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "South Korean battery maker LGES resumes some production after cyberattack - Reuters",
-              "importance_score": 100,
-              "published_at": "2026-12-07T15:15:20+00:00",
-              "source": "Reuters"
             }
           ]
         },
         "news_direction": "risk_off",
         "prediction_logic_effect": {
-          "after_primary_probability": 0.3327,
+          "after_primary_probability": 0.3328,
           "after_primary_scenario": "bearish_path",
           "before_primary_probability": 0.3141,
           "before_primary_scenario": "bounce_path",
@@ -16453,7 +16282,7 @@
             "risk_expansion_predictor": 0.0348,
             "trend_reversal_predictor": 0.0
           },
-          "primary_probability_delta": 0.0186,
+          "primary_probability_delta": 0.0187,
           "primary_scenario_changed": true,
           "reason": "risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay",
           "validation_type": "daily"
@@ -16461,7 +16290,7 @@
         "price_reaction_confirmation": {
           "asset_reaction_summary": {
             "avg_equity_1d_return": -0.0118,
-            "avg_equity_futures_1d_return": 0.0038,
+            "avg_equity_futures_1d_return": 0.0042,
             "confirmed_checks": [
               "股票ETF或股指期货下跌",
               "VIX 上升",
@@ -16477,7 +16306,7 @@
               "美元走强"
             ],
             "hyg_lqd_1d_relative_return": -0.0022,
-            "oil_proxy_1d_return": -0.0127,
+            "oil_proxy_1d_return": -0.0148,
             "oil_proxy_symbols_used": [
               "USO",
               "CL=F"
@@ -16528,9 +16357,9 @@
         "基准情景：使用相似样本平均路径；所有路径都是概率情景，不是确定预测。"
       ],
       "path_weight_model": {
-        "analog_path_weight": 0.2254,
+        "analog_path_weight": 0.2253,
         "base_path_weight": 0.1565,
-        "bearish_path_weight": 0.3327,
+        "bearish_path_weight": 0.3328,
         "bounce_path_weight": 0.2854,
         "low_confidence_simulation": true,
         "news_event_overlay_applied": true,
@@ -16557,12 +16386,12 @@
           "news_event_direction": "supports_risk_expansion",
           "news_event_macro_risk": 0.0,
           "news_event_price_confirmed": 1.0,
-          "news_risk": 0.2,
+          "news_risk": 0.25,
           "options_quality": 0.92,
           "options_stress": 0.6353,
           "panic_release": 0.4913,
           "rates_pressure": 0.3126,
-          "risk_expansion": 0.6612,
+          "risk_expansion": 0.6633,
           "signal_agreement": 0.63,
           "signal_confirmation": 0.54,
           "tail_risk": 0.6096,
@@ -17830,7 +17659,7 @@
           "failed_bounce_risk": 0.5480139921512,
           "historical_support": "neutral",
           "market_edge_status": "WEAK_EDGE",
-          "risk_expansion_probability": 0.7096,
+          "risk_expansion_probability": 0.7136,
           "trend_reversal_probability": 0.5245,
           "up_probability": 0.567939168016031
         },
@@ -17889,7 +17718,7 @@
           "failed_bounce_risk": 0.5480139921512,
           "historical_support": "supportive",
           "market_edge_status": "WEAK_EDGE",
-          "risk_expansion_probability": 0.7096,
+          "risk_expansion_probability": 0.7136,
           "trend_reversal_probability": 0.5245,
           "up_probability": 0.6496223026072205
         }
@@ -17990,7 +17819,7 @@
           "best_horizon": "20d-60d",
           "breadth_quality": 1.0,
           "breadth_risk": 0.3967,
-          "confidence": 0.7663,
+          "confidence": 0.7677,
           "credit_risk": 0.5355,
           "crowding_proxy_score": 0.1026,
           "failed_bounce_options_risk": 0.6046,
@@ -18016,8 +17845,8 @@
             "news_event_overlay:+0.035"
           ],
           "options_quality": 0.92,
-          "probability": 0.696,
-          "risk_expansion_probability": 0.696,
+          "probability": 0.6981,
+          "risk_expansion_probability": 0.6981,
           "tail_risk_score": 0.6096,
           "term_structure_state": "normal",
           "volatility_risk": 0.6353
@@ -18156,7 +17985,7 @@
           "best_horizon": "20d-60d",
           "breadth_quality": 1.0,
           "breadth_risk": 0.3967,
-          "confidence": 0.7663,
+          "confidence": 0.7677,
           "credit_risk": 0.5355,
           "crowding_proxy_score": 0.1026,
           "failed_bounce_options_risk": 0.6046,
@@ -18182,8 +18011,8 @@
             "news_event_overlay:+0.035"
           ],
           "options_quality": 0.92,
-          "probability": 0.696,
-          "risk_expansion_probability": 0.696,
+          "probability": 0.6981,
+          "risk_expansion_probability": 0.6981,
           "tail_risk_score": 0.6096,
           "term_structure_state": "normal",
           "volatility_risk": 0.6353
@@ -18250,14 +18079,14 @@
         {
           "name": "Bearish case",
           "name_cn": "失败反弹情景",
-          "probability_weight": 0.3327,
+          "probability_weight": 0.3328,
           "return_20d": -0.04426537820990335,
           "summary_cn": "如果波动和信用代理恶化，路径更接近历史上较差的一组样本。"
         },
         {
           "name": "Historical analog case",
           "name_cn": "历史相似情景",
-          "probability_weight": 0.2254,
+          "probability_weight": 0.2253,
           "return_20d": 0.018223672238673487,
           "summary_cn": "只看最相似历史样本后的实际表现，不做确定性预测。"
         }
@@ -18268,7 +18097,7 @@
             "confidence": "low",
             "expected_horizon": "3d-10d",
             "label": "失败反抽情景",
-            "probability": 0.3327,
+            "probability": 0.3328,
             "reason": "Downside/Risk predictors 为 50%/66%，若波动率、信用或价格低点恶化，反抽会失败。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay.",
             "scenario": "bearish_path"
           },
@@ -18284,7 +18113,7 @@
             "confidence": "low",
             "expected_horizon": "20d-60d",
             "label": "历史均值情景",
-            "probability": 0.2254,
+            "probability": 0.2253,
             "reason": "历史相似样本质量 high，样本数 20，中期支持 supportive。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay.",
             "scenario": "analog_average_path"
           },
@@ -18304,12 +18133,12 @@
           "confidence": "low",
           "expected_horizon": "3d-10d",
           "label": "失败反抽情景",
-          "probability": 0.3327,
+          "probability": 0.3328,
           "reason": "Downside/Risk predictors 为 50%/66%，若波动率、信用或价格低点恶化，反抽会失败。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay.",
           "scenario": "bearish_path"
         },
         "primary_scenario": "bearish_path",
-        "primary_secondary_gap": 0.0473,
+        "primary_secondary_gap": 0.0474,
         "primary_to_secondary_switch_conditions": [
           "VIX 与新闻方向背离",
           "HYG/LQD 转弱",
@@ -18318,10 +18147,10 @@
           "SPY 重新站上主路径确认价",
           "第二路径 bounce_path 获得多源确认"
         ],
-        "probability_gap": 0.0473,
+        "probability_gap": 0.0474,
         "ranking_note": "Scenario ranking includes a bounded News/Event overlay when a major event or macro calendar risk is detected. It is probabilistic, not deterministic.",
         "risk_scenario": "bearish_path",
-        "scenario_probability": 0.3327,
+        "scenario_probability": 0.3328,
         "secondary": {
           "confidence": "low",
           "expected_horizon": "10d-20d",
@@ -18343,16 +18172,16 @@
           "confidence": "low",
           "expected_horizon": "20d-60d",
           "label": "历史均值情景",
-          "probability": 0.2254,
+          "probability": 0.2253,
           "reason": "历史相似样本质量 high，样本数 20，中期支持 supportive。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay.",
           "scenario": "analog_average_path"
         }
       },
       "scenario_weights": {
         "base_scenario": 0.1565,
-        "bearish_scenario": 0.3327,
+        "bearish_scenario": 0.3328,
         "bounce_scenario": 0.2854,
-        "historical_analog_average": 0.2254
+        "historical_analog_average": 0.2253
       },
       "shadow_evidence_v1": {
         "alert_status_by_type": {
