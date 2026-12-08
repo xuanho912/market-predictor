@@ -11,10 +11,10 @@
     "can_append_forecast_record": false,
     "can_backfill_completed_outcomes": true,
     "current_date": "2026-12-08",
-    "current_time_us_eastern": "2026-12-08T02:16:37.631837-05:00",
+    "current_time_us_eastern": "2026-12-08T02:57:07.560601-05:00",
     "data_freshness_status": "market_open_unconfirmed",
     "expected_latest_trading_date": "2026-12-07",
-    "generated_at": "2026-12-08T07:16:37.631837+00:00",
+    "generated_at": "2026-12-08T07:57:07.560601+00:00",
     "guardrails": [
       "If status is stale or provider_failed, the dashboard must not present the snapshot as a current-day forecast.",
       "If status is market_open_unconfirmed, the snapshot is intraday only and must not append a baseline forecast record.",
@@ -1053,15 +1053,15 @@
     "fred_rate_limited": false,
     "fred_required": true,
     "fred_successful_series": [
-      "HY_OAS",
-      "DGS2",
-      "DGS3MO",
       "IG_OAS",
+      "DGS3MO",
       "DGS10",
-      "DFII10",
       "BAA_SPREAD",
+      "DGS2",
       "RECESSION",
-      "FINANCIAL_STRESS"
+      "FINANCIAL_STRESS",
+      "HY_OAS",
+      "DFII10"
     ],
     "freshness_warning_message": "当前仍处于美股盘中或收盘确认前，尚未形成完整收盘数据。 当前盘中快照日期为 2026-12-07，最近完整收盘交易日为 2026-12-07；正式 baseline_v1 预测记录应等美东 16:30 后重新生成。",
     "gamma_available": false,
@@ -1092,11 +1092,11 @@
     ],
     "news_event": {
       "available": true,
-      "event_detection_confidence": 76,
+      "event_detection_confidence": 74,
       "event_risk_level": "high",
       "headline_count": 40,
-      "last_update": "2026-12-08T07:16:27.525061+00:00",
-      "major_event_count": 5,
+      "last_update": "2026-12-08T07:56:57.510134+00:00",
+      "major_event_count": 6,
       "missing_reason": null,
       "news_direction": "risk_off",
       "news_event_partial": false,
@@ -1107,7 +1107,7 @@
     },
     "news_event_available": true,
     "news_event_event_risk_level": "high",
-    "news_event_major_count": 5,
+    "news_event_major_count": 6,
     "news_event_missing_reason": null,
     "news_event_narrative": "geopolitics_escalation_risk_off",
     "news_event_partial": false,
@@ -1326,7 +1326,7 @@
       "status": "failed"
     },
     "event_risk_level": "high",
-    "major_event_count": 5,
+    "major_event_count": 6,
     "market_narrative": {
       "affected_scenarios": [
         "bearish_path"
@@ -1348,6 +1348,16 @@
           "headline": "China pledges to modernise factories as US trade truce nears expiry - Reuters",
           "importance_score": 98,
           "published_at": "2026-12-08T00:47:09+00:00",
+          "source": "Reuters"
+        },
+        {
+          "confidence": "medium",
+          "detected_event_conditions": [],
+          "event_type": "geopolitical_risk_easing",
+          "expected_market_direction": "risk_on",
+          "headline": "NATO's eastern positions not up for discussion in any peace talks, Rutte says - Reuters",
+          "importance_score": 94,
+          "published_at": "2026-12-07T17:56:00+00:00",
           "source": "Reuters"
         }
       ],
@@ -1384,7 +1394,7 @@
           "source": "Reuters"
         },
         {
-          "confidence": "high",
+          "confidence": "medium",
           "detected_event_conditions": [
             "geopolitical_risk_escalation"
           ],
@@ -1415,7 +1425,7 @@
       "direction": "supports_risk_expansion",
       "event_risk_level": "high",
       "macro_event_risk_flag": false,
-      "major_event_count": 5,
+      "major_event_count": 6,
       "not_a_trading_signal": true,
       "price_reaction_confirmed": true,
       "symbols": {
@@ -1570,7 +1580,7 @@
     "price_reaction_confirmation": {
       "asset_reaction_summary": {
         "avg_equity_1d_return": -0.0118,
-        "avg_equity_futures_1d_return": 0.0042,
+        "avg_equity_futures_1d_return": 0.0035,
         "confirmed_checks": [
           "股票ETF或股指期货下跌",
           "VIX 上升",
@@ -1586,7 +1596,7 @@
           "美元走强"
         ],
         "hyg_lqd_1d_relative_return": -0.0022,
-        "oil_proxy_1d_return": -0.0148,
+        "oil_proxy_1d_return": -0.0099,
         "oil_proxy_symbols_used": [
           "USO",
           "CL=F"
@@ -3089,8 +3099,8 @@
             "Israel's Eisenkot seeks to expand support after announcing new government - Reuters",
             "US senator blasts Nvidia donation for Trump ballroom as 'pay-to-play scheme' - Reuters",
             "China's trade surplus hits record $1.16 trillion as AI demand powers exports - Reuters",
-            "As shutdown approaches, US House and Senate split over how to keep federal agencies afloat - Reuters",
-            "China pledges to modernise factories as US trade truce nears expiry - Reuters"
+            "Zelenskiy to visit Finland for summit on Ukraine's civilian defence - Reuters",
+            "As shutdown approaches, US House and Senate split over how to keep federal agencies afloat - Reuters"
           ]
         },
         "price": {
@@ -4003,33 +4013,6 @@
               "IWM",
               "DIA",
               "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "high",
-            "confidence_score": 77,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 80,
-            "headline": "Pentagon moves forward on 33 wind farm agreements it had held up - Reuters",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-07T22:47:28+00:00",
-            "source": "Reuters"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
               "HYG",
               "LQD",
               "USO",
@@ -4039,14 +4022,14 @@
               "NQ=F"
             ],
             "confidence": "high",
-            "confidence_score": 78,
+            "confidence_score": 77,
             "detected_event_conditions": [
               "geopolitical_risk_easing"
             ],
             "event_type": "geopolitical_risk_easing",
             "expected_horizon": "1d-5d",
             "expected_market_direction": "risk_on",
-            "freshness_score": 84,
+            "freshness_score": 83,
             "headline": "China pledges to modernise factories as US trade truce nears expiry - Reuters",
             "importance_score": 98,
             "narrative": "geopolitics_easing_risk_on",
@@ -4073,7 +4056,34 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 79,
+            "freshness_score": 78,
+            "headline": "Pentagon moves forward on 33 wind farm agreements it had held up - Reuters",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
+            "provider": "finnhub",
+            "published_at": "2026-12-07T22:47:28+00:00",
+            "source": "Reuters"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
+            ],
+            "confidence": "high",
+            "confidence_score": 76,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
+            "expected_market_direction": "risk_off",
+            "freshness_score": 77,
             "headline": "Hemp, Iran War, food stamps: what is in play as Congress weighs 'mega bill' to avert shutdown - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -4092,15 +4102,15 @@
               "UUP",
               "TLT"
             ],
-            "confidence": "high",
-            "confidence_score": 75,
+            "confidence": "medium",
+            "confidence_score": 74,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 73,
+            "freshness_score": 71,
             "headline": "Bodies of foreigners killed in Barrick mine attack in Pakistan flown to Karachi - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -4127,12 +4137,41 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 70,
+            "freshness_score": 69,
             "headline": "More than 100 states sign declaration to uphold rules of war amid rising global violations - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
             "published_at": "2026-12-07T18:53:45+00:00",
+            "source": "Reuters"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
+              "HYG",
+              "LQD",
+              "USO",
+              "CL=F",
+              "UUP",
+              "ES=F",
+              "NQ=F"
+            ],
+            "confidence": "medium",
+            "confidence_score": 69,
+            "detected_event_conditions": [],
+            "event_type": "geopolitical_risk_easing",
+            "expected_horizon": "1d-5d",
+            "expected_market_direction": "risk_on",
+            "freshness_score": 66,
+            "headline": "NATO's eastern positions not up for discussion in any peace talks, Rutte says - Reuters",
+            "importance_score": 94,
+            "narrative": "geopolitics_easing_risk_on",
+            "provider": "finnhub",
+            "published_at": "2026-12-07T17:56:00+00:00",
             "source": "Reuters"
           }
         ],
@@ -4157,6 +4196,16 @@
               "headline": "China pledges to modernise factories as US trade truce nears expiry - Reuters",
               "importance_score": 98,
               "published_at": "2026-12-08T00:47:09+00:00",
+              "source": "Reuters"
+            },
+            {
+              "confidence": "medium",
+              "detected_event_conditions": [],
+              "event_type": "geopolitical_risk_easing",
+              "expected_market_direction": "risk_on",
+              "headline": "NATO's eastern positions not up for discussion in any peace talks, Rutte says - Reuters",
+              "importance_score": 94,
+              "published_at": "2026-12-07T17:56:00+00:00",
               "source": "Reuters"
             }
           ],
@@ -4193,7 +4242,7 @@
               "source": "Reuters"
             },
             {
-              "confidence": "high",
+              "confidence": "medium",
               "detected_event_conditions": [
                 "geopolitical_risk_escalation"
               ],
@@ -4258,7 +4307,7 @@
         "price_reaction_confirmation": {
           "asset_reaction_summary": {
             "avg_equity_1d_return": -0.0118,
-            "avg_equity_futures_1d_return": 0.0042,
+            "avg_equity_futures_1d_return": 0.0035,
             "confirmed_checks": [
               "股票ETF或股指期货下跌",
               "VIX 上升",
@@ -4274,7 +4323,7 @@
               "美元走强"
             ],
             "hyg_lqd_1d_relative_return": -0.0022,
-            "oil_proxy_1d_return": -0.0148,
+            "oil_proxy_1d_return": -0.0099,
             "oil_proxy_symbols_used": [
               "USO",
               "CL=F"
@@ -5536,8 +5585,8 @@
             "Israel's Eisenkot seeks to expand support after announcing new government - Reuters",
             "US senator blasts Nvidia donation for Trump ballroom as 'pay-to-play scheme' - Reuters",
             "China's trade surplus hits record $1.16 trillion as AI demand powers exports - Reuters",
-            "As shutdown approaches, US House and Senate split over how to keep federal agencies afloat - Reuters",
-            "China pledges to modernise factories as US trade truce nears expiry - Reuters"
+            "Zelenskiy to visit Finland for summit on Ukraine's civilian defence - Reuters",
+            "As shutdown approaches, US House and Senate split over how to keep federal agencies afloat - Reuters"
           ]
         },
         "price": {
@@ -6450,33 +6499,6 @@
               "IWM",
               "DIA",
               "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "high",
-            "confidence_score": 77,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 80,
-            "headline": "Pentagon moves forward on 33 wind farm agreements it had held up - Reuters",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-07T22:47:28+00:00",
-            "source": "Reuters"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
               "HYG",
               "LQD",
               "USO",
@@ -6486,14 +6508,14 @@
               "NQ=F"
             ],
             "confidence": "high",
-            "confidence_score": 78,
+            "confidence_score": 77,
             "detected_event_conditions": [
               "geopolitical_risk_easing"
             ],
             "event_type": "geopolitical_risk_easing",
             "expected_horizon": "1d-5d",
             "expected_market_direction": "risk_on",
-            "freshness_score": 84,
+            "freshness_score": 83,
             "headline": "China pledges to modernise factories as US trade truce nears expiry - Reuters",
             "importance_score": 98,
             "narrative": "geopolitics_easing_risk_on",
@@ -6520,7 +6542,34 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 79,
+            "freshness_score": 78,
+            "headline": "Pentagon moves forward on 33 wind farm agreements it had held up - Reuters",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
+            "provider": "finnhub",
+            "published_at": "2026-12-07T22:47:28+00:00",
+            "source": "Reuters"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
+            ],
+            "confidence": "high",
+            "confidence_score": 76,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
+            "expected_market_direction": "risk_off",
+            "freshness_score": 77,
             "headline": "Hemp, Iran War, food stamps: what is in play as Congress weighs 'mega bill' to avert shutdown - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -6539,15 +6588,15 @@
               "UUP",
               "TLT"
             ],
-            "confidence": "high",
-            "confidence_score": 75,
+            "confidence": "medium",
+            "confidence_score": 74,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 73,
+            "freshness_score": 71,
             "headline": "Bodies of foreigners killed in Barrick mine attack in Pakistan flown to Karachi - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -6574,12 +6623,41 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 70,
+            "freshness_score": 69,
             "headline": "More than 100 states sign declaration to uphold rules of war amid rising global violations - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
             "published_at": "2026-12-07T18:53:45+00:00",
+            "source": "Reuters"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
+              "HYG",
+              "LQD",
+              "USO",
+              "CL=F",
+              "UUP",
+              "ES=F",
+              "NQ=F"
+            ],
+            "confidence": "medium",
+            "confidence_score": 69,
+            "detected_event_conditions": [],
+            "event_type": "geopolitical_risk_easing",
+            "expected_horizon": "1d-5d",
+            "expected_market_direction": "risk_on",
+            "freshness_score": 66,
+            "headline": "NATO's eastern positions not up for discussion in any peace talks, Rutte says - Reuters",
+            "importance_score": 94,
+            "narrative": "geopolitics_easing_risk_on",
+            "provider": "finnhub",
+            "published_at": "2026-12-07T17:56:00+00:00",
             "source": "Reuters"
           }
         ],
@@ -6604,6 +6682,16 @@
               "headline": "China pledges to modernise factories as US trade truce nears expiry - Reuters",
               "importance_score": 98,
               "published_at": "2026-12-08T00:47:09+00:00",
+              "source": "Reuters"
+            },
+            {
+              "confidence": "medium",
+              "detected_event_conditions": [],
+              "event_type": "geopolitical_risk_easing",
+              "expected_market_direction": "risk_on",
+              "headline": "NATO's eastern positions not up for discussion in any peace talks, Rutte says - Reuters",
+              "importance_score": 94,
+              "published_at": "2026-12-07T17:56:00+00:00",
               "source": "Reuters"
             }
           ],
@@ -6640,7 +6728,7 @@
               "source": "Reuters"
             },
             {
-              "confidence": "high",
+              "confidence": "medium",
               "detected_event_conditions": [
                 "geopolitical_risk_escalation"
               ],
@@ -6705,7 +6793,7 @@
         "price_reaction_confirmation": {
           "asset_reaction_summary": {
             "avg_equity_1d_return": -0.0118,
-            "avg_equity_futures_1d_return": 0.0042,
+            "avg_equity_futures_1d_return": 0.0035,
             "confirmed_checks": [
               "股票ETF或股指期货下跌",
               "VIX 上升",
@@ -6721,7 +6809,7 @@
               "美元走强"
             ],
             "hyg_lqd_1d_relative_return": -0.0022,
-            "oil_proxy_1d_return": -0.0148,
+            "oil_proxy_1d_return": -0.0099,
             "oil_proxy_symbols_used": [
               "USO",
               "CL=F"
@@ -8006,8 +8094,8 @@
             "Israel's Eisenkot seeks to expand support after announcing new government - Reuters",
             "US senator blasts Nvidia donation for Trump ballroom as 'pay-to-play scheme' - Reuters",
             "China's trade surplus hits record $1.16 trillion as AI demand powers exports - Reuters",
-            "As shutdown approaches, US House and Senate split over how to keep federal agencies afloat - Reuters",
-            "China pledges to modernise factories as US trade truce nears expiry - Reuters"
+            "Zelenskiy to visit Finland for summit on Ukraine's civilian defence - Reuters",
+            "As shutdown approaches, US House and Senate split over how to keep federal agencies afloat - Reuters"
           ]
         },
         "price": {
@@ -8888,33 +8976,6 @@
               "IWM",
               "DIA",
               "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "high",
-            "confidence_score": 77,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 80,
-            "headline": "Pentagon moves forward on 33 wind farm agreements it had held up - Reuters",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-07T22:47:28+00:00",
-            "source": "Reuters"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
               "HYG",
               "LQD",
               "USO",
@@ -8924,14 +8985,14 @@
               "NQ=F"
             ],
             "confidence": "high",
-            "confidence_score": 78,
+            "confidence_score": 77,
             "detected_event_conditions": [
               "geopolitical_risk_easing"
             ],
             "event_type": "geopolitical_risk_easing",
             "expected_horizon": "1d-5d",
             "expected_market_direction": "risk_on",
-            "freshness_score": 84,
+            "freshness_score": 83,
             "headline": "China pledges to modernise factories as US trade truce nears expiry - Reuters",
             "importance_score": 98,
             "narrative": "geopolitics_easing_risk_on",
@@ -8958,7 +9019,34 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 79,
+            "freshness_score": 78,
+            "headline": "Pentagon moves forward on 33 wind farm agreements it had held up - Reuters",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
+            "provider": "finnhub",
+            "published_at": "2026-12-07T22:47:28+00:00",
+            "source": "Reuters"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
+            ],
+            "confidence": "high",
+            "confidence_score": 76,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
+            "expected_market_direction": "risk_off",
+            "freshness_score": 77,
             "headline": "Hemp, Iran War, food stamps: what is in play as Congress weighs 'mega bill' to avert shutdown - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -8977,15 +9065,15 @@
               "UUP",
               "TLT"
             ],
-            "confidence": "high",
-            "confidence_score": 75,
+            "confidence": "medium",
+            "confidence_score": 74,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 73,
+            "freshness_score": 71,
             "headline": "Bodies of foreigners killed in Barrick mine attack in Pakistan flown to Karachi - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -9012,12 +9100,41 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 70,
+            "freshness_score": 69,
             "headline": "More than 100 states sign declaration to uphold rules of war amid rising global violations - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
             "published_at": "2026-12-07T18:53:45+00:00",
+            "source": "Reuters"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
+              "HYG",
+              "LQD",
+              "USO",
+              "CL=F",
+              "UUP",
+              "ES=F",
+              "NQ=F"
+            ],
+            "confidence": "medium",
+            "confidence_score": 69,
+            "detected_event_conditions": [],
+            "event_type": "geopolitical_risk_easing",
+            "expected_horizon": "1d-5d",
+            "expected_market_direction": "risk_on",
+            "freshness_score": 66,
+            "headline": "NATO's eastern positions not up for discussion in any peace talks, Rutte says - Reuters",
+            "importance_score": 94,
+            "narrative": "geopolitics_easing_risk_on",
+            "provider": "finnhub",
+            "published_at": "2026-12-07T17:56:00+00:00",
             "source": "Reuters"
           }
         ],
@@ -9042,6 +9159,16 @@
               "headline": "China pledges to modernise factories as US trade truce nears expiry - Reuters",
               "importance_score": 98,
               "published_at": "2026-12-08T00:47:09+00:00",
+              "source": "Reuters"
+            },
+            {
+              "confidence": "medium",
+              "detected_event_conditions": [],
+              "event_type": "geopolitical_risk_easing",
+              "expected_market_direction": "risk_on",
+              "headline": "NATO's eastern positions not up for discussion in any peace talks, Rutte says - Reuters",
+              "importance_score": 94,
+              "published_at": "2026-12-07T17:56:00+00:00",
               "source": "Reuters"
             }
           ],
@@ -9078,7 +9205,7 @@
               "source": "Reuters"
             },
             {
-              "confidence": "high",
+              "confidence": "medium",
               "detected_event_conditions": [
                 "geopolitical_risk_escalation"
               ],
@@ -9143,7 +9270,7 @@
         "price_reaction_confirmation": {
           "asset_reaction_summary": {
             "avg_equity_1d_return": -0.0118,
-            "avg_equity_futures_1d_return": 0.0042,
+            "avg_equity_futures_1d_return": 0.0035,
             "confirmed_checks": [
               "股票ETF或股指期货下跌",
               "VIX 上升",
@@ -9159,7 +9286,7 @@
               "美元走强"
             ],
             "hyg_lqd_1d_relative_return": -0.0022,
-            "oil_proxy_1d_return": -0.0148,
+            "oil_proxy_1d_return": -0.0099,
             "oil_proxy_symbols_used": [
               "USO",
               "CL=F"
@@ -10449,8 +10576,8 @@
             "Israel's Eisenkot seeks to expand support after announcing new government - Reuters",
             "US senator blasts Nvidia donation for Trump ballroom as 'pay-to-play scheme' - Reuters",
             "China's trade surplus hits record $1.16 trillion as AI demand powers exports - Reuters",
-            "As shutdown approaches, US House and Senate split over how to keep federal agencies afloat - Reuters",
-            "China pledges to modernise factories as US trade truce nears expiry - Reuters"
+            "Zelenskiy to visit Finland for summit on Ukraine's civilian defence - Reuters",
+            "As shutdown approaches, US House and Senate split over how to keep federal agencies afloat - Reuters"
           ]
         },
         "price": {
@@ -11372,33 +11499,6 @@
               "IWM",
               "DIA",
               "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "high",
-            "confidence_score": 77,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 80,
-            "headline": "Pentagon moves forward on 33 wind farm agreements it had held up - Reuters",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-07T22:47:28+00:00",
-            "source": "Reuters"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
               "HYG",
               "LQD",
               "USO",
@@ -11408,14 +11508,14 @@
               "NQ=F"
             ],
             "confidence": "high",
-            "confidence_score": 78,
+            "confidence_score": 77,
             "detected_event_conditions": [
               "geopolitical_risk_easing"
             ],
             "event_type": "geopolitical_risk_easing",
             "expected_horizon": "1d-5d",
             "expected_market_direction": "risk_on",
-            "freshness_score": 84,
+            "freshness_score": 83,
             "headline": "China pledges to modernise factories as US trade truce nears expiry - Reuters",
             "importance_score": 98,
             "narrative": "geopolitics_easing_risk_on",
@@ -11442,7 +11542,34 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 79,
+            "freshness_score": 78,
+            "headline": "Pentagon moves forward on 33 wind farm agreements it had held up - Reuters",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
+            "provider": "finnhub",
+            "published_at": "2026-12-07T22:47:28+00:00",
+            "source": "Reuters"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
+            ],
+            "confidence": "high",
+            "confidence_score": 76,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
+            "expected_market_direction": "risk_off",
+            "freshness_score": 77,
             "headline": "Hemp, Iran War, food stamps: what is in play as Congress weighs 'mega bill' to avert shutdown - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -11461,15 +11588,15 @@
               "UUP",
               "TLT"
             ],
-            "confidence": "high",
-            "confidence_score": 75,
+            "confidence": "medium",
+            "confidence_score": 74,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 73,
+            "freshness_score": 71,
             "headline": "Bodies of foreigners killed in Barrick mine attack in Pakistan flown to Karachi - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -11496,12 +11623,41 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 70,
+            "freshness_score": 69,
             "headline": "More than 100 states sign declaration to uphold rules of war amid rising global violations - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
             "published_at": "2026-12-07T18:53:45+00:00",
+            "source": "Reuters"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
+              "HYG",
+              "LQD",
+              "USO",
+              "CL=F",
+              "UUP",
+              "ES=F",
+              "NQ=F"
+            ],
+            "confidence": "medium",
+            "confidence_score": 69,
+            "detected_event_conditions": [],
+            "event_type": "geopolitical_risk_easing",
+            "expected_horizon": "1d-5d",
+            "expected_market_direction": "risk_on",
+            "freshness_score": 66,
+            "headline": "NATO's eastern positions not up for discussion in any peace talks, Rutte says - Reuters",
+            "importance_score": 94,
+            "narrative": "geopolitics_easing_risk_on",
+            "provider": "finnhub",
+            "published_at": "2026-12-07T17:56:00+00:00",
             "source": "Reuters"
           }
         ],
@@ -11526,6 +11682,16 @@
               "headline": "China pledges to modernise factories as US trade truce nears expiry - Reuters",
               "importance_score": 98,
               "published_at": "2026-12-08T00:47:09+00:00",
+              "source": "Reuters"
+            },
+            {
+              "confidence": "medium",
+              "detected_event_conditions": [],
+              "event_type": "geopolitical_risk_easing",
+              "expected_market_direction": "risk_on",
+              "headline": "NATO's eastern positions not up for discussion in any peace talks, Rutte says - Reuters",
+              "importance_score": 94,
+              "published_at": "2026-12-07T17:56:00+00:00",
               "source": "Reuters"
             }
           ],
@@ -11562,7 +11728,7 @@
               "source": "Reuters"
             },
             {
-              "confidence": "high",
+              "confidence": "medium",
               "detected_event_conditions": [
                 "geopolitical_risk_escalation"
               ],
@@ -11627,7 +11793,7 @@
         "price_reaction_confirmation": {
           "asset_reaction_summary": {
             "avg_equity_1d_return": -0.0118,
-            "avg_equity_futures_1d_return": 0.0042,
+            "avg_equity_futures_1d_return": 0.0035,
             "confirmed_checks": [
               "股票ETF或股指期货下跌",
               "VIX 上升",
@@ -11643,7 +11809,7 @@
               "美元走强"
             ],
             "hyg_lqd_1d_relative_return": -0.0022,
-            "oil_proxy_1d_return": -0.0148,
+            "oil_proxy_1d_return": -0.0099,
             "oil_proxy_symbols_used": [
               "USO",
               "CL=F"

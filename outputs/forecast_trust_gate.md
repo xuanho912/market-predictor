@@ -1,6 +1,6 @@
 # Forecast Trust Gate
 
-Generated at: `2026-12-08T07:16:39.057961+00:00`
+Generated at: `2026-12-08T07:57:08.955168+00:00`
 
 This report answers whether the current Market Prediction Dashboard is dependable as a forecasting tool. It is not trading advice.
 
