@@ -1,6 +1,6 @@
 # High Confidence Edge Report
 
-Generated at: `2026-12-08T07:56:57.507109+00:00`
+Generated at: `2026-12-08T08:08:47.560028+00:00`
 
 Status: `historical_proxy_and_forward_pending`
 Sample size: `80`
