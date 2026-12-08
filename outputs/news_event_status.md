@@ -1,10 +1,10 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-08T02:13:36.743191+00:00`
+- generated_at: `2026-12-08T06:49:08.630767+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `5`
-- event_detection_confidence: `77`
+- major_event_count: `6`
+- event_detection_confidence: `75`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
 - narrative_direction: `supports_risk_expansion`
@@ -24,6 +24,14 @@
 - high_importance_event_count: `0`
 
 ## Major Events
+
+### geopolitical_risk_easing / risk_on
+
+- headline: China pledges to modernise factories as US trade truce nears expiry - Reuters
+- source: Reuters
+- published_at: `2026-12-08T00:47:09+00:00`
+- importance_score: `99`
+- confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
 
@@ -47,7 +55,7 @@
 - source: Reuters
 - published_at: `2026-12-07T18:53:45+00:00`
 - importance_score: `100`
-- confidence: `high`
+- confidence: `medium`
 
 ### geopolitical_risk_escalation / risk_off
 
@@ -55,7 +63,7 @@
 - source: Reuters
 - published_at: `2026-12-07T15:24:06+00:00`
 - importance_score: `100`
-- confidence: `high`
+- confidence: `medium`
 
 ### geopolitical_risk_escalation / risk_off
 
@@ -63,4 +71,4 @@
 - source: Reuters
 - published_at: `2026-12-07T15:15:20+00:00`
 - importance_score: `100`
-- confidence: `high`
+- confidence: `medium`
