@@ -1,6 +1,6 @@
 # Breadth Impact Audit
 
-Generated at: `2026-12-08T14:56:07.879309Z`
+Generated at: `2026-12-08T23:36:35.687742Z`
 
 ## Summary
 
@@ -18,8 +18,8 @@ Generated at: `2026-12-08T14:56:07.879309Z`
 |---|---:|---:|---|---|---|---|---:|---:|---:|---|---|
 | SPY | True | False | RISK_WARNING | RISK_WARNING | bearish_path | bearish_path | 0.0579 | 0 | 0 | SPY breadth supports bearish_path: internal resonance is mixed, support score 96%, above 20d/50d MA 63%/64%. | SPY breadth conflict or failed-bounce risk is elevated; watch new lows, percent above 20/50d MA and sector participation. |
 | QQQ | False | True | RISK_WARNING | RISK_WARNING | bearish_path | bearish_path | 0.1108 | -9 | -6 | QQQ breadth conflicts with bearish_path: conflict score 69%, internal resonance is weak. | QQQ breadth conflict or failed-bounce risk is elevated; watch new lows, percent above 20/50d MA and sector participation. |
-| IWM | False | True | RISK_WARNING | RISK_WARNING | bearish_path | bearish_path | 0.1021 | -17 | -1 | IWM breadth conflicts with bearish_path: conflict score 57%, internal resonance is weak. | IWM breadth conflict or failed-bounce risk is elevated; watch new lows, percent above 20/50d MA and sector participation. |
-| DIA | True | False | RISK_WARNING | RISK_WARNING | bearish_path | bearish_path | 0.0592 | 0 | 0 | DIA breadth supports bearish_path: internal resonance is mixed, support score 93%, above 20d/50d MA 57%/60%. | DIA breadth improves confidence in the primary path, but forward validation is still required. |
+| IWM | False | True | RISK_WARNING | RISK_WARNING | bearish_path | bearish_path | 0.1004 | -17 | -1 | IWM breadth conflicts with bearish_path: conflict score 56%, internal resonance is weak. | IWM breadth conflict or failed-bounce risk is elevated; watch new lows, percent above 20/50d MA and sector participation. |
+| DIA | True | False | RISK_WARNING | RISK_WARNING | bearish_path | bearish_path | 0.0701 | -10 | 0 | DIA breadth supports bearish_path: internal resonance is mixed, support score 93%, above 20d/50d MA 57%/60%. | DIA breadth conflict or failed-bounce risk is elevated; watch new lows, percent above 20/50d MA and sector participation. |
 
 ## Forward Validation
 

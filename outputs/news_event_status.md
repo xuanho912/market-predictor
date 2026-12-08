@@ -1,16 +1,16 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-08T14:55:55.969957+00:00`
+- generated_at: `2026-12-08T23:36:23.669046+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `8`
-- event_detection_confidence: `75`
+- major_event_count: `5`
+- event_detection_confidence: `81`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
 - narrative_direction: `supports_risk_expansion`
 - narrative_strength: `100`
 - price_reaction_confirmed: `False`
-- confirmation_score: `50`
+- confirmation_score: `25`
 
 ## Dashboard Note
 
@@ -27,64 +27,40 @@
 
 ### geopolitical_risk_escalation / risk_off
 
+- headline: Afghanistan says it struck targets in Pakistan's Balochistan in retaliation for airstrikes - Reuters
+- source: Reuters
+- published_at: `2026-12-08T21:43:23+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
 - headline: COMMENTARY: New Israeli leadership may temper Iran war, not its path - Reuters
 - source: Reuters
-- published_at: `2026-12-08T11:01:44+00:00`
+- published_at: `2026-12-08T18:41:11+00:00`
 - importance_score: `100`
 - confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Germany's AfD bids for first far-right state government since World War Two - Reuters
+- headline: AfD to lead Germany's first far-right state government since World War Two - Reuters
 - source: Reuters
-- published_at: `2026-12-08T07:14:54+00:00`
+- published_at: `2026-12-08T17:56:44+00:00`
 - importance_score: `100`
 - confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: EXCLUSIVE: Russia readies ground for central bank chief to stay on and handle Ukraine war fallout - Reuters
+- headline: It was like 'doomsday': Survivors recount deadly attack on Barrick's Pakistan mine - Reuters
 - source: Reuters
-- published_at: `2026-12-08T07:07:18+00:00`
+- published_at: `2026-12-08T14:19:06+00:00`
 - importance_score: `100`
 - confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: China's November crude imports recover to prewar levels, onshore stocks rise - Reuters
+- headline: Russia displays weapons, upgraded helicopter at China air show as Ukraine war fuels arms growth - Reuters
 - source: Reuters
-- published_at: `2026-12-08T05:48:14+00:00`
+- published_at: `2026-12-08T13:25:50+00:00`
 - importance_score: `100`
 - confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Pentagon moves forward on 33 wind farm agreements it had held up - Reuters
-- source: Reuters
-- published_at: `2026-12-07T22:47:28+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Hemp, Iran War, food stamps: what is in play as Congress weighs 'mega bill' to avert shutdown - Reuters
-- source: Reuters
-- published_at: `2026-12-07T22:24:50+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
-### geopolitical_risk_easing / risk_on
-
-- headline: China pledges to modernise factories as US trade truce nears expiry - Reuters
-- source: Reuters
-- published_at: `2026-12-08T00:47:09+00:00`
-- importance_score: `97`
-- confidence: `medium`
-
-### fed_dovish / risk_on
-
-- headline: Australia's central bank keeps policy restrictive, markets eye earlier easing - Reuters
-- source: Reuters
-- published_at: `2026-12-08T05:42:08+00:00`
-- importance_score: `85`
-- confidence: `medium`
