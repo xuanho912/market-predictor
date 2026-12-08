@@ -1,15 +1,15 @@
 # Next-Day Stock Radar v1
 
-Generated at: `2026-12-06T20:34:54.674493+00:00`
+Generated at: `2026-12-08T02:13:48.695491+00:00`
 As of: `None`
 
 This report ranks next-day high-elasticity stock forecast candidates. It is not a trading report and does not contain buy/sell instructions.
 
 ## Command Center
 
-- radar_status: `MODERATE_OPPORTUNITY`
+- radar_status: `NO_STRONG_RADAR_EDGE`
 - top_candidate: `TSLA`
-- top3_candidates: `['TSLA', 'SMR', 'CEG']`
+- top3_candidates: `['TSLA', 'CEG', 'SMR']`
 - market_context_note: `market risk pressure is high for many candidates`
 - data_freshness_note: `as_of=None`
 - validation_status: `not_yet_validated`
@@ -19,9 +19,9 @@ This report ranks next-day high-elasticity stock forecast candidates. It is not 
 
 | Rank | Ticker | Type | Radar | Alpha | Elasticity | Confluence | Catalyst | Risk | Range | Trigger | Invalidation | Reason |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- | ---: | ---: | --- |
-| 1 | TSLA | event_driven_move | 61.27 | 20.5 | 89.93 | 48.87 | 63.44 | 52.91 | 400.81-419.68 | 430.5 | 344.33 | event_driven_move: Alpha 20 / 弹性 90 / 成交量 63 / 相对强弱 100 / 催化 63 / 大盘 risk_off_pressure / 板块 supportive |
-| 2 | SMR | downside_continuation | 57.97 | 35.0 | 100 | 45.29 | 62.66 | 60.38 | 3.36-3.72 | 5.6 | 2.97 | downside_continuation: Alpha 35 / 弹性 100 / 成交量 88 / 相对强弱 13 / 催化 63 / 大盘 risk_off_pressure / 板块 conflicting |
-| 3 | CEG | failed_bounce_risk | 55.86 | 26.5 | 100 | 37.97 | 64.39 | 57.8 | 241.43-253.73 | 284.97 | 230.53 | failed_bounce_risk: Alpha 26 / 弹性 100 / 成交量 53 / 相对强弱 57 / 催化 64 / 大盘 risk_off_pressure / 板块 neutral |
-| 4 | NVDA | downside_continuation | 50.35 | 23.5 | 100 | 44.27 | 63.52 | 61.23 | 131.62-144.43 | 194.9 | 124.5 | downside_continuation: Alpha 24 / 弹性 100 / 成交量 62 / 相对强弱 6 / 催化 64 / 大盘 risk_off_pressure / 板块 conflicting |
+| 1 | TSLA | failed_bounce_risk | 47.51 | 7.5 | 100 | 38.46 | 63.83 | 58.31 | 356.61-378.19 | 430.5 | 344.33 | failed_bounce_risk: Alpha 8 / 弹性 100 / 成交量 0 / 相对强弱 76 / 催化 64 / 大盘 risk_off_pressure / 板块 supportive |
+| 2 | CEG | failed_bounce_risk | 43.5 | 22.5 | 100 | 29.3 | 63.62 | 59.7 | 236.45-248.83 | 284.97 | 230.53 | failed_bounce_risk: Alpha 22 / 弹性 100 / 成交量 3 / 相对强弱 39 / 催化 64 / 大盘 risk_off_pressure / 板块 conflicting |
+| 3 | SMR | downside_continuation | 42.13 | 35.0 | 100 | 39.0 | 62.85 | 63.09 | 3.03-3.39 | 5.6 | 2.97 | downside_continuation: Alpha 35 / 弹性 100 / 成交量 0 / 相对强弱 0 / 催化 63 / 大盘 risk_off_pressure / 板块 conflicting |
+| 4 | NVDA | downside_continuation | 41.58 | 23.5 | 100 | 40.62 | 63.18 | 62.46 | 123.45-136.54 | 179.92 | 122.22 | downside_continuation: Alpha 24 / 弹性 100 / 成交量 12 / 相对强弱 0 / 催化 63 / 大盘 risk_off_pressure / 板块 conflicting |
 
 Validation status: `not_yet_validated` until enough forward samples complete.
