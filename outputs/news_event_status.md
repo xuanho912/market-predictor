@@ -1,10 +1,10 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-09T07:15:52.499598+00:00`
+- generated_at: `2026-12-09T07:38:58.804499+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `5`
-- event_detection_confidence: `77`
+- major_event_count: `6`
+- event_detection_confidence: `78`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
 - narrative_direction: `supports_risk_expansion`
@@ -29,7 +29,15 @@
 
 - headline: Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark - Reuters
 - source: Reuters
-- published_at: `2026-12-09T05:10:08+00:00`
+- published_at: `2026-12-09T07:12:51+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Iran war airspace curbs forced airlines to fly extra 73.3 million kilometers, IATA says - Reuters
+- source: Reuters
+- published_at: `2026-12-09T04:47:48+00:00`
 - importance_score: `100`
 - confidence: `high`
 
