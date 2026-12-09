@@ -1,14 +1,19 @@
 {
   "as_of": "2026-12-08",
   "data_freshness_status": {
-    "affected_symbols": [],
-    "can_append_forecast_record": true,
+    "affected_symbols": [
+      "SPY",
+      "QQQ",
+      "IWM",
+      "DIA"
+    ],
+    "can_append_forecast_record": false,
     "can_backfill_completed_outcomes": true,
-    "current_date": "2026-12-08",
-    "current_time_us_eastern": "2026-12-08T23:56:30.908626-05:00",
-    "data_freshness_status": "fresh",
+    "current_date": "2026-12-09",
+    "current_time_us_eastern": "2026-12-09T01:05:36.447456-05:00",
+    "data_freshness_status": "market_open_unconfirmed",
     "expected_latest_trading_date": "2026-12-08",
-    "generated_at": "2026-12-09T04:56:30.908626+00:00",
+    "generated_at": "2026-12-09T06:05:36.447456+00:00",
     "guardrails": [
       "If status is stale or provider_failed, the dashboard must not present the snapshot as a current-day forecast.",
       "If status is market_open_unconfirmed, the snapshot is intraday only and must not append a baseline forecast record.",
@@ -22,7 +27,7 @@
     "last_successful_update": "2026-12-08",
     "latest_confirmed_market_date": "2026-12-08",
     "latest_market_date": "2026-12-08",
-    "latest_market_session_status": "completed_or_prior_session",
+    "latest_market_session_status": "intraday_unconfirmed",
     "provider_status": {
       "BAA_SPREAD": {
         "fallback_used": false,
@@ -627,13 +632,13 @@
       "finnhub_market_holiday": {
         "fallback_used": false,
         "latest_date": null,
-        "missing_data": true,
-        "point_in_time_safe": false,
-        "real_data": false,
-        "rows": 0,
+        "missing_data": false,
+        "point_in_time_safe": true,
+        "real_data": true,
+        "rows": 1,
         "source": "finnhub",
-        "stale_data": false,
-        "status": "rate_limited",
+        "stale_data": true,
+        "status": "stale",
         "symbol": "finnhub_market_holiday"
       },
       "finnhub_market_news": {
@@ -651,13 +656,13 @@
       "finnhub_market_status": {
         "fallback_used": false,
         "latest_date": null,
-        "missing_data": true,
-        "point_in_time_safe": false,
-        "real_data": false,
-        "rows": 0,
+        "missing_data": false,
+        "point_in_time_safe": true,
+        "real_data": true,
+        "rows": 1,
         "source": "finnhub",
-        "stale_data": false,
-        "status": "rate_limited",
+        "stale_data": true,
+        "status": "stale",
         "symbol": "finnhub_market_status"
       },
       "finnhub_news_sentiment_DIA": {
@@ -711,25 +716,25 @@
       "finnhub_quote_DIA": {
         "fallback_used": false,
         "latest_date": null,
-        "missing_data": true,
-        "point_in_time_safe": false,
-        "real_data": false,
-        "rows": 0,
+        "missing_data": false,
+        "point_in_time_safe": true,
+        "real_data": true,
+        "rows": 1,
         "source": "finnhub",
-        "stale_data": false,
-        "status": "rate_limited",
+        "stale_data": true,
+        "status": "stale",
         "symbol": "finnhub_quote_DIA"
       },
       "finnhub_quote_IWM": {
         "fallback_used": false,
         "latest_date": null,
-        "missing_data": true,
-        "point_in_time_safe": false,
-        "real_data": false,
-        "rows": 0,
+        "missing_data": false,
+        "point_in_time_safe": true,
+        "real_data": true,
+        "rows": 1,
         "source": "finnhub",
-        "stale_data": false,
-        "status": "rate_limited",
+        "stale_data": true,
+        "status": "stale",
         "symbol": "finnhub_quote_IWM"
       },
       "finnhub_quote_QQQ": {
@@ -939,7 +944,7 @@
     },
     "stale_days": 0,
     "version": "data_freshness_gate_v3",
-    "warning_message": "核心行情已更新至最新应有交易日 2026-12-08。 部分辅助数据源使用缓存或存在 stale 标记，但核心 SPY/QQQ/IWM/DIA 行情已到最新应有交易日。"
+    "warning_message": "当前仍处于美股盘中或收盘确认前，尚未形成完整收盘数据。 当前盘中快照日期为 2026-12-08，最近完整收盘交易日为 2026-12-08；正式 baseline_v1 预测记录应等美东 16:30 后重新生成。"
   },
   "data_quality_summary": {
     "average_breadth_quality_score": 67.0,
@@ -960,16 +965,16 @@
       "IWM"
     ],
     "breadth_required": true,
-    "can_append_forecast_record": true,
+    "can_append_forecast_record": false,
     "data_completeness_score": 87.0,
     "data_completeness_score_before_news_event": 85.0,
-    "data_freshness_status": "fresh",
+    "data_freshness_status": "market_open_unconfirmed",
     "data_source_status": "real_core_with_proxies",
     "expected_latest_trading_date": "2026-12-08",
     "fallback_used": true,
     "finnhub_available": true,
     "finnhub_missing": false,
-    "finnhub_rate_limited": true,
+    "finnhub_rate_limited": false,
     "flow_available": true,
     "flow_provider_status": "proxy",
     "flow_proxy_only": true,
@@ -1047,17 +1052,17 @@
     "fred_rate_limited": false,
     "fred_required": true,
     "fred_successful_series": [
-      "IG_OAS",
       "DGS2",
       "BAA_SPREAD",
       "DGS3MO",
       "HY_OAS",
-      "DGS10",
-      "RECESSION",
       "DFII10",
-      "FINANCIAL_STRESS"
+      "DGS10",
+      "FINANCIAL_STRESS",
+      "RECESSION",
+      "IG_OAS"
     ],
-    "freshness_warning_message": "核心行情已更新至最新应有交易日 2026-12-08。 部分辅助数据源使用缓存或存在 stale 标记，但核心 SPY/QQQ/IWM/DIA 行情已到最新应有交易日。",
+    "freshness_warning_message": "当前仍处于美股盘中或收盘确认前，尚未形成完整收盘数据。 当前盘中快照日期为 2026-12-08，最近完整收盘交易日为 2026-12-08；正式 baseline_v1 预测记录应等美东 16:30 后重新生成。",
     "gamma_available": false,
     "gamma_exposure_available": false,
     "latest_confirmed_market_date": "2026-12-08",
@@ -1065,8 +1070,6 @@
     "latest_market_date": "2026-12-08",
     "missing_data": true,
     "missing_key_sources": [
-      "finnhub_quote_IWM",
-      "finnhub_quote_DIA",
       "finnhub_candle_SPY",
       "finnhub_candle_QQQ",
       "finnhub_candle_IWM",
@@ -1076,8 +1079,6 @@
       "finnhub_news_sentiment_IWM",
       "finnhub_news_sentiment_DIA",
       "finnhub_economic_calendar",
-      "finnhub_market_status",
-      "finnhub_market_holiday",
       "finnhub_rates_data",
       "finnhub_alternative_data",
       "breadth_QQQ"
@@ -1090,10 +1091,10 @@
     ],
     "news_event": {
       "available": true,
-      "event_detection_confidence": 76,
+      "event_detection_confidence": 75,
       "event_risk_level": "high",
       "headline_count": 40,
-      "last_update": "2026-12-09T04:56:20.181629+00:00",
+      "last_update": "2026-12-09T06:05:26.384875+00:00",
       "major_event_count": 6,
       "missing_reason": null,
       "news_direction": "risk_off",
@@ -1184,7 +1185,7 @@
           "expected_market_direction": "risk_off",
           "headline": "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark - Reuters",
           "importance_score": 100,
-          "published_at": "2026-12-09T03:18:53+00:00",
+          "published_at": "2026-12-09T05:10:08+00:00",
           "source": "Reuters"
         },
         {
@@ -1212,7 +1213,7 @@
           "source": "Reuters"
         },
         {
-          "confidence": "high",
+          "confidence": "medium",
           "detected_event_conditions": [
             "geopolitical_risk_escalation"
           ],
@@ -1410,7 +1411,7 @@
           "HYG/LQD 走弱"
         ],
         "hyg_lqd_1d_relative_return": 0.0005,
-        "oil_proxy_1d_return": 0.0068,
+        "oil_proxy_1d_return": 0.0057,
         "oil_proxy_symbols_used": [
           "USO",
           "CL=F"
@@ -1936,6 +1937,7 @@
     },
     "version": "shadow_evidence_v1"
   },
+  "status_note": "当前仍处于美股盘中或收盘确认前，尚未形成完整收盘数据。 当前盘中快照日期为 2026-12-08，最近完整收盘交易日为 2026-12-08；正式 baseline_v1 预测记录应等美东 16:30 后重新生成。",
   "symbols": {
     "DIA": {
       "analog_path_weight": 0.2354,
@@ -2224,8 +2226,8 @@
           "ig_oas_20d_change": 0.04999999999999993
         },
         "daily_market_brief": {
-          "brief": "Finnhub quote unavailable; news risk 25%; no major macro event flag; rates pressure 20%.",
-          "finnhub_quote_available": false,
+          "brief": "Finnhub quote 507.52; news risk 25%; no major macro event flag; rates pressure 20%.",
+          "finnhub_quote_available": true,
           "macro_event_risk_flag": false,
           "news_risk_score": 0.25,
           "rates_pressure_score": 0.19954547175789603,
@@ -2234,11 +2236,11 @@
         "finnhub": {
           "candle_status": "failed",
           "news_sentiment_status": "failed",
-          "quote_change_percent": null,
-          "quote_previous_close": null,
-          "quote_price": null,
+          "quote_change_percent": 0.6146,
+          "quote_previous_close": 504.42,
+          "quote_price": 507.52,
           "quote_source": "finnhub",
-          "quote_status": "rate_limited",
+          "quote_status": "available",
           "sentiment_score": null
         },
         "flow_positioning_proxy": {
@@ -2296,11 +2298,11 @@
           "news_item_count": 40,
           "news_risk_score": 0.25,
           "top_headlines": [
+            "US government plane returns to London after second Russia trip in three days - Reuters",
             "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark - Reuters",
+            "Oil prices inch up amid shipping risks, even as US crude stocks rise - Reuters",
             "China's producer price inflation eases in November amid lower oil prices, soft demand - Reuters",
-            "Oil edges lower as US crude and fuel inventories rise - Reuters",
-            "US Senate narrowly rejects bid to stop Trump's Saudi nuclear deal - Reuters",
-            "US House tees up Wednesday vote to extend government funding and avert shutdown - Reuters"
+            "India allows refiners to use Chinese ships for Gulf oil, gas imports - Reuters"
           ]
         },
         "price": {
@@ -3661,12 +3663,12 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 96,
+            "freshness_score": 98,
             "headline": "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
-            "published_at": "2026-12-09T03:18:53+00:00",
+            "published_at": "2026-12-09T05:10:08+00:00",
             "source": "Reuters"
           },
           {
@@ -3688,7 +3690,7 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 87,
+            "freshness_score": 84,
             "headline": "Afghanistan says retaliatory strikes on Pakistan intelligence site killed or wounded 24 - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -3715,7 +3717,7 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 75,
+            "freshness_score": 73,
             "headline": "COMMENTARY: New Israeli leadership may temper Iran war, not its path - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -3734,15 +3736,15 @@
               "UUP",
               "TLT"
             ],
-            "confidence": "high",
-            "confidence_score": 75,
+            "confidence": "medium",
+            "confidence_score": 74,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 74,
+            "freshness_score": 71,
             "headline": "AfD to lead Germany's first far-right state government since World War Two - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -3762,14 +3764,14 @@
               "TLT"
             ],
             "confidence": "medium",
-            "confidence_score": 73,
+            "confidence_score": 72,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 65,
+            "freshness_score": 62,
             "headline": "It was like 'doomsday': Survivors recount deadly attack on Barrick's Pakistan mine - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -3796,7 +3798,7 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 63,
+            "freshness_score": 60,
             "headline": "Russia displays weapons, upgraded helicopter at China air show as Ukraine war fuels arms growth - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -3833,7 +3835,7 @@
               "expected_market_direction": "risk_off",
               "headline": "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark - Reuters",
               "importance_score": 100,
-              "published_at": "2026-12-09T03:18:53+00:00",
+              "published_at": "2026-12-09T05:10:08+00:00",
               "source": "Reuters"
             },
             {
@@ -3861,7 +3863,7 @@
               "source": "Reuters"
             },
             {
-              "confidence": "high",
+              "confidence": "medium",
               "detected_event_conditions": [
                 "geopolitical_risk_escalation"
               ],
@@ -3950,7 +3952,7 @@
               "HYG/LQD 走弱"
             ],
             "hyg_lqd_1d_relative_return": 0.0005,
-            "oil_proxy_1d_return": 0.0068,
+            "oil_proxy_1d_return": 0.0057,
             "oil_proxy_symbols_used": [
               "USO",
               "CL=F"
@@ -6402,8 +6404,8 @@
           "ig_oas_20d_change": 0.04999999999999993
         },
         "daily_market_brief": {
-          "brief": "Finnhub quote unavailable; news risk 25%; no major macro event flag; rates pressure 20%.",
-          "finnhub_quote_available": false,
+          "brief": "Finnhub quote 270.49; news risk 25%; no major macro event flag; rates pressure 20%.",
+          "finnhub_quote_available": true,
           "macro_event_risk_flag": false,
           "news_risk_score": 0.25,
           "rates_pressure_score": 0.19954547175789603,
@@ -6412,11 +6414,11 @@
         "finnhub": {
           "candle_status": "failed",
           "news_sentiment_status": "failed",
-          "quote_change_percent": null,
-          "quote_previous_close": null,
-          "quote_price": null,
+          "quote_change_percent": -0.35,
+          "quote_previous_close": 271.44,
+          "quote_price": 270.49,
           "quote_source": "finnhub",
-          "quote_status": "rate_limited",
+          "quote_status": "available",
           "sentiment_score": null
         },
         "flow_positioning_proxy": {
@@ -6474,11 +6476,11 @@
           "news_item_count": 40,
           "news_risk_score": 0.25,
           "top_headlines": [
+            "US government plane returns to London after second Russia trip in three days - Reuters",
             "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark - Reuters",
+            "Oil prices inch up amid shipping risks, even as US crude stocks rise - Reuters",
             "China's producer price inflation eases in November amid lower oil prices, soft demand - Reuters",
-            "Oil edges lower as US crude and fuel inventories rise - Reuters",
-            "US Senate narrowly rejects bid to stop Trump's Saudi nuclear deal - Reuters",
-            "US House tees up Wednesday vote to extend government funding and avert shutdown - Reuters"
+            "India allows refiners to use Chinese ships for Gulf oil, gas imports - Reuters"
           ]
         },
         "price": {
@@ -7827,12 +7829,12 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 96,
+            "freshness_score": 98,
             "headline": "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
-            "published_at": "2026-12-09T03:18:53+00:00",
+            "published_at": "2026-12-09T05:10:08+00:00",
             "source": "Reuters"
           },
           {
@@ -7854,7 +7856,7 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 87,
+            "freshness_score": 84,
             "headline": "Afghanistan says retaliatory strikes on Pakistan intelligence site killed or wounded 24 - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -7881,7 +7883,7 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 75,
+            "freshness_score": 73,
             "headline": "COMMENTARY: New Israeli leadership may temper Iran war, not its path - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -7900,15 +7902,15 @@
               "UUP",
               "TLT"
             ],
-            "confidence": "high",
-            "confidence_score": 75,
+            "confidence": "medium",
+            "confidence_score": 74,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 74,
+            "freshness_score": 71,
             "headline": "AfD to lead Germany's first far-right state government since World War Two - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -7928,14 +7930,14 @@
               "TLT"
             ],
             "confidence": "medium",
-            "confidence_score": 73,
+            "confidence_score": 72,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 65,
+            "freshness_score": 62,
             "headline": "It was like 'doomsday': Survivors recount deadly attack on Barrick's Pakistan mine - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -7962,7 +7964,7 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 63,
+            "freshness_score": 60,
             "headline": "Russia displays weapons, upgraded helicopter at China air show as Ukraine war fuels arms growth - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -7999,7 +8001,7 @@
               "expected_market_direction": "risk_off",
               "headline": "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark - Reuters",
               "importance_score": 100,
-              "published_at": "2026-12-09T03:18:53+00:00",
+              "published_at": "2026-12-09T05:10:08+00:00",
               "source": "Reuters"
             },
             {
@@ -8027,7 +8029,7 @@
               "source": "Reuters"
             },
             {
-              "confidence": "high",
+              "confidence": "medium",
               "detected_event_conditions": [
                 "geopolitical_risk_escalation"
               ],
@@ -8116,7 +8118,7 @@
               "HYG/LQD 走弱"
             ],
             "hyg_lqd_1d_relative_return": 0.0005,
-            "oil_proxy_1d_return": 0.0068,
+            "oil_proxy_1d_return": 0.0057,
             "oil_proxy_symbols_used": [
               "USO",
               "CL=F"
@@ -10656,11 +10658,11 @@
           "news_item_count": 40,
           "news_risk_score": 0.25,
           "top_headlines": [
+            "US government plane returns to London after second Russia trip in three days - Reuters",
             "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark - Reuters",
+            "Oil prices inch up amid shipping risks, even as US crude stocks rise - Reuters",
             "China's producer price inflation eases in November amid lower oil prices, soft demand - Reuters",
-            "Oil edges lower as US crude and fuel inventories rise - Reuters",
-            "US Senate narrowly rejects bid to stop Trump's Saudi nuclear deal - Reuters",
-            "US House tees up Wednesday vote to extend government funding and avert shutdown - Reuters"
+            "India allows refiners to use Chinese ships for Gulf oil, gas imports - Reuters"
           ]
         },
         "price": {
@@ -12031,12 +12033,12 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 96,
+            "freshness_score": 98,
             "headline": "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
-            "published_at": "2026-12-09T03:18:53+00:00",
+            "published_at": "2026-12-09T05:10:08+00:00",
             "source": "Reuters"
           },
           {
@@ -12058,7 +12060,7 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 87,
+            "freshness_score": 84,
             "headline": "Afghanistan says retaliatory strikes on Pakistan intelligence site killed or wounded 24 - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -12085,7 +12087,7 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 75,
+            "freshness_score": 73,
             "headline": "COMMENTARY: New Israeli leadership may temper Iran war, not its path - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -12104,15 +12106,15 @@
               "UUP",
               "TLT"
             ],
-            "confidence": "high",
-            "confidence_score": 75,
+            "confidence": "medium",
+            "confidence_score": 74,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 74,
+            "freshness_score": 71,
             "headline": "AfD to lead Germany's first far-right state government since World War Two - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -12132,14 +12134,14 @@
               "TLT"
             ],
             "confidence": "medium",
-            "confidence_score": 73,
+            "confidence_score": 72,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 65,
+            "freshness_score": 62,
             "headline": "It was like 'doomsday': Survivors recount deadly attack on Barrick's Pakistan mine - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -12166,7 +12168,7 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 63,
+            "freshness_score": 60,
             "headline": "Russia displays weapons, upgraded helicopter at China air show as Ukraine war fuels arms growth - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -12203,7 +12205,7 @@
               "expected_market_direction": "risk_off",
               "headline": "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark - Reuters",
               "importance_score": 100,
-              "published_at": "2026-12-09T03:18:53+00:00",
+              "published_at": "2026-12-09T05:10:08+00:00",
               "source": "Reuters"
             },
             {
@@ -12231,7 +12233,7 @@
               "source": "Reuters"
             },
             {
-              "confidence": "high",
+              "confidence": "medium",
               "detected_event_conditions": [
                 "geopolitical_risk_escalation"
               ],
@@ -12320,7 +12322,7 @@
               "HYG/LQD 走弱"
             ],
             "hyg_lqd_1d_relative_return": 0.0005,
-            "oil_proxy_1d_return": 0.0068,
+            "oil_proxy_1d_return": 0.0057,
             "oil_proxy_symbols_used": [
               "USO",
               "CL=F"
@@ -14862,11 +14864,11 @@
           "news_item_count": 40,
           "news_risk_score": 0.25,
           "top_headlines": [
+            "US government plane returns to London after second Russia trip in three days - Reuters",
             "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark - Reuters",
+            "Oil prices inch up amid shipping risks, even as US crude stocks rise - Reuters",
             "China's producer price inflation eases in November amid lower oil prices, soft demand - Reuters",
-            "Oil edges lower as US crude and fuel inventories rise - Reuters",
-            "US Senate narrowly rejects bid to stop Trump's Saudi nuclear deal - Reuters",
-            "US House tees up Wednesday vote to extend government funding and avert shutdown - Reuters"
+            "India allows refiners to use Chinese ships for Gulf oil, gas imports - Reuters"
           ]
         },
         "price": {
@@ -16239,12 +16241,12 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 96,
+            "freshness_score": 98,
             "headline": "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
-            "published_at": "2026-12-09T03:18:53+00:00",
+            "published_at": "2026-12-09T05:10:08+00:00",
             "source": "Reuters"
           },
           {
@@ -16266,7 +16268,7 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 87,
+            "freshness_score": 84,
             "headline": "Afghanistan says retaliatory strikes on Pakistan intelligence site killed or wounded 24 - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -16293,7 +16295,7 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 75,
+            "freshness_score": 73,
             "headline": "COMMENTARY: New Israeli leadership may temper Iran war, not its path - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -16312,15 +16314,15 @@
               "UUP",
               "TLT"
             ],
-            "confidence": "high",
-            "confidence_score": 75,
+            "confidence": "medium",
+            "confidence_score": 74,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 74,
+            "freshness_score": 71,
             "headline": "AfD to lead Germany's first far-right state government since World War Two - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -16340,14 +16342,14 @@
               "TLT"
             ],
             "confidence": "medium",
-            "confidence_score": 73,
+            "confidence_score": 72,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 65,
+            "freshness_score": 62,
             "headline": "It was like 'doomsday': Survivors recount deadly attack on Barrick's Pakistan mine - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -16374,7 +16376,7 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 63,
+            "freshness_score": 60,
             "headline": "Russia displays weapons, upgraded helicopter at China air show as Ukraine war fuels arms growth - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -16411,7 +16413,7 @@
               "expected_market_direction": "risk_off",
               "headline": "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark - Reuters",
               "importance_score": 100,
-              "published_at": "2026-12-09T03:18:53+00:00",
+              "published_at": "2026-12-09T05:10:08+00:00",
               "source": "Reuters"
             },
             {
@@ -16439,7 +16441,7 @@
               "source": "Reuters"
             },
             {
-              "confidence": "high",
+              "confidence": "medium",
               "detected_event_conditions": [
                 "geopolitical_risk_escalation"
               ],
@@ -16528,7 +16530,7 @@
               "HYG/LQD 走弱"
             ],
             "hyg_lqd_1d_relative_return": 0.0005,
-            "oil_proxy_1d_return": 0.0068,
+            "oil_proxy_1d_return": 0.0057,
             "oil_proxy_symbols_used": [
               "USO",
               "CL=F"

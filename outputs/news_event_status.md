@@ -1,10 +1,10 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-09T04:56:20.181629+00:00`
+- generated_at: `2026-12-09T06:05:26.384875+00:00`
 - status: `available`
 - validation_type: `daily`
 - major_event_count: `6`
-- event_detection_confidence: `76`
+- event_detection_confidence: `75`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
 - narrative_direction: `supports_risk_expansion`
@@ -29,7 +29,7 @@
 
 - headline: Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark - Reuters
 - source: Reuters
-- published_at: `2026-12-09T03:18:53+00:00`
+- published_at: `2026-12-09T05:10:08+00:00`
 - importance_score: `100`
 - confidence: `high`
 
@@ -55,7 +55,7 @@
 - source: Reuters
 - published_at: `2026-12-08T17:56:44+00:00`
 - importance_score: `100`
-- confidence: `high`
+- confidence: `medium`
 
 ### geopolitical_risk_escalation / risk_off
 
