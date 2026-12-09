@@ -1,6 +1,6 @@
 # Options / Volatility Structure Status
 
-Generated at: `2026-12-09T12:51:28.220535+00:00`
+Generated at: `2026-12-09T17:23:27.711887+00:00`
 
 ## Summary
 
@@ -18,29 +18,29 @@ Generated at: `2026-12-09T12:51:28.220535+00:00`
 
 ## Market Snapshot
 
-- VIX: `22.639999389648438`
-- VIX9D: `23.3700008392334`
-- VIX3M: `22.81999969482422`
-- VIX6M: `23.690000534057617`
-- VVIX: `100.77999877929688`
+- VIX: `21.709999084472656`
+- VIX9D: `23.739999771118164`
+- VIX3M: `22.690000534057617`
+- VIX6M: `23.6200008392334`
+- VVIX: `103.51000213623047`
 - SKEW: `145.27000427246094`
 - term_structure_state: `normal`
-- volatility_reversal_score: `0.5429`
-- panic_release_score: `0.4854`
-- tail_risk_score: `0.5213`
-- option_stress_score: `0.5979`
-- failed_bounce_options_risk: `0.6317`
+- volatility_reversal_score: `0.5405`
+- panic_release_score: `0.4705`
+- tail_risk_score: `0.5628`
+- option_stress_score: `0.6139`
+- failed_bounce_options_risk: `0.6336`
 
 ## Sources
 
 | symbol | status | latest_date | latest_value | source | real_data | stale |
 |---|---|---|---:|---|---:|---:|
 | ^SKEW | available | 2026-12-08 | 145.27000427246094 | yahoo-chart | True | False |
-| ^VIX | available | 2026-12-09 | 22.639999389648438 | yahoo-chart | True | False |
-| ^VIX3M | available | 2026-12-08 | 22.81999969482422 | yahoo-chart | True | False |
-| ^VIX6M | available | 2026-12-08 | 23.690000534057617 | yahoo-chart | True | False |
-| ^VIX9D | available | 2026-12-08 | 23.3700008392334 | yahoo-chart | True | False |
-| ^VVIX | available | 2026-12-08 | 100.77999877929688 | yahoo-chart | True | False |
+| ^VIX | available | 2026-12-09 | 21.709999084472656 | yahoo-chart | True | False |
+| ^VIX3M | available | 2026-12-09 | 22.690000534057617 | yahoo-chart | True | False |
+| ^VIX6M | available | 2026-12-09 | 23.6200008392334 | yahoo-chart | True | False |
+| ^VIX9D | available | 2026-12-09 | 23.739999771118164 | yahoo-chart | True | False |
+| ^VVIX | available | 2026-12-09 | 103.51000213623047 | yahoo-chart | True | False |
 
 ## Guardrails
 

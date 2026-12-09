@@ -1,6 +1,6 @@
 # Forecast Accuracy Scorecard
 
-Generated at: `2026-12-09T12:51:47.860461+00:00`
+Generated at: `2026-12-09T17:23:48.251801+00:00`
 
 ## Sample Counts
 
