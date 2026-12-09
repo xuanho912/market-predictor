@@ -1,6 +1,6 @@
 # Forecast Price Levels
 
-Generated at: `2026-12-09T07:39:09.975609Z`
+Generated at: `2026-12-09T12:51:47.259618Z`
 
 These are probability-path scenario levels, not execution instructions, risk-control rules, or guaranteed targets.
 
@@ -8,14 +8,14 @@ These are probability-path scenario levels, not execution instructions, risk-con
 
 - current price: `724.36`
 - primary confirmation: `739.18`
-- primary invalidation: `716.70`
+- primary invalidation: `715.71`
 - risk activation: `689.81`
 - trend repair confirmation: `759.81`
 
 | Horizon | Expected | Primary | Secondary | Risk | Upper | Lower |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 1d | 723.32 | 722.47 | 723.64 | 722.47 | 724.04 | 722.47 |
-| 3d | 721.24 | 718.69 | 722.19 | 718.69 | 723.39 | 718.69 |
+| 1d | 717.53 | 715.82 | 721.61 | 715.82 | 721.61 | 715.82 |
+| 3d | 718.65 | 715.71 | 721.28 | 715.71 | 721.96 | 715.71 |
 | 5d | 718.32 | 714.26 | 720.09 | 714.26 | 720.09 | 714.26 |
 | 10d | 726.22 | 711.17 | 734.23 | 711.17 | 734.23 | 711.17 |
 | 20d | 751.37 | 694.30 | 780.56 | 694.30 | 780.56 | 694.30 |
@@ -31,8 +31,8 @@ These are probability-path scenario levels, not execution instructions, risk-con
 
 | Horizon | Expected | Primary | Secondary | Risk | Upper | Lower |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 1d | 647.06 | 647.06 | 648.71 | 647.06 | 648.71 | 647.06 |
-| 3d | 641.73 | 641.73 | 646.67 | 641.73 | 646.67 | 641.73 |
+| 1d | 641.89 | 641.11 | 645.86 | 641.11 | 645.86 | 641.11 |
+| 3d | 639.41 | 639.08 | 645.39 | 639.08 | 645.39 | 639.08 |
 | 5d | 650.47 | 639.93 | 653.89 | 639.93 | 656.84 | 639.93 |
 | 10d | 667.50 | 648.36 | 664.65 | 648.36 | 680.60 | 648.36 |
 | 20d | 663.58 | 590.75 | 648.54 | 590.75 | 714.12 | 590.75 |
@@ -42,14 +42,14 @@ These are probability-path scenario levels, not execution instructions, risk-con
 
 - current price: `270.49`
 - primary confirmation: `276.97`
-- primary invalidation: `266.65`
+- primary invalidation: `265.54`
 - risk activation: `252.43`
 - trend repair confirmation: `283.09`
 
 | Horizon | Expected | Primary | Secondary | Risk | Upper | Lower |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 1d | 271.03 | 269.21 | 270.58 | 269.21 | 272.03 | 269.21 |
-| 3d | 272.11 | 266.65 | 270.77 | 266.65 | 275.11 | 266.65 |
+| 1d | 268.86 | 266.73 | 269.39 | 266.73 | 271.27 | 266.73 |
+| 3d | 271.13 | 265.54 | 270.24 | 265.54 | 274.76 | 265.54 |
 | 5d | 271.49 | 265.74 | 270.60 | 265.74 | 274.56 | 265.74 |
 | 10d | 274.92 | 264.40 | 271.54 | 264.40 | 280.79 | 264.40 |
 | 20d | 279.83 | 252.43 | 275.89 | 252.43 | 294.43 | 252.43 |
@@ -65,8 +65,8 @@ These are probability-path scenario levels, not execution instructions, risk-con
 
 | Horizon | Expected | Primary | Secondary | Risk | Upper | Lower |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 1d | 507.59 | 505.87 | 508.47 | 505.87 | 508.47 | 505.87 |
-| 3d | 507.74 | 502.56 | 510.37 | 502.56 | 510.37 | 502.56 |
+| 1d | 503.53 | 501.21 | 507.05 | 501.21 | 507.05 | 501.21 |
+| 3d | 505.91 | 500.48 | 509.73 | 500.48 | 509.73 | 500.48 |
 | 5d | 505.82 | 496.54 | 510.32 | 496.54 | 510.32 | 496.54 |
 | 10d | 508.86 | 495.30 | 515.67 | 495.30 | 515.67 | 495.30 |
 | 20d | 520.16 | 492.49 | 532.99 | 492.49 | 532.99 | 492.49 |
