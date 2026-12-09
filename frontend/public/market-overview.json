@@ -11,10 +11,10 @@
     "can_append_forecast_record": false,
     "can_backfill_completed_outcomes": true,
     "current_date": "2026-12-09",
-    "current_time_us_eastern": "2026-12-09T01:05:36.447456-05:00",
+    "current_time_us_eastern": "2026-12-09T02:16:02.628108-05:00",
     "data_freshness_status": "market_open_unconfirmed",
     "expected_latest_trading_date": "2026-12-08",
-    "generated_at": "2026-12-09T06:05:36.447456+00:00",
+    "generated_at": "2026-12-09T07:16:02.628108+00:00",
     "guardrails": [
       "If status is stale or provider_failed, the dashboard must not present the snapshot as a current-day forecast.",
       "If status is market_open_unconfirmed, the snapshot is intraday only and must not append a baseline forecast record.",
@@ -1053,15 +1053,15 @@
     "fred_rate_limited": false,
     "fred_required": true,
     "fred_successful_series": [
-      "DGS2",
-      "BAA_SPREAD",
-      "DGS3MO",
+      "IG_OAS",
       "HY_OAS",
-      "DFII10",
       "DGS10",
+      "BAA_SPREAD",
+      "DGS2",
+      "DGS3MO",
       "FINANCIAL_STRESS",
-      "RECESSION",
-      "IG_OAS"
+      "DFII10",
+      "RECESSION"
     ],
     "freshness_warning_message": "当前仍处于美股盘中或收盘确认前，尚未形成完整收盘数据。 当前盘中快照日期为 2026-12-08，最近完整收盘交易日为 2026-12-08；正式 baseline_v1 预测记录应等美东 16:30 后重新生成。",
     "gamma_available": false,
@@ -1092,11 +1092,11 @@
     ],
     "news_event": {
       "available": true,
-      "event_detection_confidence": 75,
+      "event_detection_confidence": 77,
       "event_risk_level": "high",
       "headline_count": 40,
-      "last_update": "2026-12-09T06:05:26.384875+00:00",
-      "major_event_count": 6,
+      "last_update": "2026-12-09T07:15:52.499598+00:00",
+      "major_event_count": 5,
       "missing_reason": null,
       "news_direction": "risk_off",
       "news_event_partial": false,
@@ -1107,7 +1107,7 @@
     },
     "news_event_available": true,
     "news_event_event_risk_level": "high",
-    "news_event_major_count": 6,
+    "news_event_major_count": 5,
     "news_event_missing_reason": null,
     "news_event_narrative": "geopolitics_escalation_risk_off",
     "news_event_partial": false,
@@ -1326,7 +1326,7 @@
       "status": "failed"
     },
     "event_risk_level": "high",
-    "major_event_count": 6,
+    "major_event_count": 5,
     "market_narrative": {
       "affected_scenarios": [
         "bearish_path"
@@ -1365,6 +1365,18 @@
           ],
           "event_type": "geopolitical_risk_escalation",
           "expected_market_direction": "risk_off",
+          "headline": "Australia's Woolworths says online services remain offline after cyberattack - Reuters",
+          "importance_score": 100,
+          "published_at": "2026-12-08T23:50:31+00:00",
+          "source": "Reuters"
+        },
+        {
+          "confidence": "high",
+          "detected_event_conditions": [
+            "geopolitical_risk_escalation"
+          ],
+          "event_type": "geopolitical_risk_escalation",
+          "expected_market_direction": "risk_off",
           "headline": "Afghanistan says retaliatory strikes on Pakistan intelligence site killed or wounded 24 - Reuters",
           "importance_score": 100,
           "published_at": "2026-12-08T23:37:40+00:00",
@@ -1377,45 +1389,21 @@
           ],
           "event_type": "geopolitical_risk_escalation",
           "expected_market_direction": "risk_off",
+          "headline": "AfD to lead Germany's first far-right state government since World War Two - Reuters",
+          "importance_score": 100,
+          "published_at": "2026-12-08T23:05:24+00:00",
+          "source": "Reuters"
+        },
+        {
+          "confidence": "medium",
+          "detected_event_conditions": [
+            "geopolitical_risk_escalation"
+          ],
+          "event_type": "geopolitical_risk_escalation",
+          "expected_market_direction": "risk_off",
           "headline": "COMMENTARY: New Israeli leadership may temper Iran war, not its path - Reuters",
           "importance_score": 100,
           "published_at": "2026-12-08T18:41:11+00:00",
-          "source": "Reuters"
-        },
-        {
-          "confidence": "medium",
-          "detected_event_conditions": [
-            "geopolitical_risk_escalation"
-          ],
-          "event_type": "geopolitical_risk_escalation",
-          "expected_market_direction": "risk_off",
-          "headline": "AfD to lead Germany's first far-right state government since World War Two - Reuters",
-          "importance_score": 100,
-          "published_at": "2026-12-08T17:56:44+00:00",
-          "source": "Reuters"
-        },
-        {
-          "confidence": "medium",
-          "detected_event_conditions": [
-            "geopolitical_risk_escalation"
-          ],
-          "event_type": "geopolitical_risk_escalation",
-          "expected_market_direction": "risk_off",
-          "headline": "It was like 'doomsday': Survivors recount deadly attack on Barrick's Pakistan mine - Reuters",
-          "importance_score": 100,
-          "published_at": "2026-12-08T14:19:06+00:00",
-          "source": "Reuters"
-        },
-        {
-          "confidence": "medium",
-          "detected_event_conditions": [
-            "geopolitical_risk_escalation"
-          ],
-          "event_type": "geopolitical_risk_escalation",
-          "expected_market_direction": "risk_off",
-          "headline": "Russia displays weapons, upgraded helicopter at China air show as Ukraine war fuels arms growth - Reuters",
-          "importance_score": 100,
-          "published_at": "2026-12-08T13:25:50+00:00",
           "source": "Reuters"
         }
       ]
@@ -1426,7 +1414,7 @@
       "direction": "supports_risk_expansion",
       "event_risk_level": "high",
       "macro_event_risk_flag": false,
-      "major_event_count": 6,
+      "major_event_count": 5,
       "not_a_trading_signal": true,
       "price_reaction_confirmed": false,
       "symbols": {
@@ -1565,7 +1553,7 @@
     "price_reaction_confirmation": {
       "asset_reaction_summary": {
         "avg_equity_1d_return": 0.0039,
-        "avg_equity_futures_1d_return": -0.0064,
+        "avg_equity_futures_1d_return": -0.0058,
         "confirmed_checks": [
           "股票ETF或股指期货下跌",
           "美元走强"
@@ -1581,7 +1569,7 @@
           "HYG/LQD 走弱"
         ],
         "hyg_lqd_1d_relative_return": 0.0005,
-        "oil_proxy_1d_return": 0.0057,
+        "oil_proxy_1d_return": 0.0043,
         "oil_proxy_symbols_used": [
           "USO",
           "CL=F"
@@ -3109,11 +3097,11 @@
           "news_item_count": 40,
           "news_risk_score": 0.25,
           "top_headlines": [
+            "Rupee drifts higher on flow support heading into Fed outcome - Reuters",
+            "Australia's social media ban turns one, but most teens are still online - Reuters",
             "US government plane returns to London after second Russia trip in three days - Reuters",
             "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark - Reuters",
-            "Oil prices inch up amid shipping risks, even as US crude stocks rise - Reuters",
-            "China's producer price inflation eases in November amid lower oil prices, soft demand - Reuters",
-            "India allows refiners to use Chinese ships for Gulf oil, gas imports - Reuters"
+            "Oil prices inch up amid shipping risks, even as US crude stocks rise - Reuters"
           ]
         },
         "price": {
@@ -4019,14 +4007,14 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 81,
+            "confidence_score": 80,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 98,
+            "freshness_score": 95,
             "headline": "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -4046,14 +4034,41 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 78,
+            "confidence_score": 77,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 84,
+            "freshness_score": 82,
+            "headline": "Australia's Woolworths says online services remain offline after cyberattack - Reuters",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
+            "provider": "finnhub",
+            "published_at": "2026-12-08T23:50:31+00:00",
+            "source": "Reuters"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
+            ],
+            "confidence": "high",
+            "confidence_score": 77,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
+            "expected_market_direction": "risk_off",
+            "freshness_score": 82,
             "headline": "Afghanistan says retaliatory strikes on Pakistan intelligence site killed or wounded 24 - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -4073,19 +4088,19 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 75,
+            "confidence_score": 77,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 73,
-            "headline": "COMMENTARY: New Israeli leadership may temper Iran war, not its path - Reuters",
+            "freshness_score": 80,
+            "headline": "AfD to lead Germany's first far-right state government since World War Two - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
-            "published_at": "2026-12-08T18:41:11+00:00",
+            "published_at": "2026-12-08T23:05:24+00:00",
             "source": "Reuters"
           },
           {
@@ -4107,66 +4122,12 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 71,
-            "headline": "AfD to lead Germany's first far-right state government since World War Two - Reuters",
+            "freshness_score": 70,
+            "headline": "COMMENTARY: New Israeli leadership may temper Iran war, not its path - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
-            "published_at": "2026-12-08T17:56:44+00:00",
-            "source": "Reuters"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "medium",
-            "confidence_score": 72,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 62,
-            "headline": "It was like 'doomsday': Survivors recount deadly attack on Barrick's Pakistan mine - Reuters",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-08T14:19:06+00:00",
-            "source": "Reuters"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "medium",
-            "confidence_score": 72,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 60,
-            "headline": "Russia displays weapons, upgraded helicopter at China air show as Ukraine war fuels arms growth - Reuters",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-08T13:25:50+00:00",
+            "published_at": "2026-12-08T18:41:11+00:00",
             "source": "Reuters"
           }
         ],
@@ -4208,6 +4169,18 @@
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_market_direction": "risk_off",
+              "headline": "Australia's Woolworths says online services remain offline after cyberattack - Reuters",
+              "importance_score": 100,
+              "published_at": "2026-12-08T23:50:31+00:00",
+              "source": "Reuters"
+            },
+            {
+              "confidence": "high",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
               "headline": "Afghanistan says retaliatory strikes on Pakistan intelligence site killed or wounded 24 - Reuters",
               "importance_score": 100,
               "published_at": "2026-12-08T23:37:40+00:00",
@@ -4220,45 +4193,21 @@
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_market_direction": "risk_off",
+              "headline": "AfD to lead Germany's first far-right state government since World War Two - Reuters",
+              "importance_score": 100,
+              "published_at": "2026-12-08T23:05:24+00:00",
+              "source": "Reuters"
+            },
+            {
+              "confidence": "medium",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
               "headline": "COMMENTARY: New Israeli leadership may temper Iran war, not its path - Reuters",
               "importance_score": 100,
               "published_at": "2026-12-08T18:41:11+00:00",
-              "source": "Reuters"
-            },
-            {
-              "confidence": "medium",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "AfD to lead Germany's first far-right state government since World War Two - Reuters",
-              "importance_score": 100,
-              "published_at": "2026-12-08T17:56:44+00:00",
-              "source": "Reuters"
-            },
-            {
-              "confidence": "medium",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "It was like 'doomsday': Survivors recount deadly attack on Barrick's Pakistan mine - Reuters",
-              "importance_score": 100,
-              "published_at": "2026-12-08T14:19:06+00:00",
-              "source": "Reuters"
-            },
-            {
-              "confidence": "medium",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "Russia displays weapons, upgraded helicopter at China air show as Ukraine war fuels arms growth - Reuters",
-              "importance_score": 100,
-              "published_at": "2026-12-08T13:25:50+00:00",
               "source": "Reuters"
             }
           ]
@@ -4299,7 +4248,7 @@
         "price_reaction_confirmation": {
           "asset_reaction_summary": {
             "avg_equity_1d_return": 0.0039,
-            "avg_equity_futures_1d_return": -0.0064,
+            "avg_equity_futures_1d_return": -0.0058,
             "confirmed_checks": [
               "股票ETF或股指期货下跌",
               "美元走强"
@@ -4315,7 +4264,7 @@
               "HYG/LQD 走弱"
             ],
             "hyg_lqd_1d_relative_return": 0.0005,
-            "oil_proxy_1d_return": 0.0057,
+            "oil_proxy_1d_return": 0.0043,
             "oil_proxy_symbols_used": [
               "USO",
               "CL=F"
@@ -5615,11 +5564,11 @@
           "news_item_count": 40,
           "news_risk_score": 0.25,
           "top_headlines": [
+            "Rupee drifts higher on flow support heading into Fed outcome - Reuters",
+            "Australia's social media ban turns one, but most teens are still online - Reuters",
             "US government plane returns to London after second Russia trip in three days - Reuters",
             "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark - Reuters",
-            "Oil prices inch up amid shipping risks, even as US crude stocks rise - Reuters",
-            "China's producer price inflation eases in November amid lower oil prices, soft demand - Reuters",
-            "India allows refiners to use Chinese ships for Gulf oil, gas imports - Reuters"
+            "Oil prices inch up amid shipping risks, even as US crude stocks rise - Reuters"
           ]
         },
         "price": {
@@ -6513,14 +6462,14 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 81,
+            "confidence_score": 80,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 98,
+            "freshness_score": 95,
             "headline": "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -6540,14 +6489,41 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 78,
+            "confidence_score": 77,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 84,
+            "freshness_score": 82,
+            "headline": "Australia's Woolworths says online services remain offline after cyberattack - Reuters",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
+            "provider": "finnhub",
+            "published_at": "2026-12-08T23:50:31+00:00",
+            "source": "Reuters"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
+            ],
+            "confidence": "high",
+            "confidence_score": 77,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
+            "expected_market_direction": "risk_off",
+            "freshness_score": 82,
             "headline": "Afghanistan says retaliatory strikes on Pakistan intelligence site killed or wounded 24 - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -6567,19 +6543,19 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 75,
+            "confidence_score": 77,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 73,
-            "headline": "COMMENTARY: New Israeli leadership may temper Iran war, not its path - Reuters",
+            "freshness_score": 80,
+            "headline": "AfD to lead Germany's first far-right state government since World War Two - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
-            "published_at": "2026-12-08T18:41:11+00:00",
+            "published_at": "2026-12-08T23:05:24+00:00",
             "source": "Reuters"
           },
           {
@@ -6601,66 +6577,12 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 71,
-            "headline": "AfD to lead Germany's first far-right state government since World War Two - Reuters",
+            "freshness_score": 70,
+            "headline": "COMMENTARY: New Israeli leadership may temper Iran war, not its path - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
-            "published_at": "2026-12-08T17:56:44+00:00",
-            "source": "Reuters"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "medium",
-            "confidence_score": 72,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 62,
-            "headline": "It was like 'doomsday': Survivors recount deadly attack on Barrick's Pakistan mine - Reuters",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-08T14:19:06+00:00",
-            "source": "Reuters"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "medium",
-            "confidence_score": 72,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 60,
-            "headline": "Russia displays weapons, upgraded helicopter at China air show as Ukraine war fuels arms growth - Reuters",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-08T13:25:50+00:00",
+            "published_at": "2026-12-08T18:41:11+00:00",
             "source": "Reuters"
           }
         ],
@@ -6702,6 +6624,18 @@
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_market_direction": "risk_off",
+              "headline": "Australia's Woolworths says online services remain offline after cyberattack - Reuters",
+              "importance_score": 100,
+              "published_at": "2026-12-08T23:50:31+00:00",
+              "source": "Reuters"
+            },
+            {
+              "confidence": "high",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
               "headline": "Afghanistan says retaliatory strikes on Pakistan intelligence site killed or wounded 24 - Reuters",
               "importance_score": 100,
               "published_at": "2026-12-08T23:37:40+00:00",
@@ -6714,45 +6648,21 @@
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_market_direction": "risk_off",
+              "headline": "AfD to lead Germany's first far-right state government since World War Two - Reuters",
+              "importance_score": 100,
+              "published_at": "2026-12-08T23:05:24+00:00",
+              "source": "Reuters"
+            },
+            {
+              "confidence": "medium",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
               "headline": "COMMENTARY: New Israeli leadership may temper Iran war, not its path - Reuters",
               "importance_score": 100,
               "published_at": "2026-12-08T18:41:11+00:00",
-              "source": "Reuters"
-            },
-            {
-              "confidence": "medium",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "AfD to lead Germany's first far-right state government since World War Two - Reuters",
-              "importance_score": 100,
-              "published_at": "2026-12-08T17:56:44+00:00",
-              "source": "Reuters"
-            },
-            {
-              "confidence": "medium",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "It was like 'doomsday': Survivors recount deadly attack on Barrick's Pakistan mine - Reuters",
-              "importance_score": 100,
-              "published_at": "2026-12-08T14:19:06+00:00",
-              "source": "Reuters"
-            },
-            {
-              "confidence": "medium",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "Russia displays weapons, upgraded helicopter at China air show as Ukraine war fuels arms growth - Reuters",
-              "importance_score": 100,
-              "published_at": "2026-12-08T13:25:50+00:00",
               "source": "Reuters"
             }
           ]
@@ -6793,7 +6703,7 @@
         "price_reaction_confirmation": {
           "asset_reaction_summary": {
             "avg_equity_1d_return": 0.0039,
-            "avg_equity_futures_1d_return": -0.0064,
+            "avg_equity_futures_1d_return": -0.0058,
             "confirmed_checks": [
               "股票ETF或股指期货下跌",
               "美元走强"
@@ -6809,7 +6719,7 @@
               "HYG/LQD 走弱"
             ],
             "hyg_lqd_1d_relative_return": 0.0005,
-            "oil_proxy_1d_return": 0.0057,
+            "oil_proxy_1d_return": 0.0043,
             "oil_proxy_symbols_used": [
               "USO",
               "CL=F"
@@ -8125,11 +8035,11 @@
           "news_item_count": 40,
           "news_risk_score": 0.25,
           "top_headlines": [
+            "Rupee drifts higher on flow support heading into Fed outcome - Reuters",
+            "Australia's social media ban turns one, but most teens are still online - Reuters",
             "US government plane returns to London after second Russia trip in three days - Reuters",
             "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark - Reuters",
-            "Oil prices inch up amid shipping risks, even as US crude stocks rise - Reuters",
-            "China's producer price inflation eases in November amid lower oil prices, soft demand - Reuters",
-            "India allows refiners to use Chinese ships for Gulf oil, gas imports - Reuters"
+            "Oil prices inch up amid shipping risks, even as US crude stocks rise - Reuters"
           ]
         },
         "price": {
@@ -9045,14 +8955,14 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 81,
+            "confidence_score": 80,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 98,
+            "freshness_score": 95,
             "headline": "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -9072,14 +8982,41 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 78,
+            "confidence_score": 77,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 84,
+            "freshness_score": 82,
+            "headline": "Australia's Woolworths says online services remain offline after cyberattack - Reuters",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
+            "provider": "finnhub",
+            "published_at": "2026-12-08T23:50:31+00:00",
+            "source": "Reuters"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
+            ],
+            "confidence": "high",
+            "confidence_score": 77,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
+            "expected_market_direction": "risk_off",
+            "freshness_score": 82,
             "headline": "Afghanistan says retaliatory strikes on Pakistan intelligence site killed or wounded 24 - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -9099,19 +9036,19 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 75,
+            "confidence_score": 77,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 73,
-            "headline": "COMMENTARY: New Israeli leadership may temper Iran war, not its path - Reuters",
+            "freshness_score": 80,
+            "headline": "AfD to lead Germany's first far-right state government since World War Two - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
-            "published_at": "2026-12-08T18:41:11+00:00",
+            "published_at": "2026-12-08T23:05:24+00:00",
             "source": "Reuters"
           },
           {
@@ -9133,66 +9070,12 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 71,
-            "headline": "AfD to lead Germany's first far-right state government since World War Two - Reuters",
+            "freshness_score": 70,
+            "headline": "COMMENTARY: New Israeli leadership may temper Iran war, not its path - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
-            "published_at": "2026-12-08T17:56:44+00:00",
-            "source": "Reuters"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "medium",
-            "confidence_score": 72,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 62,
-            "headline": "It was like 'doomsday': Survivors recount deadly attack on Barrick's Pakistan mine - Reuters",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-08T14:19:06+00:00",
-            "source": "Reuters"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "medium",
-            "confidence_score": 72,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 60,
-            "headline": "Russia displays weapons, upgraded helicopter at China air show as Ukraine war fuels arms growth - Reuters",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-08T13:25:50+00:00",
+            "published_at": "2026-12-08T18:41:11+00:00",
             "source": "Reuters"
           }
         ],
@@ -9234,6 +9117,18 @@
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_market_direction": "risk_off",
+              "headline": "Australia's Woolworths says online services remain offline after cyberattack - Reuters",
+              "importance_score": 100,
+              "published_at": "2026-12-08T23:50:31+00:00",
+              "source": "Reuters"
+            },
+            {
+              "confidence": "high",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
               "headline": "Afghanistan says retaliatory strikes on Pakistan intelligence site killed or wounded 24 - Reuters",
               "importance_score": 100,
               "published_at": "2026-12-08T23:37:40+00:00",
@@ -9246,45 +9141,21 @@
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_market_direction": "risk_off",
+              "headline": "AfD to lead Germany's first far-right state government since World War Two - Reuters",
+              "importance_score": 100,
+              "published_at": "2026-12-08T23:05:24+00:00",
+              "source": "Reuters"
+            },
+            {
+              "confidence": "medium",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
               "headline": "COMMENTARY: New Israeli leadership may temper Iran war, not its path - Reuters",
               "importance_score": 100,
               "published_at": "2026-12-08T18:41:11+00:00",
-              "source": "Reuters"
-            },
-            {
-              "confidence": "medium",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "AfD to lead Germany's first far-right state government since World War Two - Reuters",
-              "importance_score": 100,
-              "published_at": "2026-12-08T17:56:44+00:00",
-              "source": "Reuters"
-            },
-            {
-              "confidence": "medium",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "It was like 'doomsday': Survivors recount deadly attack on Barrick's Pakistan mine - Reuters",
-              "importance_score": 100,
-              "published_at": "2026-12-08T14:19:06+00:00",
-              "source": "Reuters"
-            },
-            {
-              "confidence": "medium",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "Russia displays weapons, upgraded helicopter at China air show as Ukraine war fuels arms growth - Reuters",
-              "importance_score": 100,
-              "published_at": "2026-12-08T13:25:50+00:00",
               "source": "Reuters"
             }
           ]
@@ -9325,7 +9196,7 @@
         "price_reaction_confirmation": {
           "asset_reaction_summary": {
             "avg_equity_1d_return": 0.0039,
-            "avg_equity_futures_1d_return": -0.0064,
+            "avg_equity_futures_1d_return": -0.0058,
             "confirmed_checks": [
               "股票ETF或股指期货下跌",
               "美元走强"
@@ -9341,7 +9212,7 @@
               "HYG/LQD 走弱"
             ],
             "hyg_lqd_1d_relative_return": 0.0005,
-            "oil_proxy_1d_return": 0.0057,
+            "oil_proxy_1d_return": 0.0043,
             "oil_proxy_symbols_used": [
               "USO",
               "CL=F"
@@ -10659,11 +10530,11 @@
           "news_item_count": 40,
           "news_risk_score": 0.25,
           "top_headlines": [
+            "Rupee drifts higher on flow support heading into Fed outcome - Reuters",
+            "Australia's social media ban turns one, but most teens are still online - Reuters",
             "US government plane returns to London after second Russia trip in three days - Reuters",
             "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark - Reuters",
-            "Oil prices inch up amid shipping risks, even as US crude stocks rise - Reuters",
-            "China's producer price inflation eases in November amid lower oil prices, soft demand - Reuters",
-            "India allows refiners to use Chinese ships for Gulf oil, gas imports - Reuters"
+            "Oil prices inch up amid shipping risks, even as US crude stocks rise - Reuters"
           ]
         },
         "price": {
@@ -11581,14 +11452,14 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 81,
+            "confidence_score": 80,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 98,
+            "freshness_score": 95,
             "headline": "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -11608,14 +11479,41 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 78,
+            "confidence_score": 77,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 84,
+            "freshness_score": 82,
+            "headline": "Australia's Woolworths says online services remain offline after cyberattack - Reuters",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
+            "provider": "finnhub",
+            "published_at": "2026-12-08T23:50:31+00:00",
+            "source": "Reuters"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
+            ],
+            "confidence": "high",
+            "confidence_score": 77,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
+            "expected_market_direction": "risk_off",
+            "freshness_score": 82,
             "headline": "Afghanistan says retaliatory strikes on Pakistan intelligence site killed or wounded 24 - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -11635,19 +11533,19 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 75,
+            "confidence_score": 77,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 73,
-            "headline": "COMMENTARY: New Israeli leadership may temper Iran war, not its path - Reuters",
+            "freshness_score": 80,
+            "headline": "AfD to lead Germany's first far-right state government since World War Two - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
-            "published_at": "2026-12-08T18:41:11+00:00",
+            "published_at": "2026-12-08T23:05:24+00:00",
             "source": "Reuters"
           },
           {
@@ -11669,66 +11567,12 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 71,
-            "headline": "AfD to lead Germany's first far-right state government since World War Two - Reuters",
+            "freshness_score": 70,
+            "headline": "COMMENTARY: New Israeli leadership may temper Iran war, not its path - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
-            "published_at": "2026-12-08T17:56:44+00:00",
-            "source": "Reuters"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "medium",
-            "confidence_score": 72,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 62,
-            "headline": "It was like 'doomsday': Survivors recount deadly attack on Barrick's Pakistan mine - Reuters",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-08T14:19:06+00:00",
-            "source": "Reuters"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "medium",
-            "confidence_score": 72,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 60,
-            "headline": "Russia displays weapons, upgraded helicopter at China air show as Ukraine war fuels arms growth - Reuters",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-08T13:25:50+00:00",
+            "published_at": "2026-12-08T18:41:11+00:00",
             "source": "Reuters"
           }
         ],
@@ -11770,6 +11614,18 @@
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_market_direction": "risk_off",
+              "headline": "Australia's Woolworths says online services remain offline after cyberattack - Reuters",
+              "importance_score": 100,
+              "published_at": "2026-12-08T23:50:31+00:00",
+              "source": "Reuters"
+            },
+            {
+              "confidence": "high",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
               "headline": "Afghanistan says retaliatory strikes on Pakistan intelligence site killed or wounded 24 - Reuters",
               "importance_score": 100,
               "published_at": "2026-12-08T23:37:40+00:00",
@@ -11782,45 +11638,21 @@
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_market_direction": "risk_off",
+              "headline": "AfD to lead Germany's first far-right state government since World War Two - Reuters",
+              "importance_score": 100,
+              "published_at": "2026-12-08T23:05:24+00:00",
+              "source": "Reuters"
+            },
+            {
+              "confidence": "medium",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
               "headline": "COMMENTARY: New Israeli leadership may temper Iran war, not its path - Reuters",
               "importance_score": 100,
               "published_at": "2026-12-08T18:41:11+00:00",
-              "source": "Reuters"
-            },
-            {
-              "confidence": "medium",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "AfD to lead Germany's first far-right state government since World War Two - Reuters",
-              "importance_score": 100,
-              "published_at": "2026-12-08T17:56:44+00:00",
-              "source": "Reuters"
-            },
-            {
-              "confidence": "medium",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "It was like 'doomsday': Survivors recount deadly attack on Barrick's Pakistan mine - Reuters",
-              "importance_score": 100,
-              "published_at": "2026-12-08T14:19:06+00:00",
-              "source": "Reuters"
-            },
-            {
-              "confidence": "medium",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "Russia displays weapons, upgraded helicopter at China air show as Ukraine war fuels arms growth - Reuters",
-              "importance_score": 100,
-              "published_at": "2026-12-08T13:25:50+00:00",
               "source": "Reuters"
             }
           ]
@@ -11861,7 +11693,7 @@
         "price_reaction_confirmation": {
           "asset_reaction_summary": {
             "avg_equity_1d_return": 0.0039,
-            "avg_equity_futures_1d_return": -0.0064,
+            "avg_equity_futures_1d_return": -0.0058,
             "confirmed_checks": [
               "股票ETF或股指期货下跌",
               "美元走强"
@@ -11877,7 +11709,7 @@
               "HYG/LQD 走弱"
             ],
             "hyg_lqd_1d_relative_return": 0.0005,
-            "oil_proxy_1d_return": 0.0057,
+            "oil_proxy_1d_return": 0.0043,
             "oil_proxy_symbols_used": [
               "USO",
               "CL=F"

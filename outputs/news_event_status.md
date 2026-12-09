@@ -1,10 +1,10 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-09T06:05:26.384875+00:00`
+- generated_at: `2026-12-09T07:15:52.499598+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `6`
-- event_detection_confidence: `75`
+- major_event_count: `5`
+- event_detection_confidence: `77`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
 - narrative_direction: `supports_risk_expansion`
@@ -35,6 +35,14 @@
 
 ### geopolitical_risk_escalation / risk_off
 
+- headline: Australia's Woolworths says online services remain offline after cyberattack - Reuters
+- source: Reuters
+- published_at: `2026-12-08T23:50:31+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
 - headline: Afghanistan says retaliatory strikes on Pakistan intelligence site killed or wounded 24 - Reuters
 - source: Reuters
 - published_at: `2026-12-08T23:37:40+00:00`
@@ -43,32 +51,16 @@
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: COMMENTARY: New Israeli leadership may temper Iran war, not its path - Reuters
+- headline: AfD to lead Germany's first far-right state government since World War Two - Reuters
 - source: Reuters
-- published_at: `2026-12-08T18:41:11+00:00`
+- published_at: `2026-12-08T23:05:24+00:00`
 - importance_score: `100`
 - confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: AfD to lead Germany's first far-right state government since World War Two - Reuters
+- headline: COMMENTARY: New Israeli leadership may temper Iran war, not its path - Reuters
 - source: Reuters
-- published_at: `2026-12-08T17:56:44+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: It was like 'doomsday': Survivors recount deadly attack on Barrick's Pakistan mine - Reuters
-- source: Reuters
-- published_at: `2026-12-08T14:19:06+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Russia displays weapons, upgraded helicopter at China air show as Ukraine war fuels arms growth - Reuters
-- source: Reuters
-- published_at: `2026-12-08T13:25:50+00:00`
+- published_at: `2026-12-08T18:41:11+00:00`
 - importance_score: `100`
 - confidence: `medium`
