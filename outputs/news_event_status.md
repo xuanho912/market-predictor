@@ -1,16 +1,16 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-08T23:36:23.669046+00:00`
+- generated_at: `2026-12-09T04:56:20.181629+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `5`
-- event_detection_confidence: `81`
+- major_event_count: `6`
+- event_detection_confidence: `76`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
 - narrative_direction: `supports_risk_expansion`
 - narrative_strength: `100`
 - price_reaction_confirmed: `False`
-- confirmation_score: `25`
+- confirmation_score: `50`
 
 ## Dashboard Note
 
@@ -27,9 +27,17 @@
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Afghanistan says it struck targets in Pakistan's Balochistan in retaliation for airstrikes - Reuters
+- headline: Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark - Reuters
 - source: Reuters
-- published_at: `2026-12-08T21:43:23+00:00`
+- published_at: `2026-12-09T03:18:53+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Afghanistan says retaliatory strikes on Pakistan intelligence site killed or wounded 24 - Reuters
+- source: Reuters
+- published_at: `2026-12-08T23:37:40+00:00`
 - importance_score: `100`
 - confidence: `high`
 
@@ -55,7 +63,7 @@
 - source: Reuters
 - published_at: `2026-12-08T14:19:06+00:00`
 - importance_score: `100`
-- confidence: `high`
+- confidence: `medium`
 
 ### geopolitical_risk_escalation / risk_off
 
@@ -63,4 +71,4 @@
 - source: Reuters
 - published_at: `2026-12-08T13:25:50+00:00`
 - importance_score: `100`
-- confidence: `high`
+- confidence: `medium`
