@@ -1,6 +1,6 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-10T10:54:38.367354+00:00`
+- generated_at: `2026-12-10T11:14:51.719358+00:00`
 - status: `available`
 - validation_type: `daily`
 - major_event_count: `11`
@@ -49,14 +49,6 @@
 - importance_score: `100`
 - confidence: `high`
 
-### fed_hawkish / risk_off
-
-- headline: Gold falls from 3-week peak as Fed's hawkish outlook dents appeal - Reuters
-- source: Reuters
-- published_at: `2026-12-10T09:02:25+00:00`
-- importance_score: `89`
-- confidence: `high`
-
 ### geopolitical_risk_escalation / risk_off
 
 - headline: Here are the five key takeaways from the Fed rate decision and Warsh's press conference
@@ -64,6 +56,14 @@
 - published_at: `2026-12-09T21:42:42+00:00`
 - importance_score: `100`
 - confidence: `medium`
+
+### fed_hawkish / risk_off
+
+- headline: Gold falls from 3-week peak as Fed's hawkish outlook dents appeal - Reuters
+- source: Reuters
+- published_at: `2026-12-10T09:02:25+00:00`
+- importance_score: `88`
+- confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
 
@@ -102,5 +102,5 @@
 - headline: The Fed comes out more hawkish — plus, we're making 2 price target hikes
 - source: CNBC
 - published_at: `2026-12-09T20:11:45+00:00`
-- importance_score: `86`
+- importance_score: `85`
 - confidence: `medium`
