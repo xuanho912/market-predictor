@@ -1,10 +1,10 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-10T09:57:58.255032+00:00`
+- generated_at: `2026-12-10T10:54:38.367354+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `10`
-- event_detection_confidence: `72`
+- major_event_count: `11`
+- event_detection_confidence: `73`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
 - narrative_direction: `supports_risk_expansion`
@@ -27,6 +27,14 @@
 
 ### geopolitical_risk_escalation / risk_off
 
+- headline: 'Loss of innocence': Saudis adjust to life in the shadow of war - Reuters
+- source: Reuters
+- published_at: `2026-12-10T08:34:41+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
 - headline: COMMENTARY: Iran war risks fracturing Saudi-Russia oil pact - Reuters
 - source: Reuters
 - published_at: `2026-12-10T07:08:34+00:00`
@@ -39,6 +47,14 @@
 - source: Reuters
 - published_at: `2026-12-10T00:55:32+00:00`
 - importance_score: `100`
+- confidence: `high`
+
+### fed_hawkish / risk_off
+
+- headline: Gold falls from 3-week peak as Fed's hawkish outlook dents appeal - Reuters
+- source: Reuters
+- published_at: `2026-12-10T09:02:25+00:00`
+- importance_score: `89`
 - confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
@@ -54,14 +70,6 @@
 - headline: NEWSLETTER: From the Gulf bureau: Nine months of war - Reuters
 - source: Reuters
 - published_at: `2026-12-09T20:38:00+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: 'Loss of innocence': Saudis adjust to life in the shadow of war - Reuters
-- source: Reuters
-- published_at: `2026-12-09T18:09:15+00:00`
 - importance_score: `100`
 - confidence: `medium`
 
@@ -95,12 +103,4 @@
 - source: CNBC
 - published_at: `2026-12-09T20:11:45+00:00`
 - importance_score: `86`
-- confidence: `medium`
-
-### fed_dovish / risk_on
-
-- headline: Rivian releasing new hands-free, point-to-point driving system to better compete against Tesla
-- source: CNBC
-- published_at: `2026-12-09T14:14:12+00:00`
-- importance_score: `82`
 - confidence: `medium`
