@@ -1,10 +1,10 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-10T15:26:26.963266+00:00`
+- generated_at: `2026-12-10T18:58:00.896014+00:00`
 - status: `available`
 - validation_type: `daily`
 - major_event_count: `12`
-- event_detection_confidence: `74`
+- event_detection_confidence: `73`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
 - narrative_direction: `supports_risk_expansion`
@@ -24,6 +24,14 @@
 - high_importance_event_count: `0`
 
 ## Major Events
+
+### geopolitical_risk_easing / risk_on
+
+- headline: Trump says US will extend trade truce with China - Reuters
+- source: Reuters
+- published_at: `2026-12-10T16:48:45+00:00`
+- importance_score: `100`
+- confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
 
@@ -78,8 +86,8 @@
 - headline: Gold falls after 3-week peak as Fed's hawkish outlook dents appeal - Reuters
 - source: Reuters
 - published_at: `2026-12-10T10:39:33+00:00`
-- importance_score: `88`
-- confidence: `high`
+- importance_score: `87`
+- confidence: `medium`
 
 ### geopolitical_risk_escalation / risk_off
 
@@ -94,13 +102,5 @@
 - headline: NEWSLETTER: From the Gulf bureau: Nine months of war - Reuters
 - source: Reuters
 - published_at: `2026-12-09T20:38:00+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Hackers behind summer water utility intrusions used automated, low-sophistication malware, cybersecurity firm says - Reuters
-- source: Reuters
-- published_at: `2026-12-09T18:03:04+00:00`
 - importance_score: `100`
 - confidence: `medium`

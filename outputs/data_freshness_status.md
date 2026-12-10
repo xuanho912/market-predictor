@@ -1,11 +1,11 @@
 # Data Freshness Status
 
-Generated at: `2026-12-10T15:26:37.325714+00:00`
+Generated at: `2026-12-10T18:58:09.889702+00:00`
 
 ## Summary
 
 - current_date: `2026-12-10`
-- current_time_us_eastern: `2026-12-10T10:26:37.325714-05:00`
+- current_time_us_eastern: `2026-12-10T13:58:09.889702-05:00`
 - latest_market_date: `2026-12-10`
 - latest_confirmed_market_date: `2026-12-09`
 - expected_latest_trading_date: `2026-12-09`
@@ -37,8 +37,8 @@ Generated at: `2026-12-10T15:26:37.325714+00:00`
 - FINANCIAL_STRESS: status=`available`, latest_date=`2026-12-04`, source=`fred-api`, stale=`False`, fallback=`False`, real_data=`True`
 - FINNHUB_API: status=`stale`, latest_date=`None`, source=`finnhub`, stale=`True`, fallback=`False`, real_data=`True`
 - HYG: status=`available`, latest_date=`2026-12-10`, source=`yahoo-chart`, stale=`False`, fallback=`False`, real_data=`True`
-- HY_OAS: status=`available`, latest_date=`2026-12-08`, source=`fred-api`, stale=`False`, fallback=`False`, real_data=`True`
-- IG_OAS: status=`available`, latest_date=`2026-12-08`, source=`fred-api`, stale=`False`, fallback=`False`, real_data=`True`
+- HY_OAS: status=`available`, latest_date=`2026-12-09`, source=`fred-api`, stale=`False`, fallback=`False`, real_data=`True`
+- IG_OAS: status=`available`, latest_date=`2026-12-09`, source=`fred-api`, stale=`False`, fallback=`False`, real_data=`True`
 - IWM: status=`available`, latest_date=`2026-12-10`, source=`yahoo-chart`, stale=`False`, fallback=`False`, real_data=`True`
 - LQD: status=`available`, latest_date=`2026-12-10`, source=`yahoo-chart`, stale=`False`, fallback=`False`, real_data=`True`
 - QQQ: status=`available`, latest_date=`2026-12-10`, source=`yahoo-chart`, stale=`False`, fallback=`False`, real_data=`True`
