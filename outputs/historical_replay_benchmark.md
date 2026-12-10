@@ -1,6 +1,6 @@
 # Historical Replay Benchmark
 
-Generated at: `2026-12-10T03:07:05.682922+00:00`
+Generated at: `2026-12-10T08:56:47.251588+00:00`
 Validation type: `historical_replay`
 Status: `research_evaluation_only_not_forward_validation`
 Sample size: `80`
@@ -21,69 +21,69 @@ Overfit warning: `{'level': 'medium', 'reasons': ['primary path is not closer th
 
 ### 3d
 - sample_size: `80`
-- primary_hit_rate: `0.475`
-- secondary_hit_rate: `0.525`
-- primary_vs_secondary_accuracy_spread: `-0.05`
-- primary_closer_than_secondary_rate: `0.475`
-- primary_mean_absolute_error: `0.019455`
-- secondary_mean_absolute_error: `0.019323`
-- primary_error_advantage: `-0.000132`
-- close_call_sample_size: `60`
-- close_call_primary_closer_rate: `0.4667`
+- primary_hit_rate: `0.625`
+- secondary_hit_rate: `0.375`
+- primary_vs_secondary_accuracy_spread: `0.25`
+- primary_closer_than_secondary_rate: `0.5125`
+- primary_mean_absolute_error: `0.019383`
+- secondary_mean_absolute_error: `0.02008`
+- primary_error_advantage: `0.000697`
+- close_call_sample_size: `40`
+- close_call_primary_closer_rate: `0.625`
 
 ### 5d
 - sample_size: `80`
-- primary_hit_rate: `0.425`
-- secondary_hit_rate: `0.575`
-- primary_vs_secondary_accuracy_spread: `-0.15`
-- primary_closer_than_secondary_rate: `0.3625`
-- primary_mean_absolute_error: `0.02309`
-- secondary_mean_absolute_error: `0.019029`
-- primary_error_advantage: `-0.004061`
-- close_call_sample_size: `60`
-- close_call_primary_closer_rate: `0.3333`
+- primary_hit_rate: `0.575`
+- secondary_hit_rate: `0.425`
+- primary_vs_secondary_accuracy_spread: `0.15`
+- primary_closer_than_secondary_rate: `0.4875`
+- primary_mean_absolute_error: `0.021357`
+- secondary_mean_absolute_error: `0.020763`
+- primary_error_advantage: `-0.000594`
+- close_call_sample_size: `40`
+- close_call_primary_closer_rate: `0.55`
 
 ### 10d
 - sample_size: `80`
-- primary_hit_rate: `0.525`
-- secondary_hit_rate: `0.475`
-- primary_vs_secondary_accuracy_spread: `0.05`
-- primary_closer_than_secondary_rate: `0.425`
-- primary_mean_absolute_error: `0.027216`
-- secondary_mean_absolute_error: `0.027174`
-- primary_error_advantage: `-4.2e-05`
-- close_call_sample_size: `60`
-- close_call_primary_closer_rate: `0.4333`
+- primary_hit_rate: `0.55`
+- secondary_hit_rate: `0.45`
+- primary_vs_secondary_accuracy_spread: `0.1`
+- primary_closer_than_secondary_rate: `0.5`
+- primary_mean_absolute_error: `0.026452`
+- secondary_mean_absolute_error: `0.027937`
+- primary_error_advantage: `0.001485`
+- close_call_sample_size: `40`
+- close_call_primary_closer_rate: `0.625`
 
 ### 20d
 - sample_size: `80`
-- primary_hit_rate: `0.5375`
-- secondary_hit_rate: `0.4625`
-- primary_vs_secondary_accuracy_spread: `0.075`
-- primary_closer_than_secondary_rate: `0.475`
-- primary_mean_absolute_error: `0.049475`
-- secondary_mean_absolute_error: `0.041446`
-- primary_error_advantage: `-0.008029`
-- close_call_sample_size: `60`
-- close_call_primary_closer_rate: `0.5333`
+- primary_hit_rate: `0.4125`
+- secondary_hit_rate: `0.5875`
+- primary_vs_secondary_accuracy_spread: `-0.175`
+- primary_closer_than_secondary_rate: `0.4`
+- primary_mean_absolute_error: `0.051897`
+- secondary_mean_absolute_error: `0.039023`
+- primary_error_advantage: `-0.012874`
+- close_call_sample_size: `40`
+- close_call_primary_closer_rate: `0.475`
 
 ### 60d
 - sample_size: `80`
-- primary_hit_rate: `0.4375`
-- secondary_hit_rate: `0.5625`
-- primary_vs_secondary_accuracy_spread: `-0.125`
-- primary_closer_than_secondary_rate: `0.3875`
-- primary_mean_absolute_error: `0.103068`
-- secondary_mean_absolute_error: `0.079506`
-- primary_error_advantage: `-0.023562`
-- close_call_sample_size: `60`
-- close_call_primary_closer_rate: `0.4333`
+- primary_hit_rate: `0.3125`
+- secondary_hit_rate: `0.6875`
+- primary_vs_secondary_accuracy_spread: `-0.375`
+- primary_closer_than_secondary_rate: `0.2625`
+- primary_mean_absolute_error: `0.107813`
+- secondary_mean_absolute_error: `0.074761`
+- primary_error_advantage: `-0.033052`
+- close_call_sample_size: `40`
+- close_call_primary_closer_rate: `0.225`
 
 ## Scenario Type Performance
 
 ### base_path
 - sample_size: `80`
-- 3d: sample `80`, direction_hit `0.375`, path_mae `0.018597`, as_primary `0`, as_primary_hit `None`, avg `-0.002909`, median `-0.006644`
+- 3d: sample `80`, direction_hit `0.375`, path_mae `0.017804`, as_primary `0`, as_primary_hit `None`, avg `-0.002909`, median `-0.006644`
 - 5d: sample `80`, direction_hit `0.425`, path_mae `0.019808`, as_primary `0`, as_primary_hit `None`, avg `-0.005305`, median `-0.010133`
 - 10d: sample `80`, direction_hit `0.45`, path_mae `0.025874`, as_primary `0`, as_primary_hit `None`, avg `-0.001505`, median `-0.005557`
 - 20d: sample `80`, direction_hit `0.5875`, path_mae `0.033666`, as_primary `0`, as_primary_hit `None`, avg `0.004809`, median `0.0102`
@@ -91,23 +91,23 @@ Overfit warning: `{'level': 'medium', 'reasons': ['primary path is not closer th
 
 ### bounce_path
 - sample_size: `80`
-- 3d: sample `80`, direction_hit `0.375`, path_mae `0.02088`, as_primary `20`, as_primary_hit `0.2`, avg `-0.002909`, median `-0.006644`
-- 5d: sample `80`, direction_hit `0.425`, path_mae `0.021147`, as_primary `20`, as_primary_hit `0.2`, avg `-0.005305`, median `-0.010133`
-- 10d: sample `80`, direction_hit `0.45`, path_mae `0.029951`, as_primary `20`, as_primary_hit `0.45`, avg `-0.001505`, median `-0.005557`
-- 20d: sample `80`, direction_hit `0.5875`, path_mae `0.05182`, as_primary `20`, as_primary_hit `0.75`, avg `0.004809`, median `0.0102`
-- 60d: sample `80`, direction_hit `0.6875`, path_mae `0.074398`, as_primary `20`, as_primary_hit `0.75`, avg `0.034257`, median `0.073009`
+- 3d: sample `80`, direction_hit `0.375`, path_mae `0.020405`, as_primary `0`, as_primary_hit `None`, avg `-0.002909`, median `-0.006644`
+- 5d: sample `80`, direction_hit `0.425`, path_mae `0.021147`, as_primary `0`, as_primary_hit `None`, avg `-0.005305`, median `-0.010133`
+- 10d: sample `80`, direction_hit `0.45`, path_mae `0.029951`, as_primary `0`, as_primary_hit `None`, avg `-0.001505`, median `-0.005557`
+- 20d: sample `80`, direction_hit `0.5875`, path_mae `0.05182`, as_primary `0`, as_primary_hit `None`, avg `0.004809`, median `0.0102`
+- 60d: sample `80`, direction_hit `0.6875`, path_mae `0.074398`, as_primary `0`, as_primary_hit `None`, avg `0.034257`, median `0.073009`
 
 ### failed_bounce_path
 - sample_size: `80`
-- 3d: sample `80`, direction_hit `0.625`, path_mae `0.018395`, as_primary `60`, as_primary_hit `0.4333`, avg `-0.002909`, median `-0.006644`
-- 5d: sample `80`, direction_hit `0.575`, path_mae `0.021357`, as_primary `60`, as_primary_hit `0.5`, avg `-0.005305`, median `-0.010133`
-- 10d: sample `80`, direction_hit `0.55`, path_mae `0.026452`, as_primary `60`, as_primary_hit `0.45`, avg `-0.001505`, median `-0.005557`
-- 20d: sample `80`, direction_hit `0.4125`, path_mae `0.051897`, as_primary `60`, as_primary_hit `0.5333`, avg `0.004809`, median `0.0102`
-- 60d: sample `80`, direction_hit `0.3125`, path_mae `0.107813`, as_primary `60`, as_primary_hit `0.6667`, avg `0.034257`, median `0.073009`
+- 3d: sample `80`, direction_hit `0.625`, path_mae `0.019383`, as_primary `80`, as_primary_hit `0.375`, avg `-0.002909`, median `-0.006644`
+- 5d: sample `80`, direction_hit `0.575`, path_mae `0.021357`, as_primary `80`, as_primary_hit `0.425`, avg `-0.005305`, median `-0.010133`
+- 10d: sample `80`, direction_hit `0.55`, path_mae `0.026452`, as_primary `80`, as_primary_hit `0.45`, avg `-0.001505`, median `-0.005557`
+- 20d: sample `80`, direction_hit `0.4125`, path_mae `0.051897`, as_primary `80`, as_primary_hit `0.5875`, avg `0.004809`, median `0.0102`
+- 60d: sample `80`, direction_hit `0.3125`, path_mae `0.107813`, as_primary `80`, as_primary_hit `0.6875`, avg `0.034257`, median `0.073009`
 
 ### analog_average_path
 - sample_size: `80`
-- 3d: sample `80`, direction_hit `0.375`, path_mae `0.017282`, as_primary `0`, as_primary_hit `None`, avg `-0.002909`, median `-0.006644`
+- 3d: sample `80`, direction_hit `0.375`, path_mae `0.017405`, as_primary `0`, as_primary_hit `None`, avg `-0.002909`, median `-0.006644`
 - 5d: sample `80`, direction_hit `0.425`, path_mae `0.018982`, as_primary `0`, as_primary_hit `None`, avg `-0.005305`, median `-0.010133`
 - 10d: sample `80`, direction_hit `0.45`, path_mae `0.024665`, as_primary `0`, as_primary_hit `None`, avg `-0.001505`, median `-0.005557`
 - 20d: sample `80`, direction_hit `0.5875`, path_mae `0.03086`, as_primary `0`, as_primary_hit `None`, avg `0.004809`, median `0.0102`
@@ -115,29 +115,13 @@ Overfit warning: `{'level': 'medium', 'reasons': ['primary path is not closer th
 
 ## Edge Status Performance
 
-### MODERATE_EDGE
-- sample_size: `20`
-- 3d: sample `20`, primary_hit `0.55`, primary_closer `0.75`, primary_mae `0.016969`, avg `0.000783`, median `-0.003231`
-- 5d: sample `20`, primary_hit `0.4`, primary_closer `0.35`, primary_mae `0.030047`, avg `-0.003402`, median `0.001503`
-- 10d: sample `20`, primary_hit `0.6`, primary_closer `0.6`, primary_mae `0.032404`, avg `0.004481`, median `-0.010796`
-- 20d: sample `20`, primary_hit `0.2`, primary_closer `0.6`, primary_mae `0.052289`, avg `0.026409`, median `0.025109`
-- 60d: sample `20`, primary_hit `0.2`, primary_closer `0.2`, primary_mae `0.142981`, avg `0.068792`, median `0.092237`
-
-### STRONG_EDGE
-- sample_size: `20`
-- 3d: sample `20`, primary_hit `0.2`, primary_closer `0.3`, primary_mae `0.014658`, avg `-0.009859`, median `-0.00943`
-- 5d: sample `20`, primary_hit `0.2`, primary_closer `0.25`, primary_mae `0.016937`, avg `-0.014523`, median `-0.016563`
-- 10d: sample `20`, primary_hit `0.45`, primary_closer `0.35`, primary_mae `0.021792`, avg `-0.005209`, median `-0.008001`
-- 20d: sample `20`, primary_hit `0.75`, primary_closer `0.65`, primary_mae `0.021798`, avg `0.015806`, median `0.022224`
-- 60d: sample `20`, primary_hit `0.75`, primary_closer `0.75`, primary_mae `0.045302`, avg `0.046846`, median `0.068582`
-
-### WEAK_EDGE
-- sample_size: `40`
-- 3d: sample `40`, primary_hit `0.575`, primary_closer `0.425`, primary_mae `0.023096`, avg `-0.001279`, median `-0.004917`
-- 5d: sample `40`, primary_hit `0.55`, primary_closer `0.425`, primary_mae `0.022688`, avg `-0.001647`, median `-0.007072`
-- 10d: sample `40`, primary_hit `0.525`, primary_closer `0.375`, primary_mae `0.027334`, avg `-0.002646`, median `-0.003256`
-- 20d: sample `40`, primary_hit `0.6`, primary_closer `0.325`, primary_mae `0.061906`, avg `-0.011488`, median `-0.009323`
-- 60d: sample `40`, primary_hit `0.4`, primary_closer `0.3`, primary_mae `0.111994`, avg `0.010696`, median `0.052758`
+### RISK_WARNING
+- sample_size: `80`
+- 3d: sample `80`, primary_hit `0.625`, primary_closer `0.5125`, primary_mae `0.019383`, avg `-0.002909`, median `-0.006644`
+- 5d: sample `80`, primary_hit `0.575`, primary_closer `0.4875`, primary_mae `0.021357`, avg `-0.005305`, median `-0.010133`
+- 10d: sample `80`, primary_hit `0.55`, primary_closer `0.5`, primary_mae `0.026452`, avg `-0.001505`, median `-0.005557`
+- 20d: sample `80`, primary_hit `0.4125`, primary_closer `0.4`, primary_mae `0.051897`, avg `0.004809`, median `0.0102`
+- 60d: sample `80`, primary_hit `0.3125`, primary_closer `0.2625`, primary_mae `0.107813`, avg `0.034257`, median `0.073009`
 
 ## Predictor Performance
 
@@ -158,58 +142,58 @@ Overfit warning: `{'level': 'medium', 'reasons': ['primary path is not closer th
 - 60d: sample `20`, primary_hit `0.45`, primary_closer `0.25`, primary_mae `0.142652`, avg `-0.01818`, median `0.017307`
 
 ### trend_reversal_predictor
-- sample_size: `40`
-- 3d: sample `40`, primary_hit `0.375`, primary_closer `0.525`, primary_mae `0.015814`, avg `-0.004538`, median `-0.007693`
-- 5d: sample `40`, primary_hit `0.3`, primary_closer `0.3`, primary_mae `0.023492`, avg `-0.008963`, median `-0.012433`
-- 10d: sample `40`, primary_hit `0.525`, primary_closer `0.475`, primary_mae `0.027098`, avg `-0.000364`, median `-0.008363`
-- 20d: sample `40`, primary_hit `0.475`, primary_closer `0.625`, primary_mae `0.037043`, avg `0.021107`, median `0.023667`
-- 60d: sample `40`, primary_hit `0.475`, primary_closer `0.475`, primary_mae `0.094141`, avg `0.057819`, median `0.07899`
+- sample_size: `20`
+- 3d: sample `20`, primary_hit `0.8`, primary_closer `0.65`, primary_mae `0.011286`, avg `-0.009859`, median `-0.00943`
+- 5d: sample `20`, primary_hit `0.8`, primary_closer `0.75`, primary_mae `0.010004`, avg `-0.014523`, median `-0.016563`
+- 10d: sample `20`, primary_hit `0.55`, primary_closer `0.65`, primary_mae `0.018737`, avg `-0.005209`, median `-0.008001`
+- 20d: sample `20`, primary_hit `0.25`, primary_closer `0.35`, primary_mae `0.031487`, avg `0.015806`, median `0.022224`
+- 60d: sample `20`, primary_hit `0.25`, primary_closer `0.25`, primary_mae `0.064284`, avg `0.046846`, median `0.068582`
 
 ### risk_expansion_predictor
-- sample_size: `20`
-- 3d: sample `20`, primary_hit `0.7`, primary_closer `0.35`, primary_mae `0.019526`, avg `-0.009252`, median `-0.007922`
-- 5d: sample `20`, primary_hit `0.8`, primary_closer `0.4`, primary_mae `0.015949`, avg `-0.016137`, median `-0.014993`
-- 10d: sample `20`, primary_hit `0.55`, primary_closer `0.35`, primary_mae `0.018807`, avg `-0.003732`, median `-0.003482`
-- 20d: sample `20`, primary_hit `0.45`, primary_closer `0.35`, primary_mae `0.042161`, avg `0.010903`, median `0.006788`
-- 60d: sample `20`, primary_hit `0.35`, primary_closer `0.35`, primary_mae `0.081335`, avg `0.039571`, median `0.07289`
+- sample_size: `40`
+- 3d: sample `40`, primary_hit `0.625`, primary_closer `0.45`, primary_mae `0.019791`, avg `-0.004235`, median `-0.006006`
+- 5d: sample `40`, primary_hit `0.6`, primary_closer `0.375`, primary_mae `0.022998`, avg `-0.009769`, median `-0.007948`
+- 10d: sample `40`, primary_hit `0.575`, primary_closer `0.475`, primary_mae `0.025606`, avg `0.000374`, median `-0.005557`
+- 20d: sample `40`, primary_hit `0.325`, primary_closer `0.475`, primary_mae `0.047225`, avg `0.018656`, median `0.016214`
+- 60d: sample `40`, primary_hit `0.275`, primary_closer `0.275`, primary_mae `0.112158`, avg `0.054181`, median `0.075709`
 
 ## Best Predictor By Horizon
 
-- 3d: `{'predictor': 'trend_reversal_predictor', 'sample_size': 40, 'primary_hit_rate': 0.375, 'primary_closer_than_secondary_rate': 0.525, 'primary_mean_absolute_error': 0.015814, 'selection_method': 'lowest primary path error, tie-broken by hit rate and primary-vs-secondary closeness'}`
-- 5d: `{'predictor': 'risk_expansion_predictor', 'sample_size': 20, 'primary_hit_rate': 0.8, 'primary_closer_than_secondary_rate': 0.4, 'primary_mean_absolute_error': 0.015949, 'selection_method': 'lowest primary path error, tie-broken by hit rate and primary-vs-secondary closeness'}`
-- 10d: `{'predictor': 'risk_expansion_predictor', 'sample_size': 20, 'primary_hit_rate': 0.55, 'primary_closer_than_secondary_rate': 0.35, 'primary_mean_absolute_error': 0.018807, 'selection_method': 'lowest primary path error, tie-broken by hit rate and primary-vs-secondary closeness'}`
-- 20d: `{'predictor': 'trend_reversal_predictor', 'sample_size': 40, 'primary_hit_rate': 0.475, 'primary_closer_than_secondary_rate': 0.625, 'primary_mean_absolute_error': 0.037043, 'selection_method': 'lowest primary path error, tie-broken by hit rate and primary-vs-secondary closeness'}`
-- 60d: `{'predictor': 'risk_expansion_predictor', 'sample_size': 20, 'primary_hit_rate': 0.35, 'primary_closer_than_secondary_rate': 0.35, 'primary_mean_absolute_error': 0.081335, 'selection_method': 'lowest primary path error, tie-broken by hit rate and primary-vs-secondary closeness'}`
+- 3d: `{'predictor': 'trend_reversal_predictor', 'sample_size': 20, 'primary_hit_rate': 0.8, 'primary_closer_than_secondary_rate': 0.65, 'primary_mean_absolute_error': 0.011286, 'selection_method': 'lowest primary path error, tie-broken by hit rate and primary-vs-secondary closeness'}`
+- 5d: `{'predictor': 'trend_reversal_predictor', 'sample_size': 20, 'primary_hit_rate': 0.8, 'primary_closer_than_secondary_rate': 0.75, 'primary_mean_absolute_error': 0.010004, 'selection_method': 'lowest primary path error, tie-broken by hit rate and primary-vs-secondary closeness'}`
+- 10d: `{'predictor': 'trend_reversal_predictor', 'sample_size': 20, 'primary_hit_rate': 0.55, 'primary_closer_than_secondary_rate': 0.65, 'primary_mean_absolute_error': 0.018737, 'selection_method': 'lowest primary path error, tie-broken by hit rate and primary-vs-secondary closeness'}`
+- 20d: `{'predictor': 'trend_reversal_predictor', 'sample_size': 20, 'primary_hit_rate': 0.25, 'primary_closer_than_secondary_rate': 0.35, 'primary_mean_absolute_error': 0.031487, 'selection_method': 'lowest primary path error, tie-broken by hit rate and primary-vs-secondary closeness'}`
+- 60d: `{'predictor': 'trend_reversal_predictor', 'sample_size': 20, 'primary_hit_rate': 0.25, 'primary_closer_than_secondary_rate': 0.25, 'primary_mean_absolute_error': 0.064284, 'selection_method': 'lowest primary path error, tie-broken by hit rate and primary-vs-secondary closeness'}`
 
 ## Horizon Performance
 
-- 3d: `{'sample_size': 80, 'sample_gate': 'moderate_evidence', 'primary_hit_rate': 0.475, 'secondary_hit_rate': 0.525, 'primary_vs_secondary_accuracy_spread': -0.05, 'primary_closer_than_secondary_rate': 0.475, 'best_scenario_type': {'scenario': 'analog_average_path', 'sample_size': 80, 'path_mean_absolute_error': 0.017282, 'direction_hit_rate': 0.375}, 'worst_scenario_type': {'scenario': 'bounce_path', 'sample_size': 80, 'path_mean_absolute_error': 0.02088, 'direction_hit_rate': 0.375}, 'best_predictor': {'predictor': 'trend_reversal_predictor', 'sample_size': 40, 'primary_hit_rate': 0.375, 'primary_closer_than_secondary_rate': 0.525, 'primary_mean_absolute_error': 0.015814, 'selection_method': 'lowest primary path error, tie-broken by hit rate and primary-vs-secondary closeness'}}`
-- 5d: `{'sample_size': 80, 'sample_gate': 'moderate_evidence', 'primary_hit_rate': 0.425, 'secondary_hit_rate': 0.575, 'primary_vs_secondary_accuracy_spread': -0.15, 'primary_closer_than_secondary_rate': 0.3625, 'best_scenario_type': {'scenario': 'analog_average_path', 'sample_size': 80, 'path_mean_absolute_error': 0.018982, 'direction_hit_rate': 0.425}, 'worst_scenario_type': {'scenario': 'failed_bounce_path', 'sample_size': 80, 'path_mean_absolute_error': 0.021357, 'direction_hit_rate': 0.575}, 'best_predictor': {'predictor': 'risk_expansion_predictor', 'sample_size': 20, 'primary_hit_rate': 0.8, 'primary_closer_than_secondary_rate': 0.4, 'primary_mean_absolute_error': 0.015949, 'selection_method': 'lowest primary path error, tie-broken by hit rate and primary-vs-secondary closeness'}}`
-- 10d: `{'sample_size': 80, 'sample_gate': 'moderate_evidence', 'primary_hit_rate': 0.525, 'secondary_hit_rate': 0.475, 'primary_vs_secondary_accuracy_spread': 0.05, 'primary_closer_than_secondary_rate': 0.425, 'best_scenario_type': {'scenario': 'analog_average_path', 'sample_size': 80, 'path_mean_absolute_error': 0.024665, 'direction_hit_rate': 0.45}, 'worst_scenario_type': {'scenario': 'bounce_path', 'sample_size': 80, 'path_mean_absolute_error': 0.029951, 'direction_hit_rate': 0.45}, 'best_predictor': {'predictor': 'risk_expansion_predictor', 'sample_size': 20, 'primary_hit_rate': 0.55, 'primary_closer_than_secondary_rate': 0.35, 'primary_mean_absolute_error': 0.018807, 'selection_method': 'lowest primary path error, tie-broken by hit rate and primary-vs-secondary closeness'}}`
-- 20d: `{'sample_size': 80, 'sample_gate': 'moderate_evidence', 'primary_hit_rate': 0.5375, 'secondary_hit_rate': 0.4625, 'primary_vs_secondary_accuracy_spread': 0.075, 'primary_closer_than_secondary_rate': 0.475, 'best_scenario_type': {'scenario': 'analog_average_path', 'sample_size': 80, 'path_mean_absolute_error': 0.03086, 'direction_hit_rate': 0.5875}, 'worst_scenario_type': {'scenario': 'failed_bounce_path', 'sample_size': 80, 'path_mean_absolute_error': 0.051897, 'direction_hit_rate': 0.4125}, 'best_predictor': {'predictor': 'trend_reversal_predictor', 'sample_size': 40, 'primary_hit_rate': 0.475, 'primary_closer_than_secondary_rate': 0.625, 'primary_mean_absolute_error': 0.037043, 'selection_method': 'lowest primary path error, tie-broken by hit rate and primary-vs-secondary closeness'}}`
-- 60d: `{'sample_size': 80, 'sample_gate': 'moderate_evidence', 'primary_hit_rate': 0.4375, 'secondary_hit_rate': 0.5625, 'primary_vs_secondary_accuracy_spread': -0.125, 'primary_closer_than_secondary_rate': 0.3875, 'best_scenario_type': {'scenario': 'analog_average_path', 'sample_size': 80, 'path_mean_absolute_error': 0.068206, 'direction_hit_rate': 0.6875}, 'worst_scenario_type': {'scenario': 'failed_bounce_path', 'sample_size': 80, 'path_mean_absolute_error': 0.107813, 'direction_hit_rate': 0.3125}, 'best_predictor': {'predictor': 'risk_expansion_predictor', 'sample_size': 20, 'primary_hit_rate': 0.35, 'primary_closer_than_secondary_rate': 0.35, 'primary_mean_absolute_error': 0.081335, 'selection_method': 'lowest primary path error, tie-broken by hit rate and primary-vs-secondary closeness'}}`
+- 3d: `{'sample_size': 80, 'sample_gate': 'moderate_evidence', 'primary_hit_rate': 0.625, 'secondary_hit_rate': 0.375, 'primary_vs_secondary_accuracy_spread': 0.25, 'primary_closer_than_secondary_rate': 0.5125, 'best_scenario_type': {'scenario': 'analog_average_path', 'sample_size': 80, 'path_mean_absolute_error': 0.017405, 'direction_hit_rate': 0.375}, 'worst_scenario_type': {'scenario': 'bounce_path', 'sample_size': 80, 'path_mean_absolute_error': 0.020405, 'direction_hit_rate': 0.375}, 'best_predictor': {'predictor': 'trend_reversal_predictor', 'sample_size': 20, 'primary_hit_rate': 0.8, 'primary_closer_than_secondary_rate': 0.65, 'primary_mean_absolute_error': 0.011286, 'selection_method': 'lowest primary path error, tie-broken by hit rate and primary-vs-secondary closeness'}}`
+- 5d: `{'sample_size': 80, 'sample_gate': 'moderate_evidence', 'primary_hit_rate': 0.575, 'secondary_hit_rate': 0.425, 'primary_vs_secondary_accuracy_spread': 0.15, 'primary_closer_than_secondary_rate': 0.4875, 'best_scenario_type': {'scenario': 'analog_average_path', 'sample_size': 80, 'path_mean_absolute_error': 0.018982, 'direction_hit_rate': 0.425}, 'worst_scenario_type': {'scenario': 'failed_bounce_path', 'sample_size': 80, 'path_mean_absolute_error': 0.021357, 'direction_hit_rate': 0.575}, 'best_predictor': {'predictor': 'trend_reversal_predictor', 'sample_size': 20, 'primary_hit_rate': 0.8, 'primary_closer_than_secondary_rate': 0.75, 'primary_mean_absolute_error': 0.010004, 'selection_method': 'lowest primary path error, tie-broken by hit rate and primary-vs-secondary closeness'}}`
+- 10d: `{'sample_size': 80, 'sample_gate': 'moderate_evidence', 'primary_hit_rate': 0.55, 'secondary_hit_rate': 0.45, 'primary_vs_secondary_accuracy_spread': 0.1, 'primary_closer_than_secondary_rate': 0.5, 'best_scenario_type': {'scenario': 'analog_average_path', 'sample_size': 80, 'path_mean_absolute_error': 0.024665, 'direction_hit_rate': 0.45}, 'worst_scenario_type': {'scenario': 'bounce_path', 'sample_size': 80, 'path_mean_absolute_error': 0.029951, 'direction_hit_rate': 0.45}, 'best_predictor': {'predictor': 'trend_reversal_predictor', 'sample_size': 20, 'primary_hit_rate': 0.55, 'primary_closer_than_secondary_rate': 0.65, 'primary_mean_absolute_error': 0.018737, 'selection_method': 'lowest primary path error, tie-broken by hit rate and primary-vs-secondary closeness'}}`
+- 20d: `{'sample_size': 80, 'sample_gate': 'moderate_evidence', 'primary_hit_rate': 0.4125, 'secondary_hit_rate': 0.5875, 'primary_vs_secondary_accuracy_spread': -0.175, 'primary_closer_than_secondary_rate': 0.4, 'best_scenario_type': {'scenario': 'analog_average_path', 'sample_size': 80, 'path_mean_absolute_error': 0.03086, 'direction_hit_rate': 0.5875}, 'worst_scenario_type': {'scenario': 'failed_bounce_path', 'sample_size': 80, 'path_mean_absolute_error': 0.051897, 'direction_hit_rate': 0.4125}, 'best_predictor': {'predictor': 'trend_reversal_predictor', 'sample_size': 20, 'primary_hit_rate': 0.25, 'primary_closer_than_secondary_rate': 0.35, 'primary_mean_absolute_error': 0.031487, 'selection_method': 'lowest primary path error, tie-broken by hit rate and primary-vs-secondary closeness'}}`
+- 60d: `{'sample_size': 80, 'sample_gate': 'moderate_evidence', 'primary_hit_rate': 0.3125, 'secondary_hit_rate': 0.6875, 'primary_vs_secondary_accuracy_spread': -0.375, 'primary_closer_than_secondary_rate': 0.2625, 'best_scenario_type': {'scenario': 'analog_average_path', 'sample_size': 80, 'path_mean_absolute_error': 0.068206, 'direction_hit_rate': 0.6875}, 'worst_scenario_type': {'scenario': 'failed_bounce_path', 'sample_size': 80, 'path_mean_absolute_error': 0.107813, 'direction_hit_rate': 0.3125}, 'best_predictor': {'predictor': 'trend_reversal_predictor', 'sample_size': 20, 'primary_hit_rate': 0.25, 'primary_closer_than_secondary_rate': 0.25, 'primary_mean_absolute_error': 0.064284, 'selection_method': 'lowest primary path error, tie-broken by hit rate and primary-vs-secondary closeness'}}`
 
 ## Signal Confirmation Effectiveness
 
 ### top_10
 - sample_size: `8`
-- 3d: sample `8`, primary_hit `0.0`, primary_closer `0.125`, primary_mae `0.01223`, avg `-0.011365`, median `-0.011211`
-- 5d: sample `8`, primary_hit `0.25`, primary_closer `0.25`, primary_mae `0.018884`, avg `-0.015114`, median `-0.017924`
-- 10d: sample `8`, primary_hit `0.625`, primary_closer `0.5`, primary_mae `0.017864`, avg `-0.000346`, median `0.002944`
-- 20d: sample `8`, primary_hit `0.75`, primary_closer `0.75`, primary_mae `0.018932`, avg `0.017877`, median `0.022397`
-- 60d: sample `8`, primary_hit `0.625`, primary_closer `0.625`, primary_mae `0.054205`, avg `0.033314`, median `0.068582`
+- 3d: sample `8`, primary_hit `1.0`, primary_closer `0.875`, primary_mae `0.005399`, avg `-0.011365`, median `-0.011211`
+- 5d: sample `8`, primary_hit `0.75`, primary_closer `0.75`, primary_mae `0.011926`, avg `-0.015114`, median `-0.017924`
+- 10d: sample `8`, primary_hit `0.375`, primary_closer `0.5`, primary_mae `0.017861`, avg `-0.000346`, median `0.002944`
+- 20d: sample `8`, primary_hit `0.25`, primary_closer `0.25`, primary_mae `0.031911`, avg `0.017877`, median `0.022397`
+- 60d: sample `8`, primary_hit `0.375`, primary_closer `0.375`, primary_mae `0.064257`, avg `0.033314`, median `0.068582`
 
 ### top_20
 - sample_size: `16`
-- 3d: sample `16`, primary_hit `0.125`, primary_closer `0.25`, primary_mae `0.014995`, avg `-0.011057`, median `-0.011211`
-- 5d: sample `16`, primary_hit `0.1875`, primary_closer `0.25`, primary_mae `0.01722`, avg `-0.014226`, median `-0.016563`
-- 10d: sample `16`, primary_hit `0.5625`, primary_closer `0.4375`, primary_mae `0.019004`, avg `-0.000516`, median `0.001337`
-- 20d: sample `16`, primary_hit `0.75`, primary_closer `0.625`, primary_mae `0.021926`, avg `0.015876`, median `0.021413`
-- 60d: sample `16`, primary_hit `0.6875`, primary_closer `0.6875`, primary_mae `0.048449`, avg `0.041687`, median `0.068582`
+- 3d: sample `16`, primary_hit `0.875`, primary_closer `0.75`, primary_mae `0.009786`, avg `-0.011057`, median `-0.011211`
+- 5d: sample `16`, primary_hit `0.8125`, primary_closer `0.75`, primary_mae `0.010207`, avg `-0.014226`, median `-0.016563`
+- 10d: sample `16`, primary_hit `0.4375`, primary_closer `0.5625`, primary_mae `0.018192`, avg `-0.000516`, median `0.001337`
+- 20d: sample `16`, primary_hit `0.25`, primary_closer `0.375`, primary_mae `0.031717`, avg `0.015876`, median `0.021413`
+- 60d: sample `16`, primary_hit `0.3125`, primary_closer `0.3125`, primary_mae `0.063527`, avg `0.041687`, median `0.068582`
 
 ### bottom_20
 - sample_size: `16`
-- 3d: sample `16`, primary_hit `0.375`, primary_closer `0.5625`, primary_mae `0.026878`, avg `0.009276`, median `0.017627`
+- 3d: sample `16`, primary_hit `0.375`, primary_closer `0.5625`, primary_mae `0.027404`, avg `0.009276`, median `0.017627`
 - 5d: sample `16`, primary_hit `0.3125`, primary_closer `0.375`, primary_mae `0.03122`, avg `0.015986`, median `0.02246`
 - 10d: sample `16`, primary_hit `0.5`, primary_closer `0.375`, primary_mae `0.034123`, avg `-0.004115`, median `0.000763`
 - 20d: sample `16`, primary_hit `0.8125`, primary_closer `0.3125`, primary_mae `0.079851`, avg `-0.03747`, median `-0.029267`
@@ -221,11 +205,11 @@ Overfit warning: `{'level': 'medium', 'reasons': ['primary path is not closer th
 
 ### high_data_completeness
 - sample_size: `80`
-- 3d: sample `80`, primary_hit `0.475`, primary_closer `0.475`, primary_mae `0.019455`, avg `-0.002909`, median `-0.006644`
-- 5d: sample `80`, primary_hit `0.425`, primary_closer `0.3625`, primary_mae `0.02309`, avg `-0.005305`, median `-0.010133`
-- 10d: sample `80`, primary_hit `0.525`, primary_closer `0.425`, primary_mae `0.027216`, avg `-0.001505`, median `-0.005557`
-- 20d: sample `80`, primary_hit `0.5375`, primary_closer `0.475`, primary_mae `0.049475`, avg `0.004809`, median `0.0102`
-- 60d: sample `80`, primary_hit `0.4375`, primary_closer `0.3875`, primary_mae `0.103068`, avg `0.034257`, median `0.073009`
+- 3d: sample `80`, primary_hit `0.625`, primary_closer `0.5125`, primary_mae `0.019383`, avg `-0.002909`, median `-0.006644`
+- 5d: sample `80`, primary_hit `0.575`, primary_closer `0.4875`, primary_mae `0.021357`, avg `-0.005305`, median `-0.010133`
+- 10d: sample `80`, primary_hit `0.55`, primary_closer `0.5`, primary_mae `0.026452`, avg `-0.001505`, median `-0.005557`
+- 20d: sample `80`, primary_hit `0.4125`, primary_closer `0.4`, primary_mae `0.051897`, avg `0.004809`, median `0.0102`
+- 60d: sample `80`, primary_hit `0.3125`, primary_closer `0.2625`, primary_mae `0.107813`, avg `0.034257`, median `0.073009`
 
 ### low_data_completeness
 - sample_size: `0`
@@ -237,11 +221,11 @@ Overfit warning: `{'level': 'medium', 'reasons': ['primary path is not closer th
 
 ### fred_available
 - sample_size: `80`
-- 3d: sample `80`, primary_hit `0.475`, primary_closer `0.475`, primary_mae `0.019455`, avg `-0.002909`, median `-0.006644`
-- 5d: sample `80`, primary_hit `0.425`, primary_closer `0.3625`, primary_mae `0.02309`, avg `-0.005305`, median `-0.010133`
-- 10d: sample `80`, primary_hit `0.525`, primary_closer `0.425`, primary_mae `0.027216`, avg `-0.001505`, median `-0.005557`
-- 20d: sample `80`, primary_hit `0.5375`, primary_closer `0.475`, primary_mae `0.049475`, avg `0.004809`, median `0.0102`
-- 60d: sample `80`, primary_hit `0.4375`, primary_closer `0.3875`, primary_mae `0.103068`, avg `0.034257`, median `0.073009`
+- 3d: sample `80`, primary_hit `0.625`, primary_closer `0.5125`, primary_mae `0.019383`, avg `-0.002909`, median `-0.006644`
+- 5d: sample `80`, primary_hit `0.575`, primary_closer `0.4875`, primary_mae `0.021357`, avg `-0.005305`, median `-0.010133`
+- 10d: sample `80`, primary_hit `0.55`, primary_closer `0.5`, primary_mae `0.026452`, avg `-0.001505`, median `-0.005557`
+- 20d: sample `80`, primary_hit `0.4125`, primary_closer `0.4`, primary_mae `0.051897`, avg `0.004809`, median `0.0102`
+- 60d: sample `80`, primary_hit `0.3125`, primary_closer `0.2625`, primary_mae `0.107813`, avg `0.034257`, median `0.073009`
 
 ### fred_missing
 - sample_size: `0`
@@ -253,15 +237,15 @@ Overfit warning: `{'level': 'medium', 'reasons': ['primary path is not closer th
 
 ### breadth_confirmed
 - sample_size: `20`
-- 3d: sample `20`, primary_hit `0.2`, primary_closer `0.3`, primary_mae `0.014658`, avg `-0.009859`, median `-0.00943`
-- 5d: sample `20`, primary_hit `0.2`, primary_closer `0.25`, primary_mae `0.016937`, avg `-0.014523`, median `-0.016563`
-- 10d: sample `20`, primary_hit `0.45`, primary_closer `0.35`, primary_mae `0.021792`, avg `-0.005209`, median `-0.008001`
-- 20d: sample `20`, primary_hit `0.75`, primary_closer `0.65`, primary_mae `0.021798`, avg `0.015806`, median `0.022224`
-- 60d: sample `20`, primary_hit `0.75`, primary_closer `0.75`, primary_mae `0.045302`, avg `0.046846`, median `0.068582`
+- 3d: sample `20`, primary_hit `0.8`, primary_closer `0.65`, primary_mae `0.011286`, avg `-0.009859`, median `-0.00943`
+- 5d: sample `20`, primary_hit `0.8`, primary_closer `0.75`, primary_mae `0.010004`, avg `-0.014523`, median `-0.016563`
+- 10d: sample `20`, primary_hit `0.55`, primary_closer `0.65`, primary_mae `0.018737`, avg `-0.005209`, median `-0.008001`
+- 20d: sample `20`, primary_hit `0.25`, primary_closer `0.35`, primary_mae `0.031487`, avg `0.015806`, median `0.022224`
+- 60d: sample `20`, primary_hit `0.25`, primary_closer `0.25`, primary_mae `0.064284`, avg `0.046846`, median `0.068582`
 
 ### breadth_conflicted
 - sample_size: `40`
-- 3d: sample `40`, primary_hit `0.575`, primary_closer `0.425`, primary_mae `0.023096`, avg `-0.001279`, median `-0.004917`
+- 3d: sample `40`, primary_hit `0.575`, primary_closer `0.4`, primary_mae `0.023957`, avg `-0.001279`, median `-0.004917`
 - 5d: sample `40`, primary_hit `0.55`, primary_closer `0.425`, primary_mae `0.022688`, avg `-0.001647`, median `-0.007072`
 - 10d: sample `40`, primary_hit `0.525`, primary_closer `0.375`, primary_mae `0.027334`, avg `-0.002646`, median `-0.003256`
 - 20d: sample `40`, primary_hit `0.6`, primary_closer `0.325`, primary_mae `0.061906`, avg `-0.011488`, median `-0.009323`
