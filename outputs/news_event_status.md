@@ -1,10 +1,10 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-09T17:23:36.064110+00:00`
+- generated_at: `2026-12-10T03:06:54.795883+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `9`
-- event_detection_confidence: `81`
+- major_event_count: `8`
+- event_detection_confidence: `74`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
 - narrative_direction: `supports_risk_expansion`
@@ -27,11 +27,43 @@
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Saudi Kingdom Tower damaged, 13 wounded in latest Houthi attack on a Riyadh landmark - Reuters
-- source: Reuters
-- published_at: `2026-12-09T15:24:41+00:00`
+- headline: Here are the five key takeaways from the Fed rate decision and Warsh's press conference
+- source: CNBC
+- published_at: `2026-12-09T21:42:42+00:00`
 - importance_score: `100`
 - confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: 'Loss of innocence': Saudis adjust to life in the shadow of war - Reuters
+- source: Reuters
+- published_at: `2026-12-09T18:09:15+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Hackers behind summer water utility intrusions used automated, low-sophistication malware, cybersecurity firm says - Reuters
+- source: Reuters
+- published_at: `2026-12-09T18:03:04+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Most Gulf markets fall after Houthis attack Riyadh landmark - Reuters
+- source: Reuters
+- published_at: `2026-12-09T16:05:18+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: When will war be over, some Russians ask before Putin's marathon Q+A - Reuters
+- source: Reuters
+- published_at: `2026-12-09T14:39:35+00:00`
+- importance_score: `100`
+- confidence: `medium`
 
 ### geopolitical_risk_escalation / risk_off
 
@@ -39,54 +71,14 @@
 - source: Reuters
 - published_at: `2026-12-09T13:05:30+00:00`
 - importance_score: `100`
-- confidence: `high`
+- confidence: `medium`
 
-### geopolitical_risk_escalation / risk_off
+### fed_hawkish / risk_off
 
-- headline: Britain says Iran highly likely behind cyberattack on UK company - Reuters
-- source: Reuters
-- published_at: `2026-12-09T11:38:03+00:00`
-- importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Australia's Woolworths says online services remain offline after cyberattack - Reuters
-- source: Reuters
-- published_at: `2026-12-09T08:21:04+00:00`
-- importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Afghanistan, Pakistan say they launched strikes on each other after Barrick mine attack - Reuters
-- source: Reuters
-- published_at: `2026-12-09T08:14:49+00:00`
-- importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Russian strikes injure seven people in Ukraine's Zaporizhzhia, official says - Reuters
-- source: Reuters
-- published_at: `2026-12-09T06:57:12+00:00`
-- importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: China displays swarm and strike drones at air show as rivals assess capabilities - Reuters
-- source: Reuters
-- published_at: `2026-12-09T06:39:43+00:00`
-- importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Iran war airspace curbs forced airlines to fly extra 73.3 million kilometers, IATA says - Reuters
-- source: Reuters
-- published_at: `2026-12-09T04:47:48+00:00`
-- importance_score: `100`
+- headline: The Fed comes out more hawkish — plus, we're making 2 price target hikes
+- source: CNBC
+- published_at: `2026-12-09T20:11:45+00:00`
+- importance_score: `87`
 - confidence: `medium`
 
 ### fed_dovish / risk_on
@@ -94,5 +86,5 @@
 - headline: Rivian releasing new hands-free, point-to-point driving system to better compete against Tesla
 - source: CNBC
 - published_at: `2026-12-09T14:14:12+00:00`
-- importance_score: `86`
-- confidence: `high`
+- importance_score: `84`
+- confidence: `medium`
