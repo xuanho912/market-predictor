@@ -1,16 +1,16 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-10T11:14:51.719358+00:00`
+- generated_at: `2026-12-10T15:26:26.963266+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `11`
-- event_detection_confidence: `73`
+- major_event_count: `12`
+- event_detection_confidence: `74`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
 - narrative_direction: `supports_risk_expansion`
 - narrative_strength: `100`
 - price_reaction_confirmed: `True`
-- confirmation_score: `75`
+- confirmation_score: `100`
 
 ## Dashboard Note
 
@@ -27,9 +27,17 @@
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: 'Loss of innocence': Saudis adjust to life in the shadow of war - Reuters
+- headline: Oil rises as tanker attack worries offset supply pressure - Reuters
 - source: Reuters
-- published_at: `2026-12-10T08:34:41+00:00`
+- published_at: `2026-12-10T14:10:08+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Gold bars and security patches: How the wealthy are protecting fortunes from AI hackers
+- source: CNBC
+- published_at: `2026-12-10T12:39:53+00:00`
 - importance_score: `100`
 - confidence: `high`
 
@@ -37,7 +45,23 @@
 
 - headline: COMMENTARY: Iran war risks fracturing Saudi-Russia oil pact - Reuters
 - source: Reuters
-- published_at: `2026-12-10T07:08:34+00:00`
+- published_at: `2026-12-10T11:02:28+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Japan deepens Middle East oil ties despite Iran war risks - Reuters
+- source: Reuters
+- published_at: `2026-12-10T09:57:27+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: 'Loss of innocence': Saudis adjust to life in the shadow of war - Reuters
+- source: Reuters
+- published_at: `2026-12-10T08:34:41+00:00`
 - importance_score: `100`
 - confidence: `high`
 
@@ -47,6 +71,14 @@
 - source: Reuters
 - published_at: `2026-12-10T00:55:32+00:00`
 - importance_score: `100`
+- confidence: `medium`
+
+### fed_hawkish / risk_off
+
+- headline: Gold falls after 3-week peak as Fed's hawkish outlook dents appeal - Reuters
+- source: Reuters
+- published_at: `2026-12-10T10:39:33+00:00`
+- importance_score: `88`
 - confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
@@ -56,14 +88,6 @@
 - published_at: `2026-12-09T21:42:42+00:00`
 - importance_score: `100`
 - confidence: `medium`
-
-### fed_hawkish / risk_off
-
-- headline: Gold falls from 3-week peak as Fed's hawkish outlook dents appeal - Reuters
-- source: Reuters
-- published_at: `2026-12-10T09:02:25+00:00`
-- importance_score: `88`
-- confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
 
@@ -79,28 +103,4 @@
 - source: Reuters
 - published_at: `2026-12-09T18:03:04+00:00`
 - importance_score: `100`
-- confidence: `medium`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Most Gulf markets fall after Houthis attack Riyadh landmark - Reuters
-- source: Reuters
-- published_at: `2026-12-09T16:05:18+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: When will war be over, some Russians ask before Putin's marathon Q+A - Reuters
-- source: Reuters
-- published_at: `2026-12-09T14:39:35+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
-### fed_hawkish / risk_off
-
-- headline: The Fed comes out more hawkish — plus, we're making 2 price target hikes
-- source: CNBC
-- published_at: `2026-12-09T20:11:45+00:00`
-- importance_score: `85`
 - confidence: `medium`

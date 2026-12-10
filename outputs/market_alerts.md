@@ -3,15 +3,15 @@
 These alerts are forecast-validation and scenario-confirmation warnings only. They are not trading recommendations.
 
 - version: market_alert_engine_v1
-- generated_at: 2026-12-10T11:15:01.788558+00:00
+- generated_at: 2026-12-10T15:26:37.325649+00:00
 
 | Alert | Level | Score | Symbols | Top evidence | Validation |
 | --- | --- | ---: | --- | --- | --- |
-| Failed Bounce Alert | WARNING | 73/100 | QQQ | 下跌延续/失败反抽风险偏高 | not_yet_forward_validated |
-| Risk Expansion Alert | WARNING | 72/100 | QQQ | 下跌延续概率升高 | not_yet_forward_validated |
-| Bounce Setup Alert | WARNING | 71/100 | DIA | 宽度改善支持反抽 | not_yet_forward_validated |
-| Failed Bounce Alert | WARNING | 67/100 | SPY | 反抽缺少内部参与确认 | not_yet_forward_validated |
-| Failed Bounce Alert | WARNING | 64/100 | IWM | 新闻事件削弱主路径 | not_yet_forward_validated |
-| Failed Bounce Alert | WARNING | 63/100 | DIA | 新闻事件削弱主路径 | not_yet_forward_validated |
-| Risk Expansion Alert | WARNING | 63/100 | IWM | 新闻事件偏风险路径 | not_yet_forward_validated |
-| Trend Repair Alert | WATCH | 58/100 | DIA | 50d/200d 宽度与内部参与修复 | not_yet_forward_validated |
+| Risk Expansion Alert | WARNING | 71/100 | SPY | risk-off flow proxy 增强 | not_yet_forward_validated |
+| Risk Expansion Alert | WARNING | 69/100 | QQQ | risk-off flow proxy 增强 | not_yet_forward_validated |
+| Failed Bounce Alert | WARNING | 68/100 | QQQ | 下跌延续/失败反抽风险偏高 | not_yet_forward_validated |
+| Failed Bounce Alert | WARNING | 68/100 | SPY | 反抽缺少内部参与确认 | not_yet_forward_validated |
+| Risk Expansion Alert | WARNING | 67/100 | IWM | risk-off flow proxy 增强 | not_yet_forward_validated |
+| Failed Bounce Alert | WARNING | 66/100 | DIA | K线结构存在失败反抽风险 | not_yet_forward_validated |
+| Failed Bounce Alert | WARNING | 65/100 | IWM | K线结构存在失败反抽风险 | not_yet_forward_validated |
+| Bottoming Setup Alert | WATCH | 58/100 | QQQ | 超卖/回撤释放 | not_yet_forward_validated |

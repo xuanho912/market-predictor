@@ -1,7 +1,7 @@
 # Flow / Positioning Proxy Status
 
-Generated at: `2026-12-10T11:14:44.873873+00:00`
-Latest date: `2026-12-09`
+Generated at: `2026-12-10T15:26:19.716028+00:00`
+Latest date: `2026-12-10`
 
 ## Summary
 
@@ -9,17 +9,17 @@ Latest date: `2026-12-09`
 - flow_proxy_only: `True`
 - true_flow_available: `False`
 - average_flow_quality_score: `100.0`
-- overall_flow_confirmation_score: `41.72`
-- overall_flow_conflict_score: `39.95`
+- overall_flow_confirmation_score: `33.16`
+- overall_flow_conflict_score: `64.06`
 
 ## Symbol Detail
 
 | symbol | quality | confirmation | conflict | risk-on | risk-off | volume z | rel vol 5d | rel vol 20d | note |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---|
-| SPY | 100.0 | 40.46 | 39.95 | 54.86 | 56.97 | -0.4157 | 1.1633 | 0.8101 | Proxy only: ETF volume, factor rotation, sector rotation, HYG/LQD, TLT and UUP. No true fund-flow or positioning feed. |
-| QQQ | 100.0 | 40.62 | 39.95 | 54.92 | 56.97 | -0.4169 | 1.0932 | 0.8248 | Proxy only: ETF volume, factor rotation, sector rotation, HYG/LQD, TLT and UUP. No true fund-flow or positioning feed. |
-| IWM | 100.0 | 43.57 | 39.95 | 55.88 | 56.97 | 0.1549 | 1.36 | 1.0661 | Proxy only: ETF volume, factor rotation, sector rotation, HYG/LQD, TLT and UUP. No true fund-flow or positioning feed. |
-| DIA | 100.0 | 42.21 | 39.95 | 55.44 | 56.97 | -0.074 | 1.5117 | 0.9695 | Proxy only: ETF volume, factor rotation, sector rotation, HYG/LQD, TLT and UUP. No true fund-flow or positioning feed. |
+| SPY | 100.0 | 33.16 | 64.06 | 50.53 | 87.7 | -1.5351 | 0.3018 | 0.2216 | Proxy only: ETF volume, factor rotation, sector rotation, HYG/LQD, TLT and UUP. No true fund-flow or positioning feed. |
+| QQQ | 100.0 | 33.16 | 64.06 | 50.53 | 87.7 | -1.4775 | 0.3871 | 0.3003 | Proxy only: ETF volume, factor rotation, sector rotation, HYG/LQD, TLT and UUP. No true fund-flow or positioning feed. |
+| IWM | 100.0 | 33.16 | 64.06 | 50.53 | 87.7 | -1.7549 | 0.3595 | 0.3037 | Proxy only: ETF volume, factor rotation, sector rotation, HYG/LQD, TLT and UUP. No true fund-flow or positioning feed. |
+| DIA | 100.0 | 33.16 | 64.06 | 50.53 | 87.7 | -1.6236 | 0.4061 | 0.2923 | Proxy only: ETF volume, factor rotation, sector rotation, HYG/LQD, TLT and UUP. No true fund-flow or positioning feed. |
 
 ## Guardrail
 
