@@ -1,9 +1,9 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-10T08:56:36.930315+00:00`
+- generated_at: `2026-12-10T09:57:58.255032+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `8`
+- major_event_count: `10`
 - event_detection_confidence: `72`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
@@ -27,11 +27,27 @@
 
 ### geopolitical_risk_escalation / risk_off
 
+- headline: COMMENTARY: Iran war risks fracturing Saudi-Russia oil pact - Reuters
+- source: Reuters
+- published_at: `2026-12-10T07:08:34+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: US Democrats vowed to end the Iran war. Is now their time? - Reuters
+- source: Reuters
+- published_at: `2026-12-10T00:55:32+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
 - headline: Here are the five key takeaways from the Fed rate decision and Warsh's press conference
 - source: CNBC
 - published_at: `2026-12-09T21:42:42+00:00`
 - importance_score: `100`
-- confidence: `high`
+- confidence: `medium`
 
 ### geopolitical_risk_escalation / risk_off
 

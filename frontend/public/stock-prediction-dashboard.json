@@ -18,7 +18,7 @@
     },
     "version": "stock_data_provider_v1"
   },
-  "generated_at": "2026-12-10T08:56:47.732857+00:00",
+  "generated_at": "2026-12-10T09:58:09.794847+00:00",
   "guardrails": [
     "This is a probabilistic stock forecast module, not a trading system.",
     "Missing fundamentals, earnings, company news and single-stock options are labeled missing, not inferred.",
@@ -107,7 +107,7 @@
       },
       "question": "high final_radar_score 是否真的对应更大次日 range？"
     },
-    "generated_at": "2026-12-10T08:56:47.752857+00:00",
+    "generated_at": "2026-12-10T09:58:09.813513+00:00",
     "not_validated_warning": "not_enough_forward_samples",
     "pending_records": 505,
     "risk_score_effectiveness": {
@@ -291,9 +291,9 @@
             }
           ],
           "major_company_headline": "Romania’s Nuclearelectrica Just Dropped NuScale From Its Small Modular Reactor Project. The Stock Is Down 7%. Here’s What It Means for a 65-Year-Old With $100,000 in NuScale",
-          "news_count_24h": 8,
+          "news_count_24h": 6,
           "news_count_72h": 17,
-          "news_risk_score": 91.0,
+          "news_risk_score": 75.0,
           "news_sentiment": "neutral"
         },
         "price_trend": {
@@ -727,7 +727,7 @@
         "benchmark": "SPY",
         "benchmark_edge_status": "RISK_WARNING",
         "benchmark_market_state": "failed_bounce_risk",
-        "benchmark_primary_probability": 0.3332,
+        "benchmark_primary_probability": 0.333,
         "benchmark_primary_scenario": "bearish_path",
         "context": "risk_off_pressure",
         "note": "Market context is an input to stock forecast probabilities; it does not modify the market baseline model.",
@@ -2328,8 +2328,8 @@
           },
           "news_event": {
             "evidence": "公司新闻或财报事件风险上升",
-            "reason": "risk_score=91.0; earnings_date=None",
-            "score": 70.62,
+            "reason": "risk_score=75.0; earnings_date=None",
+            "score": 65.5,
             "status": "conflicting"
           },
           "options_volatility": {
@@ -2364,7 +2364,7 @@
           }
         },
         "requires_multi_source_confirmation": true,
-        "stock_confluence_score": 31.36,
+        "stock_confluence_score": 30.99,
         "summary": "个股强判断必须先通过大盘风险背景，再通过板块/行业过滤，最后才看个股价格、成交量、相对强弱、波动率、新闻/事件和历史相似共振。",
         "supporting_evidence": [
           "基础财务指标偏支持",
@@ -2445,6 +2445,12 @@
           "event_risk_flag": "high",
           "headlines": [
             {
+              "datetime": 1796890828,
+              "headline": "Stock Market Today: Hawkish Fed Hike Meets a Blowout Broadcom Quarter (AVGO)",
+              "source": "ChartMill",
+              "url": "https://finnhub.io/api/news?id=a930eebd9f63d449b4c2757225e3d74f0c4e64954d0d868c4764a15942f5422d"
+            },
+            {
               "datetime": 1796889001,
               "headline": "GE Vernova Expects $250 Billion in Orders Waiting to Be Filled by the End of 2027. Here's What That Could Mean for the Stock.",
               "source": "Yahoo",
@@ -2485,15 +2491,9 @@
               "headline": "Stock Market: Will S&P 500 Open Up or Down Today?",
               "source": "Yahoo",
               "url": "https://finnhub.io/api/news?id=1b6fa545ba44c1dc88dc6646c6079626560f54c4177c140e80bcb396f5b5400f"
-            },
-            {
-              "datetime": 1796882731,
-              "headline": "Neocloud stocks fall after-hours as Nscale delays $45 bln Anthropic project",
-              "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=552ec416c8abfe535779b2f589d337111a19e4284fa4a1a8c3f44f2018831c90"
             }
           ],
-          "major_company_headline": "GE Vernova Expects $250 Billion in Orders Waiting to Be Filled by the End of 2027. Here's What That Could Mean for the Stock.",
+          "major_company_headline": "Stock Market Today: Hawkish Fed Hike Meets a Blowout Broadcom Quarter (AVGO)",
           "news_count_24h": 20,
           "news_count_72h": 20,
           "news_risk_score": 100.0,
@@ -2939,7 +2939,7 @@
         "benchmark": "QQQ",
         "benchmark_edge_status": "RISK_WARNING",
         "benchmark_market_state": "downside_continuation",
-        "benchmark_primary_probability": 0.4209,
+        "benchmark_primary_probability": 0.4207,
         "benchmark_primary_scenario": "bearish_path",
         "context": "risk_off_pressure",
         "note": "Market context is an input to stock forecast probabilities; it does not modify the market baseline model.",
@@ -4355,7 +4355,7 @@
         "components": {
           "catalyst": {
             "evidence": [
-              "公司新闻已接入: GE Vernova Expects $250 Billion in Orders Waiting to Be Filled by the End of 2027. Here's What That Could Mean for the Stock.",
+              "公司新闻已接入: Stock Market Today: Hawkish Fed Hike Meets a Blowout Broadcom Quarter (AVGO)",
               "增长数据具备 EPS 上修叙事基础"
             ],
             "max_points": 10,
@@ -4469,7 +4469,7 @@
         },
         "thesis": {
           "capital_confirmation": "资金确认不足或仍需观察",
-          "catalyst": "GE Vernova Expects $250 Billion in Orders Waiting to Be Filled by the End of 2027. Here's What That Could Mean for the Stock.",
+          "catalyst": "Stock Market Today: Hawkish Fed Hike Meets a Blowout Broadcom Quarter (AVGO)",
           "expectation_gap": [
             "收入增长较强，具备正向预期差基础",
             "EPS 增长较强，可能支持盈利上修叙事"
@@ -5140,12 +5140,12 @@
         "benchmark": "IWM",
         "benchmark_edge_status": "RISK_WARNING",
         "benchmark_market_state": "failed_bounce_risk",
-        "benchmark_primary_probability": 0.3063,
+        "benchmark_primary_probability": 0.3061,
         "benchmark_primary_scenario": "bearish_path",
         "context": "risk_off_pressure",
         "note": "Market context is an input to stock forecast probabilities; it does not modify the market baseline model.",
         "risk_alert_level": "WARNING",
-        "risk_alert_type": "Risk Expansion Alert",
+        "risk_alert_type": "Failed Bounce Alert",
         "symbol": "SMR"
       },
       "missing_data": [
@@ -7330,7 +7330,7 @@
         "benchmark": "QQQ",
         "benchmark_edge_status": "RISK_WARNING",
         "benchmark_market_state": "downside_continuation",
-        "benchmark_primary_probability": 0.4209,
+        "benchmark_primary_probability": 0.4207,
         "benchmark_primary_scenario": "bearish_path",
         "context": "risk_off_pressure",
         "note": "Market context is an input to stock forecast probabilities; it does not modify the market baseline model.",
@@ -8994,7 +8994,7 @@
       "top_candidate": "SMR",
       "validation_status": "not_yet_validated"
     },
-    "generated_at": "2026-12-10T08:56:47.733113+00:00",
+    "generated_at": "2026-12-10T09:58:09.795130+00:00",
     "model_version": "stock_baseline_v1",
     "notes": [
       "This radar ranks next-day high-elasticity forecast candidates, not trade recommendations.",
@@ -9269,7 +9269,7 @@
         "candidate_type": "failed_bounce_risk",
         "catalyst_score": 63.04,
         "company_name": "Constellation Energy Corp",
-        "confluence_score": 31.36,
+        "confluence_score": 30.99,
         "data_missing": [
           "single_stock_options"
         ],
@@ -9286,7 +9286,7 @@
           "mid": 241.66,
           "range_pct": 0.0496
         },
-        "final_radar_score": 48.81,
+        "final_radar_score": 48.77,
         "forecast_date": "2026-12-09",
         "invalidation_level": 230.53,
         "last_close": 242.32000732421875,
