@@ -1,10 +1,10 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-11T16:29:29.400233+00:00`
+- generated_at: `2026-12-11T20:08:04.116450+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `9`
-- event_detection_confidence: `77`
+- major_event_count: `8`
+- event_detection_confidence: `80`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
 - narrative_direction: `supports_risk_expansion`
@@ -27,9 +27,33 @@
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Oil falls over 5% after US House vote to curb Iran war, Netanyahu ouster - Reuters
+- headline: U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue
+- source: CNBC
+- published_at: `2026-12-11T18:52:51+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Oil falls after US House vote to curb Iran war, Netanyahu ouster - Reuters
 - source: Reuters
-- published_at: `2026-12-11T12:39:56+00:00`
+- published_at: `2026-12-11T17:28:47+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Trump loyalist Laura Loomer escalates attacks on Vance as he eyes White House run - Reuters
+- source: Reuters
+- published_at: `2026-12-11T16:08:32+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Russia oil output plunges as refinery production hits post-Soviet lows on Ukraine strikes - Reuters
+- source: Reuters
+- published_at: `2026-12-11T14:36:52+00:00`
 - importance_score: `100`
 - confidence: `high`
 
@@ -55,44 +79,12 @@
 - source: Reuters
 - published_at: `2026-12-11T07:54:59+00:00`
 - importance_score: `100`
-- confidence: `high`
+- confidence: `medium`
 
 ### geopolitical_risk_escalation / risk_off
 
 - headline: Putin sticks to Ukraine war demands as Russians ask when it will end - Reuters
 - source: Reuters
 - published_at: `2026-12-11T07:10:09+00:00`
-- importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Colombia president says four arrested in attack that targeted him - Reuters
-- source: Reuters
-- published_at: `2026-12-10T23:50:53+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Russian forces attack Kyiv, other Ukrainian cities, infrastructure hit - Reuters
-- source: Reuters
-- published_at: `2026-12-10T22:06:30+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Salman Rushdie attacker is sentenced to additional 10 years in prison - Reuters
-- source: Reuters
-- published_at: `2026-12-10T21:13:36+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Skydance strikes exclusive partnership with James Cameron’s Lightstorm
-- source: CNBC
-- published_at: `2026-12-10T20:48:22+00:00`
 - importance_score: `100`
 - confidence: `medium`
