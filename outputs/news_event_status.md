@@ -1,16 +1,16 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-11T10:29:21.553889+00:00`
+- generated_at: `2026-12-11T11:08:23.827604+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `10`
+- major_event_count: `9`
 - event_detection_confidence: `74`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
 - narrative_direction: `supports_risk_expansion`
 - narrative_strength: `100`
 - price_reaction_confirmed: `True`
-- confirmation_score: `100`
+- confirmation_score: `75`
 
 ## Dashboard Note
 
@@ -27,9 +27,9 @@
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Oil falls 5% after US House vote to curb Iran war, Netanyahu ouster - Reuters
+- headline: Oil falls after US House vote to curb Iran war, Netanyahu ouster - Reuters
 - source: Reuters
-- published_at: `2026-12-11T08:43:58+00:00`
+- published_at: `2026-12-11T09:27:17+00:00`
 - importance_score: `100`
 - confidence: `high`
 
@@ -78,14 +78,6 @@
 - headline: EU to sanction 3 Iranians, entity over French supermarket cyber attack, diplomats say - Reuters
 - source: Reuters
 - published_at: `2026-12-10T19:54:21+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Death toll from Ukrainian attack on Russia's Taganrog rises to 14, governor says - Reuters
-- source: Reuters
-- published_at: `2026-12-10T16:27:34+00:00`
 - importance_score: `100`
 - confidence: `medium`
 

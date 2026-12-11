@@ -3,12 +3,12 @@
 This report explains whether current forecast paths have multi-source confirmation. It is not a trading system.
 
 - version: confluence_engine_v1
-- generated_at: 2026-12-11T10:29:31.676355+00:00
+- generated_at: 2026-12-11T11:08:35.666519+00:00
 - strongest_confluence_symbol: DIA
 
 | Symbol | Dominant path | Confluence | Level | Main supports | Main conflicts |
 | --- | --- | ---: | --- | --- | --- |
-| DIA | failed_bounce | 48/100 | mixed | flow, news, options, price | signal_confirmation, breadth, signal_confirmation, signal_confirmation |
-| IWM | failed_bounce | 45/100 | mixed | flow, news, options, price | signal_confirmation, breadth, signal_confirmation, signal_confirmation |
-| QQQ | failed_bounce | 45/100 | mixed | flow, news, options, price | signal_confirmation, breadth, signal_confirmation, signal_confirmation |
-| SPY | failed_bounce | 46/100 | mixed | flow, news, options, price | signal_confirmation, breadth, signal_confirmation, signal_confirmation |
+| DIA | failed_bounce | 47/100 | mixed | flow, options, price, news | signal_confirmation, breadth, signal_confirmation, signal_confirmation |
+| IWM | no_edge | 44/100 | weak | flow, options, price, news | signal_confirmation, breadth, signal_confirmation, signal_confirmation |
+| QQQ | no_edge | 44/100 | weak | flow, options, news, price | signal_confirmation, breadth, signal_confirmation, signal_confirmation |
+| SPY | failed_bounce | 45/100 | mixed | flow, options, price, breadth | signal_confirmation, breadth, signal_confirmation, signal_confirmation |
