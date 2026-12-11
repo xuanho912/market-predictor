@@ -1,20 +1,20 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-11T12:01:09.066300+00:00`
+- generated_at: `2026-12-11T16:29:29.400233+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `10`
-- event_detection_confidence: `76`
+- major_event_count: `9`
+- event_detection_confidence: `77`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
 - narrative_direction: `supports_risk_expansion`
 - narrative_strength: `100`
-- price_reaction_confirmed: `True`
-- confirmation_score: `75`
+- price_reaction_confirmed: `False`
+- confirmation_score: `0`
 
 ## Dashboard Note
 
-当前新闻叙事为 geopolitics_escalation_risk_off，方向为 supports_risk_expansion，已被价格反应初步确认。地缘风险升级会提高尾部风险和风险扩散概率，尤其需要观察油价、VIX、美元和信用代理。
+当前新闻叙事为 geopolitics_escalation_risk_off，方向为 supports_risk_expansion，尚未被价格反应充分确认。地缘风险升级会提高尾部风险和风险扩散概率，尤其需要观察油价、VIX、美元和信用代理。
 
 ## Economic Calendar Risk
 
@@ -27,17 +27,25 @@
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates
-- source: CNBC
-- published_at: `2026-12-11T11:34:51+00:00`
+- headline: Oil falls over 5% after US House vote to curb Iran war, Netanyahu ouster - Reuters
+- source: Reuters
+- published_at: `2026-12-11T12:39:56+00:00`
 - importance_score: `100`
 - confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Oil falls after US House vote to curb Iran war, Netanyahu ouster - Reuters
+- headline: PODCAST: Israel's new era, Anthropic's warning and last call for cannabis drinks - Reuters
 - source: Reuters
-- published_at: `2026-12-11T09:27:17+00:00`
+- published_at: `2026-12-11T12:21:07+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates
+- source: CNBC
+- published_at: `2026-12-11T11:34:51+00:00`
 - importance_score: `100`
 - confidence: `high`
 
@@ -53,7 +61,15 @@
 
 - headline: Putin sticks to Ukraine war demands as Russians ask when it will end - Reuters
 - source: Reuters
-- published_at: `2026-12-10T22:36:29+00:00`
+- published_at: `2026-12-11T07:10:09+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Colombia president says four arrested in attack that targeted him - Reuters
+- source: Reuters
+- published_at: `2026-12-10T23:50:53+00:00`
 - importance_score: `100`
 - confidence: `medium`
 
@@ -79,28 +95,4 @@
 - source: CNBC
 - published_at: `2026-12-10T20:48:22+00:00`
 - importance_score: `100`
-- confidence: `medium`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: EU to sanction 3 Iranians, entity over French supermarket cyber attack, diplomats say - Reuters
-- source: Reuters
-- published_at: `2026-12-10T19:54:21+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
-### geopolitical_risk_easing / risk_on
-
-- headline: Trump says US will extend trade truce with China - Reuters
-- source: Reuters
-- published_at: `2026-12-10T18:48:06+00:00`
-- importance_score: `96`
-- confidence: `medium`
-
-### fed_hawkish / risk_off
-
-- headline: Bank of Canada's new forecasting model contributes to more aggressive rate hikes - Reuters
-- source: Reuters
-- published_at: `2026-12-10T17:42:21+00:00`
-- importance_score: `85`
 - confidence: `medium`
