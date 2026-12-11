@@ -1,11 +1,11 @@
 # Data Freshness Status
 
-Generated at: `2026-12-11T05:55:08.996574+00:00`
+Generated at: `2026-12-11T10:29:31.676783+00:00`
 
 ## Summary
 
 - current_date: `2026-12-11`
-- current_time_us_eastern: `2026-12-11T00:55:08.996574-05:00`
+- current_time_us_eastern: `2026-12-11T05:29:31.676783-05:00`
 - latest_market_date: `2026-12-10`
 - latest_confirmed_market_date: `2026-12-10`
 - expected_latest_trading_date: `2026-12-10`
@@ -16,7 +16,7 @@ Generated at: `2026-12-11T05:55:08.996574+00:00`
 - stale_days: `0`
 - data_freshness_status: `market_open_unconfirmed`
 - last_successful_core_market_update: `2026-12-10`
-- last_successful_update: `2026-12-10`
+- last_successful_update: `2026-12-11`
 - warning_message: 当前仍处于美股盘中或收盘确认前，尚未形成完整收盘数据。 当前盘中快照日期为 2026-12-10，最近完整收盘交易日为 2026-12-10；正式 baseline_v1 预测记录应等美东 16:30 后重新生成。
 
 ## Affected Symbols
@@ -62,7 +62,7 @@ Generated at: `2026-12-11T05:55:08.996574+00:00`
 - XLY: status=`available`, latest_date=`2026-12-10`, source=`yahoo-chart`, stale=`False`, fallback=`False`, real_data=`True`
 - ^SKEW: status=`available`, latest_date=`2026-12-10`, source=`yahoo-chart`, stale=`False`, fallback=`False`, real_data=`True`
 - ^TNX: status=`available`, latest_date=`2026-12-10`, source=`yahoo-chart`, stale=`False`, fallback=`False`, real_data=`True`
-- ^VIX: status=`available`, latest_date=`2026-12-10`, source=`yahoo-chart`, stale=`False`, fallback=`False`, real_data=`True`
+- ^VIX: status=`available`, latest_date=`2026-12-11`, source=`yahoo-chart`, stale=`False`, fallback=`False`, real_data=`True`
 - ^VIX3M: status=`available`, latest_date=`2026-12-10`, source=`yahoo-chart`, stale=`False`, fallback=`False`, real_data=`True`
 - ^VIX6M: status=`available`, latest_date=`2026-12-10`, source=`yahoo-chart`, stale=`False`, fallback=`False`, real_data=`True`
 - ^VIX9D: status=`available`, latest_date=`2026-12-10`, source=`yahoo-chart`, stale=`False`, fallback=`False`, real_data=`True`
@@ -88,17 +88,17 @@ Generated at: `2026-12-11T05:55:08.996574+00:00`
 - finnhub_quote_DIA: status=`stale`, latest_date=`None`, source=`finnhub`, stale=`True`, fallback=`False`, real_data=`True`
 - finnhub_quote_IWM: status=`stale`, latest_date=`None`, source=`finnhub`, stale=`True`, fallback=`False`, real_data=`True`
 - finnhub_quote_QQQ: status=`stale`, latest_date=`None`, source=`finnhub`, stale=`True`, fallback=`False`, real_data=`True`
-- finnhub_quote_SPY: status=`stale`, latest_date=`None`, source=`finnhub`, stale=`True`, fallback=`False`, real_data=`True`
+- finnhub_quote_SPY: status=`rate_limited`, latest_date=`None`, source=`finnhub`, stale=`False`, fallback=`False`, real_data=`False`
 - finnhub_rates_data: status=`missing`, latest_date=`None`, source=`finnhub`, stale=`False`, fallback=`False`, real_data=`False`
 - flow_DIA: status=`proxy`, latest_date=`2026-12-10`, source=`market_data_proxy`, stale=`False`, fallback=`True`, real_data=`False`
 - flow_IWM: status=`proxy`, latest_date=`2026-12-10`, source=`market_data_proxy`, stale=`False`, fallback=`True`, real_data=`False`
 - flow_QQQ: status=`proxy`, latest_date=`2026-12-10`, source=`market_data_proxy`, stale=`False`, fallback=`True`, real_data=`False`
 - flow_SPY: status=`proxy`, latest_date=`2026-12-10`, source=`market_data_proxy`, stale=`False`, fallback=`True`, real_data=`False`
 - flow_provider: status=`proxy`, latest_date=`2026-12-10`, source=`flow_positioning_proxy`, stale=`False`, fallback=`True`, real_data=`False`
-- macro_event_calendar: status=`fallback`, latest_date=`2026-12-10`, source=`deterministic_calendar_fallback`, stale=`False`, fallback=`True`, real_data=`False`
-- news_event_provider: status=`available`, latest_date=`2026-12-10`, source=`finnhub+gdelt`, stale=`False`, fallback=`False`, real_data=`True`
+- macro_event_calendar: status=`fallback`, latest_date=`2026-12-11`, source=`deterministic_calendar_fallback`, stale=`False`, fallback=`True`, real_data=`False`
+- news_event_provider: status=`available`, latest_date=`2026-12-11`, source=`finnhub+gdelt`, stale=`False`, fallback=`False`, real_data=`True`
 - options_SKEW: status=`available`, latest_date=`2026-12-10`, source=`yahoo-chart`, stale=`False`, fallback=`False`, real_data=`True`
-- options_VIX: status=`available`, latest_date=`2026-12-10`, source=`yahoo-chart`, stale=`False`, fallback=`False`, real_data=`True`
+- options_VIX: status=`available`, latest_date=`2026-12-11`, source=`yahoo-chart`, stale=`False`, fallback=`False`, real_data=`True`
 - options_VIX3M: status=`available`, latest_date=`2026-12-10`, source=`yahoo-chart`, stale=`False`, fallback=`False`, real_data=`True`
 - options_VIX6M: status=`available`, latest_date=`2026-12-10`, source=`yahoo-chart`, stale=`False`, fallback=`False`, real_data=`True`
 - options_VIX9D: status=`available`, latest_date=`2026-12-10`, source=`yahoo-chart`, stale=`False`, fallback=`False`, real_data=`True`

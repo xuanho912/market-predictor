@@ -1,10 +1,10 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-11T05:54:58.305032+00:00`
+- generated_at: `2026-12-11T10:29:21.553889+00:00`
 - status: `available`
 - validation_type: `daily`
 - major_event_count: `10`
-- event_detection_confidence: `76`
+- event_detection_confidence: `74`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
 - narrative_direction: `supports_risk_expansion`
@@ -27,9 +27,9 @@
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Oil falls after US House vote to curb Iran war, Netanyahu ouster - Reuters
+- headline: Oil falls 5% after US House vote to curb Iran war, Netanyahu ouster - Reuters
 - source: Reuters
-- published_at: `2026-12-11T02:19:17+00:00`
+- published_at: `2026-12-11T08:43:58+00:00`
 - importance_score: `100`
 - confidence: `high`
 
@@ -37,7 +37,7 @@
 
 - headline: US House backs resolution seeking to end Iran war - Reuters
 - source: Reuters
-- published_at: `2026-12-10T23:22:15+00:00`
+- published_at: `2026-12-11T07:54:59+00:00`
 - importance_score: `100`
 - confidence: `high`
 
@@ -47,7 +47,7 @@
 - source: Reuters
 - published_at: `2026-12-10T22:36:29+00:00`
 - importance_score: `100`
-- confidence: `high`
+- confidence: `medium`
 
 ### geopolitical_risk_escalation / risk_off
 
@@ -55,7 +55,7 @@
 - source: Reuters
 - published_at: `2026-12-10T22:06:30+00:00`
 - importance_score: `100`
-- confidence: `high`
+- confidence: `medium`
 
 ### geopolitical_risk_escalation / risk_off
 
@@ -63,7 +63,7 @@
 - source: Reuters
 - published_at: `2026-12-10T21:13:36+00:00`
 - importance_score: `100`
-- confidence: `high`
+- confidence: `medium`
 
 ### geopolitical_risk_escalation / risk_off
 
@@ -71,7 +71,7 @@
 - source: CNBC
 - published_at: `2026-12-10T20:48:22+00:00`
 - importance_score: `100`
-- confidence: `high`
+- confidence: `medium`
 
 ### geopolitical_risk_escalation / risk_off
 
@@ -79,7 +79,7 @@
 - source: Reuters
 - published_at: `2026-12-10T19:54:21+00:00`
 - importance_score: `100`
-- confidence: `high`
+- confidence: `medium`
 
 ### geopolitical_risk_escalation / risk_off
 
@@ -94,13 +94,13 @@
 - headline: Trump says US will extend trade truce with China - Reuters
 - source: Reuters
 - published_at: `2026-12-10T18:48:06+00:00`
-- importance_score: `97`
-- confidence: `high`
+- importance_score: `96`
+- confidence: `medium`
 
 ### fed_hawkish / risk_off
 
 - headline: Bank of Canada's new forecasting model contributes to more aggressive rate hikes - Reuters
 - source: Reuters
 - published_at: `2026-12-10T17:42:21+00:00`
-- importance_score: `86`
+- importance_score: `85`
 - confidence: `medium`

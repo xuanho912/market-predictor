@@ -1,6 +1,6 @@
 {
   "disclaimer": "Market alerts are forecast warnings and scenario-confirmation notes only. They are not trading signals or buy/sell/entry/exit guidance.",
-  "generated_at": "2026-12-11T05:55:08.996511+00:00",
+  "generated_at": "2026-12-11T10:29:31.676724+00:00",
   "summary": {
     "alert_count_by_level": {
       "EXTREME": 0,
@@ -22,7 +22,7 @@
         "SPY"
       ],
       "alert_level": "HIGH_CONVICTION",
-      "alert_score": 78,
+      "alert_score": 77,
       "alert_type": "Failed Bounce Alert",
       "confidence": "high",
       "conflicting_evidence": [],
@@ -84,7 +84,7 @@
         {
           "detail": "波动率结构提示失败反抽风险",
           "name": "波动率结构提示失败反抽风险",
-          "score": 100,
+          "score": 96,
           "source": "options"
         },
         {
@@ -120,7 +120,7 @@
           "SPY"
         ],
         "alert_level": "HIGH_CONVICTION",
-        "alert_score": 78,
+        "alert_score": 77,
         "alert_type": "Failed Bounce Alert",
         "confidence": "high",
         "conflicting_evidence": [],
@@ -182,7 +182,7 @@
           {
             "detail": "波动率结构提示失败反抽风险",
             "name": "波动率结构提示失败反抽风险",
-            "score": 100,
+            "score": 96,
             "source": "options"
           },
           {
@@ -217,7 +217,7 @@
           "IWM"
         ],
         "alert_level": "HIGH_CONVICTION",
-        "alert_score": 75,
+        "alert_score": 74,
         "alert_type": "Failed Bounce Alert",
         "confidence": "high",
         "conflicting_evidence": [],
@@ -279,7 +279,7 @@
           {
             "detail": "波动率结构提示失败反抽风险",
             "name": "波动率结构提示失败反抽风险",
-            "score": 100,
+            "score": 96,
             "source": "options"
           },
           {
@@ -314,7 +314,7 @@
           "QQQ"
         ],
         "alert_level": "HIGH_CONVICTION",
-        "alert_score": 75,
+        "alert_score": 74,
         "alert_type": "Failed Bounce Alert",
         "confidence": "high",
         "conflicting_evidence": [],
@@ -376,7 +376,7 @@
           {
             "detail": "波动率结构提示失败反抽风险",
             "name": "波动率结构提示失败反抽风险",
-            "score": 100,
+            "score": 96,
             "source": "options"
           },
           {
@@ -402,103 +402,6 @@
             "name": "下跌延续/失败反抽风险偏高",
             "score": 58,
             "source": "downside_predictor"
-          }
-        ],
-        "validation_status": "not_yet_forward_validated"
-      },
-      {
-        "affected_symbols": [
-          "DIA"
-        ],
-        "alert_level": "HIGH_CONVICTION",
-        "alert_score": 74,
-        "alert_type": "Failed Bounce Alert",
-        "confidence": "high",
-        "conflicting_evidence": [],
-        "invalidation_conditions": [
-          "价格站上主路径确认价且成交量扩张",
-          "宽度确认恢复",
-          "HYG/LQD 稳定"
-        ],
-        "not_trading_advice": "Forecast alert only; not a trade signal, buy/sell instruction, or position recommendation.",
-        "related_price_levels": {
-          "bounce_target_zone": {
-            "base": 523.15,
-            "conservative": 507.6,
-            "extended": 520.47
-          },
-          "failed_bounce_warning_zone": {
-            "critical_warning": 441.28,
-            "first_warning": 479.45
-          },
-          "primary_confirmation_level": {
-            "confidence": "medium",
-            "distance_pct": 0.0326,
-            "meaning": "若价格突破或收在该价位上方，说明主路径正在兑现；这不是操作建议。",
-            "price": 507.6,
-            "source": "primary_path_5d + recent_5d_high + realized_volatility_band",
-            "source_type": "simulated_path"
-          },
-          "primary_invalidation_level": {
-            "confidence": "medium",
-            "distance_pct": -0.0247,
-            "meaning": "若价格跌破或收在该价位下方，主路径可信度下降，风险路径权重上升。",
-            "price": 479.45,
-            "source": "recent_10d_low + lower_confidence_band_3d + realized_volatility_band",
-            "source_type": "price_structure"
-          },
-          "risk_scenario_activation_level": {
-            "confidence": "medium",
-            "distance_pct": -0.1023,
-            "meaning": "若价格跌破该价位，失败反抽 / 下跌延续路径开始接管。",
-            "price": 441.28,
-            "source": "risk_path_10d + recent_20d_low + lower_confidence_band_20d",
-            "source_type": "simulated_path"
-          },
-          "trend_reversal_confirmation_level": {
-            "confidence": "medium",
-            "distance_pct": 0.0642,
-            "meaning": "若价格突破该价位，趋势修复概率上升；仍需后续前向验证。",
-            "price": 523.15,
-            "source": "primary_path_20d + recent_20d_high + 20d_or_50d_moving_average",
-            "source_type": "price_structure"
-          }
-        },
-        "required_confirmation": [
-          "无法站上主路径确认价",
-          "VIX 重新上升",
-          "宽度/信用/flow 不再确认"
-        ],
-        "supporting_evidence": [
-          {
-            "detail": "波动率结构提示失败反抽风险",
-            "name": "波动率结构提示失败反抽风险",
-            "score": 100,
-            "source": "options"
-          },
-          {
-            "detail": "K线结构存在失败反抽风险",
-            "name": "K线结构存在失败反抽风险",
-            "score": 78,
-            "source": "price_volume"
-          },
-          {
-            "detail": "flow proxy 与反抽路径冲突",
-            "name": "flow proxy 与反抽路径冲突",
-            "score": 72,
-            "source": "flow"
-          },
-          {
-            "detail": "下跌延续/失败反抽风险偏高",
-            "name": "下跌延续/失败反抽风险偏高",
-            "score": 58,
-            "source": "downside_predictor"
-          },
-          {
-            "detail": "反抽缺少内部参与确认",
-            "name": "反抽缺少内部参与确认",
-            "score": 45,
-            "source": "breadth"
           }
         ],
         "validation_status": "not_yet_forward_validated"
@@ -602,6 +505,103 @@
             "name": "信用压力升高",
             "score": 53,
             "source": "credit"
+          }
+        ],
+        "validation_status": "not_yet_forward_validated"
+      },
+      {
+        "affected_symbols": [
+          "DIA"
+        ],
+        "alert_level": "HIGH_CONVICTION",
+        "alert_score": 73,
+        "alert_type": "Failed Bounce Alert",
+        "confidence": "high",
+        "conflicting_evidence": [],
+        "invalidation_conditions": [
+          "价格站上主路径确认价且成交量扩张",
+          "宽度确认恢复",
+          "HYG/LQD 稳定"
+        ],
+        "not_trading_advice": "Forecast alert only; not a trade signal, buy/sell instruction, or position recommendation.",
+        "related_price_levels": {
+          "bounce_target_zone": {
+            "base": 523.15,
+            "conservative": 507.6,
+            "extended": 520.47
+          },
+          "failed_bounce_warning_zone": {
+            "critical_warning": 441.28,
+            "first_warning": 479.45
+          },
+          "primary_confirmation_level": {
+            "confidence": "medium",
+            "distance_pct": 0.0326,
+            "meaning": "若价格突破或收在该价位上方，说明主路径正在兑现；这不是操作建议。",
+            "price": 507.6,
+            "source": "primary_path_5d + recent_5d_high + realized_volatility_band",
+            "source_type": "simulated_path"
+          },
+          "primary_invalidation_level": {
+            "confidence": "medium",
+            "distance_pct": -0.0247,
+            "meaning": "若价格跌破或收在该价位下方，主路径可信度下降，风险路径权重上升。",
+            "price": 479.45,
+            "source": "recent_10d_low + lower_confidence_band_3d + realized_volatility_band",
+            "source_type": "price_structure"
+          },
+          "risk_scenario_activation_level": {
+            "confidence": "medium",
+            "distance_pct": -0.1023,
+            "meaning": "若价格跌破该价位，失败反抽 / 下跌延续路径开始接管。",
+            "price": 441.28,
+            "source": "risk_path_10d + recent_20d_low + lower_confidence_band_20d",
+            "source_type": "simulated_path"
+          },
+          "trend_reversal_confirmation_level": {
+            "confidence": "medium",
+            "distance_pct": 0.0642,
+            "meaning": "若价格突破该价位，趋势修复概率上升；仍需后续前向验证。",
+            "price": 523.15,
+            "source": "primary_path_20d + recent_20d_high + 20d_or_50d_moving_average",
+            "source_type": "price_structure"
+          }
+        },
+        "required_confirmation": [
+          "无法站上主路径确认价",
+          "VIX 重新上升",
+          "宽度/信用/flow 不再确认"
+        ],
+        "supporting_evidence": [
+          {
+            "detail": "波动率结构提示失败反抽风险",
+            "name": "波动率结构提示失败反抽风险",
+            "score": 96,
+            "source": "options"
+          },
+          {
+            "detail": "K线结构存在失败反抽风险",
+            "name": "K线结构存在失败反抽风险",
+            "score": 78,
+            "source": "price_volume"
+          },
+          {
+            "detail": "flow proxy 与反抽路径冲突",
+            "name": "flow proxy 与反抽路径冲突",
+            "score": 72,
+            "source": "flow"
+          },
+          {
+            "detail": "下跌延续/失败反抽风险偏高",
+            "name": "下跌延续/失败反抽风险偏高",
+            "score": 58,
+            "source": "downside_predictor"
+          },
+          {
+            "detail": "反抽缺少内部参与确认",
+            "name": "反抽缺少内部参与确认",
+            "score": 45,
+            "source": "breadth"
           }
         ],
         "validation_status": "not_yet_forward_validated"
@@ -902,7 +902,7 @@
             "DIA"
           ],
           "alert_level": "HIGH_CONVICTION",
-          "alert_score": 74,
+          "alert_score": 73,
           "alert_type": "Failed Bounce Alert",
           "confidence": "high",
           "conflicting_evidence": [],
@@ -964,7 +964,7 @@
             {
               "detail": "波动率结构提示失败反抽风险",
               "name": "波动率结构提示失败反抽风险",
-              "score": 100,
+              "score": 96,
               "source": "options"
             },
             {
@@ -1374,7 +1374,7 @@
           "DIA"
         ],
         "alert_level": "HIGH_CONVICTION",
-        "alert_score": 74,
+        "alert_score": 73,
         "alert_type": "Failed Bounce Alert",
         "confidence": "high",
         "conflicting_evidence": [],
@@ -1436,7 +1436,7 @@
           {
             "detail": "波动率结构提示失败反抽风险",
             "name": "波动率结构提示失败反抽风险",
-            "score": 100,
+            "score": 96,
             "source": "options"
           },
           {
@@ -1486,7 +1486,7 @@
             "IWM"
           ],
           "alert_level": "HIGH_CONVICTION",
-          "alert_score": 75,
+          "alert_score": 74,
           "alert_type": "Failed Bounce Alert",
           "confidence": "high",
           "conflicting_evidence": [],
@@ -1548,7 +1548,7 @@
             {
               "detail": "波动率结构提示失败反抽风险",
               "name": "波动率结构提示失败反抽风险",
-              "score": 100,
+              "score": 96,
               "source": "options"
             },
             {
@@ -1939,7 +1939,7 @@
           "IWM"
         ],
         "alert_level": "HIGH_CONVICTION",
-        "alert_score": 75,
+        "alert_score": 74,
         "alert_type": "Failed Bounce Alert",
         "confidence": "high",
         "conflicting_evidence": [],
@@ -2001,7 +2001,7 @@
           {
             "detail": "波动率结构提示失败反抽风险",
             "name": "波动率结构提示失败反抽风险",
-            "score": 100,
+            "score": 96,
             "source": "options"
           },
           {
@@ -2051,7 +2051,7 @@
             "QQQ"
           ],
           "alert_level": "HIGH_CONVICTION",
-          "alert_score": 75,
+          "alert_score": 74,
           "alert_type": "Failed Bounce Alert",
           "confidence": "high",
           "conflicting_evidence": [],
@@ -2113,7 +2113,7 @@
             {
               "detail": "波动率结构提示失败反抽风险",
               "name": "波动率结构提示失败反抽风险",
-              "score": 100,
+              "score": 96,
               "source": "options"
             },
             {
@@ -2504,7 +2504,7 @@
           "QQQ"
         ],
         "alert_level": "HIGH_CONVICTION",
-        "alert_score": 75,
+        "alert_score": 74,
         "alert_type": "Failed Bounce Alert",
         "confidence": "high",
         "conflicting_evidence": [],
@@ -2566,7 +2566,7 @@
           {
             "detail": "波动率结构提示失败反抽风险",
             "name": "波动率结构提示失败反抽风险",
-            "score": 100,
+            "score": 96,
             "source": "options"
           },
           {
@@ -2616,7 +2616,7 @@
             "SPY"
           ],
           "alert_level": "HIGH_CONVICTION",
-          "alert_score": 78,
+          "alert_score": 77,
           "alert_type": "Failed Bounce Alert",
           "confidence": "high",
           "conflicting_evidence": [],
@@ -2678,7 +2678,7 @@
             {
               "detail": "波动率结构提示失败反抽风险",
               "name": "波动率结构提示失败反抽风险",
-              "score": 100,
+              "score": 96,
               "source": "options"
             },
             {
@@ -3075,7 +3075,7 @@
           "SPY"
         ],
         "alert_level": "HIGH_CONVICTION",
-        "alert_score": 78,
+        "alert_score": 77,
         "alert_type": "Failed Bounce Alert",
         "confidence": "high",
         "conflicting_evidence": [],
@@ -3137,7 +3137,7 @@
           {
             "detail": "波动率结构提示失败反抽风险",
             "name": "波动率结构提示失败反抽风险",
-            "score": 100,
+            "score": 96,
             "source": "options"
           },
           {
