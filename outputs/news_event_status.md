@@ -1,10 +1,10 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-10T18:58:00.896014+00:00`
+- generated_at: `2026-12-11T05:54:58.305032+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `12`
-- event_detection_confidence: `73`
+- major_event_count: `10`
+- event_detection_confidence: `76`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
 - narrative_direction: `supports_risk_expansion`
@@ -25,82 +25,82 @@
 
 ## Major Events
 
+### geopolitical_risk_escalation / risk_off
+
+- headline: Oil falls after US House vote to curb Iran war, Netanyahu ouster - Reuters
+- source: Reuters
+- published_at: `2026-12-11T02:19:17+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: US House backs resolution seeking to end Iran war - Reuters
+- source: Reuters
+- published_at: `2026-12-10T23:22:15+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Putin sticks to Ukraine war demands as Russians ask when it will end - Reuters
+- source: Reuters
+- published_at: `2026-12-10T22:36:29+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Russian forces attack Kyiv, other Ukrainian cities, infrastructure hit - Reuters
+- source: Reuters
+- published_at: `2026-12-10T22:06:30+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Salman Rushdie attacker is sentenced to additional 10 years in prison - Reuters
+- source: Reuters
+- published_at: `2026-12-10T21:13:36+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Skydance strikes exclusive partnership with James Cameron’s Lightstorm
+- source: CNBC
+- published_at: `2026-12-10T20:48:22+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: EU to sanction 3 Iranians, entity over French supermarket cyber attack, diplomats say - Reuters
+- source: Reuters
+- published_at: `2026-12-10T19:54:21+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Death toll from Ukrainian attack on Russia's Taganrog rises to 14, governor says - Reuters
+- source: Reuters
+- published_at: `2026-12-10T16:27:34+00:00`
+- importance_score: `100`
+- confidence: `medium`
+
 ### geopolitical_risk_easing / risk_on
 
 - headline: Trump says US will extend trade truce with China - Reuters
 - source: Reuters
-- published_at: `2026-12-10T16:48:45+00:00`
-- importance_score: `100`
+- published_at: `2026-12-10T18:48:06+00:00`
+- importance_score: `97`
 - confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Oil rises as tanker attack worries offset supply pressure - Reuters
-- source: Reuters
-- published_at: `2026-12-10T14:10:08+00:00`
-- importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Gold bars and security patches: How the wealthy are protecting fortunes from AI hackers
-- source: CNBC
-- published_at: `2026-12-10T12:39:53+00:00`
-- importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: COMMENTARY: Iran war risks fracturing Saudi-Russia oil pact - Reuters
-- source: Reuters
-- published_at: `2026-12-10T11:02:28+00:00`
-- importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Japan deepens Middle East oil ties despite Iran war risks - Reuters
-- source: Reuters
-- published_at: `2026-12-10T09:57:27+00:00`
-- importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: 'Loss of innocence': Saudis adjust to life in the shadow of war - Reuters
-- source: Reuters
-- published_at: `2026-12-10T08:34:41+00:00`
-- importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: US Democrats vowed to end the Iran war. Is now their time? - Reuters
-- source: Reuters
-- published_at: `2026-12-10T00:55:32+00:00`
-- importance_score: `100`
-- confidence: `medium`
 
 ### fed_hawkish / risk_off
 
-- headline: Gold falls after 3-week peak as Fed's hawkish outlook dents appeal - Reuters
+- headline: Bank of Canada's new forecasting model contributes to more aggressive rate hikes - Reuters
 - source: Reuters
-- published_at: `2026-12-10T10:39:33+00:00`
-- importance_score: `87`
-- confidence: `medium`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Here are the five key takeaways from the Fed rate decision and Warsh's press conference
-- source: CNBC
-- published_at: `2026-12-09T21:42:42+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: NEWSLETTER: From the Gulf bureau: Nine months of war - Reuters
-- source: Reuters
-- published_at: `2026-12-09T20:38:00+00:00`
-- importance_score: `100`
+- published_at: `2026-12-10T17:42:21+00:00`
+- importance_score: `86`
 - confidence: `medium`

@@ -1,6 +1,6 @@
 # Forecast Trust Gate
 
-Generated at: `2026-12-10T18:58:10.704835+00:00`
+Generated at: `2026-12-11T05:55:09.903859+00:00`
 
 This report answers whether the current Market Prediction Dashboard is dependable as a forecasting tool. It is not trading advice.
 
@@ -11,17 +11,17 @@ This report answers whether the current Market Prediction Dashboard is dependabl
 - would_rely_for_real_money: `False`
 - use_boundary: Use as a research radar and scenario explainer only; do not treat it as a dependable forecasting edge.
 - latest_market_date: `2026-12-10`
-- expected_latest_trading_date: `2026-12-09`
+- expected_latest_trading_date: `2026-12-10`
 - data_completeness_score: `87.0`
 
 ## Forward Samples
 
-- 1d: `500`
-- 3d: `492`
-- 5d: `484`
-- 10d: `464`
-- 20d: `424`
-- 60d: `264`
+- 1d: `504`
+- 3d: `496`
+- 5d: `488`
+- 10d: `468`
+- 20d: `428`
+- 60d: `268`
 
 ## Blockers
 
@@ -35,10 +35,10 @@ This report answers whether the current Market Prediction Dashboard is dependabl
 
 ## Symbol Readiness
 
-- SPY: `blocked_by_global_gate` | primary `bearish_path` 0.5021 | reason: Global trust gate is not ready.
-- QQQ: `blocked_by_global_gate` | primary `bearish_path` 0.4407 | reason: Global trust gate is not ready.
-- IWM: `blocked_by_global_gate` | primary `bearish_path` 0.4238 | reason: Global trust gate is not ready.
-- DIA: `blocked_by_global_gate` | primary `bearish_path` 0.4662 | reason: Global trust gate is not ready.
+- SPY: `blocked_by_global_gate` | primary `bearish_path` 0.4294 | reason: Global trust gate is not ready.
+- QQQ: `blocked_by_global_gate` | primary `bearish_path` 0.441 | reason: Global trust gate is not ready.
+- IWM: `blocked_by_global_gate` | primary `bearish_path` 0.4247 | reason: Global trust gate is not ready.
+- DIA: `blocked_by_global_gate` | primary `bearish_path` 0.4298 | reason: Global trust gate is not ready.
 
 ## Next Actions
 

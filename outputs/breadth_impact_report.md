@@ -1,6 +1,6 @@
 # Breadth Impact Audit
 
-Generated at: `2026-12-10T18:58:09.883081Z`
+Generated at: `2026-12-11T05:55:08.989594Z`
 
 ## Summary
 
@@ -16,10 +16,10 @@ Generated at: `2026-12-10T18:58:09.883081Z`
 
 | symbol | supports primary | conflicts primary | edge before | edge after | primary before | primary after | failed bounce delta | confirmation delta | confidence delta | reason | risk note |
 |---|---:|---:|---|---|---|---|---:|---:|---:|---|---|
-| SPY | False | True | RISK_WARNING | RISK_WARNING | bearish_path | bearish_path | 0.1109 | 0 | 5 | SPY breadth conflicts with bearish_path: conflict score 76%, internal resonance is weak. | SPY breadth conflict or failed-bounce risk is elevated; watch new lows, percent above 20/50d MA and sector participation. |
-| QQQ | False | True | RISK_WARNING | RISK_WARNING | bearish_path | bearish_path | 0.1053 | -4 | -4 | QQQ breadth conflicts with bearish_path: conflict score 69%, internal resonance is weak. | QQQ breadth conflict or failed-bounce risk is elevated; watch new lows, percent above 20/50d MA and sector participation. |
-| IWM | False | True | RISK_WARNING | RISK_WARNING | bearish_path | bearish_path | 0.0823 | 0 | 3 | IWM breadth conflicts with bearish_path: conflict score 56%, internal resonance is weak. | IWM breadth conflict or failed-bounce risk is elevated; watch new lows, percent above 20/50d MA and sector participation. |
-| DIA | True | False | RISK_WARNING | RISK_WARNING | bearish_path | bearish_path | 0.0607 | 4 | 8 | DIA breadth supports bearish_path: internal resonance is mixed, support score 68%, above 20d/50d MA 57%/57%. | DIA breadth conflict or failed-bounce risk is elevated; watch new lows, percent above 20/50d MA and sector participation. |
+| SPY | False | True | RISK_WARNING | RISK_WARNING | bearish_path | bearish_path | 0.111 | 0 | 4 | SPY breadth conflicts with bearish_path: conflict score 76%, internal resonance is weak. | SPY breadth conflict or failed-bounce risk is elevated; watch new lows, percent above 20/50d MA and sector participation. |
+| QQQ | False | True | RISK_WARNING | RISK_WARNING | bearish_path | bearish_path | 0.1053 | -4 | -5 | QQQ breadth conflicts with bearish_path: conflict score 69%, internal resonance is weak. | QQQ breadth conflict or failed-bounce risk is elevated; watch new lows, percent above 20/50d MA and sector participation. |
+| IWM | False | True | RISK_WARNING | RISK_WARNING | bearish_path | bearish_path | 0.0831 | 0 | 3 | IWM breadth conflicts with bearish_path: conflict score 57%, internal resonance is weak. | IWM breadth conflict or failed-bounce risk is elevated; watch new lows, percent above 20/50d MA and sector participation. |
+| DIA | True | False | RISK_WARNING | RISK_WARNING | bearish_path | bearish_path | 0.0508 | 13 | 10 | DIA breadth supports bearish_path: internal resonance is mixed, support score 68%, above 20d/50d MA 57%/57%. | DIA breadth conflict or failed-bounce risk is elevated; watch new lows, percent above 20/50d MA and sector participation. |
 
 ## Forward Validation
 

@@ -1,6 +1,6 @@
 # Breadth Data Status
 
-Generated at: 2026-12-10T18:57:39.345632+00:00
+Generated at: 2026-12-11T05:54:47.039155+00:00
 
 Provider available: True
 True breadth available: False
@@ -11,14 +11,14 @@ Stale data: True
 
 ## Market Internal Resonance
 
-- resonance_score: 44.38
+- resonance_score: 44.36
 - resonance_state: weak
 - label: no_internal_resonance
 - aligned_symbols: none
 - surface_only_symbols: none
 - sector_score: 0.0
-- equal_weight_vs_cap_weight_20d: 0.026562
-- small_cap_vs_large_cap_20d: 0.006881
+- equal_weight_vs_cap_weight_20d: 0.027401
+- small_cap_vs_large_cap_20d: 0.007135
 
 ## Universe Status
 
@@ -38,7 +38,7 @@ Stale data: True
 - new highs/lows 20d: 33 / 44
 - new highs/lows 52w: 7 / 6
 - improvement / deterioration / confirmation / conflict / quality: 48.51 / 100.0 / 54.92 / 76.0 / 100.0
-- internal_resonance: weak / score 41.75 / SPY 暂无内部共振：成分股参与度、行业参与或等权/小盘代理不足。
+- internal_resonance: weak / score 41.8 / SPY 暂无内部共振：成分股参与度、行业参与或等权/小盘代理不足。
 
 ### QQQ
 
@@ -56,7 +56,7 @@ Stale data: True
 - new highs/lows 20d: 0 / 0
 - new highs/lows 52w: 0 / 0
 - improvement / deterioration / confirmation / conflict / quality: 8.67 / 70.67 / 9.39 / 69.07 / 4.0
-- internal_resonance: weak / score 16.7 / QQQ 暂无内部共振：成分股参与度、行业参与或等权/小盘代理不足。
+- internal_resonance: weak / score 16.75 / QQQ 暂无内部共振：成分股参与度、行业参与或等权/小盘代理不足。
 
 ### DIA
 
@@ -74,7 +74,7 @@ Stale data: True
 - new highs/lows 20d: 4 / 1
 - new highs/lows 52w: 2 / 0
 - improvement / deterioration / confirmation / conflict / quality: 61.73 / 58.64 / 67.75 / 44.57 / 100.0
-- internal_resonance: mixed / score 52.72 / DIA 内部信号分歧：成分股/行业有部分支持，但等权、小盘或新高新低没有完全确认。
+- internal_resonance: mixed / score 52.77 / DIA 内部信号分歧：成分股/行业有部分支持，但等权、小盘或新高新低没有完全确认。
 
 ### IWM
 
@@ -91,8 +91,8 @@ Stale data: True
 - advancers / decliners / A-D ratio: None / None / None
 - new highs/lows 20d: None / None
 - new highs/lows 52w: None / None
-- improvement / deterioration / confirmation / conflict / quality: 46.69 / 63.14 / 51.02 / 56.36 / 64
-- internal_resonance: weak / score 38.66 / IWM 暂无内部共振：成分股参与度、行业参与或等权/小盘代理不足。
+- improvement / deterioration / confirmation / conflict / quality: 46.06 / 63.89 / 50.55 / 56.92 / 64
+- internal_resonance: weak / score 38.5 / IWM 暂无内部共振：成分股参与度、行业参与或等权/小盘代理不足。
 
 ## Notes
 

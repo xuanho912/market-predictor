@@ -1,6 +1,6 @@
 # Model Leaderboard
 
-Generated at: `2026-12-10T18:58:10.833079+00:00`
+Generated at: `2026-12-11T05:55:10.032868+00:00`
 Active model: `baseline_v1`
 
 > This is forecast model validation, not execution guidance or portfolio accounting.
@@ -35,15 +35,15 @@ Active model: `baseline_v1`
 - role: `active_baseline`
 - status: `tracking`
 - total_forecasts: `500`
-- pending_forecasts: `240`
+- pending_forecasts: `236`
 - promotion_status: `active_model`
 - reason: `Frozen current production model. Not a claim of high precision or stable alpha.`
 - horizon_metrics:
-  - 3d: `{'completed_count': 488, 'sample_gate': 'stronger_evidence', 'primary_hit_rate': 0.2828, 'secondary_hit_rate': 0.3074, 'primary_vs_secondary_accuracy_spread': -0.0246, 'primary_closer_than_secondary_rate': 0.3914, 'primary_mean_absolute_error': 0.019313, 'primary_median_absolute_error': 0.014814, 'secondary_mean_absolute_error': 0.015222}`
-  - 5d: `{'completed_count': 480, 'sample_gate': 'stronger_evidence', 'primary_hit_rate': 0.2583, 'secondary_hit_rate': 0.2979, 'primary_vs_secondary_accuracy_spread': -0.0396, 'primary_closer_than_secondary_rate': 0.3688, 'primary_mean_absolute_error': 0.026241, 'primary_median_absolute_error': 0.020446, 'secondary_mean_absolute_error': 0.019691}`
-  - 10d: `{'completed_count': 460, 'sample_gate': 'stronger_evidence', 'primary_hit_rate': 0.2783, 'secondary_hit_rate': 0.3087, 'primary_vs_secondary_accuracy_spread': -0.0304, 'primary_closer_than_secondary_rate': 0.3587, 'primary_mean_absolute_error': 0.034893, 'primary_median_absolute_error': 0.029143, 'secondary_mean_absolute_error': 0.026195}`
-  - 20d: `{'completed_count': 420, 'sample_gate': 'stronger_evidence', 'primary_hit_rate': 0.2476, 'secondary_hit_rate': 0.2762, 'primary_vs_secondary_accuracy_spread': -0.0286, 'primary_closer_than_secondary_rate': 0.3833, 'primary_mean_absolute_error': 0.057831, 'primary_median_absolute_error': 0.054275, 'secondary_mean_absolute_error': 0.046153}`
-  - 60d: `{'completed_count': 260, 'sample_gate': 'stronger_evidence', 'primary_hit_rate': 0.2769, 'secondary_hit_rate': 0.2038, 'primary_vs_secondary_accuracy_spread': 0.0731, 'primary_closer_than_secondary_rate': 0.4577, 'primary_mean_absolute_error': 0.078998, 'primary_median_absolute_error': 0.071055, 'secondary_mean_absolute_error': 0.071149}`
+  - 3d: `{'completed_count': 492, 'sample_gate': 'stronger_evidence', 'primary_hit_rate': 0.2866, 'secondary_hit_rate': 0.3069, 'primary_vs_secondary_accuracy_spread': -0.0203, 'primary_closer_than_secondary_rate': 0.3943, 'primary_mean_absolute_error': 0.019299, 'primary_median_absolute_error': 0.014814, 'secondary_mean_absolute_error': 0.015307}`
+  - 5d: `{'completed_count': 484, 'sample_gate': 'stronger_evidence', 'primary_hit_rate': 0.2624, 'secondary_hit_rate': 0.2955, 'primary_vs_secondary_accuracy_spread': -0.0331, 'primary_closer_than_secondary_rate': 0.374, 'primary_mean_absolute_error': 0.026326, 'primary_median_absolute_error': 0.020564, 'secondary_mean_absolute_error': 0.019959}`
+  - 10d: `{'completed_count': 464, 'sample_gate': 'stronger_evidence', 'primary_hit_rate': 0.2802, 'secondary_hit_rate': 0.3103, 'primary_vs_secondary_accuracy_spread': -0.0302, 'primary_closer_than_secondary_rate': 0.3599, 'primary_mean_absolute_error': 0.034777, 'primary_median_absolute_error': 0.029143, 'secondary_mean_absolute_error': 0.026156}`
+  - 20d: `{'completed_count': 424, 'sample_gate': 'stronger_evidence', 'primary_hit_rate': 0.2476, 'secondary_hit_rate': 0.2759, 'primary_vs_secondary_accuracy_spread': -0.0283, 'primary_closer_than_secondary_rate': 0.3821, 'primary_mean_absolute_error': 0.058283, 'primary_median_absolute_error': 0.054296, 'secondary_mean_absolute_error': 0.046355}`
+  - 60d: `{'completed_count': 264, 'sample_gate': 'stronger_evidence', 'primary_hit_rate': 0.2841, 'secondary_hit_rate': 0.2008, 'primary_vs_secondary_accuracy_spread': 0.0833, 'primary_closer_than_secondary_rate': 0.4621, 'primary_mean_absolute_error': 0.078766, 'primary_median_absolute_error': 0.071055, 'secondary_mean_absolute_error': 0.071733}`
 
 ### challenger_v2_error_learning
 - role: `shadow_challenger`
