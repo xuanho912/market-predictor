@@ -1,9 +1,9 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-12T15:40:37.593435+00:00`
+- generated_at: `2026-12-12T18:58:28.319892+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `10`
+- major_event_count: `8`
 - event_detection_confidence: `75`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
@@ -27,6 +27,14 @@
 
 ### geopolitical_risk_escalation / risk_off
 
+- headline: Gazan infant delivered by C-section after Israeli strike kills mother, medics say - Reuters
+- source: Reuters
+- published_at: `2026-12-12T15:01:34+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
 - headline: Palestinian basketball player among 10 killed in Israeli strikes in Gaza - Reuters
 - source: Reuters
 - published_at: `2026-12-12T14:53:43+00:00`
@@ -41,12 +49,12 @@
 - importance_score: `100`
 - confidence: `high`
 
-### geopolitical_risk_escalation / risk_off
+### fed_hawkish / risk_off
 
-- headline: Oil falls on US House vote to curb Iran war, Netanyahu departure - Reuters
-- source: Reuters
-- published_at: `2026-12-11T22:01:44+00:00`
-- importance_score: `100`
+- headline: AI financing fears and a hawkish Fed hammer stocks. Here's what we're buying and selling
+- source: CNBC
+- published_at: `2026-12-12T15:33:14+00:00`
+- importance_score: `88`
 - confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
@@ -73,34 +81,10 @@
 - importance_score: `100`
 - confidence: `medium`
 
-### geopolitical_risk_escalation / risk_off
-
-- headline: Russia oil output plunges as refinery production hits post-Soviet lows on Ukraine strikes - Reuters
-- source: Reuters
-- published_at: `2026-12-11T14:36:52+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
 ### oil_shock_relief / risk_on
 
 - headline: US stocks end mostly higher and bonds gain as oil drops - Reuters
 - source: Reuters
 - published_at: `2026-12-11T23:32:38+00:00`
-- importance_score: `90`
+- importance_score: `89`
 - confidence: `medium`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: PODCAST: Israel's new era, Anthropic's warning and last call for cannabis drinks - Reuters
-- source: Reuters
-- published_at: `2026-12-11T12:21:07+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates
-- source: CNBC
-- published_at: `2026-12-11T11:34:51+00:00`
-- importance_score: `100`
-- confidence: `high`
