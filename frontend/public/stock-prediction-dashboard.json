@@ -18,7 +18,7 @@
     },
     "version": "stock_data_provider_v1"
   },
-  "generated_at": "2026-12-12T12:01:50.037437+00:00",
+  "generated_at": "2026-12-12T12:18:25.717051+00:00",
   "guardrails": [
     "This is a probabilistic stock forecast module, not a trading system.",
     "Missing fundamentals, earnings, company news and single-stock options are labeled missing, not inferred.",
@@ -107,7 +107,7 @@
       },
       "question": "high final_radar_score 是否真的对应更大次日 range？"
     },
-    "generated_at": "2026-12-12T12:01:50.076479+00:00",
+    "generated_at": "2026-12-12T12:18:25.787105+00:00",
     "not_validated_warning": "not_enough_forward_samples",
     "pending_records": 509,
     "risk_score_effectiveness": {
@@ -235,11 +235,17 @@
           "company_news": "available",
           "earnings": "available",
           "earnings_date": null,
-          "earnings_risk_flag": "low",
+          "earnings_risk_flag": "medium",
           "earnings_within_30d": false,
           "earnings_within_7d": false,
-          "event_risk_flag": "low",
+          "event_risk_flag": "medium",
           "headlines": [
+            {
+              "datetime": 1797066478,
+              "headline": "Hawley Wants a One-Year Data Center Moratorium. So Far, Local Bans Have Stalled Just 2.3 GW. Good News for Vertiv",
+              "source": "Yahoo",
+              "url": "https://finnhub.io/api/news?id=27def9593ea027e89a9b15a2556b44ead6efb4507e053aed2d5966574856f173"
+            },
             {
               "datetime": 1797022022,
               "headline": "JPMorgan Just Cut Its Oklo Target From $83 to $34. Time to Buy?",
@@ -281,19 +287,13 @@
               "headline": "Do Long Term Nuclear Contracts Change The Bull Case For Constellation Energy Stock?",
               "source": "Yahoo",
               "url": "https://finnhub.io/api/news?id=aca81865f2549f7ed09990858c957949b46bef18176bd4a7a5ef4883527e49d4"
-            },
-            {
-              "datetime": 1796917891,
-              "headline": "Constellation Energy Keeps Sliding: Why KeyBanc Still Sees 31% Upside",
-              "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=d91fa4d469387a38aa69cd71d78200012bc5241a84348f207817d8f543c38789"
             }
           ],
-          "major_company_headline": "JPMorgan Just Cut Its Oklo Target From $83 to $34. Time to Buy?",
-          "news_count_24h": 2,
-          "news_count_72h": 18,
-          "news_risk_score": 38.0,
-          "news_sentiment": "positive"
+          "major_company_headline": "Hawley Wants a One-Year Data Center Moratorium. So Far, Local Bans Have Stalled Just 2.3 GW. Good News for Vertiv",
+          "news_count_24h": 3,
+          "news_count_72h": 19,
+          "news_risk_score": 58.0,
+          "news_sentiment": "neutral"
         },
         "price_trend": {
           "close": 225.92999267578125,
@@ -729,7 +729,7 @@
         "benchmark": "SPY",
         "benchmark_edge_status": "RISK_WARNING",
         "benchmark_market_state": "failed_bounce_risk",
-        "benchmark_primary_probability": 0.383,
+        "benchmark_primary_probability": 0.3832,
         "benchmark_primary_scenario": "bearish_path",
         "context": "risk_off_pressure",
         "note": "Market context is an input to stock forecast probabilities; it does not modify the market baseline model.",
@@ -818,7 +818,6 @@
         },
         "supporting_signals": [
           "成交量结构支持当前路径。",
-          "近期公司新闻偏正面。",
           "基础财务指标已接入且收入增长为正。"
         ]
       },
@@ -2146,16 +2145,15 @@
         "components": {
           "catalyst": {
             "evidence": [
-              "公司新闻已接入: JPMorgan Just Cut Its Oklo Target From $83 to $34. Time to Buy?",
-              "新闻情绪偏正",
+              "公司新闻已接入: Hawley Wants a One-Year Data Center Moratorium. So Far, Local Bans Have Stalled Just 2.3 GW. Good News for Vertiv",
               "增长数据具备 EPS 上修叙事基础"
             ],
             "max_points": 10,
             "missing_fields": [],
             "name": "catalyst",
-            "points": 8.0,
-            "score_pct": 80.0,
-            "status": "supportive"
+            "points": 6.0,
+            "score_pct": 60.0,
+            "status": "neutral"
           },
           "flow": {
             "evidence": [
@@ -2237,7 +2235,7 @@
           "expected_return_60d": -0.0239,
           "max_drawdown_risk_20d": 0.1937,
           "max_drawdown_risk_60d": 0.2479,
-          "outperformance_probability_20d": 0.4288,
+          "outperformance_probability_20d": 0.4208,
           "risk_reward_ratio": 0.37,
           "upside_potential_60d": 0.0919
         },
@@ -2259,7 +2257,7 @@
         },
         "thesis": {
           "capital_confirmation": "资金确认不足或仍需观察",
-          "catalyst": "JPMorgan Just Cut Its Oklo Target From $83 to $34. Time to Buy?",
+          "catalyst": "Hawley Wants a One-Year Data Center Moratorium. So Far, Local Bans Have Stalled Just 2.3 GW. Good News for Vertiv",
           "expectation_gap": [
             "收入增长较强，具备正向预期差基础",
             "EPS 增长较强，可能支持盈利上修叙事"
@@ -2277,7 +2275,7 @@
           "primary_path": "stock_downside_continuation",
           "valuation_repricing": "估值扩张证据不足或存在压力"
         },
-        "total_score": 38.5,
+        "total_score": 36.5,
         "validation_status": "not_yet_validated",
         "version": "stock_alpha_score_v1"
       },
@@ -2304,8 +2302,8 @@
         "module_scores": {
           "alpha_quality": {
             "evidence": "个股 Alpha 评分已接入",
-            "reason": "score=38.5; grade=weak_or_no_alpha_edge; benchmark=SPY",
-            "score": 38.5,
+            "reason": "score=36.5; grade=weak_or_no_alpha_edge; benchmark=SPY",
+            "score": 36.5,
             "status": "conflicting"
           },
           "fundamentals_earnings": {
@@ -2327,10 +2325,10 @@
             "status": "conflicting"
           },
           "news_event": {
-            "evidence": "近期公司新闻偏支持",
-            "reason": "JPMorgan Just Cut Its Oklo Target From $83 to $34. Time to Buy?",
-            "score": 68.16,
-            "status": "supportive"
+            "evidence": "公司新闻源已接入",
+            "reason": "Hawley Wants a One-Year Data Center Moratorium. So Far, Local Bans Have Stalled Just 2.3 GW. Good News for Vertiv",
+            "score": 56.56,
+            "status": "neutral"
           },
           "options_volatility": {
             "evidence": "个股期权/隐含波动率未完整接入",
@@ -2364,18 +2362,16 @@
           }
         },
         "requires_multi_source_confirmation": true,
-        "stock_confluence_score": 31.06,
+        "stock_confluence_score": 30.03,
         "summary": "个股强判断必须先通过大盘风险背景，再通过板块/行业过滤，最后才看个股价格、成交量、相对强弱、波动率、新闻/事件和历史相似共振。",
         "supporting_evidence": [
           "成交量确认当前路径",
-          "近期公司新闻偏支持",
           "基础财务指标偏支持"
         ],
         "validation_status": "not_yet_validated"
       },
       "supporting_signals": [
         "成交量结构支持当前路径。",
-        "近期公司新闻偏正面。",
         "基础财务指标已接入且收入增长为正。"
       ],
       "symbol": "CEG",
@@ -2448,59 +2444,59 @@
           "event_risk_flag": "high",
           "headlines": [
             {
-              "datetime": 1797068222,
-              "headline": "Here's How Much You Need to Save to Max Out Your IRA and 401(k) in 2027",
+              "datetime": 1797075781,
+              "headline": "History Says 2027 Could Be a Bumpy Ride for Stocks. Here Are 3 Moves I'd Make Before January.",
               "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=13c81028d9198845ed909f2953be6092eb0712dc0f3ab7cf7d0510049a1676c8"
+              "url": "https://finnhub.io/api/news?id=116cd213bad78cc9fb559789a448898dc7a7e377849a1c47c7d290df8157045b"
             },
             {
-              "datetime": 1797067802,
-              "headline": "Cathie Wood Goes Bargain Hunting: 3 AI Stocks She’s Buying Before the New Year.",
+              "datetime": 1797075481,
+              "headline": "2 Vanguard Index Funds to Buy Now to Beat the S&P 500 in 2027",
               "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=4997582818478ac8f25a0d4940389de4b05722ce016a64670a275d9608518378"
+              "url": "https://finnhub.io/api/news?id=afecbafd52c282dbe62d698f5c129d9bd6ae46d079dc1368ef0f69dda1b9b1b7"
             },
             {
-              "datetime": 1797067682,
-              "headline": "Is UiPath Stock a Buy for 2027?",
+              "datetime": 1797074281,
+              "headline": "Should You Buy Mastercard Stock With $10,000 in December?",
               "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=13847e1fa1129418000a59dd7300b45ec06eda1d5b67349a37ef37eb6412934c"
+              "url": "https://finnhub.io/api/news?id=14c9b55c96da7dd00010e3cae36bd1d671f9b20efc2b22f4e04b5914124d0701"
             },
             {
-              "datetime": 1797067561,
-              "headline": "Southwest Is About to Get Its First 737 MAX 7 After Years of Delays. Here's Why That 1 Delivery Matters So Much for Boeing Stock.",
+              "datetime": 1797074281,
+              "headline": "Not Bitcoin. Not Ethereum. This Will Be the Top Cryptocurrency of 2027.",
               "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=0850f1fad1befb1d6055ad850e789963d889fae2139d24a21ff8ae17dd6d17eb"
+              "url": "https://finnhub.io/api/news?id=e0790c6d5798fc287ae81d0be280a4acce1a4ddb3f5cb7848f060582585be0ec"
             },
             {
-              "datetime": 1797066062,
-              "headline": "Intel Stock Has Moved 7% or More in a Day 40 Times in 2026. Here's How Big a Position I Think Makes Sense.",
+              "datetime": 1797073861,
+              "headline": "Why Netflix Could Be a Big Winner in 2027",
               "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=a60c4ee13e7bb87bb2743929ebbdd24aff7e0c38be155a1486639b493af9aa3d"
+              "url": "https://finnhub.io/api/news?id=3d745d266ad2f34ff7fc630014a6a2a0ff6bfdacd9d9ace784ecbe400c3bfb7c"
             },
             {
-              "datetime": 1797064569,
-              "headline": "Opinion: “The Best Days of the AI Trade Are Now in the Rearview Mirror.” Nvidia Holders, Brace Yourselves",
+              "datetime": 1797072851,
+              "headline": "Alice Huang remained involved in Megaspeed after stepping down - Reuters",
               "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=ef4d4322ea4b5ef2a837fdd10e9e090361a3b76c81ec869be8eeb6689524f65c"
+              "url": "https://finnhub.io/api/news?id=3a3e701c17286586c9f5c1c1792c568f38b43e280dee648e24bae46f83be6d61"
             },
             {
-              "datetime": 1797060242,
-              "headline": "4 Dividend Stocks You Can Buy and Hold Forever",
+              "datetime": 1797072841,
+              "headline": "Down 47% From Its High, Is Nvidia a Must-Buy Heading Into 2027?",
               "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=0c5fc81f5d31176f9a45afb8b714e1f9639a8160c168002c928e19c77f86d967"
+              "url": "https://finnhub.io/api/news?id=dfd4a6bde26e841ec7c7d74f4d9098ef3b9151ae791ce1b081a6362ed5e3562c"
             },
             {
-              "datetime": 1797059377,
-              "headline": "Nvidia Bull Says Huang’s Return Could Cement Company’s AI Lead Despite ‘Lapses In Judgment’ — ‘Jensen 2.0’",
+              "datetime": 1797072302,
+              "headline": "If You Had Invested $5,000 in Nvidia at the Beginning of the Year, Here’s How Much You’d Have Today -- and How Much You Could Have by 2028",
               "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=e193fe637a16358527f9aa91bab49c8452867c893296135183b1a929d6d2d821"
+              "url": "https://finnhub.io/api/news?id=36da653d8381e3690706689f46fb1ef3761963a10af5fc4baeff4cb5907c25c9"
             }
           ],
-          "major_company_headline": "Here's How Much You Need to Save to Max Out Your IRA and 401(k) in 2027",
+          "major_company_headline": "History Says 2027 Could Be a Bumpy Ride for Stocks. Here Are 3 Moves I'd Make Before January.",
           "news_count_24h": 20,
           "news_count_72h": 20,
           "news_risk_score": 100.0,
-          "news_sentiment": "negative"
+          "news_sentiment": "neutral"
         },
         "price_trend": {
           "close": 127.52999877929688,
@@ -2946,7 +2942,7 @@
         "benchmark": "QQQ",
         "benchmark_edge_status": "RISK_WARNING",
         "benchmark_market_state": "risk_off",
-        "benchmark_primary_probability": 0.4329,
+        "benchmark_primary_probability": 0.433,
         "benchmark_primary_scenario": "bearish_path",
         "context": "risk_off_pressure",
         "note": "Market context is an input to stock forecast probabilities; it does not modify the market baseline model.",
@@ -4362,7 +4358,7 @@
         "components": {
           "catalyst": {
             "evidence": [
-              "公司新闻已接入: Here's How Much You Need to Save to Max Out Your IRA and 401(k) in 2027",
+              "公司新闻已接入: History Says 2027 Could Be a Bumpy Ride for Stocks. Here Are 3 Moves I'd Make Before January.",
               "增长数据具备 EPS 上修叙事基础"
             ],
             "max_points": 10,
@@ -4476,7 +4472,7 @@
         },
         "thesis": {
           "capital_confirmation": "资金确认不足或仍需观察",
-          "catalyst": "Here's How Much You Need to Save to Max Out Your IRA and 401(k) in 2027",
+          "catalyst": "History Says 2027 Could Be a Bumpy Ride for Stocks. Here Are 3 Moves I'd Make Before January.",
           "expectation_gap": [
             "收入增长较强，具备正向预期差基础",
             "EPS 增长较强，可能支持盈利上修叙事"
@@ -5152,7 +5148,7 @@
         "benchmark": "IWM",
         "benchmark_edge_status": "RISK_WARNING",
         "benchmark_market_state": "failed_bounce_risk",
-        "benchmark_primary_probability": 0.3541,
+        "benchmark_primary_probability": 0.3542,
         "benchmark_primary_scenario": "bearish_path",
         "context": "risk_off_pressure",
         "note": "Market context is an input to stock forecast probabilities; it does not modify the market baseline model.",
@@ -6866,6 +6862,12 @@
           "event_risk_flag": "high",
           "headlines": [
             {
+              "datetime": 1797069060,
+              "headline": "Tesla Has “Relatively Flat Revenues, Declining Free Cash Flow,” per a Top VC. Optimus and Cybercab Have to Fix That",
+              "source": "Yahoo",
+              "url": "https://finnhub.io/api/news?id=0314e78d389063f5f6022a0d20e16eaafd3ef5edfa07117ed83fc4f8efec54c6"
+            },
+            {
               "datetime": 1797049805,
               "headline": "Ross Gerber Praises Rivian’s Anthropic Claude Integration, Takes a Swipe at Tesla: ‘Love the Direction’",
               "source": "Yahoo",
@@ -6906,15 +6908,9 @@
               "headline": "Tracking Stanley Druckenmiller's Duquesne Family Office Portfolio - Q3 2026 Update",
               "source": "SeekingAlpha",
               "url": "https://finnhub.io/api/news?id=54277510aad1f57299a54fa7e1c57beaff6fb291096acf871ddd17e5e130b29f"
-            },
-            {
-              "datetime": 1797027803,
-              "headline": "ACV: Expect Continued Weakness Among Many Of The Fund's Holdings",
-              "source": "SeekingAlpha",
-              "url": "https://finnhub.io/api/news?id=a4adc6eb9942bd18d3cb5857091debf1dd63a6d72bff597befeb61ce5b324426"
             }
           ],
-          "major_company_headline": "Ross Gerber Praises Rivian’s Anthropic Claude Integration, Takes a Swipe at Tesla: ‘Love the Direction’",
+          "major_company_headline": "Tesla Has “Relatively Flat Revenues, Declining Free Cash Flow,” per a Top VC. Optimus and Cybercab Have to Fix That",
           "news_count_24h": 20,
           "news_count_72h": 20,
           "news_risk_score": 100.0,
@@ -7342,7 +7338,7 @@
         "benchmark": "QQQ",
         "benchmark_edge_status": "RISK_WARNING",
         "benchmark_market_state": "risk_off",
-        "benchmark_primary_probability": 0.4329,
+        "benchmark_primary_probability": 0.433,
         "benchmark_primary_scenario": "bearish_path",
         "context": "risk_off_pressure",
         "note": "Market context is an input to stock forecast probabilities; it does not modify the market baseline model.",
@@ -8759,7 +8755,7 @@
         "components": {
           "catalyst": {
             "evidence": [
-              "公司新闻已接入: Ross Gerber Praises Rivian’s Anthropic Claude Integration, Takes a Swipe at Tesla: ‘Love the Direction’",
+              "公司新闻已接入: Tesla Has “Relatively Flat Revenues, Declining Free Cash Flow,” per a Top VC. Optimus and Cybercab Have to Fix That",
               "新闻情绪偏正"
             ],
             "max_points": 10,
@@ -8873,7 +8869,7 @@
         },
         "thesis": {
           "capital_confirmation": "资金确认不足或仍需观察",
-          "catalyst": "Ross Gerber Praises Rivian’s Anthropic Claude Integration, Takes a Swipe at Tesla: ‘Love the Direction’",
+          "catalyst": "Tesla Has “Relatively Flat Revenues, Declining Free Cash Flow,” per a Top VC. Optimus and Cybercab Have to Fix That",
           "expectation_gap": [
             "暂未看到明确正向预期差证据"
           ],
@@ -9008,7 +9004,7 @@
       "top_candidate": "CEG",
       "validation_status": "not_yet_validated"
     },
-    "generated_at": "2026-12-12T12:01:50.065043+00:00",
+    "generated_at": "2026-12-12T12:18:25.765996+00:00",
     "model_version": "stock_baseline_v1",
     "notes": [
       "This radar ranks next-day high-elasticity forecast candidates, not trade recommendations.",
@@ -9018,19 +9014,19 @@
     "top_candidates": [
       {
         "alpha_fields": {
-          "alpha_score": 38.5,
+          "alpha_score": 36.5,
           "expected_return_60d": -0.0239,
           "forecast_grade": "weak_or_no_alpha_edge",
           "main_logic": "电力/核能/能源基础设施逻辑：政策与订单催化、盈利兑现能力、利率敏感度和资金确认。",
-          "outperformance_probability_20d": 0.4288,
+          "outperformance_probability_20d": 0.4208,
           "risk_reward_ratio": 0.37
         },
-        "alpha_quality_score": 38.5,
+        "alpha_quality_score": 36.5,
         "as_of": "2026-12-11",
         "candidate_type": "downside_continuation",
         "catalyst_score": 60.78,
         "company_name": "Constellation Energy Corp",
-        "confluence_score": 31.06,
+        "confluence_score": 30.03,
         "data_missing": [
           "single_stock_options"
         ],
@@ -9047,7 +9043,7 @@
           "mid": 225.29,
           "range_pct": 0.0494
         },
-        "final_radar_score": 56.9,
+        "final_radar_score": 56.41,
         "forecast_date": "2026-12-11",
         "invalidation_level": 218.56,
         "last_close": 225.92999267578125,
@@ -9060,7 +9056,6 @@
         ],
         "main_supporting_evidence": [
           "成交量确认当前路径",
-          "近期公司新闻偏支持",
           "基础财务指标偏支持"
         ],
         "market_context": "risk_off_pressure",
@@ -9071,8 +9066,8 @@
           "earnings": "available"
         },
         "next_day_move_probability": 0.9216,
-        "one_line_reason": "downside_continuation: Alpha 38 / 弹性 100 / 成交量 100 / 相对强弱 0 / 催化 61 / 大盘 risk_off_pressure / 板块 conflicting",
-        "outperformance_probability_20d": 0.4288,
+        "one_line_reason": "downside_continuation: Alpha 36 / 弹性 100 / 成交量 100 / 相对强弱 0 / 催化 61 / 大盘 risk_off_pressure / 板块 conflicting",
+        "outperformance_probability_20d": 0.4208,
         "primary_probability": 0.3137,
         "primary_scenario": "stock_downside_continuation",
         "radar_level": "MODERATE_OPPORTUNITY",
