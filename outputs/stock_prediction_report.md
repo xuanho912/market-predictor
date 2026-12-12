@@ -1,6 +1,6 @@
 # Stock Prediction Report
 
-Generated at: `2026-12-11T20:08:18.393603+00:00`
+Generated at: `2026-12-12T05:54:57.307429+00:00`
 Model version: `stock_baseline_v1`
 
 This module extends the dashboard to watchlist stocks. It is not a trading system and does not produce execution instructions.
@@ -20,114 +20,114 @@ This module extends the dashboard to watchlist stocks. It is not a trading syste
 
 - company_name: `NVIDIA Corporation`
 - status: `available`
-- current_price: `128.33`
+- current_price: `127.53`
 - market_context: `risk_off_pressure`
-- primary: `stock_downside_continuation` / `32.3%`
-- secondary: `stock_failed_bounce` / `21.6%`
-- risk: `stock_event_risk` / `14.0%`
-- stock_confluence_score: `43.56` / `weak`
-- stock_alpha_score_v1: `23.5` / `weak_or_no_alpha_edge`
-- 20d_outperformance_probability: `34.8%`
-- 60d_expected_return: `-4.3%`
+- primary: `stock_downside_continuation` / `32.4%`
+- secondary: `stock_failed_bounce` / `21.7%`
+- risk: `stock_event_risk` / `13.9%`
+- stock_confluence_score: `44.15` / `weak`
+- stock_alpha_score_v1: `25.5` / `weak_or_no_alpha_edge`
+- 20d_outperformance_probability: `35.1%`
+- 60d_expected_return: `-4.4%`
 - risk_reward_ratio: `0.33`
-- strongest_alert: `Stock Breakdown Warning` / `HIGH_CONVICTION` / `74.42`
+- strongest_alert: `Stock Breakdown Warning` / `HIGH_CONVICTION` / `75.22`
 - historical_analog_support: `weak` / samples `10`
 - validation_status: `not_yet_validated`
 
 - primary_confirmation_level: `171.50`
-- primary_invalidation_level: `120.99`
-- risk_scenario_activation_level: `115.91`
+- primary_invalidation_level: `120.19`
+- risk_scenario_activation_level: `115.11`
 - trend_repair_confirmation_level: `171.50`
 - breakout_level: `171.50`
-- breakdown_level: `115.91`
+- breakdown_level: `115.11`
 - nearest_support: `123.88`
-- nearest_resistance: `141.87`
-- bounce_target_zone: `{"conservative": 135.1, "base": 135.1, "extended": 180.53, "source": "scenario_path + atr + recent_resistance", "meaning": "概率反抽情景参考区间，不是目标价承诺。", "not_trading_instruction": true}`
-- failed_bounce_warning_zone: `{"first_warning": 123.25, "critical_warning": 120.99, "source": "risk_path + atr + recent_support", "meaning": "跌入该区间说明失败反抽风险上升。", "not_trading_instruction": true}`
+- nearest_resistance: `141.07`
+- bounce_target_zone: `{"conservative": 134.3, "base": 134.3, "extended": 180.53, "source": "scenario_path + atr + recent_resistance", "meaning": "概率反抽情景参考区间，不是目标价承诺。", "not_trading_instruction": true}`
+- failed_bounce_warning_zone: `{"first_warning": 122.45, "critical_warning": 120.19, "source": "risk_path + atr + recent_support", "meaning": "跌入该区间说明失败反抽风险上升。", "not_trading_instruction": true}`
 
 ### TSLA
 
 - company_name: `Tesla Inc`
 - status: `available`
-- current_price: `348.79`
+- current_price: `349.17`
 - market_context: `risk_off_pressure`
 - primary: `stock_failed_bounce` / `28.1%`
 - secondary: `stock_downside_continuation` / `23.6%`
 - risk: `stock_event_risk` / `13.8%`
-- stock_confluence_score: `29.0` / `weak`
+- stock_confluence_score: `29.71` / `weak`
 - stock_alpha_score_v1: `0` / `weak_or_no_alpha_edge`
-- 20d_outperformance_probability: `33.9%`
+- 20d_outperformance_probability: `33.8%`
 - 60d_expected_return: `-2.4%`
 - risk_reward_ratio: `0.48`
-- strongest_alert: `Stock Failed Bounce Risk` / `NO_ALERT` / `33.95`
+- strongest_alert: `Stock Failed Bounce Risk` / `NO_ALERT` / `32.09`
 - historical_analog_support: `conflicting` / samples `10`
 - validation_status: `not_yet_validated`
 
 - primary_confirmation_level: `430.50`
-- primary_invalidation_level: `335.18`
-- risk_scenario_activation_level: `325.76`
+- primary_invalidation_level: `335.56`
+- risk_scenario_activation_level: `326.13`
 - trend_repair_confirmation_level: `430.50`
 - breakout_level: `430.50`
-- breakdown_level: `325.76`
+- breakdown_level: `326.13`
 - nearest_support: `343.60`
-- nearest_resistance: `373.93`
-- bounce_target_zone: `{"conservative": 361.36, "base": 361.36, "extended": 447.25, "source": "scenario_path + atr + recent_resistance", "meaning": "概率反抽情景参考区间，不是目标价承诺。", "not_trading_instruction": true}`
-- failed_bounce_warning_zone: `{"first_warning": 339.37, "critical_warning": 335.18, "source": "risk_path + atr + recent_support", "meaning": "跌入该区间说明失败反抽风险上升。", "not_trading_instruction": true}`
+- nearest_resistance: `374.30`
+- bounce_target_zone: `{"conservative": 361.74, "base": 361.74, "extended": 447.25, "source": "scenario_path + atr + recent_resistance", "meaning": "概率反抽情景参考区间，不是目标价承诺。", "not_trading_instruction": true}`
+- failed_bounce_warning_zone: `{"first_warning": 339.75, "critical_warning": 335.56, "source": "risk_path + atr + recent_support", "meaning": "跌入该区间说明失败反抽风险上升。", "not_trading_instruction": true}`
 
 ### SMR
 
 - company_name: `Nuscale Power Corp`
 - status: `available`
-- current_price: `2.80`
+- current_price: `2.74`
 - market_context: `risk_off_pressure`
-- primary: `stock_downside_continuation` / `37.1%`
-- secondary: `stock_failed_bounce` / `23.2%`
-- risk: `stock_event_risk` / `12.2%`
-- stock_confluence_score: `42.94` / `weak`
+- primary: `stock_downside_continuation` / `37.3%`
+- secondary: `stock_failed_bounce` / `23.5%`
+- risk: `stock_event_risk` / `12.1%`
+- stock_confluence_score: `42.3` / `weak`
 - stock_alpha_score_v1: `0` / `weak_or_no_alpha_edge`
-- 20d_outperformance_probability: `8.6%`
-- 60d_expected_return: `-7.3%`
+- 20d_outperformance_probability: `7.8%`
+- 60d_expected_return: `-7.7%`
 - risk_reward_ratio: `0.25`
 - strongest_alert: `Stock Breakdown Warning` / `EXTREME` / `100`
-- historical_analog_support: `weak` / samples `10`
+- historical_analog_support: `conflicting` / samples `10`
 - validation_status: `not_yet_validated`
 
 - primary_confirmation_level: `4.86`
-- primary_invalidation_level: `2.59`
-- risk_scenario_activation_level: `2.44`
+- primary_invalidation_level: `2.53`
+- risk_scenario_activation_level: `2.39`
 - trend_repair_confirmation_level: `4.86`
 - breakout_level: `4.86`
-- breakdown_level: `2.44`
-- nearest_support: `2.74`
-- nearest_resistance: `3.18`
-- bounce_target_zone: `{"conservative": 2.99, "base": 2.99, "extended": 5.12, "source": "scenario_path + atr + recent_resistance", "meaning": "概率反抽情景参考区间，不是目标价承诺。", "not_trading_instruction": true}`
-- failed_bounce_warning_zone: `{"first_warning": 2.65, "critical_warning": 2.59, "source": "risk_path + atr + recent_support", "meaning": "跌入该区间说明失败反抽风险上升。", "not_trading_instruction": true}`
+- breakdown_level: `2.39`
+- nearest_support: `2.73`
+- nearest_resistance: `3.12`
+- bounce_target_zone: `{"conservative": 2.93, "base": 2.93, "extended": 5.12, "source": "scenario_path + atr + recent_resistance", "meaning": "概率反抽情景参考区间，不是目标价承诺。", "not_trading_instruction": true}`
+- failed_bounce_warning_zone: `{"first_warning": 2.6, "critical_warning": 2.53, "source": "risk_path + atr + recent_support", "meaning": "跌入该区间说明失败反抽风险上升。", "not_trading_instruction": true}`
 
 ### CEG
 
 - company_name: `Constellation Energy Corp`
 - status: `available`
-- current_price: `229.07`
+- current_price: `225.93`
 - market_context: `risk_off_pressure`
-- primary: `stock_downside_continuation` / `29.6%`
-- secondary: `stock_failed_bounce` / `25.4%`
-- risk: `stock_event_risk` / `12.3%`
-- stock_confluence_score: `27.57` / `weak`
-- stock_alpha_score_v1: `24.5` / `weak_or_no_alpha_edge`
-- 20d_outperformance_probability: `38.1%`
+- primary: `stock_downside_continuation` / `31.4%`
+- secondary: `stock_failed_bounce` / `24.9%`
+- risk: `stock_event_risk` / `9.6%`
+- stock_confluence_score: `31.34` / `weak`
+- stock_alpha_score_v1: `38.5` / `weak_or_no_alpha_edge`
+- 20d_outperformance_probability: `42.9%`
 - 60d_expected_return: `-2.4%`
-- risk_reward_ratio: `0.36`
-- strongest_alert: `Relative Weakness Alert` / `WATCH` / `42.64`
-- historical_analog_support: `supportive` / samples `10`
+- risk_reward_ratio: `0.37`
+- strongest_alert: `Relative Weakness Alert` / `WATCH` / `47.25`
+- historical_analog_support: `weak` / samples `10`
 - validation_status: `not_yet_validated`
 
 - primary_confirmation_level: `284.97`
-- primary_invalidation_level: `221.75`
-- risk_scenario_activation_level: `216.68`
+- primary_invalidation_level: `218.56`
+- risk_scenario_activation_level: `213.46`
 - trend_repair_confirmation_level: `284.97`
 - breakout_level: `284.97`
-- breakdown_level: `216.68`
-- nearest_support: `226.36`
-- nearest_resistance: `242.59`
-- bounce_target_zone: `{"conservative": 235.83, "base": 235.83, "extended": 293.98, "source": "scenario_path + atr + recent_resistance", "meaning": "概率反抽情景参考区间，不是目标价承诺。", "not_trading_instruction": true}`
-- failed_bounce_warning_zone: `{"first_warning": 224.0, "critical_warning": 221.75, "source": "risk_path + atr + recent_support", "meaning": "跌入该区间说明失败反抽风险上升。", "not_trading_instruction": true}`
+- breakdown_level: `213.46`
+- nearest_support: `225.43`
+- nearest_resistance: `239.53`
+- bounce_target_zone: `{"conservative": 232.73, "base": 232.73, "extended": 294.04, "source": "scenario_path + atr + recent_resistance", "meaning": "概率反抽情景参考区间，不是目标价承诺。", "not_trading_instruction": true}`
+- failed_bounce_warning_zone: `{"first_warning": 220.83, "critical_warning": 218.56, "source": "risk_path + atr + recent_support", "meaning": "跌入该区间说明失败反抽风险上升。", "not_trading_instruction": true}`

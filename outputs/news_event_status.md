@@ -1,10 +1,10 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-11T20:08:04.116450+00:00`
+- generated_at: `2026-12-12T05:54:48.689208+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `8`
-- event_detection_confidence: `80`
+- major_event_count: `7`
+- event_detection_confidence: `76`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
 - narrative_direction: `supports_risk_expansion`
@@ -27,17 +27,25 @@
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue
-- source: CNBC
-- published_at: `2026-12-11T18:52:51+00:00`
+- headline: Palestinian basketball player among 10 killed in Israeli strikes in Gaza - Reuters
+- source: Reuters
+- published_at: `2026-12-11T22:09:11+00:00`
 - importance_score: `100`
 - confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Oil falls after US House vote to curb Iran war, Netanyahu ouster - Reuters
+- headline: Yemen's Houthis threaten attacks on Riyadh financial district, Jeddah port - Reuters
 - source: Reuters
-- published_at: `2026-12-11T17:28:47+00:00`
+- published_at: `2026-12-11T21:35:59+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue
+- source: CNBC
+- published_at: `2026-12-11T18:52:51+00:00`
 - importance_score: `100`
 - confidence: `high`
 
@@ -47,7 +55,7 @@
 - source: Reuters
 - published_at: `2026-12-11T16:08:32+00:00`
 - importance_score: `100`
-- confidence: `high`
+- confidence: `medium`
 
 ### geopolitical_risk_escalation / risk_off
 
@@ -55,7 +63,7 @@
 - source: Reuters
 - published_at: `2026-12-11T14:36:52+00:00`
 - importance_score: `100`
-- confidence: `high`
+- confidence: `medium`
 
 ### geopolitical_risk_escalation / risk_off
 
@@ -63,7 +71,7 @@
 - source: Reuters
 - published_at: `2026-12-11T12:21:07+00:00`
 - importance_score: `100`
-- confidence: `high`
+- confidence: `medium`
 
 ### geopolitical_risk_escalation / risk_off
 
@@ -72,19 +80,3 @@
 - published_at: `2026-12-11T11:34:51+00:00`
 - importance_score: `100`
 - confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: US House backs resolution seeking to end Iran war - Reuters
-- source: Reuters
-- published_at: `2026-12-11T07:54:59+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Putin sticks to Ukraine war demands as Russians ask when it will end - Reuters
-- source: Reuters
-- published_at: `2026-12-11T07:10:09+00:00`
-- importance_score: `100`
-- confidence: `medium`
