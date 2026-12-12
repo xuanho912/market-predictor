@@ -1,6 +1,6 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-12T12:18:12.447225+00:00`
+- generated_at: `2026-12-12T15:40:37.593435+00:00`
 - status: `available`
 - validation_type: `daily`
 - major_event_count: `10`
@@ -27,6 +27,14 @@
 
 ### geopolitical_risk_escalation / risk_off
 
+- headline: Palestinian basketball player among 10 killed in Israeli strikes in Gaza - Reuters
+- source: Reuters
+- published_at: `2026-12-12T14:53:43+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
 - headline: Cyberattack onslaught has companies shuffling staff and racing to hire
 - source: CNBC
 - published_at: `2026-12-12T12:00:01+00:00`
@@ -35,11 +43,11 @@
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Palestinian basketball player among 10 killed in Israeli strikes in Gaza - Reuters
+- headline: Oil falls on US House vote to curb Iran war, Netanyahu departure - Reuters
 - source: Reuters
-- published_at: `2026-12-11T22:09:11+00:00`
+- published_at: `2026-12-11T22:01:44+00:00`
 - importance_score: `100`
-- confidence: `medium`
+- confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
 
@@ -78,7 +86,7 @@
 - headline: US stocks end mostly higher and bonds gain as oil drops - Reuters
 - source: Reuters
 - published_at: `2026-12-11T23:32:38+00:00`
-- importance_score: `91`
+- importance_score: `90`
 - confidence: `medium`
 
 ### geopolitical_risk_escalation / risk_off
@@ -96,11 +104,3 @@
 - published_at: `2026-12-11T11:34:51+00:00`
 - importance_score: `100`
 - confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Bangladesh seeks India talks as Ganges Water Treaty nears expiry
-- source: Bloomberg
-- published_at: `2026-12-11T10:33:09+00:00`
-- importance_score: `100`
-- confidence: `medium`
