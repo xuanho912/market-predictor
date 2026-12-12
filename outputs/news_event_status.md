@@ -1,10 +1,10 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-12T10:41:31.856741+00:00`
+- generated_at: `2026-12-12T11:27:53.189358+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `7`
-- event_detection_confidence: `73`
+- major_event_count: `8`
+- event_detection_confidence: `72`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
 - narrative_direction: `supports_risk_expansion`
@@ -80,3 +80,11 @@
 - published_at: `2026-12-11T11:34:51+00:00`
 - importance_score: `100`
 - confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Bangladesh seeks India talks as Ganges Water Treaty nears expiry
+- source: Bloomberg
+- published_at: `2026-12-11T10:33:09+00:00`
+- importance_score: `100`
+- confidence: `medium`
