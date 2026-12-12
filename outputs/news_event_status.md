@@ -1,9 +1,9 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-12T11:27:53.189358+00:00`
+- generated_at: `2026-12-12T12:01:38.785382+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `8`
+- major_event_count: `9`
 - event_detection_confidence: `72`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
@@ -63,6 +63,14 @@
 - source: Reuters
 - published_at: `2026-12-11T14:36:52+00:00`
 - importance_score: `100`
+- confidence: `medium`
+
+### oil_shock_relief / risk_on
+
+- headline: US stocks end mostly higher and bonds gain as oil drops - Reuters
+- source: Reuters
+- published_at: `2026-12-11T23:32:38+00:00`
+- importance_score: `91`
 - confidence: `medium`
 
 ### geopolitical_risk_escalation / risk_off
