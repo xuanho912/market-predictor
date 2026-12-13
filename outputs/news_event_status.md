@@ -1,10 +1,10 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-12T18:58:28.319892+00:00`
+- generated_at: `2026-12-13T04:29:45.999532+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `8`
-- event_detection_confidence: `75`
+- major_event_count: `9`
+- event_detection_confidence: `71`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
 - narrative_direction: `supports_risk_expansion`
@@ -27,19 +27,27 @@
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Gazan infant delivered by C-section after Israeli strike kills mother, medics say - Reuters
+- headline: Yemen's Houthis claim attacks on Jeddah port, Saudi oil pipeline - Reuters
 - source: Reuters
-- published_at: `2026-12-12T15:01:34+00:00`
+- published_at: `2026-12-12T20:54:19+00:00`
 - importance_score: `100`
 - confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Palestinian basketball player among 10 killed in Israeli strikes in Gaza - Reuters
+- headline: Dozens killed in Saudi strike on detention facility in Yemen, Houthi-run agency says - Reuters
 - source: Reuters
-- published_at: `2026-12-12T14:53:43+00:00`
+- published_at: `2026-12-12T18:34:20+00:00`
 - importance_score: `100`
 - confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Gazan infant delivered by C-section after Israeli strike kills mother, medics say - Reuters
+- source: Reuters
+- published_at: `2026-12-12T15:01:34+00:00`
+- importance_score: `100`
+- confidence: `medium`
 
 ### geopolitical_risk_escalation / risk_off
 
@@ -54,8 +62,8 @@
 - headline: AI financing fears and a hawkish Fed hammer stocks. Here's what we're buying and selling
 - source: CNBC
 - published_at: `2026-12-12T15:33:14+00:00`
-- importance_score: `88`
-- confidence: `high`
+- importance_score: `86`
+- confidence: `medium`
 
 ### geopolitical_risk_escalation / risk_off
 
@@ -67,17 +75,17 @@
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue
-- source: CNBC
-- published_at: `2026-12-11T18:52:51+00:00`
+- headline: Palestinian basketball player among 10 killed in Israeli strikes in Gaza - Reuters
+- source: Reuters
+- published_at: `2026-12-11T20:03:00+00:00`
 - importance_score: `100`
 - confidence: `medium`
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Trump loyalist Laura Loomer escalates attacks on Vance as he eyes White House run - Reuters
-- source: Reuters
-- published_at: `2026-12-11T16:08:32+00:00`
+- headline: U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue
+- source: CNBC
+- published_at: `2026-12-11T18:52:51+00:00`
 - importance_score: `100`
 - confidence: `medium`
 
@@ -86,5 +94,5 @@
 - headline: US stocks end mostly higher and bonds gain as oil drops - Reuters
 - source: Reuters
 - published_at: `2026-12-11T23:32:38+00:00`
-- importance_score: `89`
+- importance_score: `87`
 - confidence: `medium`
