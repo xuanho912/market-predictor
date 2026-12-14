@@ -18,7 +18,7 @@
     },
     "version": "stock_data_provider_v1"
   },
-  "generated_at": "2026-12-13T04:29:57.229696+00:00",
+  "generated_at": "2026-12-14T03:49:51.568122+00:00",
   "guardrails": [
     "This is a probabilistic stock forecast module, not a trading system.",
     "Missing fundamentals, earnings, company news and single-stock options are labeled missing, not inferred.",
@@ -107,7 +107,7 @@
       },
       "question": "high final_radar_score 是否真的对应更大次日 range？"
     },
-    "generated_at": "2026-12-13T04:29:57.304040+00:00",
+    "generated_at": "2026-12-14T03:49:51.613001+00:00",
     "not_validated_warning": "not_enough_forward_samples",
     "pending_records": 509,
     "risk_score_effectiveness": {
@@ -235,11 +235,17 @@
           "company_news": "available",
           "earnings": "available",
           "earnings_date": null,
-          "earnings_risk_flag": "medium",
+          "earnings_risk_flag": "low",
           "earnings_within_30d": false,
           "earnings_within_7d": false,
-          "event_risk_flag": "medium",
+          "event_risk_flag": "low",
           "headlines": [
+            {
+              "datetime": 1797187802,
+              "headline": "Want to Make a Fortune in Artificial Intelligence? Start With These 3 Stocks.",
+              "source": "Yahoo",
+              "url": "https://finnhub.io/api/news?id=48bb2d94152826edc5147d302ef0e4b8cf09c496d8aab3a9b25fd82d68883c8b"
+            },
             {
               "datetime": 1797066478,
               "headline": "Hawley Wants a One-Year Data Center Moratorium. So Far, Local Bans Have Stalled Just 2.3 GW. Good News for Vertiv",
@@ -281,18 +287,12 @@
               "headline": "Cameco Is Down 33% in a Year. AI Isn’t “a Load-Bearing Assumption,” Says Its CEO. Time to Load Up?",
               "source": "Yahoo",
               "url": "https://finnhub.io/api/news?id=cc61f0c1818a34ffececed18522bc688dd77e8c4aae6671c34ec0bb9be2d184a"
-            },
-            {
-              "datetime": 1796950472,
-              "headline": "Constellation Energy vs. GE Vernova: Which Energy Stock Comes Out Ahead?",
-              "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=3f5b1a7c1d42f86614ef1deddbca45b0acc9fe2d6b37a899a605445461976925"
             }
           ],
-          "major_company_headline": "Hawley Wants a One-Year Data Center Moratorium. So Far, Local Bans Have Stalled Just 2.3 GW. Good News for Vertiv",
-          "news_count_24h": 2,
-          "news_count_72h": 16,
-          "news_risk_score": 55.0,
+          "major_company_headline": "Want to Make a Fortune in Artificial Intelligence? Start With These 3 Stocks.",
+          "news_count_24h": 1,
+          "news_count_72h": 8,
+          "news_risk_score": 47.0,
           "news_sentiment": "negative"
         },
         "price_trend": {
@@ -729,11 +729,11 @@
         "benchmark": "SPY",
         "benchmark_edge_status": "RISK_WARNING",
         "benchmark_market_state": "failed_bounce_risk",
-        "benchmark_primary_probability": 0.4183,
+        "benchmark_primary_probability": 0.3942,
         "benchmark_primary_scenario": "bearish_path",
         "context": "risk_off_pressure",
         "note": "Market context is an input to stock forecast probabilities; it does not modify the market baseline model.",
-        "risk_alert_level": "WARNING",
+        "risk_alert_level": "HIGH_CONVICTION",
         "risk_alert_type": "Risk Expansion Alert",
         "symbol": "CEG"
       },
@@ -2145,7 +2145,7 @@
         "components": {
           "catalyst": {
             "evidence": [
-              "公司新闻已接入: Hawley Wants a One-Year Data Center Moratorium. So Far, Local Bans Have Stalled Just 2.3 GW. Good News for Vertiv",
+              "公司新闻已接入: Want to Make a Fortune in Artificial Intelligence? Start With These 3 Stocks.",
               "增长数据具备 EPS 上修叙事基础"
             ],
             "max_points": 10,
@@ -2257,7 +2257,7 @@
         },
         "thesis": {
           "capital_confirmation": "资金确认不足或仍需观察",
-          "catalyst": "Hawley Wants a One-Year Data Center Moratorium. So Far, Local Bans Have Stalled Just 2.3 GW. Good News for Vertiv",
+          "catalyst": "Want to Make a Fortune in Artificial Intelligence? Start With These 3 Stocks.",
           "expectation_gap": [
             "收入增长较强，具备正向预期差基础",
             "EPS 增长较强，可能支持盈利上修叙事"
@@ -2327,8 +2327,8 @@
           },
           "news_event": {
             "evidence": "公司新闻或财报事件风险上升",
-            "reason": "risk_score=55.0; earnings_date=None",
-            "score": 53.1,
+            "reason": "risk_score=47.0; earnings_date=None",
+            "score": 50.54,
             "status": "conflicting"
           },
           "options_volatility": {
@@ -2363,7 +2363,7 @@
           }
         },
         "requires_multi_source_confirmation": true,
-        "stock_confluence_score": 29.78,
+        "stock_confluence_score": 29.59,
         "summary": "个股强判断必须先通过大盘风险背景，再通过板块/行业过滤，最后才看个股价格、成交量、相对强弱、波动率、新闻/事件和历史相似共振。",
         "supporting_evidence": [
           "成交量确认当前路径",
@@ -2445,59 +2445,59 @@
           "event_risk_flag": "high",
           "headlines": [
             {
-              "datetime": 1797131522,
-              "headline": "These 4 Stocks Have Risen Since the Sell-Off Began. Here's What They Have in Common.",
+              "datetime": 1797212457,
+              "headline": "U.S. stock futures rise as Wall St nurses weekly losses on AI, rate jitters",
               "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=072629049a54ea71d3fa4e06c486efe92d3e36fcb9c516e278a8c34752c68535"
+              "url": "https://finnhub.io/api/news?id=46d6c7276d520d786d0b7c730b57cb6dbf8111256311119019d572590b805458"
             },
             {
-              "datetime": 1797127380,
-              "headline": "Dan Ives says Jensen Huang's time at Nvidia may be running out",
+              "datetime": 1797210784,
+              "headline": "Stock Futures Rise as Oracle Earnings Put AI Debt Fears to the Test",
               "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=d7a3e3c66a6ac3394d472190d464ea9fb1593b7f8c178832ed9a33ce6887b5de"
+              "url": "https://finnhub.io/api/news?id=ff1a041771df09e5c419f853e1442e9a4bf35c7ba14911987f1c8a4dfcc04bb6"
             },
             {
-              "datetime": 1797123943,
-              "headline": "Bitcoin's Bear Market Could Bottom Between $18,930 and $31,550 if History Repeats",
+              "datetime": 1797210422,
+              "headline": "Could Nvidia Really Go to $0? My Honest Answer.",
               "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=273f6649a0427fd1fe16d38c8aebb770c3e52f9988f12082c1dcfe55735c6181"
+              "url": "https://finnhub.io/api/news?id=3c0ed60841bab1ee39a685cdd418b4db3eb83d013027ab55231e46511507560d"
             },
             {
-              "datetime": 1797123030,
-              "headline": "Musk: AI Has Been in “Recursive Self-Improvement for a While.” That Keeps Nvidia’s Biggest Customers Spending",
+              "datetime": 1797207679,
+              "headline": "An Open-Model Ban Would “Crater the Stock Market,” Says Chamath Palihapitiya. Nvidia and Meta Have the Most to Lose",
               "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=d173bd33c50e0a2b75cee48938301f8bb3f47d74e14e5f3346e205b0403ff57d"
+              "url": "https://finnhub.io/api/news?id=4b7ed566de173dffe7bd483a8f3827be257493c970c8feafb5a12089399e8e03"
             },
             {
-              "datetime": 1797123001,
-              "headline": "How Much Enterprise Products Stock Would It Take to Become a Millionaire?",
+              "datetime": 1797207602,
+              "headline": "If I Had Only $300 per Month to Invest in ETFs, This Is the Portfolio I'd Build",
               "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=973ef97120b0a308f9817c4fa218a26cd5972772a1f861eaff45af997e28bcd7"
+              "url": "https://finnhub.io/api/news?id=f3301d1b129bcbe81c02f5198a05d7abd817b595e15c6cb70f7c7bf2d459ec30"
             },
             {
-              "datetime": 1797122220,
-              "headline": "Anthropic raises a red flag weeks before training its next model",
+              "datetime": 1797206722,
+              "headline": "“More Than One Percentage Point” of GDP Growth Comes From AI, per Torsten Slok. He Sees a Slowdown Next Year",
               "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=29f109b6b17947e21639c0e20fbdab7478f041397f777c82a4afe17d7056b5ff"
+              "url": "https://finnhub.io/api/news?id=d59a868b517ec681f2975af2b2ac5b311e38e14e41ce15484095b5e39edb1c1d"
             },
             {
-              "datetime": 1797122124,
-              "headline": "Opinion: Nvidia “Might Only Earn $1.25 a Share,” per George Noble. Wall Street Disagrees. Who’s Right?",
+              "datetime": 1797206194,
+              "headline": "Dow Jones Futures Rise: Can Market Rebound? Oracle, Micron Earnings Ahead",
               "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=70ccb265f79bedc0bcd11b7550f9b86d388383870e19ef275b049db8c793fade"
+              "url": "https://finnhub.io/api/news?id=d91c05fa85b5b8bfb2bbee819c6ebd5a9f8f5deec40b9c7baedf99d535b9e9b1"
             },
             {
-              "datetime": 1797121682,
-              "headline": "Will Micron Be the Next Memory Stock to Split Its Shares?",
+              "datetime": 1797205857,
+              "headline": "Opinion: “We’re in a Bubble and We’re Going to Have a Bigger Bubble,” per Mike Novogratz. Then a Nasdaq Plunge",
               "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=056bda16f2435a3f2d9fb9d1b80ff829a8f407f920b03dfa12b47795148c12cc"
+              "url": "https://finnhub.io/api/news?id=86fb8f16092356c99426325c74da68d19eec90eb8bfdff98a3d52c3bce986795"
             }
           ],
-          "major_company_headline": "These 4 Stocks Have Risen Since the Sell-Off Began. Here's What They Have in Common.",
+          "major_company_headline": "U.S. stock futures rise as Wall St nurses weekly losses on AI, rate jitters",
           "news_count_24h": 20,
           "news_count_72h": 20,
           "news_risk_score": 100.0,
-          "news_sentiment": "positive"
+          "news_sentiment": "neutral"
         },
         "price_trend": {
           "close": 127.52999877929688,
@@ -2943,7 +2943,7 @@
         "benchmark": "QQQ",
         "benchmark_edge_status": "RISK_WARNING",
         "benchmark_market_state": "risk_off",
-        "benchmark_primary_probability": 0.4605,
+        "benchmark_primary_probability": 0.438,
         "benchmark_primary_scenario": "bearish_path",
         "context": "risk_off_pressure",
         "note": "Market context is an input to stock forecast probabilities; it does not modify the market baseline model.",
@@ -3031,7 +3031,6 @@
           "scenario": "stock_failed_bounce"
         },
         "supporting_signals": [
-          "近期公司新闻偏正面。",
           "基础财务指标已接入且收入增长为正。"
         ]
       },
@@ -4360,16 +4359,15 @@
         "components": {
           "catalyst": {
             "evidence": [
-              "公司新闻已接入: These 4 Stocks Have Risen Since the Sell-Off Began. Here's What They Have in Common.",
-              "新闻情绪偏正",
+              "公司新闻已接入: U.S. stock futures rise as Wall St nurses weekly losses on AI, rate jitters",
               "增长数据具备 EPS 上修叙事基础"
             ],
             "max_points": 10,
             "missing_fields": [],
             "name": "catalyst",
-            "points": 8.0,
-            "score_pct": 80.0,
-            "status": "supportive"
+            "points": 6.0,
+            "score_pct": 60.0,
+            "status": "neutral"
           },
           "flow": {
             "evidence": [
@@ -4451,7 +4449,7 @@
           "expected_return_60d": -0.0438,
           "max_drawdown_risk_20d": 0.2273,
           "max_drawdown_risk_60d": 0.4669,
-          "outperformance_probability_20d": 0.3512,
+          "outperformance_probability_20d": 0.3432,
           "risk_reward_ratio": 0.33,
           "upside_potential_60d": 0.155
         },
@@ -4475,7 +4473,7 @@
         },
         "thesis": {
           "capital_confirmation": "资金确认不足或仍需观察",
-          "catalyst": "These 4 Stocks Have Risen Since the Sell-Off Began. Here's What They Have in Common.",
+          "catalyst": "U.S. stock futures rise as Wall St nurses weekly losses on AI, rate jitters",
           "expectation_gap": [
             "收入增长较强，具备正向预期差基础",
             "EPS 增长较强，可能支持盈利上修叙事"
@@ -4493,7 +4491,7 @@
           "primary_path": "stock_downside_continuation",
           "valuation_repricing": "估值扩张证据不足或存在压力"
         },
-        "total_score": 25.5,
+        "total_score": 23.5,
         "validation_status": "not_yet_validated",
         "version": "stock_alpha_score_v1"
       },
@@ -4520,8 +4518,8 @@
         "module_scores": {
           "alpha_quality": {
             "evidence": "个股 Alpha 评分已接入",
-            "reason": "score=25.5; grade=weak_or_no_alpha_edge; benchmark=QQQ",
-            "score": 25.5,
+            "reason": "score=23.5; grade=weak_or_no_alpha_edge; benchmark=QQQ",
+            "score": 23.5,
             "status": "conflicting"
           },
           "fundamentals_earnings": {
@@ -4580,7 +4578,7 @@
           }
         },
         "requires_multi_source_confirmation": true,
-        "stock_confluence_score": 44.15,
+        "stock_confluence_score": 43.97,
         "summary": "个股强判断必须先通过大盘风险背景，再通过板块/行业过滤，最后才看个股价格、成交量、相对强弱、波动率、新闻/事件和历史相似共振。",
         "supporting_evidence": [
           "基础财务指标偏支持"
@@ -4588,7 +4586,6 @@
         "validation_status": "not_yet_validated"
       },
       "supporting_signals": [
-        "近期公司新闻偏正面。",
         "基础财务指标已接入且收入增长为正。"
       ],
       "symbol": "NVDA",
@@ -4600,8 +4597,7 @@
       "company_name": "Nuscale Power Corp",
       "conflicting_signals": [
         "大盘背景对个股路径形成压力。",
-        "价格仍在 50d 均线下方。",
-        "公司新闻或财报事件风险较高。"
+        "价格仍在 50d 均线下方。"
       ],
       "current_price": 2.740000009536743,
       "data_quality": {
@@ -4655,10 +4651,10 @@
           "company_news": "available",
           "earnings": "available",
           "earnings_date": null,
-          "earnings_risk_flag": "high",
+          "earnings_risk_flag": "low",
           "earnings_within_30d": false,
           "earnings_within_7d": false,
-          "event_risk_flag": "high",
+          "event_risk_flag": "low",
           "headlines": [
             {
               "datetime": 1797091739,
@@ -4710,9 +4706,9 @@
             }
           ],
           "major_company_headline": "3 Nuclear Energy Stocks for AI Power After X Energy Wins US Approval",
-          "news_count_24h": 6,
-          "news_count_72h": 20,
-          "news_risk_score": 75.0,
+          "news_count_24h": 0,
+          "news_count_72h": 9,
+          "news_risk_score": 27.0,
           "news_sentiment": "neutral"
         },
         "price_trend": {
@@ -4766,11 +4762,11 @@
         "forecast_price_table": {
           "10d": {
             "confidence_level": "low",
-            "expected_price": 2.58,
-            "expected_return": -0.0571,
+            "expected_price": 2.59,
+            "expected_return": -0.0564,
             "lower_confidence_price": 2.09,
             "primary_scenario_price": 2.4,
-            "probability_of_reaching_primary_price": 0.3733,
+            "probability_of_reaching_primary_price": 0.3877,
             "risk_scenario_price": 2.58,
             "secondary_scenario_price": 2.45,
             "upper_confidence_price": 3.08
@@ -4778,10 +4774,10 @@
           "1d": {
             "confidence_level": "low",
             "expected_price": 2.72,
-            "expected_return": -0.009,
+            "expected_return": -0.0088,
             "lower_confidence_price": 2.56,
             "primary_scenario_price": 2.68,
-            "probability_of_reaching_primary_price": 0.3733,
+            "probability_of_reaching_primary_price": 0.3877,
             "risk_scenario_price": 2.7,
             "secondary_scenario_price": 2.71,
             "upper_confidence_price": 2.87
@@ -4789,21 +4785,21 @@
           "20d": {
             "confidence_level": "low",
             "expected_price": 2.55,
-            "expected_return": -0.0688,
+            "expected_return": -0.0682,
             "lower_confidence_price": 1.85,
             "primary_scenario_price": 2.3,
-            "probability_of_reaching_primary_price": 0.3733,
+            "probability_of_reaching_primary_price": 0.3877,
             "risk_scenario_price": 2.56,
             "secondary_scenario_price": 2.4,
-            "upper_confidence_price": 3.25
+            "upper_confidence_price": 3.26
           },
           "3d": {
             "confidence_level": "low",
             "expected_price": 2.68,
-            "expected_return": -0.0237,
+            "expected_return": -0.0232,
             "lower_confidence_price": 2.4,
             "primary_scenario_price": 2.59,
-            "probability_of_reaching_primary_price": 0.3733,
+            "probability_of_reaching_primary_price": 0.3877,
             "risk_scenario_price": 2.64,
             "secondary_scenario_price": 2.65,
             "upper_confidence_price": 2.95
@@ -4811,10 +4807,10 @@
           "5d": {
             "confidence_level": "low",
             "expected_price": 2.64,
-            "expected_return": -0.0373,
+            "expected_return": -0.0368,
             "lower_confidence_price": 2.29,
             "primary_scenario_price": 2.51,
-            "probability_of_reaching_primary_price": 0.3733,
+            "probability_of_reaching_primary_price": 0.3877,
             "risk_scenario_price": 2.61,
             "secondary_scenario_price": 2.57,
             "upper_confidence_price": 2.99
@@ -4822,10 +4818,10 @@
           "60d": {
             "confidence_level": "low",
             "expected_price": 2.53,
-            "expected_return": -0.0752,
+            "expected_return": -0.0748,
             "lower_confidence_price": 1.32,
             "primary_scenario_price": 2.2,
-            "probability_of_reaching_primary_price": 0.3733,
+            "probability_of_reaching_primary_price": 0.3877,
             "risk_scenario_price": 2.6,
             "secondary_scenario_price": 2.37,
             "upper_confidence_price": 3.75
@@ -5153,7 +5149,7 @@
         "benchmark": "IWM",
         "benchmark_edge_status": "RISK_WARNING",
         "benchmark_market_state": "failed_bounce_risk",
-        "benchmark_primary_probability": 0.3913,
+        "benchmark_primary_probability": 0.3662,
         "benchmark_primary_scenario": "bearish_path",
         "context": "risk_off_pressure",
         "note": "Market context is an input to stock forecast probabilities; it does not modify the market baseline model.",
@@ -5171,42 +5167,42 @@
           {
             "confidence": "low",
             "label": "个股下跌延续",
-            "probability": 0.3733,
+            "probability": 0.3877,
             "reason": "价格低于关键均线、相对弱势或大盘 risk-off 时，下跌延续权重上升。",
             "scenario": "stock_downside_continuation"
           },
           {
             "confidence": "low",
             "label": "个股失败反抽",
-            "probability": 0.2346,
+            "probability": 0.2292,
             "reason": "反抽缺乏成交量/相对强弱确认或大盘风险上升时，失败反抽权重上升。",
             "scenario": "stock_failed_bounce"
           },
           {
             "confidence": "low",
             "label": "个股反抽",
-            "probability": 0.1315,
+            "probability": 0.1366,
             "reason": "结合回撤、成交量和大盘背景，短中期反抽权重较高；当前市场背景为 risk_off_pressure。",
             "scenario": "stock_bounce"
           },
           {
             "confidence": "low",
             "label": "个股事件风险",
-            "probability": 0.121,
+            "probability": 0.1015,
             "reason": "个股新闻、财报、估值或期权数据缺失时，事件风险保持为独立风险路径。",
             "scenario": "stock_event_risk"
           },
           {
             "confidence": "low",
             "label": "个股震荡",
-            "probability": 0.0838,
+            "probability": 0.087,
             "reason": "信号分歧较大时，震荡路径权重上升。",
             "scenario": "stock_sideways"
           },
           {
             "confidence": "low",
             "label": "个股趋势修复",
-            "probability": 0.0558,
+            "probability": 0.058,
             "reason": "相对强弱和中期趋势修复信号较强时，该路径上升。",
             "scenario": "stock_trend_repair"
           }
@@ -5214,29 +5210,28 @@
         "close_call": false,
         "conflicting_signals": [
           "大盘背景对个股路径形成压力。",
-          "价格仍在 50d 均线下方。",
-          "公司新闻或财报事件风险较高。"
+          "价格仍在 50d 均线下方。"
         ],
         "primary": {
           "confidence": "low",
           "label": "个股下跌延续",
-          "probability": 0.3733,
+          "probability": 0.3877,
           "reason": "价格低于关键均线、相对弱势或大盘 risk-off 时，下跌延续权重上升。",
           "scenario": "stock_downside_continuation"
         },
-        "probability_gap": 0.1386,
+        "probability_gap": 0.1585,
         "ranking_note": "Stock scenario probabilities follow market -> sector -> stock hierarchy. Market risk sets confidence, sector/industry filters the setup, and stock evidence decides the final path. They are not validated alpha and not execution advice.",
         "risk": {
           "confidence": "low",
           "label": "个股事件风险",
-          "probability": 0.121,
+          "probability": 0.1015,
           "reason": "个股新闻、财报、估值或期权数据缺失时，事件风险保持为独立风险路径。",
           "scenario": "stock_event_risk"
         },
         "secondary": {
           "confidence": "low",
           "label": "个股失败反抽",
-          "probability": 0.2346,
+          "probability": 0.2292,
           "reason": "反抽缺乏成交量/相对强弱确认或大盘风险上升时，失败反抽权重上升。",
           "scenario": "stock_failed_bounce"
         },
@@ -5498,7 +5493,7 @@
           2.72,
           2.68,
           2.64,
-          2.58,
+          2.59,
           2.55,
           2.53
         ],
@@ -5634,21 +5629,21 @@
           "primary": {
             "confidence": "low",
             "label": "个股下跌延续",
-            "probability": 0.3733,
+            "probability": 0.3877,
             "reason": "价格低于关键均线、相对弱势或大盘 risk-off 时，下跌延续权重上升。",
             "scenario": "stock_downside_continuation"
           },
           "risk": {
             "confidence": "low",
             "label": "个股事件风险",
-            "probability": 0.121,
+            "probability": 0.1015,
             "reason": "个股新闻、财报、估值或期权数据缺失时，事件风险保持为独立风险路径。",
             "scenario": "stock_event_risk"
           },
           "secondary": {
             "confidence": "low",
             "label": "个股失败反抽",
-            "probability": 0.2346,
+            "probability": 0.2292,
             "reason": "反抽缺乏成交量/相对强弱确认或大盘风险上升时，失败反抽权重上升。",
             "scenario": "stock_failed_bounce"
           }
@@ -6159,7 +6154,7 @@
           {
             "affected_ticker": "SMR",
             "alert_level": "NO_ALERT",
-            "alert_score": 30.42,
+            "alert_score": 30.51,
             "alert_type": "Stock Failed Bounce Risk",
             "confirmation_needed": [
               "价格无法站上确认价",
@@ -6217,7 +6212,7 @@
           {
             "affected_ticker": "SMR",
             "alert_level": "NO_ALERT",
-            "alert_score": 7.23,
+            "alert_score": 7.51,
             "alert_type": "Stock Bounce Setup",
             "confirmation_needed": [
               "价格站上主路径确认价",
@@ -6277,7 +6272,7 @@
           {
             "affected_ticker": "SMR",
             "alert_level": "NO_ALERT",
-            "alert_score": 6.65,
+            "alert_score": 5.58,
             "alert_type": "Earnings/Event Risk",
             "confirmation_needed": [
               "接入真实公司新闻/财报日期",
@@ -6334,7 +6329,7 @@
           {
             "affected_ticker": "SMR",
             "alert_level": "NO_ALERT",
-            "alert_score": 2.79,
+            "alert_score": 2.9,
             "alert_type": "Stock Breakout Watch",
             "confirmation_needed": [
               "站上 breakout level",
@@ -6658,8 +6653,8 @@
           "max_drawdown_risk_20d": 0.412,
           "max_drawdown_risk_60d": 0.6918,
           "outperformance_probability_20d": 0.0784,
-          "risk_reward_ratio": 0.25,
-          "upside_potential_60d": 0.1746
+          "risk_reward_ratio": 0.26,
+          "upside_potential_60d": 0.1814
         },
         "forecast_grade": "weak_or_no_alpha_edge",
         "missing_data": [
@@ -6672,12 +6667,11 @@
         "purpose": "Estimate whether the stock has positive expectation-gap alpha versus its benchmark over 20d/60d horizons.",
         "risk_penalty": {
           "max_points": 30,
-          "points": 24.5,
+          "points": 19.5,
           "reasons": [
             "收入增长为负",
             "价格低于 200d 均线",
             "大盘风险背景压制",
-            "财报/事件风险偏高",
             "个股波动率较高",
             "关键个股数据缺失：single_stock_options"
           ]
@@ -6710,7 +6704,6 @@
           "大盘风险背景压低个股置信度",
           "个股弱于所属板块",
           "价格结构与主路径冲突",
-          "公司新闻或财报事件风险上升",
           "基础财务指标偏弱",
           "历史相似结构与主路径冲突",
           "个股 Alpha 评分已接入"
@@ -6752,10 +6745,10 @@
             "status": "conflicting"
           },
           "news_event": {
-            "evidence": "公司新闻或财报事件风险上升",
-            "reason": "risk_score=75.0; earnings_date=None",
-            "score": 65.5,
-            "status": "conflicting"
+            "evidence": "公司新闻源已接入",
+            "reason": "3 Nuclear Energy Stocks for AI Power After X Energy Wins US Approval",
+            "score": 50.14,
+            "status": "neutral"
           },
           "options_volatility": {
             "evidence": "个股期权/隐含波动率未完整接入",
@@ -6789,7 +6782,7 @@
           }
         },
         "requires_multi_source_confirmation": true,
-        "stock_confluence_score": 43.08,
+        "stock_confluence_score": 41.96,
         "summary": "个股强判断必须先通过大盘风险背景，再通过板块/行业过滤，最后才看个股价格、成交量、相对强弱、波动率、新闻/事件和历史相似共振。",
         "supporting_evidence": [
           "主路径概率相对领先"
@@ -6869,55 +6862,55 @@
           "event_risk_flag": "high",
           "headlines": [
             {
-              "datetime": 1797124802,
-              "headline": "Tesla and SpaceX Already Work Together. Does the Failed Merger Really Matter?",
+              "datetime": 1797208603,
+              "headline": "Tesla (TSLA) Stock Gets Fair Value Trim After SpaceX Merger Talks End",
               "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=c23963ef4286bcf7cfcfbdffef40f01e835a18c40328b70a8b31b392d76f7ab3"
+              "url": "https://finnhub.io/api/news?id=49fc51a279a36fea298ffc0cac1b886608731e2173845e3712c69e1be4701b57"
             },
             {
-              "datetime": 1797123030,
-              "headline": "Musk: AI Has Been in “Recursive Self-Improvement for a While.” That Keeps Nvidia’s Biggest Customers Spending",
+              "datetime": 1797202304,
+              "headline": "Is Wells Fargo Wrong to Give Up on Uber? Wall Street Still Sees $97",
               "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=d173bd33c50e0a2b75cee48938301f8bb3f47d74e14e5f3346e205b0403ff57d"
+              "url": "https://finnhub.io/api/news?id=046135131962e882bca2ae8e0d1e0f9d302540ee61055817e8fd8675ba4e6dc8"
             },
             {
-              "datetime": 1797106802,
-              "headline": "Dan Ives Pegged the Odds of a SpaceX-Tesla Merger at 80% to 90%. Here's Why His Prediction Might Still Come True.",
+              "datetime": 1797200402,
+              "headline": "3 Bold Predictions for Tesla and SpaceX in 2027 (Including Whether They Finally Merge)",
               "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=315027f106cdd856db1a4e63eb50a288216a0e22850c68316b7a86eeaf2260c4"
+              "url": "https://finnhub.io/api/news?id=d23849fe6ae1be7017e689520934a62a7f8d78d5c592ccccd8892619514ec804"
             },
             {
-              "datetime": 1797105045,
-              "headline": "Tesla Was “Going to Make $8” in 2025, per George Noble, and Made $1.66. Why Trust Today’s Estimates?",
+              "datetime": 1797199859,
+              "headline": "Tesla’s Semiconductor Ambitions Could Undermine Samsung’s $16.5 Billion Chip Deal",
               "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=ed09eb8e960a2a7fadffd387294428f4125ce353ec5421aa7cdb113b1c5d5600"
+              "url": "https://finnhub.io/api/news?id=fef4068aaf54b8b91962ccc6956928da57b42d5639df231b85598c53e8fd6337"
             },
             {
-              "datetime": 1797105002,
-              "headline": "Is SpaceX Stock a Buy Now That a Merger With Tesla Is Off the Table?",
+              "datetime": 1797197731,
+              "headline": "Opinion: Musk “Does Not Earn His Cost of Capital,” per George Noble. Tesla’s Returns Will Decide Who’s Right",
               "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=eca3721f88cddabe9c6b0991e9a52ea5d64bb86d30a6a3619cd46460fcd032db"
+              "url": "https://finnhub.io/api/news?id=f375fdb702c3a590ab17ec366afe366e79c04a6a63b52439acbceacb0f8c2157"
             },
             {
-              "datetime": 1797096968,
-              "headline": "Billionaire Alan Howard’s Brevan Howard Reported a $13.6 Billion 13F Portfolio, and Options Make Up More Than Half of It",
+              "datetime": 1797197580,
+              "headline": "Elon Musk and JPMorgan send blunt signal to Micron stock investors",
               "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=2d63348c479c6bb1dc1fe29d3a3b0c0e71ffa3dd158da8cb774910c02c0b2c47"
+              "url": "https://finnhub.io/api/news?id=a5949daf93dbfed4458a01344f6a13769f52d0dda7862899f81e06f27b265a2b"
             },
             {
-              "datetime": 1797095953,
-              "headline": "“The Bid That Carried This Stock for Six Weeks Is Gone”: Tesla Sinks 11% in a Month as SpaceX Talks End",
+              "datetime": 1797189420,
+              "headline": "Tesla's FSD V15 holiday gift skips owners who paid $15,000",
               "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=1643e6feb62941d4231c0b4d489088fdd241a0055fb2eb650d671f059f1a3338"
+              "url": "https://finnhub.io/api/news?id=d6b50aa8edb9852b09ee50913fdf6e133324c4abcd1d8bdca642575769a43295"
             },
             {
-              "datetime": 1797095822,
-              "headline": "Is Tesla (TSLA) Building A $10 Billion Texas Solar And AI Hub?",
+              "datetime": 1797186602,
+              "headline": "Cathie Wood Keeps Buying SpaceX Stock as Tesla Merger Collapses",
               "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=143e0ee7223f8332eb62d5be7738fd9739f88903a92b6b9cc8dc030b3b9d5393"
+              "url": "https://finnhub.io/api/news?id=75eb9222da3134bd1d04ac4868dcea9cf627f38bd324cd86ab097a8180d9a363"
             }
           ],
-          "major_company_headline": "Tesla and SpaceX Already Work Together. Does the Failed Merger Really Matter?",
+          "major_company_headline": "Tesla (TSLA) Stock Gets Fair Value Trim After SpaceX Merger Talks End",
           "news_count_24h": 20,
           "news_count_72h": 20,
           "news_risk_score": 100.0,
@@ -7345,7 +7338,7 @@
         "benchmark": "QQQ",
         "benchmark_edge_status": "RISK_WARNING",
         "benchmark_market_state": "risk_off",
-        "benchmark_primary_probability": 0.4605,
+        "benchmark_primary_probability": 0.438,
         "benchmark_primary_scenario": "bearish_path",
         "context": "risk_off_pressure",
         "note": "Market context is an input to stock forecast probabilities; it does not modify the market baseline model.",
@@ -8761,7 +8754,7 @@
         "components": {
           "catalyst": {
             "evidence": [
-              "公司新闻已接入: Tesla and SpaceX Already Work Together. Does the Failed Merger Really Matter?"
+              "公司新闻已接入: Tesla (TSLA) Stock Gets Fair Value Trim After SpaceX Merger Talks End"
             ],
             "max_points": 10,
             "missing_fields": [],
@@ -8874,7 +8867,7 @@
         },
         "thesis": {
           "capital_confirmation": "资金确认不足或仍需观察",
-          "catalyst": "Tesla and SpaceX Already Work Together. Does the Failed Merger Really Matter?",
+          "catalyst": "Tesla (TSLA) Stock Gets Fair Value Trim After SpaceX Merger Talks End",
           "expectation_gap": [
             "暂未看到明确正向预期差证据"
           ],
@@ -9008,7 +9001,7 @@
       "top_candidate": "CEG",
       "validation_status": "not_yet_validated"
     },
-    "generated_at": "2026-12-13T04:29:57.282192+00:00",
+    "generated_at": "2026-12-14T03:49:51.600965+00:00",
     "model_version": "stock_baseline_v1",
     "notes": [
       "This radar ranks next-day high-elasticity forecast candidates, not trade recommendations.",
@@ -9030,7 +9023,7 @@
         "candidate_type": "downside_continuation",
         "catalyst_score": 60.78,
         "company_name": "Constellation Energy Corp",
-        "confluence_score": 29.78,
+        "confluence_score": 29.59,
         "data_missing": [
           "single_stock_options"
         ],
@@ -9047,7 +9040,7 @@
           "mid": 225.29,
           "range_pct": 0.0494
         },
-        "final_radar_score": 56.38,
+        "final_radar_score": 56.36,
         "forecast_date": "2026-12-11",
         "invalidation_level": 218.56,
         "last_close": 225.92999267578125,
@@ -9109,14 +9102,14 @@
           "forecast_grade": "weak_or_no_alpha_edge",
           "main_logic": "电力/核能/能源基础设施逻辑：政策与订单催化、盈利兑现能力、利率敏感度和资金确认。",
           "outperformance_probability_20d": 0.0784,
-          "risk_reward_ratio": 0.25
+          "risk_reward_ratio": 0.26
         },
         "alpha_quality_score": 35.0,
         "as_of": "2026-12-11",
         "candidate_type": "downside_continuation",
-        "catalyst_score": 62.26,
+        "catalyst_score": 61.09,
         "company_name": "Nuscale Power Corp",
-        "confluence_score": 43.08,
+        "confluence_score": 41.96,
         "data_missing": [
           "single_stock_options"
         ],
@@ -9133,7 +9126,7 @@
           "mid": 2.72,
           "range_pct": 0.1131
         },
-        "final_radar_score": 55.39,
+        "final_radar_score": 55.14,
         "forecast_date": "2026-12-11",
         "invalidation_level": 2.53,
         "last_close": 2.740000009536743,
@@ -9142,7 +9135,7 @@
           "大盘风险背景压低个股置信度",
           "个股弱于所属板块",
           "价格结构与主路径冲突",
-          "公司新闻或财报事件风险上升"
+          "基础财务指标偏弱"
         ],
         "main_supporting_evidence": [
           "主路径概率相对领先"
@@ -9154,10 +9147,10 @@
           "company_news": "available",
           "earnings": "available"
         },
-        "next_day_move_probability": 0.8809,
-        "one_line_reason": "downside_continuation: Alpha 35 / 弹性 100 / 成交量 83 / 相对强弱 0 / 催化 62 / 大盘 risk_off_pressure / 板块 conflicting",
+        "next_day_move_probability": 0.8786,
+        "one_line_reason": "downside_continuation: Alpha 35 / 弹性 100 / 成交量 83 / 相对强弱 0 / 催化 61 / 大盘 risk_off_pressure / 板块 conflicting",
         "outperformance_probability_20d": 0.0784,
-        "primary_probability": 0.3733,
+        "primary_probability": 0.3877,
         "primary_scenario": "stock_downside_continuation",
         "radar_level": "MODERATE_OPPORTUNITY",
         "rank": 2,
@@ -9169,9 +9162,9 @@
           "stock_vs_sector_20d": -0.3859
         },
         "relative_strength_score": 0,
-        "risk_reward_ratio": 0.25,
+        "risk_reward_ratio": 0.26,
         "risk_scenario": "stock_event_risk",
-        "risk_score": 64.61,
+        "risk_score": 64.94,
         "secondary_scenario": "stock_failed_bounce",
         "sector_context": "conflicting",
         "squeeze_proxy_score": 99.6,
@@ -9272,19 +9265,19 @@
       },
       {
         "alpha_fields": {
-          "alpha_score": 25.5,
+          "alpha_score": 23.5,
           "expected_return_60d": -0.0438,
           "forecast_grade": "weak_or_no_alpha_edge",
           "main_logic": "半导体/AI 逻辑：订单、毛利率、资本开支周期、估值重估和资金确认。",
-          "outperformance_probability_20d": 0.3512,
+          "outperformance_probability_20d": 0.3432,
           "risk_reward_ratio": 0.33
         },
-        "alpha_quality_score": 25.5,
+        "alpha_quality_score": 23.5,
         "as_of": "2026-12-11",
         "candidate_type": "downside_continuation",
         "catalyst_score": 63.36,
         "company_name": "NVIDIA Corporation",
-        "confluence_score": 44.15,
+        "confluence_score": 43.97,
         "data_missing": [
           "single_stock_options"
         ],
@@ -9301,7 +9294,7 @@
           "mid": 126.82,
           "range_pct": 0.087
         },
-        "final_radar_score": 51.41,
+        "final_radar_score": 51.03,
         "forecast_date": "2026-12-11",
         "invalidation_level": 120.19,
         "last_close": 127.52999877929688,
@@ -9323,8 +9316,8 @@
           "earnings": "available"
         },
         "next_day_move_probability": 0.8129,
-        "one_line_reason": "downside_continuation: Alpha 26 / 弹性 100 / 成交量 54 / 相对强弱 21 / 催化 63 / 大盘 risk_off_pressure / 板块 conflicting",
-        "outperformance_probability_20d": 0.3512,
+        "one_line_reason": "downside_continuation: Alpha 24 / 弹性 100 / 成交量 54 / 相对强弱 21 / 催化 63 / 大盘 risk_off_pressure / 板块 conflicting",
+        "outperformance_probability_20d": 0.3432,
         "primary_probability": 0.3237,
         "primary_scenario": "stock_downside_continuation",
         "radar_level": "WATCH",
