@@ -1,6 +1,6 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-15T16:19:21.707764+00:00`
+- generated_at: `2026-12-15T16:43:01.438189+00:00`
 - status: `available`
 - validation_type: `daily`
 - major_event_count: `7`
@@ -10,7 +10,7 @@
 - narrative_direction: `supports_risk_expansion`
 - narrative_strength: `100`
 - price_reaction_confirmed: `False`
-- confirmation_score: `50`
+- confirmation_score: `25`
 
 ## Dashboard Note
 
