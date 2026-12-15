@@ -1,6 +1,6 @@
 # Options / Volatility Structure Status
 
-Generated at: `2026-12-15T20:23:09.659891+00:00`
+Generated at: `2026-12-15T23:51:20.250262+00:00`
 
 ## Summary
 
@@ -18,29 +18,29 @@ Generated at: `2026-12-15T20:23:09.659891+00:00`
 
 ## Market Snapshot
 
-- VIX: `24.200000762939453`
-- VIX9D: `24.3799991607666`
-- VIX3M: `24.920000076293945`
-- VIX6M: `25.420000076293945`
-- VVIX: `101.12000274658203`
-- SKEW: `143.61000061035156`
+- VIX: `25.399999618530273`
+- VIX9D: `26.040000915527344`
+- VIX3M: `25.829999923706055`
+- VIX6M: `26.100000381469727`
+- VVIX: `105.81999969482422`
+- SKEW: `135.6300048828125`
 - term_structure_state: `normal`
-- volatility_reversal_score: `0.6722`
-- panic_release_score: `0.5849`
-- tail_risk_score: `0.4913`
-- option_stress_score: `0.5842`
-- failed_bounce_options_risk: `0.5675`
+- volatility_reversal_score: `0.556`
+- panic_release_score: `0.5337`
+- tail_risk_score: `0.4075`
+- option_stress_score: `0.5774`
+- failed_bounce_options_risk: `0.5798`
 
 ## Sources
 
 | symbol | status | latest_date | latest_value | source | real_data | stale |
 |---|---|---|---:|---|---:|---:|
-| ^SKEW | available | 2026-12-14 | 143.61000061035156 | yahoo-chart | True | False |
-| ^VIX | available | 2026-12-15 | 24.200000762939453 | yahoo-chart | True | False |
-| ^VIX3M | available | 2026-12-15 | 24.920000076293945 | yahoo-chart | True | False |
-| ^VIX6M | available | 2026-12-15 | 25.420000076293945 | yahoo-chart | True | False |
-| ^VIX9D | available | 2026-12-15 | 24.3799991607666 | yahoo-chart | True | False |
-| ^VVIX | available | 2026-12-15 | 101.12000274658203 | yahoo-chart | True | False |
+| ^SKEW | available | 2026-12-15 | 135.6300048828125 | yahoo-chart | True | False |
+| ^VIX | available | 2026-12-15 | 25.399999618530273 | yahoo-chart | True | False |
+| ^VIX3M | available | 2026-12-15 | 25.829999923706055 | yahoo-chart | True | False |
+| ^VIX6M | available | 2026-12-15 | 26.100000381469727 | yahoo-chart | True | False |
+| ^VIX9D | available | 2026-12-15 | 26.040000915527344 | yahoo-chart | True | False |
+| ^VVIX | available | 2026-12-15 | 105.81999969482422 | yahoo-chart | True | False |
 
 ## Guardrails
 
