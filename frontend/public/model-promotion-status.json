@@ -1,6 +1,6 @@
 {
   "active_model_version": "baseline_v1",
-  "generated_at": "2026-12-14T03:49:51.324314+00:00",
+  "generated_at": "2026-12-15T10:07:14.752029+00:00",
   "guardrails": [
     "Alpha v1 threshold remains frozen at 0.32534311.",
     "Baseline v1 records are immutable except realized-outcome backfills.",
@@ -90,11 +90,15 @@
     {
       "eligible": false,
       "failed_gates": [
-        "news_event_overlay_available"
+        "3d",
+        "5d",
+        "10d",
+        "20d",
+        "60d"
       ],
       "model_version": "challenger_v2_event_reaction_overlay",
-      "reason": "Missing news_event_overlay_available; cannot generate this shadow forecast without available news/event intelligence and enough forecast-deviation evidence that event reactions need shadow validation.",
-      "status": "blocked_missing_required_data",
+      "reason": "Forward validation sample gates are not met.",
+      "status": "insufficient_forward_evidence",
       "wins_vs_baseline": 0
     },
     {
@@ -124,11 +128,11 @@
   ],
   "validation_standards": {
     "forward_completed_samples_by_horizon": {
-      "10d": 468,
-      "20d": 428,
-      "3d": 496,
-      "5d": 488,
-      "60d": 268
+      "10d": 472,
+      "20d": 432,
+      "3d": 500,
+      "5d": 492,
+      "60d": 272
     },
     "high_precision_standard": {
       "definition_doc": "docs/forecast_accuracy_definition.md",

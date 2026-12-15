@@ -48,7 +48,7 @@
       "primary_mean_absolute_error": 0.041192
     }
   },
-  "generated_at": "2026-12-14T03:49:51.324246+00:00",
+  "generated_at": "2026-12-15T10:07:14.751942+00:00",
   "guardrails": [
     "Alpha v1 threshold remains frozen at 0.32534311.",
     "Baseline v1 records are immutable except realized-outcome backfills.",
@@ -58,66 +58,66 @@
   ],
   "models": [
     {
-      "completed_forecasts": 268,
+      "completed_forecasts": 272,
       "horizon_metrics": {
         "10d": {
-          "completed_count": 468,
-          "primary_closer_than_secondary_rate": 0.3632,
-          "primary_hit_rate": 0.2842,
-          "primary_mean_absolute_error": 0.034676,
+          "completed_count": 472,
+          "primary_closer_than_secondary_rate": 0.3686,
+          "primary_hit_rate": 0.2903,
+          "primary_mean_absolute_error": 0.034615,
           "primary_median_absolute_error": 0.029143,
-          "primary_vs_secondary_accuracy_spread": -0.0256,
+          "primary_vs_secondary_accuracy_spread": -0.0169,
           "sample_gate": "stronger_evidence",
-          "secondary_hit_rate": 0.3098,
-          "secondary_mean_absolute_error": 0.026324
+          "secondary_hit_rate": 0.3072,
+          "secondary_mean_absolute_error": 0.026712
         },
         "20d": {
-          "completed_count": 428,
-          "primary_closer_than_secondary_rate": 0.3808,
+          "completed_count": 432,
+          "primary_closer_than_secondary_rate": 0.3796,
           "primary_hit_rate": 0.2477,
-          "primary_mean_absolute_error": 0.058791,
-          "primary_median_absolute_error": 0.054376,
-          "primary_vs_secondary_accuracy_spread": -0.0257,
+          "primary_mean_absolute_error": 0.0592,
+          "primary_median_absolute_error": 0.054444,
+          "primary_vs_secondary_accuracy_spread": -0.0301,
           "sample_gate": "stronger_evidence",
-          "secondary_hit_rate": 0.2734,
-          "secondary_mean_absolute_error": 0.04691
+          "secondary_hit_rate": 0.2778,
+          "secondary_mean_absolute_error": 0.047133
         },
         "3d": {
-          "completed_count": 496,
-          "primary_closer_than_secondary_rate": 0.3992,
-          "primary_hit_rate": 0.2903,
-          "primary_mean_absolute_error": 0.019259,
-          "primary_median_absolute_error": 0.014814,
-          "primary_vs_secondary_accuracy_spread": -0.0141,
+          "completed_count": 500,
+          "primary_closer_than_secondary_rate": 0.4,
+          "primary_hit_rate": 0.292,
+          "primary_mean_absolute_error": 0.019389,
+          "primary_median_absolute_error": 0.014896,
+          "primary_vs_secondary_accuracy_spread": -0.012,
           "sample_gate": "stronger_evidence",
-          "secondary_hit_rate": 0.3044,
-          "secondary_mean_absolute_error": 0.015385
+          "secondary_hit_rate": 0.304,
+          "secondary_mean_absolute_error": 0.015589
         },
         "5d": {
-          "completed_count": 488,
-          "primary_closer_than_secondary_rate": 0.375,
-          "primary_hit_rate": 0.2643,
-          "primary_mean_absolute_error": 0.026308,
+          "completed_count": 492,
+          "primary_closer_than_secondary_rate": 0.378,
+          "primary_hit_rate": 0.2683,
+          "primary_mean_absolute_error": 0.026318,
           "primary_median_absolute_error": 0.020564,
-          "primary_vs_secondary_accuracy_spread": -0.0328,
+          "primary_vs_secondary_accuracy_spread": -0.0264,
           "sample_gate": "stronger_evidence",
-          "secondary_hit_rate": 0.2971,
-          "secondary_mean_absolute_error": 0.020068
+          "secondary_hit_rate": 0.2947,
+          "secondary_mean_absolute_error": 0.020253
         },
         "60d": {
-          "completed_count": 268,
-          "primary_closer_than_secondary_rate": 0.4701,
-          "primary_hit_rate": 0.2948,
-          "primary_mean_absolute_error": 0.078345,
+          "completed_count": 272,
+          "primary_closer_than_secondary_rate": 0.4779,
+          "primary_hit_rate": 0.3051,
+          "primary_mean_absolute_error": 0.078147,
           "primary_median_absolute_error": 0.070618,
-          "primary_vs_secondary_accuracy_spread": 0.097,
+          "primary_vs_secondary_accuracy_spread": 0.1103,
           "sample_gate": "stronger_evidence",
-          "secondary_hit_rate": 0.1978,
-          "secondary_mean_absolute_error": 0.073585
+          "secondary_hit_rate": 0.1949,
+          "secondary_mean_absolute_error": 0.075041
         }
       },
       "model_version": "baseline_v1",
-      "pending_forecasts": 236,
+      "pending_forecasts": 232,
       "promotion_status": "active_model",
       "reason": "Frozen current production model. Not a claim of high precision or stable alpha.",
       "role": "active_baseline",
@@ -805,18 +805,16 @@
       "status": "ready_for_shadow_implementation"
     },
     {
-      "blocked_reason": "Missing news_event_overlay_available; cannot generate this shadow forecast without available news/event intelligence and enough forecast-deviation evidence that event reactions need shadow validation.",
+      "blocked_reason": "",
       "description": "Shadow-tests stricter news/event reaction handling using event direction plus market price confirmation.",
       "forbidden_without": "available news/event intelligence and enough forecast-deviation evidence that event reactions need shadow validation",
-      "missing_required_data": [
-        "news_event_overlay_available"
-      ],
+      "missing_required_data": [],
       "model_version": "challenger_v2_event_reaction_overlay",
       "required_data_flags": [
         "news_event_overlay_available",
         "event_reaction_learning_ready"
       ],
-      "status": "blocked_missing_required_data"
+      "status": "ready_for_shadow_implementation"
     },
     {
       "blocked_reason": "Missing put_call_available, gamma_available, true_flow_available, macro_event_quality_available; cannot generate this shadow forecast without all component challengers passing their own shadow validation gates.",
@@ -840,11 +838,11 @@
   ],
   "validation_standards": {
     "forward_completed_samples_by_horizon": {
-      "10d": 468,
-      "20d": 428,
-      "3d": 496,
-      "5d": 488,
-      "60d": 268
+      "10d": 472,
+      "20d": 432,
+      "3d": 500,
+      "5d": 492,
+      "60d": 272
     },
     "high_precision_standard": {
       "definition_doc": "docs/forecast_accuracy_definition.md",

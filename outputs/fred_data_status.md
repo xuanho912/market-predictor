@@ -1,6 +1,6 @@
 # FRED Data Status
 
-Generated at: `2026-12-14T03:49:51.928728Z`
+Generated at: `2026-12-15T10:07:15.573876Z`
 
 ## Provider
 
@@ -8,21 +8,21 @@ Generated at: `2026-12-14T03:49:51.928728Z`
 - provider available: `True`
 - fallback used: `False`
 - rate limited: `False`
-- successful series: `HY_OAS, IG_OAS, DGS2, DGS3MO, DGS10, BAA_SPREAD, DFII10, RECESSION, FINANCIAL_STRESS`
+- successful series: `DGS2, IG_OAS, HY_OAS, DGS10, DGS3MO, BAA_SPREAD, RECESSION, DFII10, FINANCIAL_STRESS`
 - failed series: `none`
 
 ## Series
 
 | name | series_id | success | latest_date | latest_value | source | stale | error |
 |---|---|---:|---|---:|---|---:|---|
-| BAA_SPREAD | BAA10Y | True | 2026-12-10 | 1.56 | fred-api | False |  |
-| DFII10 | DFII10 | True | 2026-12-10 | 2.8 | fred-api | False |  |
-| DGS10 | DGS10 | True | 2026-12-10 | 4.93 | fred-api | False |  |
-| DGS2 | DGS2 | True | 2026-12-10 | 4.78 | fred-api | False |  |
-| DGS3MO | DGS3MO | True | 2026-12-10 | 4.36 | fred-api | False |  |
-| FINANCIAL_STRESS | STLFSI4 | True | 2026-12-04 | -0.4519 | fred-api | False |  |
-| HY_OAS | BAMLH0A0HYM2 | True | 2026-12-10 | 3.76 | fred-api | False |  |
-| IG_OAS | BAMLC0A0CM | True | 2026-12-10 | 0.97 | fred-api | False |  |
+| BAA_SPREAD | BAA10Y | True | 2026-12-11 | 1.6 | fred-api | False |  |
+| DFII10 | DFII10 | True | 2026-12-11 | 2.79 | fred-api | False |  |
+| DGS10 | DGS10 | True | 2026-12-11 | 4.88 | fred-api | False |  |
+| DGS2 | DGS2 | True | 2026-12-11 | 4.74 | fred-api | False |  |
+| DGS3MO | DGS3MO | True | 2026-12-11 | 4.37 | fred-api | False |  |
+| FINANCIAL_STRESS | STLFSI4 | True | 2026-12-04 | -0.4519 | fred-api | True |  |
+| HY_OAS | BAMLH0A0HYM2 | True | 2026-12-11 | 3.8 | fred-api | False |  |
+| IG_OAS | BAMLC0A0CM | True | 2026-12-11 | 0.99 | fred-api | False |  |
 | RECESSION | USREC | True | 2026-11-01 | 0.0 | fred-api | True |  |
 
 ## Data Completeness Effect
@@ -31,16 +31,16 @@ Generated at: `2026-12-14T03:49:51.928728Z`
 - with current FRED status: `85`
 - delta: `6`
 - target 85 met: `True`
-- current report score: `85`
+- current report score: `87.0`
 
 ## Risk Expansion / Failed Bounce Effect
 
 | symbol | edge without | edge with | primary without | primary with | risk expansion delta | failed bounce delta |
 |---|---|---|---|---|---:|---:|
-| SPY | RISK_WARNING | RISK_WARNING | bearish_path | bearish_path | 0.1331 | 0.064 |
-| QQQ | RISK_WARNING | RISK_WARNING | bearish_path | bearish_path | 0.1331 | 0.0564 |
-| IWM | WEAK_EDGE | RISK_WARNING | bearish_path | bearish_path | 0.1331 | 0.064 |
-| DIA | WEAK_EDGE | RISK_WARNING | bearish_path | bearish_path | 0.1331 | 0.0751 |
+| SPY | RISK_WARNING | RISK_WARNING | bearish_path | bearish_path | 0.1474 | 0.0686 |
+| QQQ | RISK_WARNING | RISK_WARNING | bearish_path | bearish_path | 0.1474 | 0.0686 |
+| IWM | WEAK_EDGE | RISK_WARNING | bearish_path | bearish_path | 0.1475 | 0.0675 |
+| DIA | WEAK_EDGE | RISK_WARNING | bearish_path | bearish_path | 0.1474 | 0.0785 |
 
 ## Warning
 

@@ -1,6 +1,6 @@
 # Breadth Data Status
 
-Generated at: 2026-12-14T03:48:23.923657+00:00
+Generated at: 2026-12-15T10:06:45.615444+00:00
 
 Provider available: True
 True breadth available: False
@@ -11,14 +11,14 @@ Stale data: True
 
 ## Market Internal Resonance
 
-- resonance_score: 45.07
-- resonance_state: mixed
-- label: partial_resonance
+- resonance_score: 34.21
+- resonance_state: weak
+- label: no_internal_resonance
 - aligned_symbols: none
 - surface_only_symbols: none
 - sector_score: 0.0
-- equal_weight_vs_cap_weight_20d: 0.028542
-- small_cap_vs_large_cap_20d: 0.013903
+- equal_weight_vs_cap_weight_20d: 0.026059
+- small_cap_vs_large_cap_20d: 0.015597
 
 ## Universe Status
 
@@ -26,19 +26,19 @@ Stale data: True
 
 - status: available
 - source: wikipedia-sp500
-- latest_date: 2026-12-09
+- latest_date: 2026-12-14
 - true_breadth: True
 - proxy: False
 - constituents used / expected: 503 / 503
 - coverage_ratio: 1.0
 - stale_constituents: False
 - stale_price_data: False
-- percent_above_20d / 50d / 200d: 0.507 / 0.5717 / 0.564
-- advancers / decliners / A-D ratio: 242 / 260 / 0.9308
-- new highs/lows 20d: 33 / 44
-- new highs/lows 52w: 7 / 6
-- improvement / deterioration / confirmation / conflict / quality: 48.51 / 100.0 / 54.92 / 76.0 / 100.0
-- internal_resonance: weak / score 42.1 / SPY 暂无内部共振：成分股参与度、行业参与或等权/小盘代理不足。
+- percent_above_20d / 50d / 200d: 0.2207 / 0.3499 / 0.466
+- advancers / decliners / A-D ratio: 142 / 359 / 0.3955
+- new highs/lows 20d: 9 / 141
+- new highs/lows 52w: 1 / 20
+- improvement / deterioration / confirmation / conflict / quality: 23.51 / 100.0 / 36.93 / 76.0 / 100.0
+- internal_resonance: weak / score 30.1 / SPY 暂无内部共振：成分股参与度、行业参与或等权/小盘代理不足。
 
 ### QQQ
 
@@ -56,31 +56,31 @@ Stale data: True
 - new highs/lows 20d: 0 / 0
 - new highs/lows 52w: 0 / 0
 - improvement / deterioration / confirmation / conflict / quality: 8.67 / 70.67 / 9.39 / 69.07 / 4.0
-- internal_resonance: weak / score 17.05 / QQQ 暂无内部共振：成分股参与度、行业参与或等权/小盘代理不足。
+- internal_resonance: weak / score 17.0 / QQQ 暂无内部共振：成分股参与度、行业参与或等权/小盘代理不足。
 
 ### DIA
 
 - status: available
 - source: static-dow30-list
-- latest_date: 2026-12-09
+- latest_date: 2026-12-14
 - true_breadth: True
 - proxy: False
 - constituents used / expected: 30 / 30
 - coverage_ratio: 1.0
 - stale_constituents: False
 - stale_price_data: False
-- percent_above_20d / 50d / 200d: 0.5667 / 0.5667 / 0.7
-- advancers / decliners / A-D ratio: 14 / 16 / 0.875
-- new highs/lows 20d: 4 / 1
-- new highs/lows 52w: 2 / 0
-- improvement / deterioration / confirmation / conflict / quality: 61.73 / 58.64 / 67.75 / 44.57 / 100.0
-- internal_resonance: mixed / score 53.06 / DIA 内部信号分歧：成分股/行业有部分支持，但等权、小盘或新高新低没有完全确认。
+- percent_above_20d / 50d / 200d: 0.2333 / 0.4 / 0.6
+- advancers / decliners / A-D ratio: 9 / 21 / 0.4286
+- new highs/lows 20d: 1 / 12
+- new highs/lows 52w: 0 / 3
+- improvement / deterioration / confirmation / conflict / quality: 27.57 / 100.0 / 39.85 / 76.0 / 100.0
+- internal_resonance: weak / score 32.29 / DIA 暂无内部共振：成分股参与度、行业参与或等权/小盘代理不足。
 
 ### IWM
 
 - status: proxy
 - source: iwm-spy-relative-strength-proxy
-- latest_date: 2026-12-11
+- latest_date: 2026-12-14
 - true_breadth: False
 - proxy: True
 - constituents used / expected: None / None
@@ -91,8 +91,8 @@ Stale data: True
 - advancers / decliners / A-D ratio: None / None / None
 - new highs/lows 20d: None / None
 - new highs/lows 52w: None / None
-- improvement / deterioration / confirmation / conflict / quality: 48.63 / 58.08 / 52.47 / 52.56 / 64
-- internal_resonance: weak / score 40.04 / IWM 暂无内部共振：成分股参与度、行业参与或等权/小盘代理不足。
+- improvement / deterioration / confirmation / conflict / quality: 50.46 / 58.73 / 53.85 / 53.05 / 64
+- internal_resonance: weak / score 40.23 / IWM 暂无内部共振：成分股参与度、行业参与或等权/小盘代理不足。
 
 ## Notes
 
