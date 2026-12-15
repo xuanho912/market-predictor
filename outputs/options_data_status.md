@@ -1,6 +1,6 @@
 # Options / Volatility Structure Status
 
-Generated at: `2026-12-15T15:04:27.915650+00:00`
+Generated at: `2026-12-15T15:41:18.565694+00:00`
 
 ## Summary
 
@@ -18,29 +18,29 @@ Generated at: `2026-12-15T15:04:27.915650+00:00`
 
 ## Market Snapshot
 
-- VIX: `23.670000076293945`
-- VIX9D: `23.479999542236328`
-- VIX3M: `24.670000076293945`
-- VIX6M: `25.229999542236328`
-- VVIX: `103.4800033569336`
+- VIX: `24.639999389648438`
+- VIX9D: `24.940000534057617`
+- VIX3M: `25.280000686645508`
+- VIX6M: `25.739999771118164`
+- VVIX: `104.11000061035156`
 - SKEW: `143.61000061035156`
-- term_structure_state: `contango`
-- volatility_reversal_score: `0.7228`
-- panic_release_score: `0.6032`
-- tail_risk_score: `0.4675`
-- option_stress_score: `0.5288`
-- failed_bounce_options_risk: `0.4803`
+- term_structure_state: `normal`
+- volatility_reversal_score: `0.6301`
+- panic_release_score: `0.5693`
+- tail_risk_score: `0.5178`
+- option_stress_score: `0.5996`
+- failed_bounce_options_risk: `0.593`
 
 ## Sources
 
 | symbol | status | latest_date | latest_value | source | real_data | stale |
 |---|---|---|---:|---|---:|---:|
 | ^SKEW | available | 2026-12-14 | 143.61000061035156 | yahoo-chart | True | False |
-| ^VIX | available | 2026-12-15 | 23.670000076293945 | yahoo-chart | True | False |
-| ^VIX3M | available | 2026-12-15 | 24.670000076293945 | yahoo-chart | True | False |
-| ^VIX6M | available | 2026-12-15 | 25.229999542236328 | yahoo-chart | True | False |
-| ^VIX9D | available | 2026-12-15 | 23.479999542236328 | yahoo-chart | True | False |
-| ^VVIX | available | 2026-12-15 | 103.4800033569336 | yahoo-chart | True | False |
+| ^VIX | available | 2026-12-15 | 24.639999389648438 | yahoo-chart | True | False |
+| ^VIX3M | available | 2026-12-15 | 25.280000686645508 | yahoo-chart | True | False |
+| ^VIX6M | available | 2026-12-15 | 25.739999771118164 | yahoo-chart | True | False |
+| ^VIX9D | available | 2026-12-15 | 24.940000534057617 | yahoo-chart | True | False |
+| ^VVIX | available | 2026-12-15 | 104.11000061035156 | yahoo-chart | True | False |
 
 ## Guardrails
 
