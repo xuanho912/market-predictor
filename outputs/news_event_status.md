@@ -1,6 +1,6 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-15T15:41:34.100753+00:00`
+- generated_at: `2026-12-15T16:19:21.707764+00:00`
 - status: `available`
 - validation_type: `daily`
 - major_event_count: `7`
@@ -9,12 +9,12 @@
 - narrative: `geopolitics_escalation_risk_off`
 - narrative_direction: `supports_risk_expansion`
 - narrative_strength: `100`
-- price_reaction_confirmed: `True`
-- confirmation_score: `75`
+- price_reaction_confirmed: `False`
+- confirmation_score: `50`
 
 ## Dashboard Note
 
-当前新闻叙事为 geopolitics_escalation_risk_off，方向为 supports_risk_expansion，已被价格反应初步确认。地缘风险升级会提高尾部风险和风险扩散概率，尤其需要观察油价、VIX、美元和信用代理。
+当前新闻叙事为 geopolitics_escalation_risk_off，方向为 supports_risk_expansion，尚未被价格反应充分确认。地缘风险升级会提高尾部风险和风险扩散概率，尤其需要观察油价、VIX、美元和信用代理。
 
 ## Economic Calendar Risk
 
@@ -30,7 +30,7 @@
 - headline: Oil prices fall on surplus concerns, even as Saudi Arabia cuts output - Reuters
 - source: Reuters
 - published_at: `2026-12-15T13:56:18+00:00`
-- importance_score: `94`
+- importance_score: `93`
 - confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
