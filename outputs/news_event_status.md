@@ -1,14 +1,14 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-15T23:51:32.213136+00:00`
+- generated_at: `2026-12-16T06:17:04.052269+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `6`
-- event_detection_confidence: `74`
+- major_event_count: `4`
+- event_detection_confidence: `73`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
 - narrative_direction: `supports_risk_expansion`
-- narrative_strength: `100`
+- narrative_strength: `67`
 - price_reaction_confirmed: `True`
 - confirmation_score: `75`
 
@@ -38,7 +38,7 @@
 - headline: Oil prices fall to four-month low as demand worries outweigh shipping threats - Reuters
 - source: Reuters
 - published_at: `2026-12-15T20:27:43+00:00`
-- importance_score: `93`
+- importance_score: `92`
 - confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
@@ -49,26 +49,10 @@
 - importance_score: `100`
 - confidence: `medium`
 
-### geopolitical_risk_escalation / risk_off
-
-- headline: Trump says Turkey made a deal to get rid of Russian S-400 missile defenses - Reuters
-- source: Reuters
-- published_at: `2026-12-15T04:34:07+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Boom heard in Riyadh as Saudi coalition says it intercepted Houthi ballistic missile - Reuters
-- source: Reuters
-- published_at: `2026-12-15T01:35:56+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
 ### inflation_cooling / risk_on
 
 - headline: US monthly producer prices ease; underlying trend firmer - Reuters
 - source: Reuters
 - published_at: `2026-12-15T18:06:42+00:00`
-- importance_score: `82`
+- importance_score: `80`
 - confidence: `medium`
