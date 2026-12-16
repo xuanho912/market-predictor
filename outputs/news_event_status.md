@@ -1,16 +1,16 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-16T12:49:01.830311+00:00`
+- generated_at: `2026-12-16T14:54:10.452613+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `8`
-- event_detection_confidence: `78`
+- major_event_count: `7`
+- event_detection_confidence: `79`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
 - narrative_direction: `supports_risk_expansion`
 - narrative_strength: `100`
 - price_reaction_confirmed: `False`
-- confirmation_score: `50`
+- confirmation_score: `25`
 
 ## Dashboard Note
 
@@ -79,12 +79,4 @@
 - source: Reuters
 - published_at: `2026-12-15T20:27:43+00:00`
 - importance_score: `90`
-- confidence: `medium`
-
-### inflation_cooling / risk_on
-
-- headline: US monthly producer prices ease; underlying trend firmer - Reuters
-- source: Reuters
-- published_at: `2026-12-15T18:06:42+00:00`
-- importance_score: `78`
 - confidence: `medium`
