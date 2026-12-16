@@ -1,6 +1,6 @@
 # Options / Volatility Structure Status
 
-Generated at: `2026-12-16T14:53:57.670536+00:00`
+Generated at: `2026-12-16T21:06:58.374542+00:00`
 
 ## Summary
 
@@ -18,29 +18,29 @@ Generated at: `2026-12-16T14:53:57.670536+00:00`
 
 ## Market Snapshot
 
-- VIX: `24.450000762939453`
-- VIX9D: `24.229999542236328`
-- VIX3M: `25.329999923706055`
-- VIX6M: `25.860000610351562`
-- VVIX: `105.87000274658203`
+- VIX: `23.530000686645508`
+- VIX9D: `22.959999084472656`
+- VIX3M: `24.350000381469727`
+- VIX6M: `25.0`
+- VVIX: `99.83000183105469`
 - SKEW: `135.6300048828125`
 - term_structure_state: `normal`
-- volatility_reversal_score: `0.5572`
-- panic_release_score: `0.5131`
-- tail_risk_score: `0.4027`
-- option_stress_score: `0.5637`
-- failed_bounce_options_risk: `0.5711`
+- volatility_reversal_score: `0.6459`
+- panic_release_score: `0.5497`
+- tail_risk_score: `0.3499`
+- option_stress_score: `0.5353`
+- failed_bounce_options_risk: `0.5219`
 
 ## Sources
 
 | symbol | status | latest_date | latest_value | source | real_data | stale |
 |---|---|---|---:|---|---:|---:|
 | ^SKEW | available | 2026-12-15 | 135.6300048828125 | yahoo-chart | True | False |
-| ^VIX | available | 2026-12-16 | 24.450000762939453 | yahoo-chart | True | False |
-| ^VIX3M | available | 2026-12-16 | 25.329999923706055 | yahoo-chart | True | False |
-| ^VIX6M | available | 2026-12-16 | 25.860000610351562 | yahoo-chart | True | False |
-| ^VIX9D | available | 2026-12-16 | 24.229999542236328 | yahoo-chart | True | False |
-| ^VVIX | available | 2026-12-16 | 105.87000274658203 | yahoo-chart | True | False |
+| ^VIX | available | 2026-12-16 | 23.530000686645508 | yahoo-chart | True | False |
+| ^VIX3M | available | 2026-12-16 | 24.350000381469727 | yahoo-chart | True | False |
+| ^VIX6M | available | 2026-12-16 | 25.0 | yahoo-chart | True | False |
+| ^VIX9D | available | 2026-12-16 | 22.959999084472656 | yahoo-chart | True | False |
+| ^VVIX | available | 2026-12-16 | 99.83000183105469 | yahoo-chart | True | False |
 
 ## Guardrails
 

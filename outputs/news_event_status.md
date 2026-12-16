@@ -1,10 +1,10 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-16T14:54:10.452613+00:00`
+- generated_at: `2026-12-16T21:07:10.221031+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `7`
-- event_detection_confidence: `79`
+- major_event_count: `5`
+- event_detection_confidence: `81`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
 - narrative_direction: `supports_risk_expansion`
@@ -27,56 +27,40 @@
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Yemen's Houthi media say 13 killed in attack on Bedouin tents; report is unconfirmed - Reuters
-- source: Reuters
-- published_at: `2026-12-16T10:29:00+00:00`
-- importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead
+- headline: Howard Lutnick will testify Thursday. He's already started answering questions
 - source: CNBC
-- published_at: `2026-12-16T10:12:03+00:00`
+- published_at: `2026-12-16T20:42:53+00:00`
 - importance_score: `100`
 - confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Cyberattack-hit Woolworths won't resume online shopping until New Year - Reuters
+- headline: Oil settles 3% higher on surprise US crude draw, Middle East tanker attacks - Reuters
 - source: Reuters
-- published_at: `2026-12-16T07:26:36+00:00`
+- published_at: `2026-12-16T20:15:54+00:00`
 - importance_score: `100`
 - confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Saudi Arabia intercepts cruise missile launched by Yemen's Houthis towards Riyadh - Reuters
-- source: Reuters
-- published_at: `2026-12-16T07:24:21+00:00`
+- headline: Kathryn Minshew: Jensen Huang isn’t the problem with corporate America, he’s a symptom
+- source: CNBC
+- published_at: `2026-12-16T19:40:34+00:00`
 - importance_score: `100`
 - confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Militants kill 10 civilians, soldier in Pakistan, days after Barrick mine attack - Reuters
+- headline: Israeli strike kills two Nepalese peacekeepers at UN facility in Syria, UN says - Reuters
 - source: Reuters
-- published_at: `2026-12-16T06:09:03+00:00`
+- published_at: `2026-12-16T18:49:31+00:00`
 - importance_score: `100`
 - confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Japan's November oil import price in yen hits record as Iran war drags on - Reuters
+- headline: Departing UN chief Guterres blames big powers for war-ridden world - Reuters
 - source: Reuters
-- published_at: `2026-12-16T04:30:09+00:00`
+- published_at: `2026-12-16T18:43:12+00:00`
 - importance_score: `100`
 - confidence: `high`
-
-### oil_shock_relief / risk_on
-
-- headline: Oil prices fall to four-month low as demand worries outweigh shipping threats - Reuters
-- source: Reuters
-- published_at: `2026-12-15T20:27:43+00:00`
-- importance_score: `90`
-- confidence: `medium`

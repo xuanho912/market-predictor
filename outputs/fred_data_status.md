@@ -1,6 +1,6 @@
 # FRED Data Status
 
-Generated at: `2026-12-16T14:54:23.658280Z`
+Generated at: `2026-12-16T21:07:21.855479Z`
 
 ## Provider
 
@@ -8,7 +8,7 @@ Generated at: `2026-12-16T14:54:23.658280Z`
 - provider available: `True`
 - fallback used: `False`
 - rate limited: `False`
-- successful series: `HY_OAS, IG_OAS, BAA_SPREAD, DGS2, DGS3MO, DGS10, FINANCIAL_STRESS, DFII10, RECESSION`
+- successful series: `DGS10, DGS2, BAA_SPREAD, HY_OAS, DGS3MO, IG_OAS, DFII10, RECESSION, FINANCIAL_STRESS`
 - failed series: `none`
 
 ## Series
@@ -20,9 +20,9 @@ Generated at: `2026-12-16T14:54:23.658280Z`
 | DGS10 | DGS10 | True | 2026-12-14 | 4.86 | fred-api | False |  |
 | DGS2 | DGS2 | True | 2026-12-14 | 4.72 | fred-api | False |  |
 | DGS3MO | DGS3MO | True | 2026-12-14 | 4.39 | fred-api | False |  |
-| FINANCIAL_STRESS | STLFSI4 | True | 2026-12-04 | -0.4519 | fred-api | True |  |
-| HY_OAS | BAMLH0A0HYM2 | True | 2026-12-14 | 3.85 | fred-api | False |  |
-| IG_OAS | BAMLC0A0CM | True | 2026-12-14 | 1.01 | fred-api | False |  |
+| FINANCIAL_STRESS | STLFSI4 | True | 2026-12-11 | -0.2243 | fred-api | False |  |
+| HY_OAS | BAMLH0A0HYM2 | True | 2026-12-15 | 3.91 | fred-api | False |  |
+| IG_OAS | BAMLC0A0CM | True | 2026-12-15 | 1.03 | fred-api | False |  |
 | RECESSION | USREC | True | 2026-11-01 | 0.0 | fred-api | True |  |
 
 ## Data Completeness Effect
@@ -37,10 +37,10 @@ Generated at: `2026-12-16T14:54:23.658280Z`
 
 | symbol | edge without | edge with | primary without | primary with | risk expansion delta | failed bounce delta |
 |---|---|---|---|---|---:|---:|
-| SPY | RISK_WARNING | RISK_WARNING | bearish_path | bearish_path | 0.1461 | 0.0681 |
-| QQQ | RISK_WARNING | RISK_WARNING | bearish_path | bearish_path | 0.1461 | 0.0605 |
-| IWM | WEAK_EDGE | RISK_WARNING | bearish_path | bearish_path | 0.1462 | 0.078 |
-| DIA | RISK_WARNING | RISK_WARNING | bearish_path | bearish_path | 0.1461 | 0.0782 |
+| SPY | WEAK_EDGE | RISK_WARNING | bearish_path | bearish_path | 0.1885 | 0.0929 |
+| QQQ | WEAK_EDGE | RISK_WARNING | bearish_path | bearish_path | 0.1885 | 0.0797 |
+| IWM | MODERATE_EDGE | RISK_WARNING | bounce_path | bearish_path | 0.1884 | 0.0928 |
+| DIA | WEAK_EDGE | RISK_WARNING | bearish_path | bearish_path | 0.1884 | 0.0929 |
 
 ## Warning
 

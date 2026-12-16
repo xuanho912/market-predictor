@@ -1,11 +1,11 @@
 # Data Freshness Status
 
-Generated at: `2026-12-16T14:54:21.819065+00:00`
+Generated at: `2026-12-16T21:07:20.398092+00:00`
 
 ## Summary
 
 - current_date: `2026-12-16`
-- current_time_us_eastern: `2026-12-16T09:54:21.819065-05:00`
+- current_time_us_eastern: `2026-12-16T16:07:20.398092-05:00`
 - latest_market_date: `2026-12-16`
 - latest_confirmed_market_date: `2026-12-15`
 - expected_latest_trading_date: `2026-12-15`
@@ -34,11 +34,11 @@ Generated at: `2026-12-16T14:54:21.819065+00:00`
 - DGS2: status=`available`, latest_date=`2026-12-14`, source=`fred-api`, stale=`False`, fallback=`False`, real_data=`True`
 - DGS3MO: status=`available`, latest_date=`2026-12-14`, source=`fred-api`, stale=`False`, fallback=`False`, real_data=`True`
 - DIA: status=`available`, latest_date=`2026-12-16`, source=`yahoo-chart`, stale=`False`, fallback=`False`, real_data=`True`
-- FINANCIAL_STRESS: status=`stale`, latest_date=`2026-12-04`, source=`fred-api`, stale=`True`, fallback=`False`, real_data=`True`
+- FINANCIAL_STRESS: status=`available`, latest_date=`2026-12-11`, source=`fred-api`, stale=`False`, fallback=`False`, real_data=`True`
 - FINNHUB_API: status=`stale`, latest_date=`None`, source=`finnhub`, stale=`True`, fallback=`False`, real_data=`True`
 - HYG: status=`available`, latest_date=`2026-12-16`, source=`yahoo-chart`, stale=`False`, fallback=`False`, real_data=`True`
-- HY_OAS: status=`available`, latest_date=`2026-12-14`, source=`fred-api`, stale=`False`, fallback=`False`, real_data=`True`
-- IG_OAS: status=`available`, latest_date=`2026-12-14`, source=`fred-api`, stale=`False`, fallback=`False`, real_data=`True`
+- HY_OAS: status=`available`, latest_date=`2026-12-15`, source=`fred-api`, stale=`False`, fallback=`False`, real_data=`True`
+- IG_OAS: status=`available`, latest_date=`2026-12-15`, source=`fred-api`, stale=`False`, fallback=`False`, real_data=`True`
 - IWM: status=`available`, latest_date=`2026-12-16`, source=`yahoo-chart`, stale=`False`, fallback=`False`, real_data=`True`
 - LQD: status=`available`, latest_date=`2026-12-16`, source=`yahoo-chart`, stale=`False`, fallback=`False`, real_data=`True`
 - QQQ: status=`available`, latest_date=`2026-12-16`, source=`yahoo-chart`, stale=`False`, fallback=`False`, real_data=`True`
