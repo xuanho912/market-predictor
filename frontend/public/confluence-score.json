@@ -1,8 +1,8 @@
 {
   "disclaimer": "Confluence is a forecast-confirmation layer, not a trading signal or execution recommendation.",
-  "generated_at": "2026-12-16T06:17:14.142046+00:00",
+  "generated_at": "2026-12-16T09:33:08.446649+00:00",
   "summary": {
-    "average_confluence_score": 50.25,
+    "average_confluence_score": 46.0,
     "mixed_or_no_edge_symbols": [
       "DIA",
       "IWM",
@@ -26,6 +26,12 @@
           "name": "宽度冲突",
           "score": 76,
           "source": "breadth"
+        },
+        {
+          "detail": "News/event direction is not sufficiently confirmed by market reaction.",
+          "name": "新闻未获价格确认",
+          "score": 50,
+          "source": "news"
         },
         {
           "detail": "Credit proxy is deteriorating.",
@@ -58,21 +64,9 @@
           "source": "signal_confirmation"
         },
         {
-          "detail": "Options/volatility structure is stressed or inverted.",
-          "name": "options stress",
-          "score": 12,
-          "source": "signal_confirmation"
-        },
-        {
           "detail": "Proxy flow/positioning favors defensive/risk-off rotation or weak participation.",
           "name": "flow / positioning proxy",
           "score": 10,
-          "source": "signal_confirmation"
-        },
-        {
-          "detail": "VVIX/SKEW or term-structure tail-risk proxies remain elevated.",
-          "name": "tail risk",
-          "score": 8,
           "source": "signal_confirmation"
         },
         {
@@ -89,11 +83,11 @@
         }
       ],
       "confluence_level": "mixed",
-      "confluence_score": 51,
-      "confluence_summary": "DIA 当前多源共振为 mixed（51/100），主导路径为 failed_bounce。支持来自 signal_confirmation、price、breadth、credit；冲突来自 signal_confirmation、signal_confirmation、signal_confirmation；仍缺 options、options、flow。",
+      "confluence_score": 48,
+      "confluence_summary": "DIA 当前多源共振为 mixed（48/100），主导路径为 failed_bounce。支持来自 signal_confirmation、price、breadth、credit；冲突来自 signal_confirmation、signal_confirmation、signal_confirmation；仍缺 options、options、flow。",
       "dominant_path": "failed_bounce",
-      "edge_status": "{'market_edge_status': 'RISK_WARNING', 'has_usable_prediction_edge_today': False, 'conditions': {'data_completeness_ge_80': True, 'signal_confirmation_ge_70': False, 'historical_analog_not_conflicting': False, 'confidence_score_ge_65': False, 'current_regime_identified': True, 'macro_event_risk_not_high': False, 'credit_volatility_no_strong_conflict': False, 'market_internals_not_surface_only': True, 'options_structure_not_missing': True, 'flow_proxy_not_conflicting': True}, 'passed_conditions': 5, 'summary': '重大 risk-off 新闻已被价格反应确认，风险路径权重上升；这不是交易建议。', 'no_edge_note': '', 'risk_warning': True}",
-      "key_conflict_count": 2,
+      "edge_status": "{'market_edge_status': 'RISK_WARNING', 'has_usable_prediction_edge_today': True, 'conditions': {'data_completeness_ge_80': True, 'signal_confirmation_ge_70': False, 'historical_analog_not_conflicting': False, 'confidence_score_ge_65': False, 'current_regime_identified': True, 'macro_event_risk_not_high': False, 'credit_volatility_no_strong_conflict': False, 'market_internals_not_surface_only': True, 'options_structure_not_missing': True, 'flow_proxy_not_conflicting': True}, 'passed_conditions': 5, 'summary': '风险扩散条件升高，重点不是追逐反抽，而是防止路径切换到风险情景。', 'no_edge_note': '', 'risk_warning': True}",
+      "key_conflict_count": 3,
       "missing_evidence": [
         {
           "detail": "Put/call ratio is not connected.",
@@ -113,9 +107,9 @@
       ],
       "not_trading_advice": "This is forecast confirmation only, not a buy/sell/entry/exit or position-sizing recommendation.",
       "primary_label": "失败反抽情景",
-      "primary_probability": 0.5109,
+      "primary_probability": 0.4767,
       "primary_scenario": "bearish_path",
-      "probability_gap": 0.3149,
+      "probability_gap": 0.2818,
       "related_price_levels": {
         "primary_confirmation_level": {
           "confidence": "medium",
@@ -126,12 +120,12 @@
           "source_type": "simulated_path"
         },
         "primary_invalidation_level": {
-          "confidence": "medium",
-          "distance_pct": -0.0061,
+          "confidence": "medium_high",
+          "distance_pct": -0.0047,
           "meaning": "若价格跌破或收在该价位下方，主路径可信度下降，风险路径权重上升。",
-          "price": 474.63,
-          "source": "recent_10d_low + lower_confidence_band_3d + realized_volatility_band",
-          "source_type": "price_structure"
+          "price": 475.33,
+          "source": "confluence",
+          "source_type": "confluence"
         },
         "risk_scenario_activation_level": {
           "confidence": "medium",
@@ -150,27 +144,15 @@
           "source_type": "price_structure"
         }
       },
-      "secondary_probability": 0.196,
+      "secondary_probability": 0.1949,
       "secondary_scenario": "analog_average_path",
       "strong_conclusion_allowed": false,
       "supporting_evidence": [
-        {
-          "detail": "Failed-bounce risk rises if VIX term structure stays inverted or tail-risk proxies remain elevated.",
-          "name": "期权/尾部风险压力",
-          "score": 82,
-          "source": "options"
-        },
         {
           "detail": "Breadth deterioration supports downside/failed-bounce risk.",
           "name": "宽度恶化支持风险路径",
           "score": 76,
           "source": "breadth"
-        },
-        {
-          "detail": "DIA 新闻层支持当前主路径，但仍需结合 VIX、HYG/LQD 和价格触发位；价格反应已初步确认。",
-          "name": "新闻事件支持主路径",
-          "score": 75,
-          "source": "news"
         },
         {
           "detail": "Credit stress raises risk-expansion probability.",
@@ -191,9 +173,21 @@
           "source": "flow"
         },
         {
-          "detail": "primary-secondary gap 31.5%",
+          "detail": "Options structure does not show a strong failed-bounce warning, but put/call and gamma remain missing.",
+          "name": "期权/尾部风险压力",
+          "score": 60,
+          "source": "options"
+        },
+        {
+          "detail": "DIA 新闻层支持当前主路径，但仍需结合 VIX、HYG/LQD 和价格触发位；价格反应尚未充分确认。",
+          "name": "新闻事件支持主路径",
+          "score": 50,
+          "source": "news"
+        },
+        {
+          "detail": "primary-secondary gap 28.2%",
           "name": "主次路径差距可观察",
-          "score": 31.49,
+          "score": 28.18,
           "source": "scenario_gap"
         },
         {
@@ -221,6 +215,12 @@
           "source": "breadth"
         },
         {
+          "detail": "News/event direction is not sufficiently confirmed by market reaction.",
+          "name": "新闻未获价格确认",
+          "score": 50,
+          "source": "news"
+        },
+        {
           "detail": "Credit proxy is deteriorating.",
           "name": "credit deterioration",
           "score": 14,
@@ -245,21 +245,9 @@
           "source": "signal_confirmation"
         },
         {
-          "detail": "Options/volatility structure is stressed or inverted.",
-          "name": "options stress",
-          "score": 12,
-          "source": "signal_confirmation"
-        },
-        {
           "detail": "Proxy flow/positioning favors defensive/risk-off rotation or weak participation.",
           "name": "flow / positioning proxy",
           "score": 10,
-          "source": "signal_confirmation"
-        },
-        {
-          "detail": "VVIX/SKEW or term-structure tail-risk proxies remain elevated.",
-          "name": "tail risk",
-          "score": 8,
           "source": "signal_confirmation"
         },
         {
@@ -276,11 +264,11 @@
         }
       ],
       "confluence_level": "mixed",
-      "confluence_score": 50,
-      "confluence_summary": "IWM 当前多源共振为 mixed（50/100），主导路径为 failed_bounce。支持来自 signal_confirmation、price、breadth、credit；冲突来自 signal_confirmation、signal_confirmation、signal_confirmation；仍缺 options、options、flow。",
+      "confluence_score": 46,
+      "confluence_summary": "IWM 当前多源共振为 mixed（46/100），主导路径为 failed_bounce。支持来自 signal_confirmation、price、breadth、credit；冲突来自 signal_confirmation、signal_confirmation、signal_confirmation；仍缺 options、options、flow。",
       "dominant_path": "failed_bounce",
-      "edge_status": "{'market_edge_status': 'RISK_WARNING', 'has_usable_prediction_edge_today': False, 'conditions': {'data_completeness_ge_80': True, 'signal_confirmation_ge_70': False, 'historical_analog_not_conflicting': False, 'confidence_score_ge_65': False, 'current_regime_identified': True, 'macro_event_risk_not_high': False, 'credit_volatility_no_strong_conflict': False, 'market_internals_not_surface_only': True, 'options_structure_not_missing': True, 'flow_proxy_not_conflicting': True}, 'passed_conditions': 5, 'summary': '重大 risk-off 新闻已被价格反应确认，风险路径权重上升；这不是交易建议。', 'no_edge_note': '', 'risk_warning': True}",
-      "key_conflict_count": 2,
+      "edge_status": "{'market_edge_status': 'RISK_WARNING', 'has_usable_prediction_edge_today': True, 'conditions': {'data_completeness_ge_80': True, 'signal_confirmation_ge_70': False, 'historical_analog_not_conflicting': False, 'confidence_score_ge_65': False, 'current_regime_identified': True, 'macro_event_risk_not_high': False, 'credit_volatility_no_strong_conflict': False, 'market_internals_not_surface_only': True, 'options_structure_not_missing': True, 'flow_proxy_not_conflicting': True}, 'passed_conditions': 5, 'summary': '风险扩散条件升高，重点不是追逐反抽，而是防止路径切换到风险情景。', 'no_edge_note': '', 'risk_warning': True}",
+      "key_conflict_count": 3,
       "missing_evidence": [
         {
           "detail": "Put/call ratio is not connected.",
@@ -300,9 +288,9 @@
       ],
       "not_trading_advice": "This is forecast confirmation only, not a buy/sell/entry/exit or position-sizing recommendation.",
       "primary_label": "失败反抽情景",
-      "primary_probability": 0.5017,
+      "primary_probability": 0.4651,
       "primary_scenario": "bearish_path",
-      "probability_gap": 0.3028,
+      "probability_gap": 0.2652,
       "related_price_levels": {
         "primary_confirmation_level": {
           "confidence": "medium",
@@ -314,9 +302,9 @@
         },
         "primary_invalidation_level": {
           "confidence": "medium",
-          "distance_pct": -0.0181,
+          "distance_pct": -0.0102,
           "meaning": "若价格跌破或收在该价位下方，主路径可信度下降，风险路径权重上升。",
-          "price": 251.92,
+          "price": 253.95,
           "source": "recent_10d_low + lower_confidence_band_3d + realized_volatility_band",
           "source_type": "price_structure"
         },
@@ -337,22 +325,10 @@
           "source_type": "price_structure"
         }
       },
-      "secondary_probability": 0.1989,
+      "secondary_probability": 0.1999,
       "secondary_scenario": "analog_average_path",
       "strong_conclusion_allowed": false,
       "supporting_evidence": [
-        {
-          "detail": "Failed-bounce risk rises if VIX term structure stays inverted or tail-risk proxies remain elevated.",
-          "name": "期权/尾部风险压力",
-          "score": 82,
-          "source": "options"
-        },
-        {
-          "detail": "IWM 新闻层支持当前主路径，但仍需结合 VIX、HYG/LQD 和价格触发位；价格反应已初步确认。",
-          "name": "新闻事件支持主路径",
-          "score": 75,
-          "source": "news"
-        },
         {
           "detail": "Credit stress raises risk-expansion probability.",
           "name": "信用压力",
@@ -372,15 +348,27 @@
           "source": "flow"
         },
         {
+          "detail": "Options structure does not show a strong failed-bounce warning, but put/call and gamma remain missing.",
+          "name": "期权/尾部风险压力",
+          "score": 60,
+          "source": "options"
+        },
+        {
           "detail": "Breadth deterioration supports downside/failed-bounce risk.",
           "name": "宽度恶化支持风险路径",
           "score": 55,
           "source": "breadth"
         },
         {
-          "detail": "primary-secondary gap 30.3%",
+          "detail": "IWM 新闻层支持当前主路径，但仍需结合 VIX、HYG/LQD 和价格触发位；价格反应尚未充分确认。",
+          "name": "新闻事件支持主路径",
+          "score": 50,
+          "source": "news"
+        },
+        {
+          "detail": "primary-secondary gap 26.5%",
           "name": "主次路径差距可观察",
-          "score": 30.28,
+          "score": 26.52,
           "source": "scenario_gap"
         },
         {
@@ -408,6 +396,12 @@
           "source": "breadth"
         },
         {
+          "detail": "News/event direction is not sufficiently confirmed by market reaction.",
+          "name": "新闻未获价格确认",
+          "score": 50,
+          "source": "news"
+        },
+        {
           "detail": "Credit proxy is deteriorating.",
           "name": "credit deterioration",
           "score": 14,
@@ -432,21 +426,9 @@
           "source": "signal_confirmation"
         },
         {
-          "detail": "Options/volatility structure is stressed or inverted.",
-          "name": "options stress",
-          "score": 12,
-          "source": "signal_confirmation"
-        },
-        {
           "detail": "Proxy flow/positioning favors defensive/risk-off rotation or weak participation.",
           "name": "flow / positioning proxy",
           "score": 10,
-          "source": "signal_confirmation"
-        },
-        {
-          "detail": "VVIX/SKEW or term-structure tail-risk proxies remain elevated.",
-          "name": "tail risk",
-          "score": 8,
           "source": "signal_confirmation"
         },
         {
@@ -466,14 +448,20 @@
           "name": "breadth data quality",
           "score": 6,
           "source": "signal_confirmation"
+        },
+        {
+          "detail": "Internal-resonance evidence is too low quality for high confidence.",
+          "name": "internal resonance quality",
+          "score": 5,
+          "source": "signal_confirmation"
         }
       ],
-      "confluence_level": "mixed",
-      "confluence_score": 49,
-      "confluence_summary": "QQQ 当前多源共振为 mixed（49/100），主导路径为 failed_bounce。支持来自 signal_confirmation、price、breadth、credit；冲突来自 signal_confirmation、signal_confirmation、signal_confirmation；仍缺 options、options、flow。",
-      "dominant_path": "failed_bounce",
-      "edge_status": "{'market_edge_status': 'RISK_WARNING', 'has_usable_prediction_edge_today': False, 'conditions': {'data_completeness_ge_80': True, 'signal_confirmation_ge_70': False, 'historical_analog_not_conflicting': True, 'confidence_score_ge_65': False, 'current_regime_identified': True, 'macro_event_risk_not_high': False, 'credit_volatility_no_strong_conflict': False, 'market_internals_not_surface_only': True, 'options_structure_not_missing': True, 'flow_proxy_not_conflicting': True}, 'passed_conditions': 6, 'summary': '重大 risk-off 新闻已被价格反应确认，风险路径权重上升；这不是交易建议。', 'no_edge_note': '', 'risk_warning': True}",
-      "key_conflict_count": 2,
+      "confluence_level": "weak",
+      "confluence_score": 42,
+      "confluence_summary": "QQQ 当前多源共振为 weak（42/100），主导路径为 no_edge。支持来自 signal_confirmation、signal_confirmation、price、breadth；冲突来自 signal_confirmation、signal_confirmation、signal_confirmation；仍缺 options、options、flow。",
+      "dominant_path": "no_edge",
+      "edge_status": "{'market_edge_status': 'RISK_WARNING', 'has_usable_prediction_edge_today': True, 'conditions': {'data_completeness_ge_80': True, 'signal_confirmation_ge_70': False, 'historical_analog_not_conflicting': True, 'confidence_score_ge_65': False, 'current_regime_identified': True, 'macro_event_risk_not_high': False, 'credit_volatility_no_strong_conflict': False, 'market_internals_not_surface_only': True, 'options_structure_not_missing': True, 'flow_proxy_not_conflicting': True}, 'passed_conditions': 6, 'summary': '风险扩散条件升高，重点不是追逐反抽，而是防止路径切换到风险情景。', 'no_edge_note': '', 'risk_warning': True}",
+      "key_conflict_count": 3,
       "missing_evidence": [
         {
           "detail": "Put/call ratio is not connected.",
@@ -493,9 +481,9 @@
       ],
       "not_trading_advice": "This is forecast confirmation only, not a buy/sell/entry/exit or position-sizing recommendation.",
       "primary_label": "失败反抽情景",
-      "primary_probability": 0.4813,
+      "primary_probability": 0.4078,
       "primary_scenario": "bearish_path",
-      "probability_gap": 0.2632,
+      "probability_gap": 0.1554,
       "related_price_levels": {
         "primary_confirmation_level": {
           "confidence": "medium",
@@ -530,22 +518,10 @@
           "source_type": "price_structure"
         }
       },
-      "secondary_probability": 0.2181,
+      "secondary_probability": 0.2524,
       "secondary_scenario": "analog_average_path",
       "strong_conclusion_allowed": false,
       "supporting_evidence": [
-        {
-          "detail": "Failed-bounce risk rises if VIX term structure stays inverted or tail-risk proxies remain elevated.",
-          "name": "期权/尾部风险压力",
-          "score": 82,
-          "source": "options"
-        },
-        {
-          "detail": "QQQ 新闻层支持当前主路径，但仍需结合 VIX、HYG/LQD 和价格触发位；价格反应已初步确认。",
-          "name": "新闻事件支持主路径",
-          "score": 75,
-          "source": "news"
-        },
         {
           "detail": "Credit stress raises risk-expansion probability.",
           "name": "信用压力",
@@ -571,14 +547,32 @@
           "source": "flow"
         },
         {
-          "detail": "primary-secondary gap 26.3%",
+          "detail": "Options structure does not show a strong failed-bounce warning, but put/call and gamma remain missing.",
+          "name": "期权/尾部风险压力",
+          "score": 60,
+          "source": "options"
+        },
+        {
+          "detail": "QQQ 新闻层支持当前主路径，但仍需结合 VIX、HYG/LQD 和价格触发位；价格反应尚未充分确认。",
+          "name": "新闻事件支持主路径",
+          "score": 50,
+          "source": "news"
+        },
+        {
+          "detail": "primary-secondary gap 15.5%",
           "name": "主次路径差距可观察",
-          "score": 26.32,
+          "score": 15.54,
           "source": "scenario_gap"
         },
         {
           "detail": "Frozen Alpha v1 is triggered; this remains research-only.",
           "name": "Alpha v1 bounce signal",
+          "score": 12,
+          "source": "signal_confirmation"
+        },
+        {
+          "detail": "20d/60d analog support is positive.",
+          "name": "historical analog support",
           "score": 12,
           "source": "signal_confirmation"
         }
@@ -599,6 +593,12 @@
           "name": "宽度冲突",
           "score": 76,
           "source": "breadth"
+        },
+        {
+          "detail": "News/event direction is not sufficiently confirmed by market reaction.",
+          "name": "新闻未获价格确认",
+          "score": 50,
+          "source": "news"
         },
         {
           "detail": "Credit proxy is deteriorating.",
@@ -631,21 +631,9 @@
           "source": "signal_confirmation"
         },
         {
-          "detail": "Options/volatility structure is stressed or inverted.",
-          "name": "options stress",
-          "score": 12,
-          "source": "signal_confirmation"
-        },
-        {
           "detail": "Proxy flow/positioning favors defensive/risk-off rotation or weak participation.",
           "name": "flow / positioning proxy",
           "score": 10,
-          "source": "signal_confirmation"
-        },
-        {
-          "detail": "VVIX/SKEW or term-structure tail-risk proxies remain elevated.",
-          "name": "tail risk",
-          "score": 8,
           "source": "signal_confirmation"
         },
         {
@@ -662,11 +650,11 @@
         }
       ],
       "confluence_level": "mixed",
-      "confluence_score": 51,
-      "confluence_summary": "SPY 当前多源共振为 mixed（51/100），主导路径为 failed_bounce。支持来自 signal_confirmation、price、breadth、credit；冲突来自 signal_confirmation、signal_confirmation、signal_confirmation；仍缺 options、options、flow。",
+      "confluence_score": 48,
+      "confluence_summary": "SPY 当前多源共振为 mixed（48/100），主导路径为 failed_bounce。支持来自 signal_confirmation、price、breadth、credit；冲突来自 signal_confirmation、signal_confirmation、signal_confirmation；仍缺 options、options、flow。",
       "dominant_path": "failed_bounce",
-      "edge_status": "{'market_edge_status': 'RISK_WARNING', 'has_usable_prediction_edge_today': False, 'conditions': {'data_completeness_ge_80': True, 'signal_confirmation_ge_70': False, 'historical_analog_not_conflicting': False, 'confidence_score_ge_65': False, 'current_regime_identified': True, 'macro_event_risk_not_high': False, 'credit_volatility_no_strong_conflict': False, 'market_internals_not_surface_only': True, 'options_structure_not_missing': True, 'flow_proxy_not_conflicting': True}, 'passed_conditions': 5, 'summary': '重大 risk-off 新闻已被价格反应确认，风险路径权重上升；这不是交易建议。', 'no_edge_note': '', 'risk_warning': True}",
-      "key_conflict_count": 2,
+      "edge_status": "{'market_edge_status': 'RISK_WARNING', 'has_usable_prediction_edge_today': True, 'conditions': {'data_completeness_ge_80': True, 'signal_confirmation_ge_70': False, 'historical_analog_not_conflicting': False, 'confidence_score_ge_65': False, 'current_regime_identified': True, 'macro_event_risk_not_high': False, 'credit_volatility_no_strong_conflict': False, 'market_internals_not_surface_only': True, 'options_structure_not_missing': True, 'flow_proxy_not_conflicting': True}, 'passed_conditions': 5, 'summary': '风险扩散条件升高，重点不是追逐反抽，而是防止路径切换到风险情景。', 'no_edge_note': '', 'risk_warning': True}",
+      "key_conflict_count": 3,
       "missing_evidence": [
         {
           "detail": "Put/call ratio is not connected.",
@@ -686,9 +674,9 @@
       ],
       "not_trading_advice": "This is forecast confirmation only, not a buy/sell/entry/exit or position-sizing recommendation.",
       "primary_label": "失败反抽情景",
-      "primary_probability": 0.5094,
+      "primary_probability": 0.4751,
       "primary_scenario": "bearish_path",
-      "probability_gap": 0.313,
+      "probability_gap": 0.2799,
       "related_price_levels": {
         "primary_confirmation_level": {
           "confidence": "medium",
@@ -699,12 +687,12 @@
           "source_type": "simulated_path"
         },
         "primary_invalidation_level": {
-          "confidence": "medium",
-          "distance_pct": -0.0073,
+          "confidence": "medium_high",
+          "distance_pct": -0.0051,
           "meaning": "若价格跌破或收在该价位下方，主路径可信度下降，风险路径权重上升。",
-          "price": 683.56,
-          "source": "recent_10d_low + lower_confidence_band_3d + realized_volatility_band",
-          "source_type": "price_structure"
+          "price": 685.04,
+          "source": "confluence",
+          "source_type": "confluence"
         },
         "risk_scenario_activation_level": {
           "confidence": "medium",
@@ -723,27 +711,15 @@
           "source_type": "price_structure"
         }
       },
-      "secondary_probability": 0.1964,
+      "secondary_probability": 0.1952,
       "secondary_scenario": "analog_average_path",
       "strong_conclusion_allowed": false,
       "supporting_evidence": [
-        {
-          "detail": "Failed-bounce risk rises if VIX term structure stays inverted or tail-risk proxies remain elevated.",
-          "name": "期权/尾部风险压力",
-          "score": 82,
-          "source": "options"
-        },
         {
           "detail": "Breadth deterioration supports downside/failed-bounce risk.",
           "name": "宽度恶化支持风险路径",
           "score": 76,
           "source": "breadth"
-        },
-        {
-          "detail": "SPY 新闻层支持当前主路径，但仍需结合 VIX、HYG/LQD 和价格触发位；价格反应已初步确认。",
-          "name": "新闻事件支持主路径",
-          "score": 75,
-          "source": "news"
         },
         {
           "detail": "Credit stress raises risk-expansion probability.",
@@ -764,9 +740,21 @@
           "source": "flow"
         },
         {
-          "detail": "primary-secondary gap 31.3%",
+          "detail": "Options structure does not show a strong failed-bounce warning, but put/call and gamma remain missing.",
+          "name": "期权/尾部风险压力",
+          "score": 60,
+          "source": "options"
+        },
+        {
+          "detail": "SPY 新闻层支持当前主路径，但仍需结合 VIX、HYG/LQD 和价格触发位；价格反应尚未充分确认。",
+          "name": "新闻事件支持主路径",
+          "score": 50,
+          "source": "news"
+        },
+        {
+          "detail": "primary-secondary gap 28.0%",
           "name": "主次路径差距可观察",
-          "score": 31.3,
+          "score": 27.99,
           "source": "scenario_gap"
         },
         {

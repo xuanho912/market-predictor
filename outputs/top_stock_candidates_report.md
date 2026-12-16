@@ -1,6 +1,6 @@
 # Next-Day Stock Radar v1
 
-Generated at: `2026-12-16T06:17:15.617929+00:00`
+Generated at: `2026-12-16T09:33:09.697071+00:00`
 As of: `None`
 
 This report ranks next-day high-elasticity stock forecast candidates. It is not a trading report and does not contain buy/sell instructions.
@@ -22,6 +22,6 @@ This report ranks next-day high-elasticity stock forecast candidates. It is not 
 | 1 | NVDA | downside_continuation | 44.22 | 26.5 | 100 | 40.84 | 62.45 | 61.99 | 114.94-122.55 | 171.5 | 114.2 | downside_continuation: Alpha 26 / 弹性 100 / 成交量 12 / 相对强弱 17 / 催化 62 / 大盘 risk_off_pressure / 板块 conflicting |
 | 2 | TSLA | failed_bounce_risk | 43.95 | 0.5 | 100 | 32.21 | 64.09 | 57.43 | 356.07-374.95 | 430.5 | 343.6 | failed_bounce_risk: Alpha 0 / 弹性 100 / 成交量 2 / 相对强弱 68 / 催化 64 / 大盘 risk_off_pressure / 板块 neutral |
 | 3 | CEG | downside_continuation | 42.83 | 24.5 | 100 | 32.63 | 63.76 | 59.99 | 236.2-247.17 | 279.85 | 225.43 | downside_continuation: Alpha 24 / 弹性 100 / 成交量 2 / 相对强弱 32 / 催化 64 / 大盘 risk_off_pressure / 板块 conflicting |
-| 4 | SMR | downside_continuation | 42.16 | 35.0 | 100 | 41.93 | 62.69 | 63.5 | 2.55-2.85 | 4.47 | 2.53 | downside_continuation: Alpha 35 / 弹性 100 / 成交量 0 / 相对强弱 0 / 催化 63 / 大盘 risk_off_pressure / 板块 conflicting |
+| 4 | SMR | downside_continuation | 42.13 | 35.0 | 100 | 41.75 | 62.69 | 63.5 | 2.55-2.85 | 4.47 | 2.53 | downside_continuation: Alpha 35 / 弹性 100 / 成交量 0 / 相对强弱 0 / 催化 63 / 大盘 risk_off_pressure / 板块 conflicting |
 
 Validation status: `not_yet_validated` until enough forward samples complete.
