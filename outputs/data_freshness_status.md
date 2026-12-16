@@ -1,11 +1,11 @@
 # Data Freshness Status
 
-Generated at: `2026-12-16T10:23:38.914945+00:00`
+Generated at: `2026-12-16T12:49:11.922275+00:00`
 
 ## Summary
 
 - current_date: `2026-12-16`
-- current_time_us_eastern: `2026-12-16T05:23:38.914945-05:00`
+- current_time_us_eastern: `2026-12-16T07:49:11.922275-05:00`
 - latest_market_date: `2026-12-15`
 - latest_confirmed_market_date: `2026-12-15`
 - expected_latest_trading_date: `2026-12-15`
@@ -78,9 +78,9 @@ Generated at: `2026-12-16T10:23:38.914945+00:00`
 - finnhub_candle_QQQ: status=`missing`, latest_date=`None`, source=`finnhub`, stale=`False`, fallback=`False`, real_data=`False`
 - finnhub_candle_SPY: status=`missing`, latest_date=`None`, source=`finnhub`, stale=`False`, fallback=`False`, real_data=`False`
 - finnhub_economic_calendar: status=`missing`, latest_date=`None`, source=`finnhub`, stale=`False`, fallback=`False`, real_data=`False`
-- finnhub_market_holiday: status=`rate_limited`, latest_date=`None`, source=`finnhub`, stale=`False`, fallback=`False`, real_data=`False`
+- finnhub_market_holiday: status=`stale`, latest_date=`None`, source=`finnhub`, stale=`True`, fallback=`False`, real_data=`True`
 - finnhub_market_news: status=`stale`, latest_date=`None`, source=`finnhub`, stale=`True`, fallback=`False`, real_data=`True`
-- finnhub_market_status: status=`rate_limited`, latest_date=`None`, source=`finnhub`, stale=`False`, fallback=`False`, real_data=`False`
+- finnhub_market_status: status=`stale`, latest_date=`None`, source=`finnhub`, stale=`True`, fallback=`False`, real_data=`True`
 - finnhub_news_sentiment_DIA: status=`missing`, latest_date=`None`, source=`finnhub`, stale=`False`, fallback=`False`, real_data=`False`
 - finnhub_news_sentiment_IWM: status=`missing`, latest_date=`None`, source=`finnhub`, stale=`False`, fallback=`False`, real_data=`False`
 - finnhub_news_sentiment_QQQ: status=`missing`, latest_date=`None`, source=`finnhub`, stale=`False`, fallback=`False`, real_data=`False`
