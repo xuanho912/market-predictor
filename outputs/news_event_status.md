@@ -1,14 +1,14 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-16T09:49:54.813226+00:00`
+- generated_at: `2026-12-16T10:23:26.997846+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `5`
-- event_detection_confidence: `73`
+- major_event_count: `4`
+- event_detection_confidence: `74`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
 - narrative_direction: `supports_risk_expansion`
-- narrative_strength: `100`
+- narrative_strength: `67`
 - price_reaction_confirmed: `False`
 - confirmation_score: `50`
 
@@ -47,14 +47,6 @@
 - source: Reuters
 - published_at: `2026-12-15T20:27:43+00:00`
 - importance_score: `91`
-- confidence: `medium`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Two Indian seafarers missing after attack on ship off Oman coast - Reuters
-- source: Reuters
-- published_at: `2026-12-15T09:40:34+00:00`
-- importance_score: `100`
 - confidence: `medium`
 
 ### inflation_cooling / risk_on

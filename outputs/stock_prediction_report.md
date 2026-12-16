@@ -1,6 +1,6 @@
 # Stock Prediction Report
 
-Generated at: `2026-12-16T09:50:06.133023+00:00`
+Generated at: `2026-12-16T10:23:40.707109+00:00`
 Model version: `stock_baseline_v1`
 
 This module extends the dashboard to watchlist stocks. It is not a trading system and does not produce execution instructions.
@@ -12,25 +12,25 @@ This module extends the dashboard to watchlist stocks. It is not a trading syste
 - strongest_stock_symbol: `SMR`
 - stock_data_quality_score: `100.0`
 - validation_status: `not_yet_validated`
-- missing_high_value_data: `['single_stock_options']`
+- missing_high_value_data: `['company_news', 'single_stock_options']`
 
 ## Symbols
 
 ### NVDA
 
-- company_name: `NVIDIA Corporation`
+- company_name: `NVIDIA`
 - status: `available`
 - current_price: `119.22`
 - market_context: `risk_off_pressure`
-- primary: `stock_downside_continuation` / `33.3%`
-- secondary: `stock_failed_bounce` / `21.6%`
-- risk: `stock_event_risk` / `12.4%`
-- stock_confluence_score: `40.84` / `weak`
-- stock_alpha_score_v1: `26.5` / `weak_or_no_alpha_edge`
-- 20d_outperformance_probability: `33.9%`
-- 60d_expected_return: `-3.2%`
-- risk_reward_ratio: `0.23`
-- strongest_alert: `Stock Breakdown Warning` / `HIGH_CONVICTION` / `80.9`
+- primary: `stock_downside_continuation` / `34.2%`
+- secondary: `stock_failed_bounce` / `20.5%`
+- risk: `stock_event_risk` / `11.6%`
+- stock_confluence_score: `32.93` / `weak`
+- stock_alpha_score_v1: `24.5` / `weak_or_no_alpha_edge`
+- 20d_outperformance_probability: `33.1%`
+- 60d_expected_return: `-3.1%`
+- risk_reward_ratio: `0.24`
+- strongest_alert: `Stock Breakdown Warning` / `HIGH_CONVICTION` / `81.48`
 - historical_analog_support: `conflicting` / samples `10`
 - validation_status: `not_yet_validated`
 
@@ -47,19 +47,19 @@ This module extends the dashboard to watchlist stocks. It is not a trading syste
 
 ### TSLA
 
-- company_name: `Tesla Inc`
+- company_name: `Tesla`
 - status: `available`
 - current_price: `366.18`
 - market_context: `risk_off_pressure`
-- primary: `stock_failed_bounce` / `23.4%`
-- secondary: `stock_downside_continuation` / `20.4%`
-- risk: `stock_event_risk` / `15.2%`
-- stock_confluence_score: `32.21` / `weak`
-- stock_alpha_score_v1: `0.5` / `weak_or_no_alpha_edge`
-- 20d_outperformance_probability: `39.6%`
-- 60d_expected_return: `-1.1%`
-- risk_reward_ratio: `0.58`
-- strongest_alert: `Stock Failed Bounce Risk` / `NO_ALERT` / `35.51`
+- primary: `stock_failed_bounce` / `22.0%`
+- secondary: `stock_downside_continuation` / `21.1%`
+- risk: `stock_event_risk` / `14.2%`
+- stock_confluence_score: `27.48` / `weak`
+- stock_alpha_score_v1: `0` / `weak_or_no_alpha_edge`
+- 20d_outperformance_probability: `39.4%`
+- 60d_expected_return: `-1.0%`
+- risk_reward_ratio: `0.6`
+- strongest_alert: `Stock Failed Bounce Risk` / `NO_ALERT` / `35.01`
 - historical_analog_support: `conflicting` / samples `10`
 - validation_status: `not_yet_validated`
 
@@ -76,19 +76,19 @@ This module extends the dashboard to watchlist stocks. It is not a trading syste
 
 ### SMR
 
-- company_name: `Nuscale Power Corp`
+- company_name: `NuScale Power`
 - status: `available`
 - current_price: `2.72`
 - market_context: `risk_off_pressure`
-- primary: `stock_downside_continuation` / `36.5%`
-- secondary: `stock_failed_bounce` / `21.9%`
-- risk: `stock_event_risk` / `12.8%`
-- stock_confluence_score: `41.75` / `weak`
+- primary: `stock_downside_continuation` / `37.5%`
+- secondary: `stock_failed_bounce` / `20.9%`
+- risk: `stock_event_risk` / `12.1%`
+- stock_confluence_score: `35.24` / `weak`
 - stock_alpha_score_v1: `0` / `weak_or_no_alpha_edge`
 - 20d_outperformance_probability: `13.8%`
 - 60d_expected_return: `-6.6%`
-- risk_reward_ratio: `0.25`
-- strongest_alert: `Stock Breakdown Warning` / `EXTREME` / `99.93`
+- risk_reward_ratio: `0.26`
+- strongest_alert: `Stock Breakdown Warning` / `EXTREME` / `100`
 - historical_analog_support: `supportive` / samples `10`
 - validation_status: `not_yet_validated`
 
@@ -105,19 +105,19 @@ This module extends the dashboard to watchlist stocks. It is not a trading syste
 
 ### CEG
 
-- company_name: `Constellation Energy Corp`
+- company_name: `Constellation Energy`
 - status: `available`
 - current_price: `242.28`
 - market_context: `risk_off_pressure`
-- primary: `stock_downside_continuation` / `26.5%`
-- secondary: `stock_failed_bounce` / `23.3%`
-- risk: `stock_event_risk` / `14.6%`
-- stock_confluence_score: `32.63` / `weak`
-- stock_alpha_score_v1: `24.5` / `weak_or_no_alpha_edge`
-- 20d_outperformance_probability: `43.1%`
+- primary: `stock_downside_continuation` / `27.5%`
+- secondary: `stock_failed_bounce` / `21.9%`
+- risk: `stock_event_risk` / `13.6%`
+- stock_confluence_score: `25.74` / `weak`
+- stock_alpha_score_v1: `26.0` / `weak_or_no_alpha_edge`
+- 20d_outperformance_probability: `43.7%`
 - 60d_expected_return: `-1.8%`
-- risk_reward_ratio: `0.43`
-- strongest_alert: `Stock Failed Bounce Risk` / `NO_ALERT` / `36.99`
+- risk_reward_ratio: `0.44`
+- strongest_alert: `Stock Failed Bounce Risk` / `NO_ALERT` / `36.55`
 - historical_analog_support: `supportive` / samples `10`
 - validation_status: `not_yet_validated`
 
