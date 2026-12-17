@@ -1,6 +1,6 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-17T02:22:08.872039+00:00`
+- generated_at: `2026-12-17T02:55:46.802451+00:00`
 - status: `available`
 - validation_type: `daily`
 - major_event_count: `12`
@@ -30,7 +30,7 @@
 - headline: Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain - Reuters
 - source: Reuters
 - published_at: `2026-12-17T00:15:25+00:00`
-- importance_score: `100`
+- importance_score: `99`
 - confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
