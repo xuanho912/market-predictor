@@ -1,6 +1,6 @@
 # Breadth Data Status
 
-Generated at: 2026-12-16T21:06:51.606163+00:00
+Generated at: 2026-12-17T02:17:04.864064+00:00
 
 Provider available: True
 True breadth available: False
@@ -11,14 +11,14 @@ Stale data: True
 
 ## Market Internal Resonance
 
-- resonance_score: 34.06
+- resonance_score: 34.08
 - resonance_state: weak
 - label: no_internal_resonance
 - aligned_symbols: none
 - surface_only_symbols: none
 - sector_score: 6.0
-- equal_weight_vs_cap_weight_20d: 0.018052
-- small_cap_vs_large_cap_20d: 0.010254
+- equal_weight_vs_cap_weight_20d: 0.01803
+- small_cap_vs_large_cap_20d: 0.010483
 
 ## Universe Status
 
@@ -56,7 +56,7 @@ Stale data: True
 - new highs/lows 20d: 0 / 0
 - new highs/lows 52w: 0 / 0
 - improvement / deterioration / confirmation / conflict / quality: 8.67 / 70.67 / 9.39 / 69.07 / 4.0
-- internal_resonance: weak / score 17.1 / QQQ 暂无内部共振：成分股参与度、行业参与或等权/小盘代理不足。
+- internal_resonance: weak / score 17.11 / QQQ 暂无内部共振：成分股参与度、行业参与或等权/小盘代理不足。
 
 ### DIA
 
@@ -91,8 +91,8 @@ Stale data: True
 - advancers / decliners / A-D ratio: None / None / None
 - new highs/lows 20d: None / None
 - new highs/lows 52w: None / None
-- improvement / deterioration / confirmation / conflict / quality: 44.01 / 55.74 / 49.01 / 50.8 / 64
-- internal_resonance: weak / score 39.58 / IWM 暂无内部共振：成分股参与度、行业参与或等权/小盘代理不足。
+- improvement / deterioration / confirmation / conflict / quality: 44.16 / 55.57 / 49.12 / 50.68 / 64
+- internal_resonance: weak / score 39.64 / IWM 暂无内部共振：成分股参与度、行业参与或等权/小盘代理不足。
 
 ## Notes
 

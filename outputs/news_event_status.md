@@ -1,10 +1,10 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-16T21:07:10.221031+00:00`
+- generated_at: `2026-12-17T02:22:08.872039+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `5`
-- event_detection_confidence: `81`
+- major_event_count: `12`
+- event_detection_confidence: `78`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
 - narrative_direction: `supports_risk_expansion`
@@ -25,11 +25,59 @@
 
 ## Major Events
 
+### geopolitical_risk_easing / risk_on
+
+- headline: Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain - Reuters
+- source: Reuters
+- published_at: `2026-12-17T00:15:25+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Jim Cramer explains why Wall Street needs some bad news — but not too much of it
+- source: CNBC
+- published_at: `2026-12-16T23:14:02+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Democrat Warner says he will investigate counterintelligence threats tied to Kushner, Witkoff - Reuters
+- source: Reuters
+- published_at: `2026-12-16T22:09:14+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Militants kill 10 civilians, soldier in Pakistan after Barrick mine attack this month - Reuters
+- source: Reuters
+- published_at: `2026-12-16T21:37:43+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Charles Schwab's thinkorswim trading platform experiencing outage
+- source: CNBC
+- published_at: `2026-12-16T21:06:02+00:00`
+- importance_score: `100`
+- confidence: `high`
+
 ### geopolitical_risk_escalation / risk_off
 
 - headline: Howard Lutnick will testify Thursday. He's already started answering questions
 - source: CNBC
 - published_at: `2026-12-16T20:42:53+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Israeli strike kills at least four Nepalese peacekeepers at UN facility in Syria - Reuters
+- source: Reuters
+- published_at: `2026-12-16T20:34:16+00:00`
 - importance_score: `100`
 - confidence: `high`
 
@@ -51,16 +99,8 @@
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Israeli strike kills two Nepalese peacekeepers at UN facility in Syria, UN says - Reuters
+- headline: US Justice Department targeted in AI-powered cyberattacks, Forbes reports - Reuters
 - source: Reuters
-- published_at: `2026-12-16T18:49:31+00:00`
-- importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Departing UN chief Guterres blames big powers for war-ridden world - Reuters
-- source: Reuters
-- published_at: `2026-12-16T18:43:12+00:00`
+- published_at: `2026-12-16T18:47:43+00:00`
 - importance_score: `100`
 - confidence: `high`

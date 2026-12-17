@@ -6,29 +6,29 @@
         "checked_horizons": 5,
         "details": {
           "10d": {
-            "completed_count": 480,
-            "primary_closer_rate": 0.375,
-            "primary_vs_secondary_spread": -0.0125
+            "completed_count": 484,
+            "primary_closer_rate": 0.3802,
+            "primary_vs_secondary_spread": -0.0041
           },
           "1d": {
-            "completed_count": 508,
-            "primary_closer_rate": 0.3701,
-            "primary_vs_secondary_spread": -0.0551
+            "completed_count": 512,
+            "primary_closer_rate": 0.3672,
+            "primary_vs_secondary_spread": -0.0547
           },
           "20d": {
-            "completed_count": 440,
-            "primary_closer_rate": 0.3864,
-            "primary_vs_secondary_spread": -0.0227
+            "completed_count": 444,
+            "primary_closer_rate": 0.3919,
+            "primary_vs_secondary_spread": -0.0135
           },
           "3d": {
-            "completed_count": 504,
-            "primary_closer_rate": 0.3988,
-            "primary_vs_secondary_spread": -0.0139
+            "completed_count": 508,
+            "primary_closer_rate": 0.3996,
+            "primary_vs_secondary_spread": -0.0118
           },
           "5d": {
-            "completed_count": 500,
-            "primary_closer_rate": 0.386,
-            "primary_vs_secondary_spread": -0.012
+            "completed_count": 504,
+            "primary_closer_rate": 0.3889,
+            "primary_vs_secondary_spread": -0.006
           }
         },
         "message": "Primary-vs-secondary path advantage is not yet proven on enough forward samples.",
@@ -40,17 +40,17 @@
     }
   ],
   "data_completeness_score": 87.0,
-  "data_freshness_status": "market_open_unconfirmed",
-  "expected_latest_trading_date": "2026-12-15",
+  "data_freshness_status": "fresh",
+  "expected_latest_trading_date": "2026-12-16",
   "forward_completed_samples": {
-    "10d": 480,
-    "1d": 508,
-    "20d": 440,
-    "3d": 504,
-    "5d": 500,
-    "60d": 280
+    "10d": 484,
+    "1d": 512,
+    "20d": 444,
+    "3d": 508,
+    "5d": 504,
+    "60d": 284
   },
-  "generated_at": "2026-12-16T21:07:21.217640+00:00",
+  "generated_at": "2026-12-17T02:22:22.925166+00:00",
   "guardrails": [
     "This gate does not modify Alpha v1 threshold, baseline_v1 or historical forecast records.",
     "This is forecast reliability assessment, not trading advice.",
@@ -70,70 +70,66 @@
     "Route repeated deviation themes into a challenger model rather than editing baseline_v1."
   ],
   "passes": [
+    "data_is_current_or_market_closed",
     "data_completeness_85_plus",
     "forward_sample_gate_passed"
   ],
   "status": "RESEARCH_ONLY_PATH_EDGE_UNPROVEN",
   "symbol_readiness": {
     "DIA": {
-      "confidence_score": 55.0,
-      "confluence_score": 44.0,
+      "confidence_score": 49.0,
+      "confluence_score": 45.0,
       "edge_status": "RISK_WARNING",
-      "primary_probability": 0.383,
+      "primary_probability": 0.4674,
       "primary_scenario": "bearish_path",
-      "probability_gap": 0.1469,
+      "probability_gap": 0.2664,
       "readiness": "blocked_by_global_gate",
       "reason": "Global trust gate is not ready.",
-      "secondary_probability": 0.2361,
+      "secondary_probability": 0.201,
       "secondary_scenario": "analog_average_path"
     },
     "IWM": {
-      "confidence_score": 55.0,
+      "confidence_score": 50.0,
       "confluence_score": 44.0,
       "edge_status": "RISK_WARNING",
-      "primary_probability": 0.3421,
+      "primary_probability": 0.443,
       "primary_scenario": "bearish_path",
-      "probability_gap": 0.0886,
+      "probability_gap": 0.2383,
       "readiness": "blocked_by_global_gate",
       "reason": "Global trust gate is not ready.",
-      "secondary_probability": 0.2535,
+      "secondary_probability": 0.2047,
       "secondary_scenario": "analog_average_path"
     },
     "QQQ": {
-      "confidence_score": 41.0,
+      "confidence_score": 42.0,
       "confluence_score": 42.0,
       "edge_status": "RISK_WARNING",
-      "primary_probability": 0.4686,
+      "primary_probability": 0.4379,
       "primary_scenario": "bearish_path",
-      "probability_gap": 0.268,
+      "probability_gap": 0.2174,
       "readiness": "blocked_by_global_gate",
       "reason": "Global trust gate is not ready.",
-      "secondary_probability": 0.2006,
+      "secondary_probability": 0.2205,
       "secondary_scenario": "analog_average_path"
     },
     "SPY": {
       "confidence_score": 55.0,
       "confluence_score": 44.0,
       "edge_status": "RISK_WARNING",
-      "primary_probability": 0.3852,
+      "primary_probability": 0.4018,
       "primary_scenario": "bearish_path",
-      "probability_gap": 0.1499,
+      "probability_gap": 0.166,
       "readiness": "blocked_by_global_gate",
       "reason": "Global trust gate is not ready.",
-      "secondary_probability": 0.2353,
+      "secondary_probability": 0.2358,
       "secondary_scenario": "analog_average_path"
     }
   },
-  "trust_score": 45,
+  "trust_score": 57,
   "use_boundary": "Use as a research radar and scenario explainer only; do not treat it as a dependable forecasting edge.",
   "validation_type": "forecast_reliability_gate",
   "version": "forecast_trust_gate_v1",
   "warnings": [
-    {
-      "code": "market_open_unconfirmed",
-      "message": "Current data is an intraday or unconfirmed snapshot; do not freeze it as a validated daily forecast.",
-      "severity": "medium"
-    },
     {
       "code": "high_confidence_not_validated",
       "details": {
@@ -147,11 +143,11 @@
     {
       "code": "deviation_learning_needed",
       "details": {
-        "material": 1561,
-        "material_rate": 0.5756,
+        "material": 1577,
+        "material_rate": 0.5764,
         "message": "Material deviation rate is too high; confidence must remain capped.",
         "passed": false,
-        "reviewed": 2712
+        "reviewed": 2736
       },
       "message": "Material deviation rate is too high; confidence must remain capped.",
       "severity": "medium"
