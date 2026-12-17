@@ -18,7 +18,7 @@
     },
     "version": "stock_data_provider_v1"
   },
-  "generated_at": "2026-12-17T03:13:54.238398+00:00",
+  "generated_at": "2026-12-17T07:23:22.848604+00:00",
   "guardrails": [
     "This is a probabilistic stock forecast module, not a trading system.",
     "Missing fundamentals, earnings, company news and single-stock options are labeled missing, not inferred.",
@@ -107,7 +107,7 @@
       },
       "question": "high final_radar_score 是否真的对应更大次日 range？"
     },
-    "generated_at": "2026-12-17T03:13:54.276490+00:00",
+    "generated_at": "2026-12-17T07:23:22.868609+00:00",
     "not_validated_warning": "not_enough_forward_samples",
     "pending_records": 517,
     "risk_score_effectiveness": {
@@ -180,7 +180,8 @@
       "company_name": "Constellation Energy Corp",
       "conflicting_signals": [
         "大盘背景对个股路径形成压力。",
-        "价格仍在 50d 均线下方。"
+        "价格仍在 50d 均线下方。",
+        "公司新闻或财报事件风险较高。"
       ],
       "current_price": 252.0,
       "data_quality": {
@@ -234,11 +235,17 @@
           "company_news": "available",
           "earnings": "available",
           "earnings_date": null,
-          "earnings_risk_flag": "medium",
+          "earnings_risk_flag": "high",
           "earnings_within_30d": false,
           "earnings_within_7d": false,
-          "event_risk_flag": "medium",
+          "event_risk_flag": "high",
           "headlines": [
+            {
+              "datetime": 1797459998,
+              "headline": "FT: This Hybrid Bond/Utility Fund Will Likely Struggle In The Near Term",
+              "source": "SeekingAlpha",
+              "url": "https://finnhub.io/api/news?id=d372de94f69033a6452e08ea055f4f5cea8ce8e3b27f3d1993a1d77e57666c2b"
+            },
             {
               "datetime": 1797458926,
               "headline": "Corning Stock Has The Bull Case Changed After Fiber Demand Surged",
@@ -280,18 +287,12 @@
               "headline": "Constellation Energy (CEG) Stock May Look Reasonable After Fresh Nuclear Growth News",
               "source": "Yahoo",
               "url": "https://finnhub.io/api/news?id=426de6f2bd33eb819895cf987015c155adc4f2f3eef3b4ab21a28113fbbdcc85"
-            },
-            {
-              "datetime": 1797366970,
-              "headline": "Constellation Energy Is Down 36% in 2026 Despite a 66% Earnings Jump: Sell, or Load Up?",
-              "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=df8cee2a1b6001c4fc2ecc5395b7670df823e9912fef2fd7caafc246e1cacadf"
             }
           ],
-          "major_company_headline": "Corning Stock Has The Bull Case Changed After Fiber Demand Surged",
-          "news_count_24h": 6,
+          "major_company_headline": "FT: This Hybrid Bond/Utility Fund Will Likely Struggle In The Near Term",
+          "news_count_24h": 7,
           "news_count_72h": 20,
-          "news_risk_score": 58.0,
+          "news_risk_score": 66.0,
           "news_sentiment": "positive"
         },
         "price_trend": {
@@ -345,69 +346,69 @@
         "forecast_price_table": {
           "10d": {
             "confidence_level": "low",
-            "expected_price": 248.53,
-            "expected_return": -0.0138,
-            "lower_confidence_price": 231.55,
-            "primary_scenario_price": 240.54,
-            "probability_of_reaching_primary_price": 0.2437,
+            "expected_price": 248.3,
+            "expected_return": -0.0147,
+            "lower_confidence_price": 231.33,
+            "primary_scenario_price": 242.18,
+            "probability_of_reaching_primary_price": 0.251,
             "risk_scenario_price": 246.54,
-            "secondary_scenario_price": 242.18,
-            "upper_confidence_price": 265.5
+            "secondary_scenario_price": 240.54,
+            "upper_confidence_price": 265.28
           },
           "1d": {
             "confidence_level": "low",
-            "expected_price": 251.5,
-            "expected_return": -0.002,
-            "lower_confidence_price": 246.13,
-            "primary_scenario_price": 249.82,
-            "probability_of_reaching_primary_price": 0.2437,
+            "expected_price": 251.46,
+            "expected_return": -0.0021,
+            "lower_confidence_price": 246.09,
+            "primary_scenario_price": 251.13,
+            "probability_of_reaching_primary_price": 0.251,
             "risk_scenario_price": 250.69,
-            "secondary_scenario_price": 251.13,
-            "upper_confidence_price": 256.87
+            "secondary_scenario_price": 249.82,
+            "upper_confidence_price": 256.83
           },
           "20d": {
             "confidence_level": "low",
-            "expected_price": 248.13,
-            "expected_return": -0.0154,
-            "lower_confidence_price": 224.12,
-            "primary_scenario_price": 236.94,
-            "probability_of_reaching_primary_price": 0.2437,
+            "expected_price": 247.87,
+            "expected_return": -0.0164,
+            "lower_confidence_price": 223.86,
+            "primary_scenario_price": 240.54,
+            "probability_of_reaching_primary_price": 0.251,
             "risk_scenario_price": 246.0,
-            "secondary_scenario_price": 240.54,
-            "upper_confidence_price": 272.13
+            "secondary_scenario_price": 236.94,
+            "upper_confidence_price": 271.87
           },
           "3d": {
             "confidence_level": "low",
-            "expected_price": 250.62,
-            "expected_return": -0.0055,
-            "lower_confidence_price": 241.32,
-            "primary_scenario_price": 246.76,
-            "probability_of_reaching_primary_price": 0.2437,
+            "expected_price": 250.5,
+            "expected_return": -0.0059,
+            "lower_confidence_price": 241.21,
+            "primary_scenario_price": 248.94,
+            "probability_of_reaching_primary_price": 0.251,
             "risk_scenario_price": 248.73,
-            "secondary_scenario_price": 248.94,
-            "upper_confidence_price": 259.91
+            "secondary_scenario_price": 246.76,
+            "upper_confidence_price": 259.8
           },
           "5d": {
             "confidence_level": "low",
-            "expected_price": 249.75,
-            "expected_return": -0.0089,
-            "lower_confidence_price": 237.75,
-            "primary_scenario_price": 244.14,
-            "probability_of_reaching_primary_price": 0.2437,
+            "expected_price": 249.59,
+            "expected_return": -0.0096,
+            "lower_confidence_price": 237.59,
+            "primary_scenario_price": 246.33,
+            "probability_of_reaching_primary_price": 0.251,
             "risk_scenario_price": 247.64,
-            "secondary_scenario_price": 246.33,
-            "upper_confidence_price": 261.76
+            "secondary_scenario_price": 244.14,
+            "upper_confidence_price": 261.59
           },
           "60d": {
             "confidence_level": "low",
-            "expected_price": 248.36,
-            "expected_return": -0.0144,
-            "lower_confidence_price": 206.78,
-            "primary_scenario_price": 233.45,
-            "probability_of_reaching_primary_price": 0.2437,
+            "expected_price": 248.1,
+            "expected_return": -0.0155,
+            "lower_confidence_price": 206.52,
+            "primary_scenario_price": 239.45,
+            "probability_of_reaching_primary_price": 0.251,
             "risk_scenario_price": 247.09,
-            "secondary_scenario_price": 239.45,
-            "upper_confidence_price": 289.94
+            "secondary_scenario_price": 233.45,
+            "upper_confidence_price": 289.68
           }
         },
         "trigger_levels": {
@@ -739,43 +740,43 @@
         "all_scenarios": [
           {
             "confidence": "low",
-            "label": "个股下跌延续",
-            "probability": 0.2437,
-            "reason": "价格低于关键均线、相对弱势或大盘 risk-off 时，下跌延续权重上升。",
-            "scenario": "stock_downside_continuation"
-          },
-          {
-            "confidence": "low",
             "label": "个股失败反抽",
-            "probability": 0.2427,
+            "probability": 0.251,
             "reason": "反抽缺乏成交量/相对强弱确认或大盘风险上升时，失败反抽权重上升。",
             "scenario": "stock_failed_bounce"
           },
           {
             "confidence": "low",
+            "label": "个股下跌延续",
+            "probability": 0.2284,
+            "reason": "价格低于关键均线、相对弱势或大盘 risk-off 时，下跌延续权重上升。",
+            "scenario": "stock_downside_continuation"
+          },
+          {
+            "confidence": "low",
+            "label": "个股事件风险",
+            "probability": 0.155,
+            "reason": "个股新闻、财报、估值或期权数据缺失时，事件风险保持为独立风险路径。",
+            "scenario": "stock_event_risk"
+          },
+          {
+            "confidence": "low",
             "label": "个股震荡",
-            "probability": 0.1507,
+            "probability": 0.1412,
             "reason": "信号分歧较大时，震荡路径权重上升。",
             "scenario": "stock_sideways"
           },
           {
             "confidence": "low",
             "label": "个股反抽",
-            "probability": 0.1308,
+            "probability": 0.1226,
             "reason": "结合回撤、成交量和大盘背景，短中期反抽权重较高；当前市场背景为 risk_off_pressure。",
             "scenario": "stock_bounce"
           },
           {
             "confidence": "low",
-            "label": "个股事件风险",
-            "probability": 0.1236,
-            "reason": "个股新闻、财报、估值或期权数据缺失时，事件风险保持为独立风险路径。",
-            "scenario": "stock_event_risk"
-          },
-          {
-            "confidence": "low",
             "label": "个股趋势修复",
-            "probability": 0.1085,
+            "probability": 0.1017,
             "reason": "相对强弱和中期趋势修复信号较强时，该路径上升。",
             "scenario": "stock_trend_repair"
           }
@@ -783,30 +784,31 @@
         "close_call": true,
         "conflicting_signals": [
           "大盘背景对个股路径形成压力。",
-          "价格仍在 50d 均线下方。"
+          "价格仍在 50d 均线下方。",
+          "公司新闻或财报事件风险较高。"
         ],
         "primary": {
           "confidence": "low",
-          "label": "个股下跌延续",
-          "probability": 0.2437,
-          "reason": "价格低于关键均线、相对弱势或大盘 risk-off 时，下跌延续权重上升。",
-          "scenario": "stock_downside_continuation"
+          "label": "个股失败反抽",
+          "probability": 0.251,
+          "reason": "反抽缺乏成交量/相对强弱确认或大盘风险上升时，失败反抽权重上升。",
+          "scenario": "stock_failed_bounce"
         },
-        "probability_gap": 0.0009,
+        "probability_gap": 0.0226,
         "ranking_note": "Stock scenario probabilities follow market -> sector -> stock hierarchy. Market risk sets confidence, sector/industry filters the setup, and stock evidence decides the final path. They are not validated alpha and not execution advice.",
         "risk": {
           "confidence": "low",
           "label": "个股事件风险",
-          "probability": 0.1236,
+          "probability": 0.155,
           "reason": "个股新闻、财报、估值或期权数据缺失时，事件风险保持为独立风险路径。",
           "scenario": "stock_event_risk"
         },
         "secondary": {
           "confidence": "low",
-          "label": "个股失败反抽",
-          "probability": 0.2427,
-          "reason": "反抽缺乏成交量/相对强弱确认或大盘风险上升时，失败反抽权重上升。",
-          "scenario": "stock_failed_bounce"
+          "label": "个股下跌延续",
+          "probability": 0.2284,
+          "reason": "价格低于关键均线、相对弱势或大盘 risk-off 时，下跌延续权重上升。",
+          "scenario": "stock_downside_continuation"
         },
         "supporting_signals": [
           "价格站在 20d 均线上方。",
@@ -1065,12 +1067,12 @@
           null,
           null,
           252.0,
-          251.5,
-          250.62,
-          249.75,
-          248.53,
-          248.13,
-          248.36
+          251.46,
+          250.5,
+          249.59,
+          248.3,
+          247.87,
+          248.1
         ],
         "historical_price": [
           259.32,
@@ -1203,24 +1205,24 @@
         "path_ranking": {
           "primary": {
             "confidence": "low",
-            "label": "个股下跌延续",
-            "probability": 0.2437,
-            "reason": "价格低于关键均线、相对弱势或大盘 risk-off 时，下跌延续权重上升。",
-            "scenario": "stock_downside_continuation"
+            "label": "个股失败反抽",
+            "probability": 0.251,
+            "reason": "反抽缺乏成交量/相对强弱确认或大盘风险上升时，失败反抽权重上升。",
+            "scenario": "stock_failed_bounce"
           },
           "risk": {
             "confidence": "low",
             "label": "个股事件风险",
-            "probability": 0.1236,
+            "probability": 0.155,
             "reason": "个股新闻、财报、估值或期权数据缺失时，事件风险保持为独立风险路径。",
             "scenario": "stock_event_risk"
           },
           "secondary": {
             "confidence": "low",
-            "label": "个股失败反抽",
-            "probability": 0.2427,
-            "reason": "反抽缺乏成交量/相对强弱确认或大盘风险上升时，失败反抽权重上升。",
-            "scenario": "stock_failed_bounce"
+            "label": "个股下跌延续",
+            "probability": 0.2284,
+            "reason": "价格低于关键均线、相对弱势或大盘 risk-off 时，下跌延续权重上升。",
+            "scenario": "stock_downside_continuation"
           }
         },
         "primary_path": [
@@ -1344,12 +1346,12 @@
           null,
           null,
           252.0,
-          249.82,
-          246.76,
-          244.14,
+          251.13,
+          248.94,
+          246.33,
+          242.18,
           240.54,
-          236.94,
-          233.45
+          239.45
         ],
         "risk_path": [
           null,
@@ -1600,12 +1602,12 @@
           null,
           null,
           252.0,
-          251.13,
-          248.94,
-          246.33,
-          242.18,
+          249.82,
+          246.76,
+          244.14,
           240.54,
-          239.45
+          236.94,
+          233.45
         ]
       },
       "stock_alerts": {
@@ -1613,7 +1615,7 @@
           {
             "affected_ticker": "CEG",
             "alert_level": "NO_ALERT",
-            "alert_score": 27.81,
+            "alert_score": 27.84,
             "alert_type": "Stock Failed Bounce Risk",
             "confirmation_needed": [
               "价格无法站上确认价",
@@ -1671,7 +1673,7 @@
           {
             "affected_ticker": "CEG",
             "alert_level": "NO_ALERT",
-            "alert_score": 19.91,
+            "alert_score": 19.0,
             "alert_type": "Stock Breakdown Warning",
             "confirmation_needed": [
               "跌破 breakdown level",
@@ -1729,7 +1731,64 @@
           {
             "affected_ticker": "CEG",
             "alert_level": "NO_ALERT",
-            "alert_score": 7.19,
+            "alert_score": 8.53,
+            "alert_type": "Earnings/Event Risk",
+            "confirmation_needed": [
+              "接入真实公司新闻/财报日期",
+              "价格反应确认"
+            ],
+            "invalidation_conditions": [
+              "事件风险消退且价格结构确认"
+            ],
+            "not_trading_advice": true,
+            "one_line_reason": "公司新闻、财报或个股期权信息缺失时，事件风险保持独立预警。",
+            "related_price_levels": {
+              "breakdown_level": {
+                "confidence": "low",
+                "distance_pct": -0.1054,
+                "meaning": "跌破该价位说明个股跌破结构风险上升",
+                "not_trading_instruction": true,
+                "price": 225.43,
+                "source": "recent_low + risk_activation"
+              },
+              "breakout_level": {
+                "confidence": "low",
+                "distance_pct": 0.0774,
+                "meaning": "突破该价位说明个股突破情景需要重新评估",
+                "not_trading_instruction": true,
+                "price": 271.5,
+                "source": "recent_high + primary_confirmation"
+              },
+              "primary_confirmation_level": {
+                "confidence": "low",
+                "distance_pct": 0.0774,
+                "meaning": "站上该价位说明个股主路径正在兑现",
+                "not_trading_instruction": true,
+                "price": 271.5,
+                "source": "price_structure + scenario_path"
+              },
+              "primary_invalidation_level": {
+                "confidence": "low",
+                "distance_pct": -0.1054,
+                "meaning": "跌破该价位说明个股主路径失效概率上升",
+                "not_trading_instruction": true,
+                "price": 225.43,
+                "source": "recent_low + volatility_band"
+              },
+              "risk_scenario_activation_level": {
+                "confidence": "low",
+                "distance_pct": -0.1054,
+                "meaning": "跌破该价位说明个股风险路径权重上升",
+                "not_trading_instruction": true,
+                "price": 225.43,
+                "source": "volatility_band"
+              }
+            }
+          },
+          {
+            "affected_ticker": "CEG",
+            "alert_level": "NO_ALERT",
+            "alert_score": 6.74,
             "alert_type": "Stock Bounce Setup",
             "confirmation_needed": [
               "价格站上主路径确认价",
@@ -1789,64 +1848,7 @@
           {
             "affected_ticker": "CEG",
             "alert_level": "NO_ALERT",
-            "alert_score": 6.8,
-            "alert_type": "Earnings/Event Risk",
-            "confirmation_needed": [
-              "接入真实公司新闻/财报日期",
-              "价格反应确认"
-            ],
-            "invalidation_conditions": [
-              "事件风险消退且价格结构确认"
-            ],
-            "not_trading_advice": true,
-            "one_line_reason": "公司新闻、财报或个股期权信息缺失时，事件风险保持独立预警。",
-            "related_price_levels": {
-              "breakdown_level": {
-                "confidence": "low",
-                "distance_pct": -0.1054,
-                "meaning": "跌破该价位说明个股跌破结构风险上升",
-                "not_trading_instruction": true,
-                "price": 225.43,
-                "source": "recent_low + risk_activation"
-              },
-              "breakout_level": {
-                "confidence": "low",
-                "distance_pct": 0.0774,
-                "meaning": "突破该价位说明个股突破情景需要重新评估",
-                "not_trading_instruction": true,
-                "price": 271.5,
-                "source": "recent_high + primary_confirmation"
-              },
-              "primary_confirmation_level": {
-                "confidence": "low",
-                "distance_pct": 0.0774,
-                "meaning": "站上该价位说明个股主路径正在兑现",
-                "not_trading_instruction": true,
-                "price": 271.5,
-                "source": "price_structure + scenario_path"
-              },
-              "primary_invalidation_level": {
-                "confidence": "low",
-                "distance_pct": -0.1054,
-                "meaning": "跌破该价位说明个股主路径失效概率上升",
-                "not_trading_instruction": true,
-                "price": 225.43,
-                "source": "recent_low + volatility_band"
-              },
-              "risk_scenario_activation_level": {
-                "confidence": "low",
-                "distance_pct": -0.1054,
-                "meaning": "跌破该价位说明个股风险路径权重上升",
-                "not_trading_instruction": true,
-                "price": 225.43,
-                "source": "volatility_band"
-              }
-            }
-          },
-          {
-            "affected_ticker": "CEG",
-            "alert_level": "NO_ALERT",
-            "alert_score": 5.42,
+            "alert_score": 5.08,
             "alert_type": "Stock Breakout Watch",
             "confirmation_needed": [
               "站上 breakout level",
@@ -2078,7 +2080,7 @@
         "strongest_alert": {
           "affected_ticker": "CEG",
           "alert_level": "NO_ALERT",
-          "alert_score": 27.81,
+          "alert_score": 27.84,
           "alert_type": "Stock Failed Bounce Risk",
           "confirmation_needed": [
             "价格无法站上确认价",
@@ -2139,7 +2141,7 @@
         "components": {
           "catalyst": {
             "evidence": [
-              "公司新闻已接入: Corning Stock Has The Bull Case Changed After Fiber Demand Surged",
+              "公司新闻已接入: FT: This Hybrid Bond/Utility Fund Will Likely Struggle In The Near Term",
               "新闻情绪偏正",
               "增长数据具备 EPS 上修叙事基础"
             ],
@@ -2226,13 +2228,13 @@
         "expected_alpha": {
           "benchmark": "SPY",
           "downside_risk_60d": 0.1645,
-          "expected_return_20d": -0.0154,
-          "expected_return_60d": -0.0144,
+          "expected_return_20d": -0.0164,
+          "expected_return_60d": -0.0155,
           "max_drawdown_risk_20d": 0.0953,
           "max_drawdown_risk_60d": 0.1645,
-          "outperformance_probability_20d": 0.5037,
-          "risk_reward_ratio": 0.5,
-          "upside_potential_60d": 0.0829
+          "outperformance_probability_20d": 0.4837,
+          "risk_reward_ratio": 0.47,
+          "upside_potential_60d": 0.0777
         },
         "forecast_grade": "weak_or_no_alpha_edge",
         "missing_data": [
@@ -2243,16 +2245,17 @@
         "purpose": "Estimate whether the stock has positive expectation-gap alpha versus its benchmark over 20d/60d horizons.",
         "risk_penalty": {
           "max_points": 30,
-          "points": 11.5,
+          "points": 16.5,
           "reasons": [
             "价格低于 200d 均线",
             "大盘风险背景压制",
+            "财报/事件风险偏高",
             "关键个股数据缺失：single_stock_options"
           ]
         },
         "thesis": {
           "capital_confirmation": "资金确认不足或仍需观察",
-          "catalyst": "Corning Stock Has The Bull Case Changed After Fiber Demand Surged",
+          "catalyst": "FT: This Hybrid Bond/Utility Fund Will Likely Struggle In The Near Term",
           "expectation_gap": [
             "收入增长较强，具备正向预期差基础",
             "EPS 增长较强，可能支持盈利上修叙事"
@@ -2267,21 +2270,22 @@
             "价格低于 200d 均线"
           ],
           "main_logic": "电力/核能/能源基础设施逻辑：政策与订单催化、盈利兑现能力、利率敏感度和资金确认。",
-          "primary_path": "stock_downside_continuation",
+          "primary_path": "stock_failed_bounce",
           "valuation_repricing": "估值扩张证据不足或存在压力"
         },
-        "total_score": 33.0,
+        "total_score": 28.0,
         "validation_status": "not_yet_validated",
         "version": "stock_alpha_score_v1"
       },
       "stock_confluence": {
         "conflicting_evidence": [
           "大盘风险背景压低个股置信度",
+          "公司新闻或财报事件风险上升",
           "个股 Alpha 评分已接入",
           "主路径和第二路径差距较小"
         ],
         "confluence_level": "weak",
-        "dominant_path": "stock_downside_continuation",
+        "dominant_path": "stock_failed_bounce",
         "hierarchy": {
           "market": "risk_background",
           "sector": "filter",
@@ -2294,8 +2298,8 @@
         "module_scores": {
           "alpha_quality": {
             "evidence": "个股 Alpha 评分已接入",
-            "reason": "score=33.0; grade=weak_or_no_alpha_edge; benchmark=SPY",
-            "score": 33.0,
+            "reason": "score=28.0; grade=weak_or_no_alpha_edge; benchmark=SPY",
+            "score": 28.0,
             "status": "conflicting"
           },
           "fundamentals_earnings": {
@@ -2317,10 +2321,10 @@
             "status": "conflicting"
           },
           "news_event": {
-            "evidence": "近期公司新闻偏支持",
-            "reason": "Corning Stock Has The Bull Case Changed After Fiber Demand Surged",
-            "score": 72,
-            "status": "supportive"
+            "evidence": "公司新闻或财报事件风险上升",
+            "reason": "risk_score=66.0; earnings_date=None",
+            "score": 71.12,
+            "status": "conflicting"
           },
           "options_volatility": {
             "evidence": "个股期权/隐含波动率未完整接入",
@@ -2330,7 +2334,7 @@
           },
           "price_structure": {
             "evidence": "价格结构中性",
-            "reason": "尚未形成清晰突破或跌破；主路径概率不够集中",
+            "reason": "尚未形成清晰突破或跌破",
             "score": 57.69,
             "status": "neutral"
           },
@@ -2354,10 +2358,9 @@
           }
         },
         "requires_multi_source_confirmation": true,
-        "stock_confluence_score": 41.29,
+        "stock_confluence_score": 40.77,
         "summary": "个股强判断必须先通过大盘风险背景，再通过板块/行业过滤，最后才看个股价格、成交量、相对强弱、波动率、新闻/事件和历史相似共振。",
         "supporting_evidence": [
-          "近期公司新闻偏支持",
           "基础财务指标偏支持"
         ],
         "validation_status": "not_yet_validated"
@@ -2437,59 +2440,59 @@
           "event_risk_flag": "high",
           "headlines": [
             {
-              "datetime": 1797472504,
-              "headline": "Dow Jones Futures Rise With Micron Earnings, Lutnick Testimony Due; Seven New Buys",
+              "datetime": 1797486602,
+              "headline": "Prediction: This Will Be the Worst-Performing Magnificent Seven Stock in 2027",
               "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=f0b663bbfbd68fb6479356b8b23cf0f435b5903b1ef60517c6ccd9b3f9298697"
+              "url": "https://finnhub.io/api/news?id=3b8bee79470e52ce84a7caeb98f4189b97ee8ea47108553a62e3619525094cd2"
             },
             {
-              "datetime": 1797471481,
-              "headline": "Nvidia Is Down Nearly 50% From Its High. History Says a $10,000 Investment Made Now Could Be Worth This Much by 2027.",
+              "datetime": 1797486320,
+              "headline": "Anthropic in talks to buy $17 bln Nvidia chips- Bloomberg",
               "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=1c49e69a25a06ebe79033f7aff03411fb229d1315d36dcd4381dad2ff467cbc1"
+              "url": "https://finnhub.io/api/news?id=b67604f47f97e1df96509ca3818a42484fd319d86f3a5df973f5b5d71da33633"
             },
             {
-              "datetime": 1797470402,
-              "headline": "Democrats Will Officially Retake the House and Senate in Less Than 3 Weeks. Here's What History Says the Stock Market Will Do in 2027.",
+              "datetime": 1797484802,
+              "headline": "The Big Short's Michael Burry Just Went Long Nvidia. Should You Buy the AI Stock Now?",
               "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=de21f6a33bd972e527fc4f835382c7e4164cd347ed4566ac721d46827710f847"
+              "url": "https://finnhub.io/api/news?id=036ea2355046bfba2d1c351e1230192fcf098dbd017cea231f84328e94197145"
             },
             {
-              "datetime": 1797470402,
-              "headline": "4 Financial Stocks to Buy That Are Up More Than 10% Since the Stock Market Peaked in October",
+              "datetime": 1797483002,
+              "headline": "Nvidia Stock Has Dropped 48%. Is it Time to Buy?",
               "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=10d5f2d8ea821edeeda5bc52368470fd45c5d9083f04b771b182639f7ce93258"
+              "url": "https://finnhub.io/api/news?id=cef3109cfb2204ffe565c87e37ed1c38b50bb6bb8c35022a0d06ec8748a5985f"
             },
             {
-              "datetime": 1797469955,
-              "headline": "Why Commerce Secretary Howard Lutnick is central to the Nvidia scandal",
+              "datetime": 1797482466,
+              "headline": "SanDisk (SNDK) Is Turning Heads Again. Here’s Why",
               "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=1d4208098733ba9d63d86e9cdbc3d7411b1a4380088ea84451362b42cbb4b2cb"
+              "url": "https://finnhub.io/api/news?id=3cc318bb6c1fcddb944a043bbf35475a7e09c3cc1f80ab8201af12e86d8ffed4"
             },
             {
-              "datetime": 1797467659,
-              "headline": "S&P 500, Nasdaq Futures Gain Amid Uptick In Chipmaker Stocks — META, ANT, NVDA, AVGO In Focus",
+              "datetime": 1797481804,
+              "headline": "EXCLUSIVE: China's AI Chips Are 2 Years Behind Nvidia, but Its Models Trail the US by Just 2-4 Months: Counterpoint",
               "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=886ec86d247d19f372a45f5001a603efac6e90b850cfcfbc2d81abd56f3b779b"
+              "url": "https://finnhub.io/api/news?id=1ac63a38fcecdad2a335e30068af0fec767ee5302c985570ae7e4b4f0645aab9"
             },
             {
-              "datetime": 1797466802,
-              "headline": "The Stock Market Is Doing Something for Only the 3rd Time in 155 Years, and History Says It's Clear What Comes Next for Stocks",
+              "datetime": 1797481529,
+              "headline": "Cerebras (CBRS) Shares Take Off 17% as Analyst Goes Bullish",
               "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=2e349c61f82e435d14eb4ec77174e2ccd6122bb77a52d20e915eeedb1944f956"
+              "url": "https://finnhub.io/api/news?id=9b6acee3c976f423cb402ee12a567c3d52857de69fcdd95cf982997b0021e25e"
             },
             {
-              "datetime": 1797466069,
-              "headline": "The S&P 500 Is Fighting to Stay Positive for 2026 and Joe Terranova Sees One Source of Selling Pressure Fading",
+              "datetime": 1797480511,
+              "headline": "NVDA Stock Rises Overnight: Scott Bessent Signals Potential China Chip Export Flexibility As New Generations Emerge",
               "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=8e54585b004e5cd9821fa32555dc2098315b67ac87339095a55b98e1bf13262d"
+              "url": "https://finnhub.io/api/news?id=7fb851973a101063864e26094a84ec3a9361cb4d8d9ea102ae498d5b0d639bae"
             }
           ],
-          "major_company_headline": "Dow Jones Futures Rise With Micron Earnings, Lutnick Testimony Due; Seven New Buys",
+          "major_company_headline": "Prediction: This Will Be the Worst-Performing Magnificent Seven Stock in 2027",
           "news_count_24h": 20,
           "news_count_72h": 20,
           "news_risk_score": 100.0,
-          "news_sentiment": "positive"
+          "news_sentiment": "negative"
         },
         "price_trend": {
           "close": 123.27999877929688,
@@ -3020,7 +3023,6 @@
           "scenario": "stock_failed_bounce"
         },
         "supporting_signals": [
-          "近期公司新闻偏正面。",
           "基础财务指标已接入且收入增长为正。"
         ]
       },
@@ -4349,16 +4351,15 @@
         "components": {
           "catalyst": {
             "evidence": [
-              "公司新闻已接入: Dow Jones Futures Rise With Micron Earnings, Lutnick Testimony Due; Seven New Buys",
-              "新闻情绪偏正",
+              "公司新闻已接入: Prediction: This Will Be the Worst-Performing Magnificent Seven Stock in 2027",
               "增长数据具备 EPS 上修叙事基础"
             ],
             "max_points": 10,
             "missing_fields": [],
             "name": "catalyst",
-            "points": 8.0,
-            "score_pct": 80.0,
-            "status": "supportive"
+            "points": 6.0,
+            "score_pct": 60.0,
+            "status": "neutral"
           },
           "flow": {
             "evidence": [
@@ -4440,7 +4441,7 @@
           "expected_return_60d": -0.0268,
           "max_drawdown_risk_20d": 0.2531,
           "max_drawdown_risk_60d": 0.4847,
-          "outperformance_probability_20d": 0.3503,
+          "outperformance_probability_20d": 0.3423,
           "risk_reward_ratio": 0.22,
           "upside_potential_60d": 0.1081
         },
@@ -4463,7 +4464,7 @@
         },
         "thesis": {
           "capital_confirmation": "资金确认不足或仍需观察",
-          "catalyst": "Dow Jones Futures Rise With Micron Earnings, Lutnick Testimony Due; Seven New Buys",
+          "catalyst": "Prediction: This Will Be the Worst-Performing Magnificent Seven Stock in 2027",
           "expectation_gap": [
             "收入增长较强，具备正向预期差基础",
             "EPS 增长较强，可能支持盈利上修叙事"
@@ -4481,7 +4482,7 @@
           "primary_path": "stock_downside_continuation",
           "valuation_repricing": "估值扩张证据不足或存在压力"
         },
-        "total_score": 28.5,
+        "total_score": 26.5,
         "validation_status": "not_yet_validated",
         "version": "stock_alpha_score_v1"
       },
@@ -4507,8 +4508,8 @@
         "module_scores": {
           "alpha_quality": {
             "evidence": "个股 Alpha 评分已接入",
-            "reason": "score=28.5; grade=weak_or_no_alpha_edge; benchmark=QQQ",
-            "score": 28.5,
+            "reason": "score=26.5; grade=weak_or_no_alpha_edge; benchmark=QQQ",
+            "score": 26.5,
             "status": "conflicting"
           },
           "fundamentals_earnings": {
@@ -4567,7 +4568,7 @@
           }
         },
         "requires_multi_source_confirmation": true,
-        "stock_confluence_score": 44.78,
+        "stock_confluence_score": 44.6,
         "summary": "个股强判断必须先通过大盘风险背景，再通过板块/行业过滤，最后才看个股价格、成交量、相对强弱、波动率、新闻/事件和历史相似共振。",
         "supporting_evidence": [
           "基础财务指标偏支持"
@@ -4575,7 +4576,6 @@
         "validation_status": "not_yet_validated"
       },
       "supporting_signals": [
-        "近期公司新闻偏正面。",
         "基础财务指标已接入且收入增长为正。"
       ],
       "symbol": "NVDA",
@@ -4697,7 +4697,7 @@
             }
           ],
           "major_company_headline": "Oklo Is Down 74% This Year, and Rothschild Now Rates It a Sell With a $12 Target. What Will It Take to Get OKLO Stock Back to $23?",
-          "news_count_24h": 11,
+          "news_count_24h": 9,
           "news_count_72h": 20,
           "news_risk_score": 100.0,
           "news_sentiment": "neutral"
@@ -6207,7 +6207,7 @@
           {
             "affected_ticker": "SMR",
             "alert_level": "NO_ALERT",
-            "alert_score": 7.76,
+            "alert_score": 7.75,
             "alert_type": "Stock Bounce Setup",
             "confirmation_needed": [
               "价格站上主路径确认价",
@@ -6705,7 +6705,7 @@
           "基础财务指标偏弱",
           "个股 Alpha 评分已接入"
         ],
-        "confluence_level": "mixed",
+        "confluence_level": "weak",
         "dominant_path": "stock_downside_continuation",
         "hierarchy": {
           "market": "risk_background",
@@ -6744,7 +6744,7 @@
           "news_event": {
             "evidence": "公司新闻或财报事件风险上升",
             "reason": "risk_score=100.0; earnings_date=None",
-            "score": 81.0,
+            "score": 73.0,
             "status": "conflicting"
           },
           "options_volatility": {
@@ -6779,7 +6779,7 @@
           }
         },
         "requires_multi_source_confirmation": true,
-        "stock_confluence_score": 45.02,
+        "stock_confluence_score": 44.44,
         "summary": "个股强判断必须先通过大盘风险背景，再通过板块/行业过滤，最后才看个股价格、成交量、相对强弱、波动率、新闻/事件和历史相似共振。",
         "supporting_evidence": [
           "历史相似结构支持主路径",
@@ -6860,10 +6860,40 @@
           "event_risk_flag": "high",
           "headlines": [
             {
+              "datetime": 1797486602,
+              "headline": "Prediction: This Will Be the Worst-Performing Magnificent Seven Stock in 2027",
+              "source": "Yahoo",
+              "url": "https://finnhub.io/api/news?id=3b8bee79470e52ce84a7caeb98f4189b97ee8ea47108553a62e3619525094cd2"
+            },
+            {
+              "datetime": 1797480000,
+              "headline": "Coinbase takes on Wall Street with stock perpetuals",
+              "source": "Yahoo",
+              "url": "https://finnhub.io/api/news?id=94873ea3a30479e1000677b3916359f31549df1f047f3acbd223c9472c559d73"
+            },
+            {
+              "datetime": 1797477858,
+              "headline": "Tesla Shareholders Allege Musk Diverted $500 Million of Nvidia Chips to X and xAI. Now SpaceX Has an AI Unit That Brought In $7.56 Billion in the Third Quarter",
+              "source": "Yahoo",
+              "url": "https://finnhub.io/api/news?id=bf99ecc35a76547cd002a6d266a3e5e00645ffbc0e40deb014a74007e4ddaae0"
+            },
+            {
               "datetime": 1797472504,
               "headline": "Dow Jones Futures Rise With Micron Earnings, Lutnick Testimony Due; Seven New Buys",
               "source": "Yahoo",
               "url": "https://finnhub.io/api/news?id=f0b663bbfbd68fb6479356b8b23cf0f435b5903b1ef60517c6ccd9b3f9298697"
+            },
+            {
+              "datetime": 1797472300,
+              "headline": "Jim Cramer Is ‘Delighted’ for SpaceX Holders That the Tesla Deal Died",
+              "source": "Yahoo",
+              "url": "https://finnhub.io/api/news?id=5bcfe3c4e547d44443d010d00108cb0ec97c7ab60226f91aa3200121adb3ca3a"
+            },
+            {
+              "datetime": 1797472140,
+              "headline": "Elon Musk Went All In on Nvidia, But Now SpaceX Is Reportedly Developing an AI Chip With Broadcom",
+              "source": "Yahoo",
+              "url": "https://finnhub.io/api/news?id=4b1d7db32c5d1fee91efce56819d5c5df1642dc47ef8342c310e0fcd2e068743"
             },
             {
               "datetime": 1797465780,
@@ -6876,43 +6906,13 @@
               "headline": "Did Robotaxi Competition Just Shift Uber Stock's Investment Narrative?",
               "source": "Yahoo",
               "url": "https://finnhub.io/api/news?id=dcf21812d4a84c8a0f1a57127591d18cdcff9964080b9a670b4d8ea53fa8104b"
-            },
-            {
-              "datetime": 1797461400,
-              "headline": "SpaceX Is Developing AI Chips With Broadcom, Report Says. The Risk for Nvidia.",
-              "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=ac5d00981b99545fa2745672495d1a957389b183a18b375e3f0aebe8b3b70447"
-            },
-            {
-              "datetime": 1797460391,
-              "headline": "SpaceX partners with Broadcom to develop custom AI chip, Reuters reports",
-              "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=0bd672a8e5ba4434212e0ebeb4cc527ee842b7f400b542204a5665a2d6f3fa51"
-            },
-            {
-              "datetime": 1797460249,
-              "headline": "Tesla kicks off regulatory push to bring robotaxi service to California",
-              "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=e7fbbdb0399d9c88e95449560cecf3e165573734d3771787743cb78bf7bf5dbf"
-            },
-            {
-              "datetime": 1797458313,
-              "headline": "Musk Admits “Traffic Will Get Much Worse With Autonomous Vehicles.” Tesla’s Robotaxi Collects on Every Extra Mile",
-              "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=00a3708de82200d091d91af0d70a9bf10a7c2196362a1bc359bc4c963853bc4f"
-            },
-            {
-              "datetime": 1797457052,
-              "headline": "Dow Jones Futures: AI Leads Market Bounce With Micron Earnings, Lutnick Testimony Due; Tesla's Big California Move",
-              "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=4b77542442d78a689a3a96e5246141890e74fdecb0a66ffcd2a6dd10d29c96e5"
             }
           ],
-          "major_company_headline": "Dow Jones Futures Rise With Micron Earnings, Lutnick Testimony Due; Seven New Buys",
+          "major_company_headline": "Prediction: This Will Be the Worst-Performing Magnificent Seven Stock in 2027",
           "news_count_24h": 20,
           "news_count_72h": 20,
           "news_risk_score": 100.0,
-          "news_sentiment": "positive"
+          "news_sentiment": "neutral"
         },
         "price_trend": {
           "close": 363.55999755859375,
@@ -7435,7 +7435,6 @@
           "scenario": "stock_downside_continuation"
         },
         "supporting_signals": [
-          "近期公司新闻偏正面。",
           "基础财务指标已接入且收入增长为正。"
         ]
       },
@@ -8764,15 +8763,14 @@
         "components": {
           "catalyst": {
             "evidence": [
-              "公司新闻已接入: Dow Jones Futures Rise With Micron Earnings, Lutnick Testimony Due; Seven New Buys",
-              "新闻情绪偏正"
+              "公司新闻已接入: Prediction: This Will Be the Worst-Performing Magnificent Seven Stock in 2027"
             ],
             "max_points": 10,
             "missing_fields": [],
             "name": "catalyst",
-            "points": 6.0,
-            "score_pct": 60.0,
-            "status": "neutral"
+            "points": 4.0,
+            "score_pct": 40.0,
+            "status": "weak"
           },
           "flow": {
             "evidence": [
@@ -8878,7 +8876,7 @@
         },
         "thesis": {
           "capital_confirmation": "资金确认不足或仍需观察",
-          "catalyst": "Dow Jones Futures Rise With Micron Earnings, Lutnick Testimony Due; Seven New Buys",
+          "catalyst": "Prediction: This Will Be the Worst-Performing Magnificent Seven Stock in 2027",
           "expectation_gap": [
             "暂未看到明确正向预期差证据"
           ],
@@ -8988,7 +8986,6 @@
         "validation_status": "not_yet_validated"
       },
       "supporting_signals": [
-        "近期公司新闻偏正面。",
         "基础财务指标已接入且收入增长为正。"
       ],
       "symbol": "TSLA",
@@ -9011,7 +9008,7 @@
       "top_candidate": "CEG",
       "validation_status": "not_yet_validated"
     },
-    "generated_at": "2026-12-17T03:13:54.265337+00:00",
+    "generated_at": "2026-12-17T07:23:22.848857+00:00",
     "model_version": "stock_baseline_v1",
     "notes": [
       "This radar ranks next-day high-elasticity forecast candidates, not trade recommendations.",
@@ -9021,19 +9018,19 @@
     "top_candidates": [
       {
         "alpha_fields": {
-          "alpha_score": 33.0,
-          "expected_return_60d": -0.0144,
+          "alpha_score": 28.0,
+          "expected_return_60d": -0.0155,
           "forecast_grade": "weak_or_no_alpha_edge",
           "main_logic": "电力/核能/能源基础设施逻辑：政策与订单催化、盈利兑现能力、利率敏感度和资金确认。",
-          "outperformance_probability_20d": 0.5037,
-          "risk_reward_ratio": 0.5
+          "outperformance_probability_20d": 0.4837,
+          "risk_reward_ratio": 0.47
         },
-        "alpha_quality_score": 33.0,
+        "alpha_quality_score": 28.0,
         "as_of": "2026-12-16",
-        "candidate_type": "downside_continuation",
-        "catalyst_score": 62.42,
+        "candidate_type": "failed_bounce_risk",
+        "catalyst_score": 64.3,
         "company_name": "Constellation Energy Corp",
-        "confluence_score": 41.29,
+        "confluence_score": 40.77,
         "data_missing": [
           "single_stock_options"
         ],
@@ -9041,27 +9038,27 @@
         "data_status": "available",
         "downside_risk_level": 225.43,
         "elasticity_score": 86.5,
-        "expected_next_day_high": 256.87,
-        "expected_next_day_low": 246.13,
-        "expected_next_day_mid": 251.5,
+        "expected_next_day_high": 256.83,
+        "expected_next_day_low": 246.09,
+        "expected_next_day_mid": 251.46,
         "expected_next_day_range": {
-          "high": 256.87,
-          "low": 246.13,
-          "mid": 251.5,
+          "high": 256.83,
+          "low": 246.09,
+          "mid": 251.46,
           "range_pct": 0.0426
         },
-        "final_radar_score": 57.62,
+        "final_radar_score": 56.84,
         "forecast_date": "2026-12-16",
         "invalidation_level": 225.43,
         "last_close": 252.0,
         "logo": null,
         "main_conflicting_evidence": [
           "大盘风险背景压低个股置信度",
+          "公司新闻或财报事件风险上升",
           "个股 Alpha 评分已接入",
           "主路径和第二路径差距较小"
         ],
         "main_supporting_evidence": [
-          "近期公司新闻偏支持",
           "基础财务指标偏支持"
         ],
         "market_context": "risk_off_pressure",
@@ -9071,11 +9068,11 @@
           "company_news": "available",
           "earnings": "available"
         },
-        "next_day_move_probability": 0.8043,
-        "one_line_reason": "downside_continuation: Alpha 33 / 弹性 87 / 成交量 81 / 相对强弱 51 / 催化 62 / 大盘 risk_off_pressure / 板块 neutral",
-        "outperformance_probability_20d": 0.5037,
-        "primary_probability": 0.2437,
-        "primary_scenario": "stock_downside_continuation",
+        "next_day_move_probability": 0.808,
+        "one_line_reason": "failed_bounce_risk: Alpha 28 / 弹性 87 / 成交量 81 / 相对强弱 51 / 催化 64 / 大盘 risk_off_pressure / 板块 neutral",
+        "outperformance_probability_20d": 0.4837,
+        "primary_probability": 0.251,
+        "primary_scenario": "stock_failed_bounce",
         "radar_level": "MODERATE_OPPORTUNITY",
         "rank": 1,
         "relative_strength_fields": {
@@ -9086,10 +9083,10 @@
           "stock_vs_sector_20d": -0.0263
         },
         "relative_strength_score": 51.33,
-        "risk_reward_ratio": 0.5,
+        "risk_reward_ratio": 0.47,
         "risk_scenario": "stock_event_risk",
-        "risk_score": 56.6,
-        "secondary_scenario": "stock_failed_bounce",
+        "risk_score": 56.37,
+        "secondary_scenario": "stock_downside_continuation",
         "sector_context": "neutral",
         "squeeze_proxy_score": 59.64,
         "ticker": "CEG",
@@ -9189,19 +9186,19 @@
       },
       {
         "alpha_fields": {
-          "alpha_score": 28.5,
+          "alpha_score": 26.5,
           "expected_return_60d": -0.0268,
           "forecast_grade": "weak_or_no_alpha_edge",
           "main_logic": "半导体/AI 逻辑：订单、毛利率、资本开支周期、估值重估和资金确认。",
-          "outperformance_probability_20d": 0.3503,
+          "outperformance_probability_20d": 0.3423,
           "risk_reward_ratio": 0.22
         },
-        "alpha_quality_score": 28.5,
+        "alpha_quality_score": 26.5,
         "as_of": "2026-12-16",
         "candidate_type": "downside_continuation",
         "catalyst_score": 62.42,
         "company_name": "NVIDIA Corporation",
-        "confluence_score": 44.78,
+        "confluence_score": 44.6,
         "data_missing": [
           "single_stock_options"
         ],
@@ -9218,7 +9215,7 @@
           "mid": 122.87,
           "range_pct": 0.057
         },
-        "final_radar_score": 53.05,
+        "final_radar_score": 52.67,
         "forecast_date": "2026-12-16",
         "invalidation_level": 118.25,
         "last_close": 123.27999877929688,
@@ -9240,8 +9237,8 @@
           "earnings": "available"
         },
         "next_day_move_probability": 0.8332,
-        "one_line_reason": "downside_continuation: Alpha 28 / 弹性 100 / 成交量 63 / 相对强弱 18 / 催化 62 / 大盘 risk_off_pressure / 板块 conflicting",
-        "outperformance_probability_20d": 0.3503,
+        "one_line_reason": "downside_continuation: Alpha 26 / 弹性 100 / 成交量 63 / 相对强弱 18 / 催化 62 / 大盘 risk_off_pressure / 板块 conflicting",
+        "outperformance_probability_20d": 0.3423,
         "primary_probability": 0.3207,
         "primary_scenario": "stock_downside_continuation",
         "radar_level": "MODERATE_OPPORTUNITY",
@@ -9286,7 +9283,7 @@
         "candidate_type": "downside_continuation",
         "catalyst_score": 62.78,
         "company_name": "Nuscale Power Corp",
-        "confluence_score": 45.02,
+        "confluence_score": 44.44,
         "data_missing": [
           "single_stock_options"
         ],
@@ -9303,7 +9300,7 @@
           "mid": 2.63,
           "range_pct": 0.1057
         },
-        "final_radar_score": 46.99,
+        "final_radar_score": 46.92,
         "forecast_date": "2026-12-16",
         "invalidation_level": 2.46,
         "last_close": 2.6500000953674316,

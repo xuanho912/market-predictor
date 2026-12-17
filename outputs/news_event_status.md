@@ -1,10 +1,10 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-17T03:13:40.955505+00:00`
+- generated_at: `2026-12-17T07:23:09.592398+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `12`
-- event_detection_confidence: `78`
+- major_event_count: `14`
+- event_detection_confidence: `75`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
 - narrative_direction: `supports_risk_expansion`
@@ -25,12 +25,12 @@
 
 ## Major Events
 
-### geopolitical_risk_easing / risk_on
+### geopolitical_risk_escalation / risk_off
 
-- headline: Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain - Reuters
+- headline: Oil prices extend gains as Middle East tanker attacks fan supply concerns - Reuters
 - source: Reuters
-- published_at: `2026-12-17T00:15:25+00:00`
-- importance_score: `99`
+- published_at: `2026-12-17T05:41:47+00:00`
+- importance_score: `100`
 - confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
@@ -39,6 +39,14 @@
 - source: CNBC
 - published_at: `2026-12-16T23:14:02+00:00`
 - importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_easing / risk_on
+
+- headline: Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain - Reuters
+- source: Reuters
+- published_at: `2026-12-17T00:15:25+00:00`
+- importance_score: `98`
 - confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
@@ -94,13 +102,5 @@
 - headline: Kathryn Minshew: Jensen Huang isn’t the problem with corporate America, he’s a symptom
 - source: CNBC
 - published_at: `2026-12-16T19:40:34+00:00`
-- importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: US Justice Department targeted in AI-powered cyberattacks, Forbes reports - Reuters
-- source: Reuters
-- published_at: `2026-12-16T18:47:43+00:00`
 - importance_score: `100`
 - confidence: `high`

@@ -1,15 +1,20 @@
 {
   "as_of": "2026-12-16",
-  "dashboard_status": "forecast_validation",
+  "dashboard_status": "market_open_unconfirmed",
   "data_freshness_status": {
-    "affected_symbols": [],
-    "can_append_forecast_record": true,
+    "affected_symbols": [
+      "SPY",
+      "QQQ",
+      "IWM",
+      "DIA"
+    ],
+    "can_append_forecast_record": false,
     "can_backfill_completed_outcomes": true,
-    "current_date": "2026-12-16",
-    "current_time_us_eastern": "2026-12-16T22:13:53.117272-05:00",
-    "data_freshness_status": "fresh",
+    "current_date": "2026-12-17",
+    "current_time_us_eastern": "2026-12-17T02:23:21.110503-05:00",
+    "data_freshness_status": "market_open_unconfirmed",
     "expected_latest_trading_date": "2026-12-16",
-    "generated_at": "2026-12-17T03:13:53.117272+00:00",
+    "generated_at": "2026-12-17T07:23:21.110503+00:00",
     "guardrails": [
       "If status is stale or provider_failed, the dashboard must not present the snapshot as a current-day forecast.",
       "If status is market_open_unconfirmed, the snapshot is intraday only and must not append a baseline forecast record.",
@@ -23,7 +28,7 @@
     "last_successful_update": "2026-12-16",
     "latest_confirmed_market_date": "2026-12-16",
     "latest_market_date": "2026-12-16",
-    "latest_market_session_status": "completed_or_prior_session",
+    "latest_market_session_status": "intraday_unconfirmed",
     "provider_status": {
       "BAA_SPREAD": {
         "fallback_used": false,
@@ -940,7 +945,7 @@
     },
     "stale_days": 0,
     "version": "data_freshness_gate_v3",
-    "warning_message": "核心行情已更新至最新应有交易日 2026-12-16。 部分辅助数据源使用缓存或存在 stale 标记，但核心 SPY/QQQ/IWM/DIA 行情已到最新应有交易日。"
+    "warning_message": "当前仍处于美股盘中或收盘确认前，尚未形成完整收盘数据。 当前盘中快照日期为 2026-12-16，最近完整收盘交易日为 2026-12-16；正式 baseline_v1 预测记录应等美东 16:30 后重新生成。"
   },
   "data_quality_summary": {
     "average_breadth_quality_score": 67.0,
@@ -961,10 +966,10 @@
       "IWM"
     ],
     "breadth_required": true,
-    "can_append_forecast_record": true,
+    "can_append_forecast_record": false,
     "data_completeness_score": 87.0,
     "data_completeness_score_before_news_event": 85.0,
-    "data_freshness_status": "fresh",
+    "data_freshness_status": "market_open_unconfirmed",
     "data_source_status": "real_core_with_proxies",
     "expected_latest_trading_date": "2026-12-16",
     "fallback_used": true,
@@ -1050,15 +1055,15 @@
     "fred_successful_series": [
       "DGS10",
       "DGS2",
-      "BAA_SPREAD",
-      "DGS3MO",
       "IG_OAS",
       "HY_OAS",
+      "DGS3MO",
+      "BAA_SPREAD",
       "RECESSION",
       "FINANCIAL_STRESS",
       "DFII10"
     ],
-    "freshness_warning_message": "核心行情已更新至最新应有交易日 2026-12-16。 部分辅助数据源使用缓存或存在 stale 标记，但核心 SPY/QQQ/IWM/DIA 行情已到最新应有交易日。",
+    "freshness_warning_message": "当前仍处于美股盘中或收盘确认前，尚未形成完整收盘数据。 当前盘中快照日期为 2026-12-16，最近完整收盘交易日为 2026-12-16；正式 baseline_v1 预测记录应等美东 16:30 后重新生成。",
     "gamma_available": false,
     "gamma_exposure_available": false,
     "latest_confirmed_market_date": "2026-12-16",
@@ -1087,11 +1092,11 @@
     ],
     "news_event": {
       "available": true,
-      "event_detection_confidence": 78,
+      "event_detection_confidence": 75,
       "event_risk_level": "high",
       "headline_count": 40,
-      "last_update": "2026-12-17T03:13:40.955505+00:00",
-      "major_event_count": 12,
+      "last_update": "2026-12-17T07:23:09.592398+00:00",
+      "major_event_count": 14,
       "missing_reason": null,
       "news_direction": "risk_off",
       "news_event_partial": false,
@@ -1102,7 +1107,7 @@
     },
     "news_event_available": true,
     "news_event_event_risk_level": "high",
-    "news_event_major_count": 12,
+    "news_event_major_count": 14,
     "news_event_missing_reason": null,
     "news_event_narrative": "geopolitics_escalation_risk_off",
     "news_event_partial": false,
@@ -1320,7 +1325,7 @@
       "status": "failed"
     },
     "event_risk_level": "high",
-    "major_event_count": 12,
+    "major_event_count": 14,
     "market_narrative": {
       "affected_scenarios": [
         "bearish_path"
@@ -1340,17 +1345,17 @@
           "event_type": "geopolitical_risk_easing",
           "expected_market_direction": "risk_on",
           "headline": "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain - Reuters",
-          "importance_score": 99,
+          "importance_score": 98,
           "published_at": "2026-12-17T00:15:25+00:00",
           "source": "Reuters"
         },
         {
-          "confidence": "high",
+          "confidence": "medium",
           "detected_event_conditions": [],
           "event_type": "fed_dovish",
           "expected_market_direction": "risk_on",
           "headline": "Jim Cramer calls Starbucks a buy as shares slide but business momentum builds",
-          "importance_score": 86,
+          "importance_score": 85,
           "published_at": "2026-12-16T22:08:35+00:00",
           "source": "CNBC"
         }
@@ -1363,6 +1368,18 @@
       "narrative_strength": 100,
       "summary": "地缘风险升级会提高尾部风险和风险扩散概率，尤其需要观察油价、VIX、美元和信用代理。",
       "supporting_headlines": [
+        {
+          "confidence": "high",
+          "detected_event_conditions": [
+            "geopolitical_risk_escalation"
+          ],
+          "event_type": "geopolitical_risk_escalation",
+          "expected_market_direction": "risk_off",
+          "headline": "Oil prices extend gains as Middle East tanker attacks fan supply concerns - Reuters",
+          "importance_score": 100,
+          "published_at": "2026-12-17T05:41:47+00:00",
+          "source": "Reuters"
+        },
         {
           "confidence": "high",
           "detected_event_conditions": [
@@ -1422,18 +1439,6 @@
           "importance_score": 100,
           "published_at": "2026-12-16T20:42:53+00:00",
           "source": "CNBC"
-        },
-        {
-          "confidence": "high",
-          "detected_event_conditions": [
-            "geopolitical_risk_escalation"
-          ],
-          "event_type": "geopolitical_risk_escalation",
-          "expected_market_direction": "risk_off",
-          "headline": "Israeli strike kills at least four Nepalese peacekeepers at UN facility in Syria - Reuters",
-          "importance_score": 100,
-          "published_at": "2026-12-16T20:34:16+00:00",
-          "source": "Reuters"
         }
       ]
     },
@@ -1443,7 +1448,7 @@
       "direction": "supports_risk_expansion",
       "event_risk_level": "high",
       "macro_event_risk_flag": false,
-      "major_event_count": 12,
+      "major_event_count": 14,
       "not_a_trading_signal": true,
       "price_reaction_confirmed": false,
       "symbols": {
@@ -1582,7 +1587,7 @@
     "price_reaction_confirmation": {
       "asset_reaction_summary": {
         "avg_equity_1d_return": 0.0106,
-        "avg_equity_futures_1d_return": 0.014,
+        "avg_equity_futures_1d_return": 0.0142,
         "confirmed_checks": [
           "美元走强"
         ],
@@ -1598,7 +1603,7 @@
           "HYG/LQD 走弱"
         ],
         "hyg_lqd_1d_relative_return": 0.0042,
-        "oil_proxy_1d_return": 0.0282,
+        "oil_proxy_1d_return": 0.029,
         "oil_proxy_symbols_used": [
           "USO",
           "CL=F"
@@ -2730,7 +2735,7 @@
       ]
     }
   },
-  "status_note": "Alpha v1 is still a research candidate and only a bounce scenario input. The dashboard is for probability-path forecasting, not execution recommendations.",
+  "status_note": "当前仍处于美股盘中或收盘确认前，尚未形成完整收盘数据。 当前盘中快照日期为 2026-12-16，最近完整收盘交易日为 2026-12-16；正式 baseline_v1 预测记录应等美东 16:30 后重新生成。",
   "strongest_symbol": "SPY",
   "symbols": {
     "DIA": {
@@ -3136,11 +3141,11 @@
           "news_item_count": 40,
           "news_risk_score": 0.3,
           "top_headlines": [
+            "Oil prices extend gains as Middle East tanker attacks fan supply concerns - Reuters",
+            "US House rejects defense policy bill, raising concern it may fail for the first time - Reuters",
+            "Israel approves the advancement of new settlement plans in occupied West Bank - Reuters",
             "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain - Reuters",
-            "Senate passes bill banning Chinese automakers in U.S.",
-            "Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan",
-            "Jim Cramer explains why Wall Street needs some bad news — but not too much of it",
-            "Lawmakers' year-end dilemma: How to pass 'must-pass' US defense bill - Reuters"
+            "Bank of England set to raise rates even as slowdown signs gather - Reuters"
           ]
         },
         "price": {
@@ -4065,6 +4070,60 @@
               "IWM",
               "DIA",
               "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
+            ],
+            "confidence": "high",
+            "confidence_score": 81,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
+            "expected_market_direction": "risk_off",
+            "freshness_score": 96,
+            "headline": "Oil prices extend gains as Middle East tanker attacks fan supply concerns - Reuters",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
+            "provider": "finnhub",
+            "published_at": "2026-12-17T05:41:47+00:00",
+            "source": "Reuters"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
+            ],
+            "confidence": "high",
+            "confidence_score": 77,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
+            "expected_market_direction": "risk_off",
+            "freshness_score": 80,
+            "headline": "Jim Cramer explains why Wall Street needs some bad news — but not too much of it",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
+            "provider": "finnhub",
+            "published_at": "2026-12-16T23:14:02+00:00",
+            "source": "CNBC"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
               "HYG",
               "LQD",
               "USO",
@@ -4074,16 +4133,16 @@
               "NQ=F"
             ],
             "confidence": "high",
-            "confidence_score": 80,
+            "confidence_score": 77,
             "detected_event_conditions": [
               "geopolitical_risk_easing"
             ],
             "event_type": "geopolitical_risk_easing",
             "expected_horizon": "1d-5d",
             "expected_market_direction": "risk_on",
-            "freshness_score": 93,
+            "freshness_score": 83,
             "headline": "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain - Reuters",
-            "importance_score": 99,
+            "importance_score": 98,
             "narrative": "geopolitics_easing_risk_on",
             "provider": "finnhub",
             "published_at": "2026-12-17T00:15:25+00:00",
@@ -4101,41 +4160,14 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 79,
+            "confidence_score": 76,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 90,
-            "headline": "Jim Cramer explains why Wall Street needs some bad news — but not too much of it",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-16T23:14:02+00:00",
-            "source": "CNBC"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "high",
-            "confidence_score": 79,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 88,
+            "freshness_score": 78,
             "headline": "Democrat Warner says he will investigate counterintelligence threats tied to Kushner, Witkoff - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -4155,14 +4187,14 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 78,
+            "confidence_score": 76,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 87,
+            "freshness_score": 77,
             "headline": "Militants kill 10 civilians, soldier in Pakistan after Barrick mine attack this month - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -4182,46 +4214,19 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 78,
+            "confidence_score": 75,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 85,
+            "freshness_score": 75,
             "headline": "Charles Schwab's thinkorswim trading platform experiencing outage",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
             "published_at": "2026-12-16T21:06:02+00:00",
-            "source": "CNBC"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "high",
-            "confidence_score": 78,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 84,
-            "headline": "Howard Lutnick will testify Thursday. He's already started answering questions",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-16T20:42:53+00:00",
             "source": "CNBC"
           }
         ],
@@ -4244,17 +4249,17 @@
               "event_type": "geopolitical_risk_easing",
               "expected_market_direction": "risk_on",
               "headline": "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain - Reuters",
-              "importance_score": 99,
+              "importance_score": 98,
               "published_at": "2026-12-17T00:15:25+00:00",
               "source": "Reuters"
             },
             {
-              "confidence": "high",
+              "confidence": "medium",
               "detected_event_conditions": [],
               "event_type": "fed_dovish",
               "expected_market_direction": "risk_on",
               "headline": "Jim Cramer calls Starbucks a buy as shares slide but business momentum builds",
-              "importance_score": 86,
+              "importance_score": 85,
               "published_at": "2026-12-16T22:08:35+00:00",
               "source": "CNBC"
             }
@@ -4267,6 +4272,18 @@
           "narrative_strength": 100,
           "summary": "地缘风险升级会提高尾部风险和风险扩散概率，尤其需要观察油价、VIX、美元和信用代理。",
           "supporting_headlines": [
+            {
+              "confidence": "high",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
+              "headline": "Oil prices extend gains as Middle East tanker attacks fan supply concerns - Reuters",
+              "importance_score": 100,
+              "published_at": "2026-12-17T05:41:47+00:00",
+              "source": "Reuters"
+            },
             {
               "confidence": "high",
               "detected_event_conditions": [
@@ -4326,18 +4343,6 @@
               "importance_score": 100,
               "published_at": "2026-12-16T20:42:53+00:00",
               "source": "CNBC"
-            },
-            {
-              "confidence": "high",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "Israeli strike kills at least four Nepalese peacekeepers at UN facility in Syria - Reuters",
-              "importance_score": 100,
-              "published_at": "2026-12-16T20:34:16+00:00",
-              "source": "Reuters"
             }
           ]
         },
@@ -4377,7 +4382,7 @@
         "price_reaction_confirmation": {
           "asset_reaction_summary": {
             "avg_equity_1d_return": 0.0106,
-            "avg_equity_futures_1d_return": 0.014,
+            "avg_equity_futures_1d_return": 0.0142,
             "confirmed_checks": [
               "美元走强"
             ],
@@ -4393,7 +4398,7 @@
               "HYG/LQD 走弱"
             ],
             "hyg_lqd_1d_relative_return": 0.0042,
-            "oil_proxy_1d_return": 0.0282,
+            "oil_proxy_1d_return": 0.029,
             "oil_proxy_symbols_used": [
               "USO",
               "CL=F"
@@ -5689,11 +5694,11 @@
           "news_item_count": 40,
           "news_risk_score": 0.3,
           "top_headlines": [
+            "Oil prices extend gains as Middle East tanker attacks fan supply concerns - Reuters",
+            "US House rejects defense policy bill, raising concern it may fail for the first time - Reuters",
+            "Israel approves the advancement of new settlement plans in occupied West Bank - Reuters",
             "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain - Reuters",
-            "Senate passes bill banning Chinese automakers in U.S.",
-            "Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan",
-            "Jim Cramer explains why Wall Street needs some bad news — but not too much of it",
-            "Lawmakers' year-end dilemma: How to pass 'must-pass' US defense bill - Reuters"
+            "Bank of England set to raise rates even as slowdown signs gather - Reuters"
           ]
         },
         "price": {
@@ -6618,6 +6623,60 @@
               "IWM",
               "DIA",
               "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
+            ],
+            "confidence": "high",
+            "confidence_score": 81,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
+            "expected_market_direction": "risk_off",
+            "freshness_score": 96,
+            "headline": "Oil prices extend gains as Middle East tanker attacks fan supply concerns - Reuters",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
+            "provider": "finnhub",
+            "published_at": "2026-12-17T05:41:47+00:00",
+            "source": "Reuters"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
+            ],
+            "confidence": "high",
+            "confidence_score": 77,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
+            "expected_market_direction": "risk_off",
+            "freshness_score": 80,
+            "headline": "Jim Cramer explains why Wall Street needs some bad news — but not too much of it",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
+            "provider": "finnhub",
+            "published_at": "2026-12-16T23:14:02+00:00",
+            "source": "CNBC"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
               "HYG",
               "LQD",
               "USO",
@@ -6627,16 +6686,16 @@
               "NQ=F"
             ],
             "confidence": "high",
-            "confidence_score": 80,
+            "confidence_score": 77,
             "detected_event_conditions": [
               "geopolitical_risk_easing"
             ],
             "event_type": "geopolitical_risk_easing",
             "expected_horizon": "1d-5d",
             "expected_market_direction": "risk_on",
-            "freshness_score": 93,
+            "freshness_score": 83,
             "headline": "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain - Reuters",
-            "importance_score": 99,
+            "importance_score": 98,
             "narrative": "geopolitics_easing_risk_on",
             "provider": "finnhub",
             "published_at": "2026-12-17T00:15:25+00:00",
@@ -6654,41 +6713,14 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 79,
+            "confidence_score": 76,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 90,
-            "headline": "Jim Cramer explains why Wall Street needs some bad news — but not too much of it",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-16T23:14:02+00:00",
-            "source": "CNBC"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "high",
-            "confidence_score": 79,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 88,
+            "freshness_score": 78,
             "headline": "Democrat Warner says he will investigate counterintelligence threats tied to Kushner, Witkoff - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -6708,14 +6740,14 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 78,
+            "confidence_score": 76,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 87,
+            "freshness_score": 77,
             "headline": "Militants kill 10 civilians, soldier in Pakistan after Barrick mine attack this month - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -6735,46 +6767,19 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 78,
+            "confidence_score": 75,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 85,
+            "freshness_score": 75,
             "headline": "Charles Schwab's thinkorswim trading platform experiencing outage",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
             "published_at": "2026-12-16T21:06:02+00:00",
-            "source": "CNBC"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "high",
-            "confidence_score": 78,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 84,
-            "headline": "Howard Lutnick will testify Thursday. He's already started answering questions",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-16T20:42:53+00:00",
             "source": "CNBC"
           }
         ],
@@ -6797,17 +6802,17 @@
               "event_type": "geopolitical_risk_easing",
               "expected_market_direction": "risk_on",
               "headline": "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain - Reuters",
-              "importance_score": 99,
+              "importance_score": 98,
               "published_at": "2026-12-17T00:15:25+00:00",
               "source": "Reuters"
             },
             {
-              "confidence": "high",
+              "confidence": "medium",
               "detected_event_conditions": [],
               "event_type": "fed_dovish",
               "expected_market_direction": "risk_on",
               "headline": "Jim Cramer calls Starbucks a buy as shares slide but business momentum builds",
-              "importance_score": 86,
+              "importance_score": 85,
               "published_at": "2026-12-16T22:08:35+00:00",
               "source": "CNBC"
             }
@@ -6820,6 +6825,18 @@
           "narrative_strength": 100,
           "summary": "地缘风险升级会提高尾部风险和风险扩散概率，尤其需要观察油价、VIX、美元和信用代理。",
           "supporting_headlines": [
+            {
+              "confidence": "high",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
+              "headline": "Oil prices extend gains as Middle East tanker attacks fan supply concerns - Reuters",
+              "importance_score": 100,
+              "published_at": "2026-12-17T05:41:47+00:00",
+              "source": "Reuters"
+            },
             {
               "confidence": "high",
               "detected_event_conditions": [
@@ -6879,18 +6896,6 @@
               "importance_score": 100,
               "published_at": "2026-12-16T20:42:53+00:00",
               "source": "CNBC"
-            },
-            {
-              "confidence": "high",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "Israeli strike kills at least four Nepalese peacekeepers at UN facility in Syria - Reuters",
-              "importance_score": 100,
-              "published_at": "2026-12-16T20:34:16+00:00",
-              "source": "Reuters"
             }
           ]
         },
@@ -6930,7 +6935,7 @@
         "price_reaction_confirmation": {
           "asset_reaction_summary": {
             "avg_equity_1d_return": 0.0106,
-            "avg_equity_futures_1d_return": 0.014,
+            "avg_equity_futures_1d_return": 0.0142,
             "confirmed_checks": [
               "美元走强"
             ],
@@ -6946,7 +6951,7 @@
               "HYG/LQD 走弱"
             ],
             "hyg_lqd_1d_relative_return": 0.0042,
-            "oil_proxy_1d_return": 0.0282,
+            "oil_proxy_1d_return": 0.029,
             "oil_proxy_symbols_used": [
               "USO",
               "CL=F"
@@ -8244,11 +8249,11 @@
           "news_item_count": 40,
           "news_risk_score": 0.3,
           "top_headlines": [
+            "Oil prices extend gains as Middle East tanker attacks fan supply concerns - Reuters",
+            "US House rejects defense policy bill, raising concern it may fail for the first time - Reuters",
+            "Israel approves the advancement of new settlement plans in occupied West Bank - Reuters",
             "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain - Reuters",
-            "Senate passes bill banning Chinese automakers in U.S.",
-            "Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan",
-            "Jim Cramer explains why Wall Street needs some bad news — but not too much of it",
-            "Lawmakers' year-end dilemma: How to pass 'must-pass' US defense bill - Reuters"
+            "Bank of England set to raise rates even as slowdown signs gather - Reuters"
           ]
         },
         "price": {
@@ -9168,6 +9173,60 @@
               "IWM",
               "DIA",
               "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
+            ],
+            "confidence": "high",
+            "confidence_score": 81,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
+            "expected_market_direction": "risk_off",
+            "freshness_score": 96,
+            "headline": "Oil prices extend gains as Middle East tanker attacks fan supply concerns - Reuters",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
+            "provider": "finnhub",
+            "published_at": "2026-12-17T05:41:47+00:00",
+            "source": "Reuters"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
+            ],
+            "confidence": "high",
+            "confidence_score": 77,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
+            "expected_market_direction": "risk_off",
+            "freshness_score": 80,
+            "headline": "Jim Cramer explains why Wall Street needs some bad news — but not too much of it",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
+            "provider": "finnhub",
+            "published_at": "2026-12-16T23:14:02+00:00",
+            "source": "CNBC"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
               "HYG",
               "LQD",
               "USO",
@@ -9177,16 +9236,16 @@
               "NQ=F"
             ],
             "confidence": "high",
-            "confidence_score": 80,
+            "confidence_score": 77,
             "detected_event_conditions": [
               "geopolitical_risk_easing"
             ],
             "event_type": "geopolitical_risk_easing",
             "expected_horizon": "1d-5d",
             "expected_market_direction": "risk_on",
-            "freshness_score": 93,
+            "freshness_score": 83,
             "headline": "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain - Reuters",
-            "importance_score": 99,
+            "importance_score": 98,
             "narrative": "geopolitics_easing_risk_on",
             "provider": "finnhub",
             "published_at": "2026-12-17T00:15:25+00:00",
@@ -9204,41 +9263,14 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 79,
+            "confidence_score": 76,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 90,
-            "headline": "Jim Cramer explains why Wall Street needs some bad news — but not too much of it",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-16T23:14:02+00:00",
-            "source": "CNBC"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "high",
-            "confidence_score": 79,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 88,
+            "freshness_score": 78,
             "headline": "Democrat Warner says he will investigate counterintelligence threats tied to Kushner, Witkoff - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -9258,14 +9290,14 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 78,
+            "confidence_score": 76,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 87,
+            "freshness_score": 77,
             "headline": "Militants kill 10 civilians, soldier in Pakistan after Barrick mine attack this month - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -9285,46 +9317,19 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 78,
+            "confidence_score": 75,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 85,
+            "freshness_score": 75,
             "headline": "Charles Schwab's thinkorswim trading platform experiencing outage",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
             "published_at": "2026-12-16T21:06:02+00:00",
-            "source": "CNBC"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "high",
-            "confidence_score": 78,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 84,
-            "headline": "Howard Lutnick will testify Thursday. He's already started answering questions",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-16T20:42:53+00:00",
             "source": "CNBC"
           }
         ],
@@ -9347,17 +9352,17 @@
               "event_type": "geopolitical_risk_easing",
               "expected_market_direction": "risk_on",
               "headline": "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain - Reuters",
-              "importance_score": 99,
+              "importance_score": 98,
               "published_at": "2026-12-17T00:15:25+00:00",
               "source": "Reuters"
             },
             {
-              "confidence": "high",
+              "confidence": "medium",
               "detected_event_conditions": [],
               "event_type": "fed_dovish",
               "expected_market_direction": "risk_on",
               "headline": "Jim Cramer calls Starbucks a buy as shares slide but business momentum builds",
-              "importance_score": 86,
+              "importance_score": 85,
               "published_at": "2026-12-16T22:08:35+00:00",
               "source": "CNBC"
             }
@@ -9370,6 +9375,18 @@
           "narrative_strength": 100,
           "summary": "地缘风险升级会提高尾部风险和风险扩散概率，尤其需要观察油价、VIX、美元和信用代理。",
           "supporting_headlines": [
+            {
+              "confidence": "high",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
+              "headline": "Oil prices extend gains as Middle East tanker attacks fan supply concerns - Reuters",
+              "importance_score": 100,
+              "published_at": "2026-12-17T05:41:47+00:00",
+              "source": "Reuters"
+            },
             {
               "confidence": "high",
               "detected_event_conditions": [
@@ -9429,18 +9446,6 @@
               "importance_score": 100,
               "published_at": "2026-12-16T20:42:53+00:00",
               "source": "CNBC"
-            },
-            {
-              "confidence": "high",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "Israeli strike kills at least four Nepalese peacekeepers at UN facility in Syria - Reuters",
-              "importance_score": 100,
-              "published_at": "2026-12-16T20:34:16+00:00",
-              "source": "Reuters"
             }
           ]
         },
@@ -9480,7 +9485,7 @@
         "price_reaction_confirmation": {
           "asset_reaction_summary": {
             "avg_equity_1d_return": 0.0106,
-            "avg_equity_futures_1d_return": 0.014,
+            "avg_equity_futures_1d_return": 0.0142,
             "confirmed_checks": [
               "美元走强"
             ],
@@ -9496,7 +9501,7 @@
               "HYG/LQD 走弱"
             ],
             "hyg_lqd_1d_relative_return": 0.0042,
-            "oil_proxy_1d_return": 0.0282,
+            "oil_proxy_1d_return": 0.029,
             "oil_proxy_symbols_used": [
               "USO",
               "CL=F"
@@ -10818,11 +10823,11 @@
           "news_item_count": 40,
           "news_risk_score": 0.3,
           "top_headlines": [
+            "Oil prices extend gains as Middle East tanker attacks fan supply concerns - Reuters",
+            "US House rejects defense policy bill, raising concern it may fail for the first time - Reuters",
+            "Israel approves the advancement of new settlement plans in occupied West Bank - Reuters",
             "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain - Reuters",
-            "Senate passes bill banning Chinese automakers in U.S.",
-            "Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan",
-            "Jim Cramer explains why Wall Street needs some bad news — but not too much of it",
-            "Lawmakers' year-end dilemma: How to pass 'must-pass' US defense bill - Reuters"
+            "Bank of England set to raise rates even as slowdown signs gather - Reuters"
           ]
         },
         "price": {
@@ -11741,6 +11746,60 @@
               "IWM",
               "DIA",
               "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
+            ],
+            "confidence": "high",
+            "confidence_score": 81,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
+            "expected_market_direction": "risk_off",
+            "freshness_score": 96,
+            "headline": "Oil prices extend gains as Middle East tanker attacks fan supply concerns - Reuters",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
+            "provider": "finnhub",
+            "published_at": "2026-12-17T05:41:47+00:00",
+            "source": "Reuters"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
+            ],
+            "confidence": "high",
+            "confidence_score": 77,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
+            "expected_market_direction": "risk_off",
+            "freshness_score": 80,
+            "headline": "Jim Cramer explains why Wall Street needs some bad news — but not too much of it",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
+            "provider": "finnhub",
+            "published_at": "2026-12-16T23:14:02+00:00",
+            "source": "CNBC"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
               "HYG",
               "LQD",
               "USO",
@@ -11750,16 +11809,16 @@
               "NQ=F"
             ],
             "confidence": "high",
-            "confidence_score": 80,
+            "confidence_score": 77,
             "detected_event_conditions": [
               "geopolitical_risk_easing"
             ],
             "event_type": "geopolitical_risk_easing",
             "expected_horizon": "1d-5d",
             "expected_market_direction": "risk_on",
-            "freshness_score": 93,
+            "freshness_score": 83,
             "headline": "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain - Reuters",
-            "importance_score": 99,
+            "importance_score": 98,
             "narrative": "geopolitics_easing_risk_on",
             "provider": "finnhub",
             "published_at": "2026-12-17T00:15:25+00:00",
@@ -11777,41 +11836,14 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 79,
+            "confidence_score": 76,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 90,
-            "headline": "Jim Cramer explains why Wall Street needs some bad news — but not too much of it",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-16T23:14:02+00:00",
-            "source": "CNBC"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "high",
-            "confidence_score": 79,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 88,
+            "freshness_score": 78,
             "headline": "Democrat Warner says he will investigate counterintelligence threats tied to Kushner, Witkoff - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -11831,14 +11863,14 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 78,
+            "confidence_score": 76,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 87,
+            "freshness_score": 77,
             "headline": "Militants kill 10 civilians, soldier in Pakistan after Barrick mine attack this month - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -11858,46 +11890,19 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 78,
+            "confidence_score": 75,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 85,
+            "freshness_score": 75,
             "headline": "Charles Schwab's thinkorswim trading platform experiencing outage",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
             "published_at": "2026-12-16T21:06:02+00:00",
-            "source": "CNBC"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "high",
-            "confidence_score": 78,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 84,
-            "headline": "Howard Lutnick will testify Thursday. He's already started answering questions",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-16T20:42:53+00:00",
             "source": "CNBC"
           }
         ],
@@ -11920,17 +11925,17 @@
               "event_type": "geopolitical_risk_easing",
               "expected_market_direction": "risk_on",
               "headline": "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain - Reuters",
-              "importance_score": 99,
+              "importance_score": 98,
               "published_at": "2026-12-17T00:15:25+00:00",
               "source": "Reuters"
             },
             {
-              "confidence": "high",
+              "confidence": "medium",
               "detected_event_conditions": [],
               "event_type": "fed_dovish",
               "expected_market_direction": "risk_on",
               "headline": "Jim Cramer calls Starbucks a buy as shares slide but business momentum builds",
-              "importance_score": 86,
+              "importance_score": 85,
               "published_at": "2026-12-16T22:08:35+00:00",
               "source": "CNBC"
             }
@@ -11943,6 +11948,18 @@
           "narrative_strength": 100,
           "summary": "地缘风险升级会提高尾部风险和风险扩散概率，尤其需要观察油价、VIX、美元和信用代理。",
           "supporting_headlines": [
+            {
+              "confidence": "high",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
+              "headline": "Oil prices extend gains as Middle East tanker attacks fan supply concerns - Reuters",
+              "importance_score": 100,
+              "published_at": "2026-12-17T05:41:47+00:00",
+              "source": "Reuters"
+            },
             {
               "confidence": "high",
               "detected_event_conditions": [
@@ -12002,18 +12019,6 @@
               "importance_score": 100,
               "published_at": "2026-12-16T20:42:53+00:00",
               "source": "CNBC"
-            },
-            {
-              "confidence": "high",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "Israeli strike kills at least four Nepalese peacekeepers at UN facility in Syria - Reuters",
-              "importance_score": 100,
-              "published_at": "2026-12-16T20:34:16+00:00",
-              "source": "Reuters"
             }
           ]
         },
@@ -12053,7 +12058,7 @@
         "price_reaction_confirmation": {
           "asset_reaction_summary": {
             "avg_equity_1d_return": 0.0106,
-            "avg_equity_futures_1d_return": 0.014,
+            "avg_equity_futures_1d_return": 0.0142,
             "confirmed_checks": [
               "美元走强"
             ],
@@ -12069,7 +12074,7 @@
               "HYG/LQD 走弱"
             ],
             "hyg_lqd_1d_relative_return": 0.0042,
-            "oil_proxy_1d_return": 0.0282,
+            "oil_proxy_1d_return": 0.029,
             "oil_proxy_symbols_used": [
               "USO",
               "CL=F"
