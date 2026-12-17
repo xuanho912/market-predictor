@@ -1,6 +1,6 @@
 # Breadth Data Status
 
-Generated at: 2026-12-17T10:34:12.063389+00:00
+Generated at: 2026-12-17T17:57:23.990648+00:00
 
 Provider available: True
 True breadth available: False
@@ -11,14 +11,14 @@ Stale data: True
 
 ## Market Internal Resonance
 
-- resonance_score: 34.08
-- resonance_state: weak
-- label: no_internal_resonance
+- resonance_score: 30.15
+- resonance_state: surface_only
+- label: index_surface_strength
 - aligned_symbols: none
-- surface_only_symbols: none
-- sector_score: 6.0
-- equal_weight_vs_cap_weight_20d: 0.01803
-- small_cap_vs_large_cap_20d: 0.010483
+- surface_only_symbols: SPY, QQQ
+- sector_score: 28.0
+- equal_weight_vs_cap_weight_20d: 0.003558
+- small_cap_vs_large_cap_20d: -0.002337
 
 ## Universe Status
 
@@ -37,8 +37,8 @@ Stale data: True
 - advancers / decliners / A-D ratio: 142 / 359 / 0.3955
 - new highs/lows 20d: 9 / 141
 - new highs/lows 52w: 1 / 20
-- improvement / deterioration / confirmation / conflict / quality: 23.51 / 100.0 / 36.93 / 76.0 / 100.0
-- internal_resonance: weak / score 30.21 / SPY 暂无内部共振：成分股参与度、行业参与或等权/小盘代理不足。
+- improvement / deterioration / confirmation / conflict / quality: 5.51 / 100.0 / 23.97 / 85.0 / 100.0
+- internal_resonance: surface_only / score 14.79 / SPY 指数表面强但内部没充分跟上：confirmation 24，conflict 85，RSP/SPY 0.36%，IWM/SPY -0.23%。
 
 ### QQQ
 
@@ -56,7 +56,7 @@ Stale data: True
 - new highs/lows 20d: 0 / 0
 - new highs/lows 52w: 0 / 0
 - improvement / deterioration / confirmation / conflict / quality: 8.67 / 70.67 / 9.39 / 69.07 / 4.0
-- internal_resonance: weak / score 17.11 / QQQ 暂无内部共振：成分股参与度、行业参与或等权/小盘代理不足。
+- internal_resonance: surface_only / score 6.42 / QQQ 指数表面强但内部没充分跟上：confirmation 9，conflict 69，RSP/SPY 0.36%，IWM/SPY -0.23%。
 
 ### DIA
 
@@ -74,13 +74,13 @@ Stale data: True
 - new highs/lows 20d: 1 / 12
 - new highs/lows 52w: 0 / 3
 - improvement / deterioration / confirmation / conflict / quality: 27.57 / 100.0 / 39.85 / 76.0 / 100.0
-- internal_resonance: weak / score 32.4 / DIA 暂无内部共振：成分股参与度、行业参与或等权/小盘代理不足。
+- internal_resonance: weak / score 33.71 / DIA 暂无内部共振：成分股参与度、行业参与或等权/小盘代理不足。
 
 ### IWM
 
 - status: proxy
 - source: iwm-spy-relative-strength-proxy
-- latest_date: 2026-12-16
+- latest_date: 2026-12-17
 - true_breadth: False
 - proxy: True
 - constituents used / expected: None / None
@@ -91,8 +91,8 @@ Stale data: True
 - advancers / decliners / A-D ratio: None / None / None
 - new highs/lows 20d: None / None
 - new highs/lows 52w: None / None
-- improvement / deterioration / confirmation / conflict / quality: 44.16 / 55.57 / 49.12 / 50.68 / 64
-- internal_resonance: weak / score 39.64 / IWM 暂无内部共振：成分股参与度、行业参与或等权/小盘代理不足。
+- improvement / deterioration / confirmation / conflict / quality: 50.14 / 56.17 / 53.6 / 51.13 / 64
+- internal_resonance: weak / score 41.94 / IWM 暂无内部共振：成分股参与度、行业参与或等权/小盘代理不足。
 
 ## Notes
 

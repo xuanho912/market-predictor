@@ -1,16 +1,16 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-17T10:34:26.401899+00:00`
+- generated_at: `2026-12-17T17:57:39.201716+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `15`
-- event_detection_confidence: `74`
+- major_event_count: `10`
+- event_detection_confidence: `80`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
 - narrative_direction: `supports_risk_expansion`
 - narrative_strength: `100`
 - price_reaction_confirmed: `False`
-- confirmation_score: `25`
+- confirmation_score: `0`
 
 ## Dashboard Note
 
@@ -27,9 +27,65 @@
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Oil prices extend gains as Middle East tanker attacks fan supply concerns - Reuters
+- headline: Oil prices up more than 3% as Middle East tanker attacks fan supply concerns - Reuters
 - source: Reuters
-- published_at: `2026-12-17T09:43:17+00:00`
+- published_at: `2026-12-17T17:17:02+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Oil prices surge 3% as Iran escalates attacks on Middle East tankers
+- source: CNBC
+- published_at: `2026-12-17T16:04:38+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review
+- source: CNBC
+- published_at: `2026-12-17T15:40:36+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Saudi economy reckons with impact of war as Houthis attack landmark towers - Reuters
+- source: Reuters
+- published_at: `2026-12-17T14:56:37+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: 'Dunesday' pits Disney against Warner Bros. on Hollywood's highly anticipated opening weekend
+- source: CNBC
+- published_at: `2026-12-17T12:55:01+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Peterson: The Fed's $5 trillion-a-day payment system has never been hacked. AI is raising new fears
+- source: CNBC
+- published_at: `2026-12-17T12:00:01+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Eight killed, dozens wounded in Russian strikes on Ukraine's Zaporizhzhia, Kharkiv - Reuters
+- source: Reuters
+- published_at: `2026-12-17T10:09:47+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Israeli strike kills at least four Nepalese peacekeepers at UN facility in Syria - Reuters
+- source: Reuters
+- published_at: `2026-12-17T08:36:12+00:00`
 - importance_score: `100`
 - confidence: `high`
 
@@ -38,69 +94,13 @@
 - headline: Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain - Reuters
 - source: Reuters
 - published_at: `2026-12-17T07:23:06+00:00`
-- importance_score: `99`
+- importance_score: `98`
 - confidence: `high`
 
-### geopolitical_risk_escalation / risk_off
+### growth_negative / risk_off
 
-- headline: Jim Cramer explains why Wall Street needs some bad news — but not too much of it
-- source: CNBC
-- published_at: `2026-12-16T23:14:02+00:00`
-- importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Democrat Warner says he will investigate counterintelligence threats tied to Kushner, Witkoff - Reuters
+- headline: Bank of England set to raise rates even as slowdown signs gather - Reuters
 - source: Reuters
-- published_at: `2026-12-16T22:09:14+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Militants kill 10 civilians, soldier in Pakistan after Barrick mine attack this month - Reuters
-- source: Reuters
-- published_at: `2026-12-16T21:37:43+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Charles Schwab's thinkorswim trading platform experiencing outage
-- source: CNBC
-- published_at: `2026-12-16T21:06:02+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Howard Lutnick will testify Thursday. He's already started answering questions
-- source: CNBC
-- published_at: `2026-12-16T20:42:53+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Israeli strike kills at least four Nepalese peacekeepers at UN facility in Syria - Reuters
-- source: Reuters
-- published_at: `2026-12-16T20:34:16+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Oil settles 3% higher on surprise US crude draw, Middle East tanker attacks - Reuters
-- source: Reuters
-- published_at: `2026-12-16T20:15:54+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Kathryn Minshew: Jensen Huang isn’t the problem with corporate America, he’s a symptom
-- source: CNBC
-- published_at: `2026-12-16T19:40:34+00:00`
-- importance_score: `100`
+- published_at: `2026-12-17T12:08:33+00:00`
+- importance_score: `84`
 - confidence: `medium`
