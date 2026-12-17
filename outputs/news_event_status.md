@@ -1,10 +1,10 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-17T17:57:39.201716+00:00`
+- generated_at: `2026-12-17T23:44:27.025527+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `10`
-- event_detection_confidence: `80`
+- major_event_count: `6`
+- event_detection_confidence: `79`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
 - narrative_direction: `supports_risk_expansion`
@@ -27,9 +27,9 @@
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Oil prices up more than 3% as Middle East tanker attacks fan supply concerns - Reuters
+- headline: Oil prices settle up 4% as Middle East tanker attacks fan supply concerns - Reuters
 - source: Reuters
-- published_at: `2026-12-17T17:17:02+00:00`
+- published_at: `2026-12-17T20:01:35+00:00`
 - importance_score: `100`
 - confidence: `high`
 
@@ -65,42 +65,10 @@
 - importance_score: `100`
 - confidence: `high`
 
-### geopolitical_risk_escalation / risk_off
-
-- headline: Peterson: The Fed's $5 trillion-a-day payment system has never been hacked. AI is raising new fears
-- source: CNBC
-- published_at: `2026-12-17T12:00:01+00:00`
-- importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Eight killed, dozens wounded in Russian strikes on Ukraine's Zaporizhzhia, Kharkiv - Reuters
-- source: Reuters
-- published_at: `2026-12-17T10:09:47+00:00`
-- importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Israeli strike kills at least four Nepalese peacekeepers at UN facility in Syria - Reuters
-- source: Reuters
-- published_at: `2026-12-17T08:36:12+00:00`
-- importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_easing / risk_on
-
-- headline: Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain - Reuters
-- source: Reuters
-- published_at: `2026-12-17T07:23:06+00:00`
-- importance_score: `98`
-- confidence: `high`
-
 ### growth_negative / risk_off
 
 - headline: Bank of England set to raise rates even as slowdown signs gather - Reuters
 - source: Reuters
 - published_at: `2026-12-17T12:08:33+00:00`
-- importance_score: `84`
+- importance_score: `82`
 - confidence: `medium`

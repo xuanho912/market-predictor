@@ -1,6 +1,6 @@
 # Next-Day Stock Radar v1
 
-Generated at: `2026-12-17T17:57:51.571468+00:00`
+Generated at: `2026-12-17T23:44:39.635943+00:00`
 As of: `None`
 
 This report ranks next-day high-elasticity stock forecast candidates. It is not a trading report and does not contain buy/sell instructions.
@@ -19,9 +19,9 @@ This report ranks next-day high-elasticity stock forecast candidates. It is not 
 
 | Rank | Ticker | Type | Radar | Alpha | Elasticity | Confluence | Catalyst | Risk | Range | Trigger | Invalidation | Reason |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- | ---: | ---: | --- |
-| 1 | CEG | failed_bounce_risk | 58.64 | 45.5 | 97.19 | 48.81 | 64.44 | 57.09 | 258.35-269.45 | 271.5 | 225.43 | failed_bounce_risk: Alpha 46 / 弹性 97 / 成交量 36 / 相对强弱 65 / 催化 64 / 大盘 risk_off_pressure / 板块 supportive |
-| 2 | TSLA | failed_bounce_risk | 52.45 | 35.0 | 100 | 39.22 | 64.27 | 57.37 | 367.95-385.58 | 430.5 | 343.6 | failed_bounce_risk: Alpha 35 / 弹性 100 / 成交量 27 / 相对强弱 50 / 催化 64 / 大盘 risk_off_pressure / 板块 neutral |
-| 3 | NVDA | downside_continuation | 47.54 | 26.5 | 100 | 33.18 | 63.02 | 61.2 | 132.19-139.7 | 171.5 | 118.25 | downside_continuation: Alpha 26 / 弹性 100 / 成交量 48 / 相对强弱 0 / 催化 63 / 大盘 risk_off_pressure / 板块 conflicting |
-| 4 | SMR | downside_continuation | 45.77 | 35.0 | 100 | 43.18 | 63.19 | 62.12 | 2.49-2.77 | 4.1 | 2.47 | downside_continuation: Alpha 35 / 弹性 100 / 成交量 22 / 相对强弱 0 / 催化 63 / 大盘 risk_off_pressure / 板块 conflicting |
+| 1 | CEG | failed_bounce_risk | 66.89 | 49.0 | 92.48 | 53.74 | 63.98 | 55.06 | 262.07-273.27 | 273.16 | 225.43 | failed_bounce_risk: Alpha 49 / 弹性 92 / 成交量 85 / 相对强弱 70 / 催化 64 / 大盘 risk_off_pressure / 板块 supportive |
+| 2 | TSLA | failed_bounce_risk | 55.43 | 35.0 | 100 | 39.66 | 64.3 | 57.58 | 366.57-384.18 | 430.5 | 343.6 | failed_bounce_risk: Alpha 35 / 弹性 100 / 成交量 48 / 相对强弱 46 / 催化 64 / 大盘 risk_off_pressure / 板块 neutral |
+| 3 | NVDA | downside_continuation | 52.41 | 28.5 | 100 | 35.1 | 63.12 | 61.13 | 133.5-141.15 | 171.5 | 118.25 | downside_continuation: Alpha 28 / 弹性 100 / 成交量 76 / 相对强弱 0 / 催化 63 / 大盘 risk_off_pressure / 板块 conflicting |
+| 4 | SMR | downside_continuation | 51.1 | 35.0 | 100 | 43.99 | 61.98 | 62.19 | 2.52-2.8 | 4.1 | 2.5 | downside_continuation: Alpha 35 / 弹性 100 / 成交量 57 / 相对强弱 0 / 催化 62 / 大盘 risk_off_pressure / 板块 conflicting |
 
 Validation status: `not_yet_validated` until enough forward samples complete.
