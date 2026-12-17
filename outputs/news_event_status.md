@@ -1,10 +1,10 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-17T07:23:09.592398+00:00`
+- generated_at: `2026-12-17T10:34:26.401899+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `14`
-- event_detection_confidence: `75`
+- major_event_count: `15`
+- event_detection_confidence: `74`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
 - narrative_direction: `supports_risk_expansion`
@@ -29,8 +29,16 @@
 
 - headline: Oil prices extend gains as Middle East tanker attacks fan supply concerns - Reuters
 - source: Reuters
-- published_at: `2026-12-17T05:41:47+00:00`
+- published_at: `2026-12-17T09:43:17+00:00`
 - importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_easing / risk_on
+
+- headline: Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain - Reuters
+- source: Reuters
+- published_at: `2026-12-17T07:23:06+00:00`
+- importance_score: `99`
 - confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
@@ -41,21 +49,13 @@
 - importance_score: `100`
 - confidence: `high`
 
-### geopolitical_risk_easing / risk_on
-
-- headline: Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain - Reuters
-- source: Reuters
-- published_at: `2026-12-17T00:15:25+00:00`
-- importance_score: `98`
-- confidence: `high`
-
 ### geopolitical_risk_escalation / risk_off
 
 - headline: Democrat Warner says he will investigate counterintelligence threats tied to Kushner, Witkoff - Reuters
 - source: Reuters
 - published_at: `2026-12-16T22:09:14+00:00`
 - importance_score: `100`
-- confidence: `high`
+- confidence: `medium`
 
 ### geopolitical_risk_escalation / risk_off
 
@@ -63,7 +63,7 @@
 - source: Reuters
 - published_at: `2026-12-16T21:37:43+00:00`
 - importance_score: `100`
-- confidence: `high`
+- confidence: `medium`
 
 ### geopolitical_risk_escalation / risk_off
 
@@ -71,7 +71,7 @@
 - source: CNBC
 - published_at: `2026-12-16T21:06:02+00:00`
 - importance_score: `100`
-- confidence: `high`
+- confidence: `medium`
 
 ### geopolitical_risk_escalation / risk_off
 
@@ -79,7 +79,7 @@
 - source: CNBC
 - published_at: `2026-12-16T20:42:53+00:00`
 - importance_score: `100`
-- confidence: `high`
+- confidence: `medium`
 
 ### geopolitical_risk_escalation / risk_off
 
@@ -87,7 +87,7 @@
 - source: Reuters
 - published_at: `2026-12-16T20:34:16+00:00`
 - importance_score: `100`
-- confidence: `high`
+- confidence: `medium`
 
 ### geopolitical_risk_escalation / risk_off
 
@@ -95,7 +95,7 @@
 - source: Reuters
 - published_at: `2026-12-16T20:15:54+00:00`
 - importance_score: `100`
-- confidence: `high`
+- confidence: `medium`
 
 ### geopolitical_risk_escalation / risk_off
 
@@ -103,4 +103,4 @@
 - source: CNBC
 - published_at: `2026-12-16T19:40:34+00:00`
 - importance_score: `100`
-- confidence: `high`
+- confidence: `medium`
