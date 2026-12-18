@@ -1,10 +1,10 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-18T02:20:42.830850+00:00`
+- generated_at: `2026-12-18T06:41:49.156398+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `7`
-- event_detection_confidence: `77`
+- major_event_count: `6`
+- event_detection_confidence: `76`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
 - narrative_direction: `supports_risk_expansion`
@@ -27,9 +27,9 @@
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Oil prices settle up 4% as Middle East tanker attacks fan supply concerns - Reuters
+- headline: Oil heads for 5% weekly gain as Middle East tanker attacks reboot risk premium - Reuters
 - source: Reuters
-- published_at: `2026-12-17T20:01:35+00:00`
+- published_at: `2026-12-18T04:34:36+00:00`
 - importance_score: `100`
 - confidence: `high`
 
@@ -39,7 +39,7 @@
 - source: CNBC
 - published_at: `2026-12-17T16:04:38+00:00`
 - importance_score: `100`
-- confidence: `high`
+- confidence: `medium`
 
 ### geopolitical_risk_escalation / risk_off
 
@@ -47,7 +47,7 @@
 - source: CNBC
 - published_at: `2026-12-17T15:40:36+00:00`
 - importance_score: `100`
-- confidence: `high`
+- confidence: `medium`
 
 ### geopolitical_risk_escalation / risk_off
 
@@ -71,12 +71,4 @@
 - source: Reuters
 - published_at: `2026-12-17T12:16:49+00:00`
 - importance_score: `100`
-- confidence: `medium`
-
-### growth_negative / risk_off
-
-- headline: Bank of England set to raise rates even as slowdown signs gather - Reuters
-- source: Reuters
-- published_at: `2026-12-17T12:08:33+00:00`
-- importance_score: `82`
 - confidence: `medium`
