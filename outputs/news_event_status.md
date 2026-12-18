@@ -1,10 +1,10 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-18T00:59:49.915579+00:00`
+- generated_at: `2026-12-18T02:03:41.878401+00:00`
 - status: `available`
 - validation_type: `daily`
 - major_event_count: `7`
-- event_detection_confidence: `78`
+- event_detection_confidence: `77`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
 - narrative_direction: `supports_risk_expansion`
@@ -67,9 +67,9 @@
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Peterson: The Fed's $5 trillion-a-day payment system has never been hacked. AI is raising new fears
-- source: CNBC
-- published_at: `2026-12-17T12:00:01+00:00`
+- headline: UN human rights chief warns of humanitarian catastrophe in Yemen's besieged Taiz - Reuters
+- source: Reuters
+- published_at: `2026-12-17T12:16:49+00:00`
 - importance_score: `100`
 - confidence: `medium`
 
