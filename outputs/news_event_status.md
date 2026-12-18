@@ -1,16 +1,16 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-18T06:41:49.156398+00:00`
+- generated_at: `2026-12-18T10:04:24.535936+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `6`
+- major_event_count: `7`
 - event_detection_confidence: `76`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
 - narrative_direction: `supports_risk_expansion`
 - narrative_strength: `100`
 - price_reaction_confirmed: `False`
-- confirmation_score: `0`
+- confirmation_score: `25`
 
 ## Dashboard Note
 
@@ -29,9 +29,33 @@
 
 - headline: Oil heads for 5% weekly gain as Middle East tanker attacks reboot risk premium - Reuters
 - source: Reuters
-- published_at: `2026-12-18T04:34:36+00:00`
+- published_at: `2026-12-18T08:06:39+00:00`
 - importance_score: `100`
 - confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: US military says strike killed three in Caribbean - Reuters
+- source: Reuters
+- published_at: `2026-12-18T03:26:48+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Oil prices settle up 4% as Middle East tanker attacks fan supply concerns - Reuters
+- source: Reuters
+- published_at: `2026-12-17T20:01:35+00:00`
+- importance_score: `100`
+- confidence: `medium`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Ageing populations could push 75% of sovereigns into 'junk' territory, S&P warns - Reuters
+- source: Reuters
+- published_at: `2026-12-17T17:58:38+00:00`
+- importance_score: `100`
+- confidence: `medium`
 
 ### geopolitical_risk_escalation / risk_off
 
@@ -56,19 +80,3 @@
 - published_at: `2026-12-17T14:56:37+00:00`
 - importance_score: `100`
 - confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: 'Dunesday' pits Disney against Warner Bros. on Hollywood's highly anticipated opening weekend
-- source: CNBC
-- published_at: `2026-12-17T12:55:01+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: UN human rights chief warns of humanitarian catastrophe in Yemen's besieged Taiz - Reuters
-- source: Reuters
-- published_at: `2026-12-17T12:16:49+00:00`
-- importance_score: `100`
-- confidence: `medium`
