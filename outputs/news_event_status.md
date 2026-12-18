@@ -1,16 +1,16 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-18T10:04:24.535936+00:00`
+- generated_at: `2026-12-18T17:46:05.278501+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `7`
-- event_detection_confidence: `76`
+- major_event_count: `5`
+- event_detection_confidence: `80`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
 - narrative_direction: `supports_risk_expansion`
 - narrative_strength: `100`
 - price_reaction_confirmed: `False`
-- confirmation_score: `25`
+- confirmation_score: `50`
 
 ## Dashboard Note
 
@@ -27,9 +27,25 @@
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Oil heads for 5% weekly gain as Middle East tanker attacks reboot risk premium - Reuters
+- headline: Prediction market odds of Lutnick leaving Commerce fall after Senate hearing
+- source: CNBC
+- published_at: `2026-12-18T17:09:50+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Oil set for weekly gain on Middle East tanker attacks - Reuters
 - source: Reuters
-- published_at: `2026-12-18T08:06:39+00:00`
+- published_at: `2026-12-18T14:13:32+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Saudi economy reckons with impact of war as Houthis attack landmark towers - Reuters
+- source: Reuters
+- published_at: `2026-12-18T08:02:10+00:00`
 - importance_score: `100`
 - confidence: `high`
 
@@ -39,44 +55,12 @@
 - source: Reuters
 - published_at: `2026-12-18T03:26:48+00:00`
 - importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Oil prices settle up 4% as Middle East tanker attacks fan supply concerns - Reuters
-- source: Reuters
-- published_at: `2026-12-17T20:01:35+00:00`
-- importance_score: `100`
 - confidence: `medium`
 
-### geopolitical_risk_escalation / risk_off
+### growth_negative / risk_off
 
-- headline: Ageing populations could push 75% of sovereigns into 'junk' territory, S&P warns - Reuters
-- source: Reuters
-- published_at: `2026-12-17T17:58:38+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Oil prices surge 3% as Iran escalates attacks on Middle East tankers
+- headline: Micron offers year-end reassurance on AI buildout. But skepticism remains
 - source: CNBC
-- published_at: `2026-12-17T16:04:38+00:00`
-- importance_score: `100`
+- published_at: `2026-12-18T12:10:24+00:00`
+- importance_score: `84`
 - confidence: `medium`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review
-- source: CNBC
-- published_at: `2026-12-17T15:40:36+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Saudi economy reckons with impact of war as Houthis attack landmark towers - Reuters
-- source: Reuters
-- published_at: `2026-12-17T14:56:37+00:00`
-- importance_score: `100`
-- confidence: `high`
