@@ -1,10 +1,10 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-18T17:46:05.278501+00:00`
+- generated_at: `2026-12-18T23:48:48.555470+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `5`
-- event_detection_confidence: `80`
+- major_event_count: `9`
+- event_detection_confidence: `76`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
 - narrative_direction: `supports_risk_expansion`
@@ -27,6 +27,22 @@
 
 ### geopolitical_risk_escalation / risk_off
 
+- headline: Oil set for weekly gain on Middle East tanker attacks - Reuters
+- source: Reuters
+- published_at: `2026-12-18T20:23:40+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Eight nations call for end to attacks on commercial shipping after talks in Berlin - Reuters
+- source: Reuters
+- published_at: `2026-12-18T17:33:43+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
 - headline: Prediction market odds of Lutnick leaving Commerce fall after Senate hearing
 - source: CNBC
 - published_at: `2026-12-18T17:09:50+00:00`
@@ -35,11 +51,19 @@
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Oil set for weekly gain on Middle East tanker attacks - Reuters
+- headline: UAE stocks slide as Iran strikes oil tankers and denies serious US talks - Reuters
 - source: Reuters
-- published_at: `2026-12-18T14:13:32+00:00`
+- published_at: `2026-12-18T13:34:39+00:00`
 - importance_score: `100`
 - confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: At least 35 Thais recruited in Russia's war with Ukraine, foreign minister says - Reuters
+- source: Reuters
+- published_at: `2026-12-18T09:33:15+00:00`
+- importance_score: `100`
+- confidence: `medium`
 
 ### geopolitical_risk_escalation / risk_off
 
@@ -59,8 +83,16 @@
 
 ### growth_negative / risk_off
 
+- headline: Bank stocks appear to be pricing in a recession, setting up a potentially lucrative trade
+- source: CNBC
+- published_at: `2026-12-18T18:15:23+00:00`
+- importance_score: `84`
+- confidence: `medium`
+
+### growth_negative / risk_off
+
 - headline: Micron offers year-end reassurance on AI buildout. But skepticism remains
 - source: CNBC
 - published_at: `2026-12-18T12:10:24+00:00`
-- importance_score: `84`
+- importance_score: `82`
 - confidence: `medium`
