@@ -1,6 +1,6 @@
 # Model Promotion Rules
 
-Generated at: `2026-12-17T23:44:39.352591+00:00`
+Generated at: `2026-12-18T01:00:01.119670+00:00`
 
 ## Minimum Forward Sample Gates
 

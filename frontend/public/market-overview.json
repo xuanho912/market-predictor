@@ -6,10 +6,10 @@
     "can_append_forecast_record": true,
     "can_backfill_completed_outcomes": true,
     "current_date": "2026-12-17",
-    "current_time_us_eastern": "2026-12-17T18:44:38.259356-05:00",
+    "current_time_us_eastern": "2026-12-17T20:00:00.042311-05:00",
     "data_freshness_status": "fresh",
     "expected_latest_trading_date": "2026-12-17",
-    "generated_at": "2026-12-17T23:44:38.259356+00:00",
+    "generated_at": "2026-12-18T01:00:00.042311+00:00",
     "guardrails": [
       "If status is stale or provider_failed, the dashboard must not present the snapshot as a current-day forecast.",
       "If status is market_open_unconfirmed, the snapshot is intraday only and must not append a baseline forecast record.",
@@ -748,13 +748,13 @@
       "finnhub_quote_SPY": {
         "fallback_used": false,
         "latest_date": null,
-        "missing_data": true,
-        "point_in_time_safe": false,
-        "real_data": false,
-        "rows": 0,
+        "missing_data": false,
+        "point_in_time_safe": true,
+        "real_data": true,
+        "rows": 1,
         "source": "finnhub",
-        "stale_data": false,
-        "status": "rate_limited",
+        "stale_data": true,
+        "status": "stale",
         "symbol": "finnhub_quote_SPY"
       },
       "finnhub_rates_data": {
@@ -970,7 +970,7 @@
     "fallback_used": true,
     "finnhub_available": true,
     "finnhub_missing": false,
-    "finnhub_rate_limited": true,
+    "finnhub_rate_limited": false,
     "flow_available": true,
     "flow_provider_status": "proxy",
     "flow_proxy_only": true,
@@ -1049,14 +1049,14 @@
     "fred_required": true,
     "fred_successful_series": [
       "HY_OAS",
-      "DGS3MO",
-      "DGS2",
       "BAA_SPREAD",
-      "DGS10",
       "IG_OAS",
-      "DFII10",
+      "DGS3MO",
+      "DGS10",
+      "RECESSION",
       "FINANCIAL_STRESS",
-      "RECESSION"
+      "DGS2",
+      "DFII10"
     ],
     "freshness_warning_message": "核心行情已更新至最新应有交易日 2026-12-17。 部分辅助数据源使用缓存或存在 stale 标记，但核心 SPY/QQQ/IWM/DIA 行情已到最新应有交易日。",
     "gamma_available": false,
@@ -1066,7 +1066,6 @@
     "latest_market_date": "2026-12-17",
     "missing_data": true,
     "missing_key_sources": [
-      "finnhub_quote_SPY",
       "finnhub_candle_SPY",
       "finnhub_candle_QQQ",
       "finnhub_candle_IWM",
@@ -1088,11 +1087,11 @@
     ],
     "news_event": {
       "available": true,
-      "event_detection_confidence": 79,
+      "event_detection_confidence": 78,
       "event_risk_level": "high",
       "headline_count": 40,
-      "last_update": "2026-12-17T23:44:27.025527+00:00",
-      "major_event_count": 6,
+      "last_update": "2026-12-18T00:59:49.915579+00:00",
+      "major_event_count": 7,
       "missing_reason": null,
       "news_direction": "risk_off",
       "news_event_partial": false,
@@ -1103,7 +1102,7 @@
     },
     "news_event_available": true,
     "news_event_event_risk_level": "high",
-    "news_event_major_count": 6,
+    "news_event_major_count": 7,
     "news_event_missing_reason": null,
     "news_event_narrative": "geopolitics_escalation_risk_off",
     "news_event_partial": false,
@@ -1322,7 +1321,7 @@
       "status": "failed"
     },
     "event_risk_level": "high",
-    "major_event_count": 6,
+    "major_event_count": 7,
     "market_narrative": {
       "affected_scenarios": [
         "bearish_path"
@@ -1391,7 +1390,7 @@
           "source": "Reuters"
         },
         {
-          "confidence": "high",
+          "confidence": "medium",
           "detected_event_conditions": [
             "geopolitical_risk_escalation"
           ],
@@ -1400,6 +1399,18 @@
           "headline": "'Dunesday' pits Disney against Warner Bros. on Hollywood's highly anticipated opening weekend",
           "importance_score": 100,
           "published_at": "2026-12-17T12:55:01+00:00",
+          "source": "CNBC"
+        },
+        {
+          "confidence": "medium",
+          "detected_event_conditions": [
+            "geopolitical_risk_escalation"
+          ],
+          "event_type": "geopolitical_risk_escalation",
+          "expected_market_direction": "risk_off",
+          "headline": "Peterson: The Fed's $5 trillion-a-day payment system has never been hacked. AI is raising new fears",
+          "importance_score": 100,
+          "published_at": "2026-12-17T12:00:01+00:00",
           "source": "CNBC"
         }
       ]
@@ -1410,7 +1421,7 @@
       "direction": "supports_risk_expansion",
       "event_risk_level": "high",
       "macro_event_risk_flag": false,
-      "major_event_count": 6,
+      "major_event_count": 7,
       "not_a_trading_signal": true,
       "price_reaction_confirmed": false,
       "symbols": {
@@ -1549,7 +1560,7 @@
     "price_reaction_confirmation": {
       "asset_reaction_summary": {
         "avg_equity_1d_return": 0.0312,
-        "avg_equity_futures_1d_return": 0.036,
+        "avg_equity_futures_1d_return": 0.0368,
         "confirmed_checks": [],
         "equity_futures_symbols_used": [
           "ES=F",
@@ -1564,7 +1575,7 @@
           "美元走强"
         ],
         "hyg_lqd_1d_relative_return": 0.0043,
-        "oil_proxy_1d_return": 0.0275,
+        "oil_proxy_1d_return": 0.0285,
         "oil_proxy_symbols_used": [
           "USO",
           "CL=F"
@@ -3108,9 +3119,9 @@
           "top_headlines": [
             "Jim Cramer says Wall Street’s worst fears didn’t materialize — and stocks soared",
             "Micron beats on earnings as revenue more than quadruples",
-            "Reuters | Breaking International News & Views - Reuters",
             "Cramer's Kimberly-Clark buy level — plus, Amazon's trillion-dollar ambitions",
-            "Iran says no serious negotiation process with US underway - Reuters"
+            "Iran says no serious negotiation process with US underway - Reuters",
+            "Oil prices settle up 4% as Middle East tanker attacks fan supply concerns - Reuters"
           ]
         },
         "price": {
@@ -4042,7 +4053,7 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 91,
+            "freshness_score": 88,
             "headline": "Oil prices settle up 4% as Middle East tanker attacks fan supply concerns - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -4062,14 +4073,14 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 77,
+            "confidence_score": 76,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 82,
+            "freshness_score": 79,
             "headline": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -4089,14 +4100,14 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 77,
+            "confidence_score": 76,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 81,
+            "freshness_score": 78,
             "headline": "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -4123,7 +4134,7 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 79,
+            "freshness_score": 76,
             "headline": "Saudi economy reckons with impact of war as Houthis attack landmark towers - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -4142,15 +4153,15 @@
               "UUP",
               "TLT"
             ],
-            "confidence": "high",
-            "confidence_score": 75,
+            "confidence": "medium",
+            "confidence_score": 74,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 74,
+            "freshness_score": 71,
             "headline": "'Dunesday' pits Disney against Warner Bros. on Hollywood's highly anticipated opening weekend",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -4164,22 +4175,26 @@
               "QQQ",
               "IWM",
               "DIA",
-              "TLT",
-              "UUP"
+              "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
             ],
             "confidence": "medium",
-            "confidence_score": 71,
-            "detected_event_conditions": [],
-            "event_type": "growth_negative",
-            "expected_horizon": "3d-20d",
+            "confidence_score": 74,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 72,
-            "headline": "Bank of England set to raise rates even as slowdown signs gather - Reuters",
-            "importance_score": 82,
-            "narrative": "recession_fear",
+            "freshness_score": 69,
+            "headline": "Peterson: The Fed's $5 trillion-a-day payment system has never been hacked. AI is raising new fears",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
-            "published_at": "2026-12-17T12:08:33+00:00",
-            "source": "Reuters"
+            "published_at": "2026-12-17T12:00:01+00:00",
+            "source": "CNBC"
           }
         ],
         "market_narrative": {
@@ -4250,7 +4265,7 @@
               "source": "Reuters"
             },
             {
-              "confidence": "high",
+              "confidence": "medium",
               "detected_event_conditions": [
                 "geopolitical_risk_escalation"
               ],
@@ -4259,6 +4274,18 @@
               "headline": "'Dunesday' pits Disney against Warner Bros. on Hollywood's highly anticipated opening weekend",
               "importance_score": 100,
               "published_at": "2026-12-17T12:55:01+00:00",
+              "source": "CNBC"
+            },
+            {
+              "confidence": "medium",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
+              "headline": "Peterson: The Fed's $5 trillion-a-day payment system has never been hacked. AI is raising new fears",
+              "importance_score": 100,
+              "published_at": "2026-12-17T12:00:01+00:00",
               "source": "CNBC"
             }
           ]
@@ -4299,7 +4326,7 @@
         "price_reaction_confirmation": {
           "asset_reaction_summary": {
             "avg_equity_1d_return": 0.0312,
-            "avg_equity_futures_1d_return": 0.036,
+            "avg_equity_futures_1d_return": 0.0368,
             "confirmed_checks": [],
             "equity_futures_symbols_used": [
               "ES=F",
@@ -4314,7 +4341,7 @@
               "美元走强"
             ],
             "hyg_lqd_1d_relative_return": 0.0043,
-            "oil_proxy_1d_return": 0.0275,
+            "oil_proxy_1d_return": 0.0285,
             "oil_proxy_symbols_used": [
               "USO",
               "CL=F"
@@ -5589,9 +5616,9 @@
           "top_headlines": [
             "Jim Cramer says Wall Street’s worst fears didn’t materialize — and stocks soared",
             "Micron beats on earnings as revenue more than quadruples",
-            "Reuters | Breaking International News & Views - Reuters",
             "Cramer's Kimberly-Clark buy level — plus, Amazon's trillion-dollar ambitions",
-            "Iran says no serious negotiation process with US underway - Reuters"
+            "Iran says no serious negotiation process with US underway - Reuters",
+            "Oil prices settle up 4% as Middle East tanker attacks fan supply concerns - Reuters"
           ]
         },
         "price": {
@@ -6545,7 +6572,7 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 91,
+            "freshness_score": 88,
             "headline": "Oil prices settle up 4% as Middle East tanker attacks fan supply concerns - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -6565,14 +6592,14 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 77,
+            "confidence_score": 76,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 82,
+            "freshness_score": 79,
             "headline": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -6592,14 +6619,14 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 77,
+            "confidence_score": 76,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 81,
+            "freshness_score": 78,
             "headline": "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -6626,7 +6653,7 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 79,
+            "freshness_score": 76,
             "headline": "Saudi economy reckons with impact of war as Houthis attack landmark towers - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -6645,15 +6672,15 @@
               "UUP",
               "TLT"
             ],
-            "confidence": "high",
-            "confidence_score": 75,
+            "confidence": "medium",
+            "confidence_score": 74,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 74,
+            "freshness_score": 71,
             "headline": "'Dunesday' pits Disney against Warner Bros. on Hollywood's highly anticipated opening weekend",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -6667,22 +6694,26 @@
               "QQQ",
               "IWM",
               "DIA",
-              "TLT",
-              "UUP"
+              "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
             ],
             "confidence": "medium",
-            "confidence_score": 71,
-            "detected_event_conditions": [],
-            "event_type": "growth_negative",
-            "expected_horizon": "3d-20d",
+            "confidence_score": 74,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 72,
-            "headline": "Bank of England set to raise rates even as slowdown signs gather - Reuters",
-            "importance_score": 82,
-            "narrative": "recession_fear",
+            "freshness_score": 69,
+            "headline": "Peterson: The Fed's $5 trillion-a-day payment system has never been hacked. AI is raising new fears",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
-            "published_at": "2026-12-17T12:08:33+00:00",
-            "source": "Reuters"
+            "published_at": "2026-12-17T12:00:01+00:00",
+            "source": "CNBC"
           }
         ],
         "market_narrative": {
@@ -6753,7 +6784,7 @@
               "source": "Reuters"
             },
             {
-              "confidence": "high",
+              "confidence": "medium",
               "detected_event_conditions": [
                 "geopolitical_risk_escalation"
               ],
@@ -6762,6 +6793,18 @@
               "headline": "'Dunesday' pits Disney against Warner Bros. on Hollywood's highly anticipated opening weekend",
               "importance_score": 100,
               "published_at": "2026-12-17T12:55:01+00:00",
+              "source": "CNBC"
+            },
+            {
+              "confidence": "medium",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
+              "headline": "Peterson: The Fed's $5 trillion-a-day payment system has never been hacked. AI is raising new fears",
+              "importance_score": 100,
+              "published_at": "2026-12-17T12:00:01+00:00",
               "source": "CNBC"
             }
           ]
@@ -6802,7 +6845,7 @@
         "price_reaction_confirmation": {
           "asset_reaction_summary": {
             "avg_equity_1d_return": 0.0312,
-            "avg_equity_futures_1d_return": 0.036,
+            "avg_equity_futures_1d_return": 0.0368,
             "confirmed_checks": [],
             "equity_futures_symbols_used": [
               "ES=F",
@@ -6817,7 +6860,7 @@
               "美元走强"
             ],
             "hyg_lqd_1d_relative_return": 0.0043,
-            "oil_proxy_1d_return": 0.0275,
+            "oil_proxy_1d_return": 0.0285,
             "oil_proxy_symbols_used": [
               "USO",
               "CL=F"
@@ -8114,9 +8157,9 @@
           "top_headlines": [
             "Jim Cramer says Wall Street’s worst fears didn’t materialize — and stocks soared",
             "Micron beats on earnings as revenue more than quadruples",
-            "Reuters | Breaking International News & Views - Reuters",
             "Cramer's Kimberly-Clark buy level — plus, Amazon's trillion-dollar ambitions",
-            "Iran says no serious negotiation process with US underway - Reuters"
+            "Iran says no serious negotiation process with US underway - Reuters",
+            "Oil prices settle up 4% as Middle East tanker attacks fan supply concerns - Reuters"
           ]
         },
         "price": {
@@ -9037,7 +9080,7 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 91,
+            "freshness_score": 88,
             "headline": "Oil prices settle up 4% as Middle East tanker attacks fan supply concerns - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -9057,14 +9100,14 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 77,
+            "confidence_score": 76,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 82,
+            "freshness_score": 79,
             "headline": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -9084,14 +9127,14 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 77,
+            "confidence_score": 76,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 81,
+            "freshness_score": 78,
             "headline": "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -9118,7 +9161,7 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 79,
+            "freshness_score": 76,
             "headline": "Saudi economy reckons with impact of war as Houthis attack landmark towers - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -9137,15 +9180,15 @@
               "UUP",
               "TLT"
             ],
-            "confidence": "high",
-            "confidence_score": 75,
+            "confidence": "medium",
+            "confidence_score": 74,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 74,
+            "freshness_score": 71,
             "headline": "'Dunesday' pits Disney against Warner Bros. on Hollywood's highly anticipated opening weekend",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -9159,22 +9202,26 @@
               "QQQ",
               "IWM",
               "DIA",
-              "TLT",
-              "UUP"
+              "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
             ],
             "confidence": "medium",
-            "confidence_score": 71,
-            "detected_event_conditions": [],
-            "event_type": "growth_negative",
-            "expected_horizon": "3d-20d",
+            "confidence_score": 74,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 72,
-            "headline": "Bank of England set to raise rates even as slowdown signs gather - Reuters",
-            "importance_score": 82,
-            "narrative": "recession_fear",
+            "freshness_score": 69,
+            "headline": "Peterson: The Fed's $5 trillion-a-day payment system has never been hacked. AI is raising new fears",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
-            "published_at": "2026-12-17T12:08:33+00:00",
-            "source": "Reuters"
+            "published_at": "2026-12-17T12:00:01+00:00",
+            "source": "CNBC"
           }
         ],
         "market_narrative": {
@@ -9245,7 +9292,7 @@
               "source": "Reuters"
             },
             {
-              "confidence": "high",
+              "confidence": "medium",
               "detected_event_conditions": [
                 "geopolitical_risk_escalation"
               ],
@@ -9254,6 +9301,18 @@
               "headline": "'Dunesday' pits Disney against Warner Bros. on Hollywood's highly anticipated opening weekend",
               "importance_score": 100,
               "published_at": "2026-12-17T12:55:01+00:00",
+              "source": "CNBC"
+            },
+            {
+              "confidence": "medium",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
+              "headline": "Peterson: The Fed's $5 trillion-a-day payment system has never been hacked. AI is raising new fears",
+              "importance_score": 100,
+              "published_at": "2026-12-17T12:00:01+00:00",
               "source": "CNBC"
             }
           ]
@@ -9294,7 +9353,7 @@
         "price_reaction_confirmation": {
           "asset_reaction_summary": {
             "avg_equity_1d_return": 0.0312,
-            "avg_equity_futures_1d_return": 0.036,
+            "avg_equity_futures_1d_return": 0.0368,
             "confirmed_checks": [],
             "equity_futures_symbols_used": [
               "ES=F",
@@ -9309,7 +9368,7 @@
               "美元走强"
             ],
             "hyg_lqd_1d_relative_return": 0.0043,
-            "oil_proxy_1d_return": 0.0275,
+            "oil_proxy_1d_return": 0.0285,
             "oil_proxy_symbols_used": [
               "USO",
               "CL=F"
@@ -10554,8 +10613,8 @@
           "ig_oas_20d_change": 0.09999999999999998
         },
         "daily_market_brief": {
-          "brief": "Finnhub quote unavailable; news risk 20%; macro event risk flagged; rates pressure 21%.",
-          "finnhub_quote_available": false,
+          "brief": "Finnhub quote 719.14; news risk 20%; macro event risk flagged; rates pressure 21%.",
+          "finnhub_quote_available": true,
           "macro_event_risk_flag": true,
           "news_risk_score": 0.2,
           "rates_pressure_score": 0.21320047811214493,
@@ -10564,11 +10623,11 @@
         "finnhub": {
           "candle_status": "failed",
           "news_sentiment_status": "failed",
-          "quote_change_percent": null,
-          "quote_previous_close": null,
-          "quote_price": null,
+          "quote_change_percent": 3.3024,
+          "quote_previous_close": 696.15,
+          "quote_price": 719.14,
           "quote_source": "finnhub",
-          "quote_status": "rate_limited",
+          "quote_status": "available",
           "sentiment_score": null
         },
         "flow_positioning_proxy": {
@@ -10628,9 +10687,9 @@
           "top_headlines": [
             "Jim Cramer says Wall Street’s worst fears didn’t materialize — and stocks soared",
             "Micron beats on earnings as revenue more than quadruples",
-            "Reuters | Breaking International News & Views - Reuters",
             "Cramer's Kimberly-Clark buy level — plus, Amazon's trillion-dollar ambitions",
-            "Iran says no serious negotiation process with US underway - Reuters"
+            "Iran says no serious negotiation process with US underway - Reuters",
+            "Oil prices settle up 4% as Middle East tanker attacks fan supply concerns - Reuters"
           ]
         },
         "price": {
@@ -11553,7 +11612,7 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 91,
+            "freshness_score": 88,
             "headline": "Oil prices settle up 4% as Middle East tanker attacks fan supply concerns - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -11573,14 +11632,14 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 77,
+            "confidence_score": 76,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 82,
+            "freshness_score": 79,
             "headline": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -11600,14 +11659,14 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 77,
+            "confidence_score": 76,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 81,
+            "freshness_score": 78,
             "headline": "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -11634,7 +11693,7 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 79,
+            "freshness_score": 76,
             "headline": "Saudi economy reckons with impact of war as Houthis attack landmark towers - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -11653,15 +11712,15 @@
               "UUP",
               "TLT"
             ],
-            "confidence": "high",
-            "confidence_score": 75,
+            "confidence": "medium",
+            "confidence_score": 74,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 74,
+            "freshness_score": 71,
             "headline": "'Dunesday' pits Disney against Warner Bros. on Hollywood's highly anticipated opening weekend",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -11675,22 +11734,26 @@
               "QQQ",
               "IWM",
               "DIA",
-              "TLT",
-              "UUP"
+              "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
             ],
             "confidence": "medium",
-            "confidence_score": 71,
-            "detected_event_conditions": [],
-            "event_type": "growth_negative",
-            "expected_horizon": "3d-20d",
+            "confidence_score": 74,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 72,
-            "headline": "Bank of England set to raise rates even as slowdown signs gather - Reuters",
-            "importance_score": 82,
-            "narrative": "recession_fear",
+            "freshness_score": 69,
+            "headline": "Peterson: The Fed's $5 trillion-a-day payment system has never been hacked. AI is raising new fears",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
-            "published_at": "2026-12-17T12:08:33+00:00",
-            "source": "Reuters"
+            "published_at": "2026-12-17T12:00:01+00:00",
+            "source": "CNBC"
           }
         ],
         "market_narrative": {
@@ -11761,7 +11824,7 @@
               "source": "Reuters"
             },
             {
-              "confidence": "high",
+              "confidence": "medium",
               "detected_event_conditions": [
                 "geopolitical_risk_escalation"
               ],
@@ -11770,6 +11833,18 @@
               "headline": "'Dunesday' pits Disney against Warner Bros. on Hollywood's highly anticipated opening weekend",
               "importance_score": 100,
               "published_at": "2026-12-17T12:55:01+00:00",
+              "source": "CNBC"
+            },
+            {
+              "confidence": "medium",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
+              "headline": "Peterson: The Fed's $5 trillion-a-day payment system has never been hacked. AI is raising new fears",
+              "importance_score": 100,
+              "published_at": "2026-12-17T12:00:01+00:00",
               "source": "CNBC"
             }
           ]
@@ -11810,7 +11885,7 @@
         "price_reaction_confirmation": {
           "asset_reaction_summary": {
             "avg_equity_1d_return": 0.0312,
-            "avg_equity_futures_1d_return": 0.036,
+            "avg_equity_futures_1d_return": 0.0368,
             "confirmed_checks": [],
             "equity_futures_symbols_used": [
               "ES=F",
@@ -11825,7 +11900,7 @@
               "美元走强"
             ],
             "hyg_lqd_1d_relative_return": 0.0043,
-            "oil_proxy_1d_return": 0.0275,
+            "oil_proxy_1d_return": 0.0285,
             "oil_proxy_symbols_used": [
               "USO",
               "CL=F"

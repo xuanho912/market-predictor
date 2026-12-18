@@ -1,6 +1,6 @@
 # Breadth Data Status
 
-Generated at: 2026-12-17T23:44:10.754532+00:00
+Generated at: 2026-12-18T00:59:27.136473+00:00
 
 Provider available: True
 True breadth available: False

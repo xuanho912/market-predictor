@@ -1,10 +1,10 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-17T23:44:27.025527+00:00`
+- generated_at: `2026-12-18T00:59:49.915579+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `6`
-- event_detection_confidence: `79`
+- major_event_count: `7`
+- event_detection_confidence: `78`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
 - narrative_direction: `supports_risk_expansion`
@@ -63,7 +63,15 @@
 - source: CNBC
 - published_at: `2026-12-17T12:55:01+00:00`
 - importance_score: `100`
-- confidence: `high`
+- confidence: `medium`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Peterson: The Fed's $5 trillion-a-day payment system has never been hacked. AI is raising new fears
+- source: CNBC
+- published_at: `2026-12-17T12:00:01+00:00`
+- importance_score: `100`
+- confidence: `medium`
 
 ### growth_negative / risk_off
 

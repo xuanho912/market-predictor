@@ -1,6 +1,6 @@
 # Stock Prediction Report
 
-Generated at: `2026-12-17T23:44:39.603754+00:00`
+Generated at: `2026-12-18T01:00:01.384507+00:00`
 Model version: `stock_baseline_v1`
 
 This module extends the dashboard to watchlist stocks. It is not a trading system and does not produce execution instructions.
@@ -83,7 +83,7 @@ This module extends the dashboard to watchlist stocks. It is not a trading syste
 - primary: `stock_downside_continuation` / `38.5%`
 - secondary: `stock_failed_bounce` / `17.6%`
 - risk: `stock_event_risk` / `11.6%`
-- stock_confluence_score: `43.99` / `weak`
+- stock_confluence_score: `44.17` / `weak`
 - stock_alpha_score_v1: `0` / `weak_or_no_alpha_edge`
 - 20d_outperformance_probability: `14.4%`
 - 60d_expected_return: `-5.6%`
