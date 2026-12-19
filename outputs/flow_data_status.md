@@ -1,6 +1,6 @@
 # Flow / Positioning Proxy Status
 
-Generated at: `2026-12-19T01:51:58.366283+00:00`
+Generated at: `2026-12-19T06:18:30.165442+00:00`
 Latest date: `2026-12-18`
 
 ## Summary
@@ -9,17 +9,17 @@ Latest date: `2026-12-18`
 - flow_proxy_only: `True`
 - true_flow_available: `False`
 - average_flow_quality_score: `100.0`
-- overall_flow_confirmation_score: `76.82`
+- overall_flow_confirmation_score: `78.62`
 - overall_flow_conflict_score: `22.45`
 
 ## Symbol Detail
 
 | symbol | quality | confirmation | conflict | risk-on | risk-off | volume z | rel vol 5d | rel vol 20d | note |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---|
-| SPY | 100.0 | 78.24 | 22.45 | 100.0 | 35.84 | 0.5478 | 1.1791 | 1.2534 | Proxy only: ETF volume, factor rotation, sector rotation, HYG/LQD, TLT and UUP. No true fund-flow or positioning feed. |
-| QQQ | 100.0 | 76.17 | 22.45 | 100.0 | 35.84 | 0.1812 | 1.2272 | 1.0888 | Proxy only: ETF volume, factor rotation, sector rotation, HYG/LQD, TLT and UUP. No true fund-flow or positioning feed. |
-| IWM | 100.0 | 76.55 | 22.45 | 100.0 | 35.84 | 0.2965 | 1.011 | 1.1106 | Proxy only: ETF volume, factor rotation, sector rotation, HYG/LQD, TLT and UUP. No true fund-flow or positioning feed. |
-| DIA | 100.0 | 76.32 | 22.45 | 100.0 | 35.84 | 0.2787 | 1.0026 | 1.0881 | Proxy only: ETF volume, factor rotation, sector rotation, HYG/LQD, TLT and UUP. No true fund-flow or positioning feed. |
+| SPY | 100.0 | 79.18 | 22.45 | 100.0 | 35.84 | 1.4093 | 1.5398 | 1.6365 | Proxy only: ETF volume, factor rotation, sector rotation, HYG/LQD, TLT and UUP. No true fund-flow or positioning feed. |
+| QQQ | 100.0 | 76.96 | 22.45 | 100.0 | 35.84 | 0.3685 | 1.2981 | 1.143 | Proxy only: ETF volume, factor rotation, sector rotation, HYG/LQD, TLT and UUP. No true fund-flow or positioning feed. |
+| IWM | 100.0 | 79.18 | 22.45 | 100.0 | 35.84 | 1.0545 | 1.2763 | 1.3591 | Proxy only: ETF volume, factor rotation, sector rotation, HYG/LQD, TLT and UUP. No true fund-flow or positioning feed. |
+| DIA | 100.0 | 79.18 | 22.45 | 100.0 | 35.84 | 1.3341 | 1.4334 | 1.48 | Proxy only: ETF volume, factor rotation, sector rotation, HYG/LQD, TLT and UUP. No true fund-flow or positioning feed. |
 
 ## Guardrail
 

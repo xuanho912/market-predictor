@@ -1,6 +1,6 @@
 # Forecast Deviation Review
 
-Generated at: `2026-12-19T01:59:00.555688+00:00`
+Generated at: `2026-12-19T06:18:49.098627+00:00`
 
 This report reviews forecast-vs-actual deviations after horizons complete. It is not a trading, PnL or execution report.
 
@@ -14,7 +14,7 @@ This report reviews forecast-vs-actual deviations after horizons complete. It is
 - latest_forecast_date: `2026-12-18`
 - latest_reviewed_forecast_date: `2026-12-17`
 - latest_market_date: `2026-12-18`
-- data_freshness_status: `fresh`
+- data_freshness_status: `market_closed`
 - largest_absolute_error: `0.318363`
 - dominant_error_theme: `news_data_gap_limited_attribution`
 - evidence_level: `stronger_evidence`
@@ -160,7 +160,7 @@ This report reviews forecast-vs-actual deviations after horizons complete. It is
 - risk_scenario: `bearish_path`
 - expected_return: `-0.00621`
 - actual_return: `0.081991`
-- forecast_error: `0.088201`
+- forecast_error: `0.088202`
 - severity: `extreme`
 - primary_hit: `False`
 - best_matching_scenario: `bounce_path`
