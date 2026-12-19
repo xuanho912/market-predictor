@@ -1,9 +1,9 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-19T06:18:36.616295+00:00`
+- generated_at: `2026-12-19T09:40:26.992623+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `8`
+- major_event_count: `7`
 - event_detection_confidence: `70`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
@@ -24,6 +24,14 @@
 - high_importance_event_count: `0`
 
 ## Major Events
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Oil set for weekly gain on Middle East tanker attacks - Reuters
+- source: Reuters
+- published_at: `2026-12-18T20:23:40+00:00`
+- importance_score: `100`
+- confidence: `medium`
 
 ### geopolitical_risk_escalation / risk_off
 
@@ -57,28 +65,12 @@
 - importance_score: `100`
 - confidence: `medium`
 
-### geopolitical_risk_escalation / risk_off
-
-- headline: US military says strike killed three in Caribbean - Reuters
-- source: Reuters
-- published_at: `2026-12-18T03:26:48+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Oil set for weekly gain on Middle East tanker attacks - Reuters
-- source: Reuters
-- published_at: `2026-12-18T01:58:00+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
 ### growth_negative / risk_off
 
 - headline: Bank stocks appear to be pricing in a recession, setting up a potentially lucrative trade
 - source: CNBC
 - published_at: `2026-12-18T18:15:23+00:00`
-- importance_score: `82`
+- importance_score: `81`
 - confidence: `medium`
 
 ### growth_negative / risk_off
@@ -86,5 +78,5 @@
 - headline: Micron offers year-end reassurance on AI buildout. But skepticism remains
 - source: CNBC
 - published_at: `2026-12-18T12:10:24+00:00`
-- importance_score: `81`
+- importance_score: `80`
 - confidence: `medium`

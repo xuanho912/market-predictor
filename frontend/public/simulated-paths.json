@@ -5,10 +5,10 @@
     "can_append_forecast_record": true,
     "can_backfill_completed_outcomes": true,
     "current_date": "2026-12-19",
-    "current_time_us_eastern": "2026-12-19T01:18:48.169744-05:00",
+    "current_time_us_eastern": "2026-12-19T04:40:37.063112-05:00",
     "data_freshness_status": "market_closed",
     "expected_latest_trading_date": "2026-12-18",
-    "generated_at": "2026-12-19T06:18:48.169744+00:00",
+    "generated_at": "2026-12-19T09:40:37.063112+00:00",
     "guardrails": [
       "If status is stale or provider_failed, the dashboard must not present the snapshot as a current-day forecast.",
       "If status is market_open_unconfirmed, the snapshot is intraday only and must not append a baseline forecast record.",
@@ -939,7 +939,7 @@
     },
     "stale_days": 0,
     "version": "data_freshness_gate_v3",
-    "warning_message": "美股当前没有新的完整交易日，使用最近完成交易日 2026-12-18 的数据。 当前美东时间 2026-12-19 01:18。"
+    "warning_message": "美股当前没有新的完整交易日，使用最近完成交易日 2026-12-18 的数据。 当前美东时间 2026-12-19 04:40。"
   },
   "data_quality_summary": {
     "average_breadth_quality_score": 67.0,
@@ -1047,17 +1047,17 @@
     "fred_rate_limited": false,
     "fred_required": true,
     "fred_successful_series": [
-      "HY_OAS",
-      "DGS10",
-      "IG_OAS",
       "BAA_SPREAD",
+      "IG_OAS",
       "DGS2",
+      "DGS10",
       "DGS3MO",
+      "HY_OAS",
+      "DFII10",
       "RECESSION",
-      "FINANCIAL_STRESS",
-      "DFII10"
+      "FINANCIAL_STRESS"
     ],
-    "freshness_warning_message": "美股当前没有新的完整交易日，使用最近完成交易日 2026-12-18 的数据。 当前美东时间 2026-12-19 01:18。",
+    "freshness_warning_message": "美股当前没有新的完整交易日，使用最近完成交易日 2026-12-18 的数据。 当前美东时间 2026-12-19 04:40。",
     "gamma_available": false,
     "gamma_exposure_available": false,
     "latest_confirmed_market_date": "2026-12-18",
@@ -1089,8 +1089,8 @@
       "event_detection_confidence": 70,
       "event_risk_level": "high",
       "headline_count": 40,
-      "last_update": "2026-12-19T06:18:36.616295+00:00",
-      "major_event_count": 8,
+      "last_update": "2026-12-19T09:40:26.992623+00:00",
+      "major_event_count": 7,
       "missing_reason": null,
       "news_direction": "risk_off",
       "news_event_partial": false,
@@ -1101,7 +1101,7 @@
     },
     "news_event_available": true,
     "news_event_event_risk_level": "high",
-    "news_event_major_count": 8,
+    "news_event_major_count": 7,
     "news_event_missing_reason": null,
     "news_event_narrative": "geopolitics_escalation_risk_off",
     "news_event_partial": false,
@@ -1151,7 +1151,7 @@
       "status": "failed"
     },
     "event_risk_level": "high",
-    "major_event_count": 8,
+    "major_event_count": 7,
     "market_narrative": {
       "affected_scenarios": [
         "bearish_path"
@@ -1171,6 +1171,18 @@
       "narrative_strength": 100,
       "summary": "地缘风险升级会提高尾部风险和风险扩散概率，尤其需要观察油价、VIX、美元和信用代理。",
       "supporting_headlines": [
+        {
+          "confidence": "medium",
+          "detected_event_conditions": [
+            "geopolitical_risk_escalation"
+          ],
+          "event_type": "geopolitical_risk_escalation",
+          "expected_market_direction": "risk_off",
+          "headline": "Oil set for weekly gain on Middle East tanker attacks - Reuters",
+          "importance_score": 100,
+          "published_at": "2026-12-18T20:23:40+00:00",
+          "source": "Reuters"
+        },
         {
           "confidence": "medium",
           "detected_event_conditions": [
@@ -1218,30 +1230,6 @@
           "importance_score": 100,
           "published_at": "2026-12-18T09:33:15+00:00",
           "source": "Reuters"
-        },
-        {
-          "confidence": "medium",
-          "detected_event_conditions": [
-            "geopolitical_risk_escalation"
-          ],
-          "event_type": "geopolitical_risk_escalation",
-          "expected_market_direction": "risk_off",
-          "headline": "US military says strike killed three in Caribbean - Reuters",
-          "importance_score": 100,
-          "published_at": "2026-12-18T03:26:48+00:00",
-          "source": "Reuters"
-        },
-        {
-          "confidence": "medium",
-          "detected_event_conditions": [
-            "geopolitical_risk_escalation"
-          ],
-          "event_type": "geopolitical_risk_escalation",
-          "expected_market_direction": "risk_off",
-          "headline": "Oil set for weekly gain on Middle East tanker attacks - Reuters",
-          "importance_score": 100,
-          "published_at": "2026-12-18T01:58:00+00:00",
-          "source": "Reuters"
         }
       ]
     },
@@ -1251,7 +1239,7 @@
       "direction": "supports_risk_expansion",
       "event_risk_level": "high",
       "macro_event_risk_flag": false,
-      "major_event_count": 8,
+      "major_event_count": 7,
       "not_a_trading_signal": true,
       "price_reaction_confirmed": false,
       "symbols": {
@@ -2292,11 +2280,11 @@
           "news_item_count": 40,
           "news_risk_score": 0.2,
           "top_headlines": [
+            "Trump administration moves to send Israel $7 billion in arms, NY Times reports - Reuters",
             "Jim Cramer’s guide to investing: two lessons every investor should learn",
             "Yemen's Houthis say they targeted energy facilities across Saudi Arabia - Reuters",
-            "Iraq militia rejects weapons confiscations, defying prime minister - Reuters",
-            "Another hot IPO is fast-tracked into the Nasdaq 100 — plus, Micron moves up the AI food chain",
-            "Bank stocks show signs off life after a bruising sell-off. What happened — and what's next"
+            "Oil set for weekly gain on Middle East tanker attacks - Reuters",
+            "Iraq militia rejects weapons confiscations, defying prime minister - Reuters"
           ]
         },
         "price": {
@@ -3673,12 +3661,12 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 69,
-            "headline": "Eight nations call for end to attacks on commercial shipping after talks in Berlin - Reuters",
+            "freshness_score": 68,
+            "headline": "Oil set for weekly gain on Middle East tanker attacks - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
-            "published_at": "2026-12-18T17:33:43+00:00",
+            "published_at": "2026-12-18T20:23:40+00:00",
             "source": "Reuters"
           },
           {
@@ -3693,20 +3681,20 @@
               "TLT"
             ],
             "confidence": "medium",
-            "confidence_score": 74,
+            "confidence_score": 72,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 68,
-            "headline": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+            "freshness_score": 61,
+            "headline": "Eight nations call for end to attacks on commercial shipping after talks in Berlin - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
-            "published_at": "2026-12-18T17:09:50+00:00",
-            "source": "CNBC"
+            "published_at": "2026-12-18T17:33:43+00:00",
+            "source": "Reuters"
           },
           {
             "affected_assets": [
@@ -3728,6 +3716,33 @@
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
             "freshness_score": 60,
+            "headline": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
+            "provider": "finnhub",
+            "published_at": "2026-12-18T17:09:50+00:00",
+            "source": "CNBC"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
+            ],
+            "confidence": "medium",
+            "confidence_score": 70,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
+            "expected_market_direction": "risk_off",
+            "freshness_score": 52,
             "headline": "UAE stocks slide as Iran strikes oil tankers and denies serious US talks - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -3747,14 +3762,14 @@
               "TLT"
             ],
             "confidence": "medium",
-            "confidence_score": 69,
+            "confidence_score": 67,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 50,
+            "freshness_score": 42,
             "headline": "At least 35 Thais recruited in Russia's war with Ukraine, foreign minister says - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -3768,53 +3783,22 @@
               "QQQ",
               "IWM",
               "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
+              "TLT",
+              "UUP"
             ],
             "confidence": "medium",
-            "confidence_score": 66,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
+            "confidence_score": 68,
+            "detected_event_conditions": [],
+            "event_type": "growth_negative",
+            "expected_horizon": "3d-20d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 36,
-            "headline": "US military says strike killed three in Caribbean - Reuters",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
+            "freshness_score": 63,
+            "headline": "Bank stocks appear to be pricing in a recession, setting up a potentially lucrative trade",
+            "importance_score": 81,
+            "narrative": "recession_fear",
             "provider": "finnhub",
-            "published_at": "2026-12-18T03:26:48+00:00",
-            "source": "Reuters"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "medium",
-            "confidence_score": 65,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 32,
-            "headline": "Oil set for weekly gain on Middle East tanker attacks - Reuters",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-18T01:58:00+00:00",
-            "source": "Reuters"
+            "published_at": "2026-12-18T18:15:23+00:00",
+            "source": "CNBC"
           }
         ],
         "market_narrative": {
@@ -3836,6 +3820,18 @@
           "narrative_strength": 100,
           "summary": "地缘风险升级会提高尾部风险和风险扩散概率，尤其需要观察油价、VIX、美元和信用代理。",
           "supporting_headlines": [
+            {
+              "confidence": "medium",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
+              "headline": "Oil set for weekly gain on Middle East tanker attacks - Reuters",
+              "importance_score": 100,
+              "published_at": "2026-12-18T20:23:40+00:00",
+              "source": "Reuters"
+            },
             {
               "confidence": "medium",
               "detected_event_conditions": [
@@ -3882,30 +3878,6 @@
               "headline": "At least 35 Thais recruited in Russia's war with Ukraine, foreign minister says - Reuters",
               "importance_score": 100,
               "published_at": "2026-12-18T09:33:15+00:00",
-              "source": "Reuters"
-            },
-            {
-              "confidence": "medium",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "US military says strike killed three in Caribbean - Reuters",
-              "importance_score": 100,
-              "published_at": "2026-12-18T03:26:48+00:00",
-              "source": "Reuters"
-            },
-            {
-              "confidence": "medium",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "Oil set for weekly gain on Middle East tanker attacks - Reuters",
-              "importance_score": 100,
-              "published_at": "2026-12-18T01:58:00+00:00",
               "source": "Reuters"
             }
           ]
@@ -6478,11 +6450,11 @@
           "news_item_count": 40,
           "news_risk_score": 0.2,
           "top_headlines": [
+            "Trump administration moves to send Israel $7 billion in arms, NY Times reports - Reuters",
             "Jim Cramer’s guide to investing: two lessons every investor should learn",
             "Yemen's Houthis say they targeted energy facilities across Saudi Arabia - Reuters",
-            "Iraq militia rejects weapons confiscations, defying prime minister - Reuters",
-            "Another hot IPO is fast-tracked into the Nasdaq 100 — plus, Micron moves up the AI food chain",
-            "Bank stocks show signs off life after a bruising sell-off. What happened — and what's next"
+            "Oil set for weekly gain on Middle East tanker attacks - Reuters",
+            "Iraq militia rejects weapons confiscations, defying prime minister - Reuters"
           ]
         },
         "price": {
@@ -7849,12 +7821,12 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 69,
-            "headline": "Eight nations call for end to attacks on commercial shipping after talks in Berlin - Reuters",
+            "freshness_score": 68,
+            "headline": "Oil set for weekly gain on Middle East tanker attacks - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
-            "published_at": "2026-12-18T17:33:43+00:00",
+            "published_at": "2026-12-18T20:23:40+00:00",
             "source": "Reuters"
           },
           {
@@ -7869,20 +7841,20 @@
               "TLT"
             ],
             "confidence": "medium",
-            "confidence_score": 74,
+            "confidence_score": 72,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 68,
-            "headline": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+            "freshness_score": 61,
+            "headline": "Eight nations call for end to attacks on commercial shipping after talks in Berlin - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
-            "published_at": "2026-12-18T17:09:50+00:00",
-            "source": "CNBC"
+            "published_at": "2026-12-18T17:33:43+00:00",
+            "source": "Reuters"
           },
           {
             "affected_assets": [
@@ -7904,6 +7876,33 @@
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
             "freshness_score": 60,
+            "headline": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
+            "provider": "finnhub",
+            "published_at": "2026-12-18T17:09:50+00:00",
+            "source": "CNBC"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
+            ],
+            "confidence": "medium",
+            "confidence_score": 70,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
+            "expected_market_direction": "risk_off",
+            "freshness_score": 52,
             "headline": "UAE stocks slide as Iran strikes oil tankers and denies serious US talks - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -7923,14 +7922,14 @@
               "TLT"
             ],
             "confidence": "medium",
-            "confidence_score": 69,
+            "confidence_score": 67,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 50,
+            "freshness_score": 42,
             "headline": "At least 35 Thais recruited in Russia's war with Ukraine, foreign minister says - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -7944,53 +7943,22 @@
               "QQQ",
               "IWM",
               "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
+              "TLT",
+              "UUP"
             ],
             "confidence": "medium",
-            "confidence_score": 66,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
+            "confidence_score": 68,
+            "detected_event_conditions": [],
+            "event_type": "growth_negative",
+            "expected_horizon": "3d-20d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 36,
-            "headline": "US military says strike killed three in Caribbean - Reuters",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
+            "freshness_score": 63,
+            "headline": "Bank stocks appear to be pricing in a recession, setting up a potentially lucrative trade",
+            "importance_score": 81,
+            "narrative": "recession_fear",
             "provider": "finnhub",
-            "published_at": "2026-12-18T03:26:48+00:00",
-            "source": "Reuters"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "medium",
-            "confidence_score": 65,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 32,
-            "headline": "Oil set for weekly gain on Middle East tanker attacks - Reuters",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-18T01:58:00+00:00",
-            "source": "Reuters"
+            "published_at": "2026-12-18T18:15:23+00:00",
+            "source": "CNBC"
           }
         ],
         "market_narrative": {
@@ -8012,6 +7980,18 @@
           "narrative_strength": 100,
           "summary": "地缘风险升级会提高尾部风险和风险扩散概率，尤其需要观察油价、VIX、美元和信用代理。",
           "supporting_headlines": [
+            {
+              "confidence": "medium",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
+              "headline": "Oil set for weekly gain on Middle East tanker attacks - Reuters",
+              "importance_score": 100,
+              "published_at": "2026-12-18T20:23:40+00:00",
+              "source": "Reuters"
+            },
             {
               "confidence": "medium",
               "detected_event_conditions": [
@@ -8058,30 +8038,6 @@
               "headline": "At least 35 Thais recruited in Russia's war with Ukraine, foreign minister says - Reuters",
               "importance_score": 100,
               "published_at": "2026-12-18T09:33:15+00:00",
-              "source": "Reuters"
-            },
-            {
-              "confidence": "medium",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "US military says strike killed three in Caribbean - Reuters",
-              "importance_score": 100,
-              "published_at": "2026-12-18T03:26:48+00:00",
-              "source": "Reuters"
-            },
-            {
-              "confidence": "medium",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "Oil set for weekly gain on Middle East tanker attacks - Reuters",
-              "importance_score": 100,
-              "published_at": "2026-12-18T01:58:00+00:00",
               "source": "Reuters"
             }
           ]
@@ -10664,11 +10620,11 @@
           "news_item_count": 40,
           "news_risk_score": 0.2,
           "top_headlines": [
+            "Trump administration moves to send Israel $7 billion in arms, NY Times reports - Reuters",
             "Jim Cramer’s guide to investing: two lessons every investor should learn",
             "Yemen's Houthis say they targeted energy facilities across Saudi Arabia - Reuters",
-            "Iraq militia rejects weapons confiscations, defying prime minister - Reuters",
-            "Another hot IPO is fast-tracked into the Nasdaq 100 — plus, Micron moves up the AI food chain",
-            "Bank stocks show signs off life after a bruising sell-off. What happened — and what's next"
+            "Oil set for weekly gain on Middle East tanker attacks - Reuters",
+            "Iraq militia rejects weapons confiscations, defying prime minister - Reuters"
           ]
         },
         "price": {
@@ -12066,12 +12022,12 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 69,
-            "headline": "Eight nations call for end to attacks on commercial shipping after talks in Berlin - Reuters",
+            "freshness_score": 68,
+            "headline": "Oil set for weekly gain on Middle East tanker attacks - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
-            "published_at": "2026-12-18T17:33:43+00:00",
+            "published_at": "2026-12-18T20:23:40+00:00",
             "source": "Reuters"
           },
           {
@@ -12086,20 +12042,20 @@
               "TLT"
             ],
             "confidence": "medium",
-            "confidence_score": 74,
+            "confidence_score": 72,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 68,
-            "headline": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+            "freshness_score": 61,
+            "headline": "Eight nations call for end to attacks on commercial shipping after talks in Berlin - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
-            "published_at": "2026-12-18T17:09:50+00:00",
-            "source": "CNBC"
+            "published_at": "2026-12-18T17:33:43+00:00",
+            "source": "Reuters"
           },
           {
             "affected_assets": [
@@ -12121,6 +12077,33 @@
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
             "freshness_score": 60,
+            "headline": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
+            "provider": "finnhub",
+            "published_at": "2026-12-18T17:09:50+00:00",
+            "source": "CNBC"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
+            ],
+            "confidence": "medium",
+            "confidence_score": 70,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
+            "expected_market_direction": "risk_off",
+            "freshness_score": 52,
             "headline": "UAE stocks slide as Iran strikes oil tankers and denies serious US talks - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -12140,14 +12123,14 @@
               "TLT"
             ],
             "confidence": "medium",
-            "confidence_score": 69,
+            "confidence_score": 67,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 50,
+            "freshness_score": 42,
             "headline": "At least 35 Thais recruited in Russia's war with Ukraine, foreign minister says - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -12161,53 +12144,22 @@
               "QQQ",
               "IWM",
               "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
+              "TLT",
+              "UUP"
             ],
             "confidence": "medium",
-            "confidence_score": 66,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
+            "confidence_score": 68,
+            "detected_event_conditions": [],
+            "event_type": "growth_negative",
+            "expected_horizon": "3d-20d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 36,
-            "headline": "US military says strike killed three in Caribbean - Reuters",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
+            "freshness_score": 63,
+            "headline": "Bank stocks appear to be pricing in a recession, setting up a potentially lucrative trade",
+            "importance_score": 81,
+            "narrative": "recession_fear",
             "provider": "finnhub",
-            "published_at": "2026-12-18T03:26:48+00:00",
-            "source": "Reuters"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "medium",
-            "confidence_score": 65,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 32,
-            "headline": "Oil set for weekly gain on Middle East tanker attacks - Reuters",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-18T01:58:00+00:00",
-            "source": "Reuters"
+            "published_at": "2026-12-18T18:15:23+00:00",
+            "source": "CNBC"
           }
         ],
         "market_narrative": {
@@ -12229,6 +12181,18 @@
           "narrative_strength": 100,
           "summary": "地缘风险升级会提高尾部风险和风险扩散概率，尤其需要观察油价、VIX、美元和信用代理。",
           "supporting_headlines": [
+            {
+              "confidence": "medium",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
+              "headline": "Oil set for weekly gain on Middle East tanker attacks - Reuters",
+              "importance_score": 100,
+              "published_at": "2026-12-18T20:23:40+00:00",
+              "source": "Reuters"
+            },
             {
               "confidence": "medium",
               "detected_event_conditions": [
@@ -12275,30 +12239,6 @@
               "headline": "At least 35 Thais recruited in Russia's war with Ukraine, foreign minister says - Reuters",
               "importance_score": 100,
               "published_at": "2026-12-18T09:33:15+00:00",
-              "source": "Reuters"
-            },
-            {
-              "confidence": "medium",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "US military says strike killed three in Caribbean - Reuters",
-              "importance_score": 100,
-              "published_at": "2026-12-18T03:26:48+00:00",
-              "source": "Reuters"
-            },
-            {
-              "confidence": "medium",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "Oil set for weekly gain on Middle East tanker attacks - Reuters",
-              "importance_score": 100,
-              "published_at": "2026-12-18T01:58:00+00:00",
               "source": "Reuters"
             }
           ]
@@ -14885,11 +14825,11 @@
           "news_item_count": 40,
           "news_risk_score": 0.2,
           "top_headlines": [
+            "Trump administration moves to send Israel $7 billion in arms, NY Times reports - Reuters",
             "Jim Cramer’s guide to investing: two lessons every investor should learn",
             "Yemen's Houthis say they targeted energy facilities across Saudi Arabia - Reuters",
-            "Iraq militia rejects weapons confiscations, defying prime minister - Reuters",
-            "Another hot IPO is fast-tracked into the Nasdaq 100 — plus, Micron moves up the AI food chain",
-            "Bank stocks show signs off life after a bruising sell-off. What happened — and what's next"
+            "Oil set for weekly gain on Middle East tanker attacks - Reuters",
+            "Iraq militia rejects weapons confiscations, defying prime minister - Reuters"
           ]
         },
         "price": {
@@ -16272,12 +16212,12 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 69,
-            "headline": "Eight nations call for end to attacks on commercial shipping after talks in Berlin - Reuters",
+            "freshness_score": 68,
+            "headline": "Oil set for weekly gain on Middle East tanker attacks - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
-            "published_at": "2026-12-18T17:33:43+00:00",
+            "published_at": "2026-12-18T20:23:40+00:00",
             "source": "Reuters"
           },
           {
@@ -16292,20 +16232,20 @@
               "TLT"
             ],
             "confidence": "medium",
-            "confidence_score": 74,
+            "confidence_score": 72,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 68,
-            "headline": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+            "freshness_score": 61,
+            "headline": "Eight nations call for end to attacks on commercial shipping after talks in Berlin - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
-            "published_at": "2026-12-18T17:09:50+00:00",
-            "source": "CNBC"
+            "published_at": "2026-12-18T17:33:43+00:00",
+            "source": "Reuters"
           },
           {
             "affected_assets": [
@@ -16327,6 +16267,33 @@
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
             "freshness_score": 60,
+            "headline": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
+            "provider": "finnhub",
+            "published_at": "2026-12-18T17:09:50+00:00",
+            "source": "CNBC"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
+            ],
+            "confidence": "medium",
+            "confidence_score": 70,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
+            "expected_market_direction": "risk_off",
+            "freshness_score": 52,
             "headline": "UAE stocks slide as Iran strikes oil tankers and denies serious US talks - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -16346,14 +16313,14 @@
               "TLT"
             ],
             "confidence": "medium",
-            "confidence_score": 69,
+            "confidence_score": 67,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 50,
+            "freshness_score": 42,
             "headline": "At least 35 Thais recruited in Russia's war with Ukraine, foreign minister says - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -16367,53 +16334,22 @@
               "QQQ",
               "IWM",
               "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
+              "TLT",
+              "UUP"
             ],
             "confidence": "medium",
-            "confidence_score": 66,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
+            "confidence_score": 68,
+            "detected_event_conditions": [],
+            "event_type": "growth_negative",
+            "expected_horizon": "3d-20d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 36,
-            "headline": "US military says strike killed three in Caribbean - Reuters",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
+            "freshness_score": 63,
+            "headline": "Bank stocks appear to be pricing in a recession, setting up a potentially lucrative trade",
+            "importance_score": 81,
+            "narrative": "recession_fear",
             "provider": "finnhub",
-            "published_at": "2026-12-18T03:26:48+00:00",
-            "source": "Reuters"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "medium",
-            "confidence_score": 65,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 32,
-            "headline": "Oil set for weekly gain on Middle East tanker attacks - Reuters",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-18T01:58:00+00:00",
-            "source": "Reuters"
+            "published_at": "2026-12-18T18:15:23+00:00",
+            "source": "CNBC"
           }
         ],
         "market_narrative": {
@@ -16435,6 +16371,18 @@
           "narrative_strength": 100,
           "summary": "地缘风险升级会提高尾部风险和风险扩散概率，尤其需要观察油价、VIX、美元和信用代理。",
           "supporting_headlines": [
+            {
+              "confidence": "medium",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
+              "headline": "Oil set for weekly gain on Middle East tanker attacks - Reuters",
+              "importance_score": 100,
+              "published_at": "2026-12-18T20:23:40+00:00",
+              "source": "Reuters"
+            },
             {
               "confidence": "medium",
               "detected_event_conditions": [
@@ -16481,30 +16429,6 @@
               "headline": "At least 35 Thais recruited in Russia's war with Ukraine, foreign minister says - Reuters",
               "importance_score": 100,
               "published_at": "2026-12-18T09:33:15+00:00",
-              "source": "Reuters"
-            },
-            {
-              "confidence": "medium",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "US military says strike killed three in Caribbean - Reuters",
-              "importance_score": 100,
-              "published_at": "2026-12-18T03:26:48+00:00",
-              "source": "Reuters"
-            },
-            {
-              "confidence": "medium",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "Oil set for weekly gain on Middle East tanker attacks - Reuters",
-              "importance_score": 100,
-              "published_at": "2026-12-18T01:58:00+00:00",
               "source": "Reuters"
             }
           ]
