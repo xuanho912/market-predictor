@@ -1,10 +1,10 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-18T23:48:48.555470+00:00`
+- generated_at: `2026-12-19T00:53:15.555431+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `9`
-- event_detection_confidence: `76`
+- major_event_count: `8`
+- event_detection_confidence: `74`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
 - narrative_direction: `supports_risk_expansion`
@@ -67,14 +67,6 @@
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Saudi economy reckons with impact of war as Houthis attack landmark towers - Reuters
-- source: Reuters
-- published_at: `2026-12-18T08:02:10+00:00`
-- importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
 - headline: US military says strike killed three in Caribbean - Reuters
 - source: Reuters
 - published_at: `2026-12-18T03:26:48+00:00`
@@ -86,7 +78,7 @@
 - headline: Bank stocks appear to be pricing in a recession, setting up a potentially lucrative trade
 - source: CNBC
 - published_at: `2026-12-18T18:15:23+00:00`
-- importance_score: `84`
+- importance_score: `83`
 - confidence: `medium`
 
 ### growth_negative / risk_off

@@ -18,7 +18,7 @@
     },
     "version": "stock_data_provider_v1"
   },
-  "generated_at": "2026-12-18T23:49:01.059588+00:00",
+  "generated_at": "2026-12-19T00:53:27.169955+00:00",
   "guardrails": [
     "This is a probabilistic stock forecast module, not a trading system.",
     "Missing fundamentals, earnings, company news and single-stock options are labeled missing, not inferred.",
@@ -107,7 +107,7 @@
       },
       "question": "high final_radar_score 是否真的对应更大次日 range？"
     },
-    "generated_at": "2026-12-18T23:49:01.134794+00:00",
+    "generated_at": "2026-12-19T00:53:27.215955+00:00",
     "not_validated_warning": "not_enough_forward_samples",
     "pending_records": 525,
     "risk_score_effectiveness": {
@@ -214,20 +214,20 @@
           "cash_flow_quality": 1.5256,
           "debt_risk": 0.3097,
           "earnings_growth": 43.01,
-          "forward_pe": 38.2084,
+          "forward_pe": 41.494,
           "profitability": 12.76,
           "raw_metrics": {
             "current_ratio": 1.5256,
             "debt_to_equity": 0.6194,
             "eps_growth_ttm_yoy": 43.01,
-            "forward_pe": 38.2084,
+            "forward_pe": 41.494,
             "gross_margin_ttm": 46.36,
             "net_margin_ttm": 12.76,
             "revenue_growth_ttm_yoy": 37.88
           },
           "revenue_growth": 37.88,
           "status": "available",
-          "valuation_percentile": 0.47760499999999995
+          "valuation_percentile": 0.518675
         },
         "news_event": {
           "analyst_rating_news": "missing",
@@ -239,6 +239,12 @@
           "earnings_within_7d": false,
           "event_risk_flag": "high",
           "headlines": [
+            {
+              "datetime": 1797635101,
+              "headline": "Where Will Constellation Energy Stock Be in 5 Years? These 3 Nuclear Deals Hold the Answer.",
+              "source": "Yahoo",
+              "url": "https://finnhub.io/api/news?id=827cb0eef88aa0573ba69acc5b954e280b36ab421766796fbdf1a4de701afbea"
+            },
             {
               "datetime": 1797627132,
               "headline": "NuScale Soars 15% as Nuclear Stocks Rally: White House Adviser Hails “The New American Nuclear Renaissance”",
@@ -280,18 +286,12 @@
               "headline": "Grandma’s “Safe” Utility Stocks Became AI Rocket Ships. Now They’re Falling Like Them, Too",
               "source": "Yahoo",
               "url": "https://finnhub.io/api/news?id=807ffd7ad808d710cb562a1a0a355051e2e99ff5d7eeebed8e5e5d92e1de2676"
-            },
-            {
-              "datetime": 1797533564,
-              "headline": "On This Day in 1938, Otto Hahn Split the Uranium Atom and Released 100 Million Times the Energy of Burning Carbon, but the Stocks Built on That Discovery Are Down as Much as 81% in 2026.",
-              "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=8d3ea6e66025a885b7532f8feccc7bd2fd64f6f9f6d6f2f5ab0091796076b08b"
             }
           ],
-          "major_company_headline": "NuScale Soars 15% as Nuclear Stocks Rally: White House Adviser Hails “The New American Nuclear Renaissance”",
-          "news_count_24h": 6,
+          "major_company_headline": "Where Will Constellation Energy Stock Be in 5 Years? These 3 Nuclear Deals Hold the Answer.",
+          "news_count_24h": 7,
           "news_count_72h": 20,
-          "news_risk_score": 75.0,
+          "news_risk_score": 83.0,
           "news_sentiment": "neutral"
         },
         "price_trend": {
@@ -715,13 +715,13 @@
       },
       "market_context_for_stock": {
         "benchmark": "SPY",
-        "benchmark_edge_status": "RISK_WARNING",
+        "benchmark_edge_status": "MODERATE_EDGE",
         "benchmark_market_state": "oversold_bounce",
-        "benchmark_primary_probability": 0.352,
+        "benchmark_primary_probability": 0.3226,
         "benchmark_primary_scenario": "bearish_path",
         "context": "risk_off_pressure",
         "note": "Market context is an input to stock forecast probabilities; it does not modify the market baseline model.",
-        "risk_alert_level": "WATCH",
+        "risk_alert_level": "WARNING",
         "risk_alert_type": "Risk Expansion Alert",
         "symbol": "CEG"
       },
@@ -1782,7 +1782,7 @@
           {
             "affected_ticker": "CEG",
             "alert_level": "NO_ALERT",
-            "alert_score": 13.51,
+            "alert_score": 13.59,
             "alert_type": "Stock Bounce Setup",
             "confirmation_needed": [
               "价格站上主路径确认价",
@@ -2134,7 +2134,7 @@
         "components": {
           "catalyst": {
             "evidence": [
-              "公司新闻已接入: NuScale Soars 15% as Nuclear Stocks Rally: White House Adviser Hails “The New American Nuclear Renaissance”",
+              "公司新闻已接入: Where Will Constellation Energy Stock Be in 5 Years? These 3 Nuclear Deals Hold the Answer.",
               "增长数据具备 EPS 上修叙事基础"
             ],
             "max_points": 10,
@@ -2215,7 +2215,7 @@
           "valuation": {
             "evidence": [
               "估值处于中等偏高区间",
-              "增长可部分解释估值，PEG proxy 0.89"
+              "增长可部分解释估值，PEG proxy 0.96"
             ],
             "max_points": 15,
             "missing_fields": [],
@@ -2254,7 +2254,7 @@
         },
         "thesis": {
           "capital_confirmation": "资金/技术确认较强",
-          "catalyst": "NuScale Soars 15% as Nuclear Stocks Rally: White House Adviser Hails “The New American Nuclear Renaissance”",
+          "catalyst": "Where Will Constellation Energy Stock Be in 5 Years? These 3 Nuclear Deals Hold the Answer.",
           "expectation_gap": [
             "收入增长较强，具备正向预期差基础",
             "EPS 增长较强，可能支持盈利上修叙事"
@@ -2282,7 +2282,7 @@
           "公司新闻或财报事件风险上升",
           "主路径和第二路径差距较小"
         ],
-        "confluence_level": "mixed",
+        "confluence_level": "moderate",
         "dominant_path": "stock_failed_bounce",
         "hierarchy": {
           "market": "risk_background",
@@ -2320,8 +2320,8 @@
           },
           "news_event": {
             "evidence": "公司新闻或财报事件风险上升",
-            "reason": "risk_score=75.0; earnings_date=None",
-            "score": 65.5,
+            "reason": "risk_score=83.0; earnings_date=None",
+            "score": 68.06,
             "status": "conflicting"
           },
           "options_volatility": {
@@ -2356,7 +2356,7 @@
           }
         },
         "requires_multi_source_confirmation": true,
-        "stock_confluence_score": 59.93,
+        "stock_confluence_score": 60.12,
         "summary": "个股强判断必须先通过大盘风险背景，再通过板块/行业过滤，最后才看个股价格、成交量、相对强弱、波动率、新闻/事件和历史相似共振。",
         "supporting_evidence": [
           "个股跑赢所属板块",
@@ -2419,20 +2419,20 @@
           "cash_flow_quality": 3.9053,
           "debt_risk": 0.0269,
           "earnings_growth": 130.51,
-          "forward_pe": 24.6422,
+          "forward_pe": 27.5386,
           "profitability": 62.53,
           "raw_metrics": {
             "current_ratio": 3.9053,
             "debt_to_equity": 0.0538,
             "eps_growth_ttm_yoy": 130.51,
-            "forward_pe": 24.6422,
+            "forward_pe": 27.5386,
             "gross_margin_ttm": 74.92,
             "net_margin_ttm": 62.53,
             "revenue_growth_ttm_yoy": 93.33
           },
           "revenue_growth": 93.33,
           "status": "available",
-          "valuation_percentile": 0.3080275
+          "valuation_percentile": 0.3442325
         },
         "news_event": {
           "analyst_rating_news": "missing",
@@ -2445,55 +2445,55 @@
           "event_risk_flag": "high",
           "headlines": [
             {
-              "datetime": 1797630291,
-              "headline": "Darden Restaurants, Inc. Q2 2027 Earnings Call Summary",
+              "datetime": 1797634502,
+              "headline": "Is Solana Ahead in the Quantum Race? Its Co-Founder Just Shared a Timeline.",
               "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=5d58b488db980562b3575f2bbd4c5a774219f9a8442b1355e14f751fb5b5e115"
+              "url": "https://finnhub.io/api/news?id=a75bb9b176bf94d81ead992f3c5b57578c2786783b7dbfb6a500000a9696ecf2"
             },
             {
-              "datetime": 1797630288,
-              "headline": "CSP Inc. Q4 2026 Earnings Call Summary",
+              "datetime": 1797634116,
+              "headline": "Forget Nvidia: SpaceX Has More to Lose From Anthropic’s Possible $17 Billion Chip Borrowing",
               "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=060fe52ee943e1d73e0da5991237027f1cc755be4a5fb6e4e661bdec23d6af39"
+              "url": "https://finnhub.io/api/news?id=445b0f7cf5b1b0e5e0b59f799fa63603632a3b91b4114a9227e9b7cf820f530e"
             },
             {
-              "datetime": 1797630274,
-              "headline": "Winnebago Industries, Inc. Q1 2027 Earnings Call Summary",
+              "datetime": 1797633459,
+              "headline": "Hedge Funds’ 5 Favorite Stocks Right Now",
               "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=f75db32e66f218ad4acbc5e40904085ad19437490593b0acb0eeafa26250a9a7"
+              "url": "https://finnhub.io/api/news?id=374fbbf9ccfbcf812dee34691e235a9916a4d6cd2851393b03ccf9846ce0650b"
             },
             {
-              "datetime": 1797630118,
-              "headline": "Dow Jones Futures: Stock Market Keeps Running; CrowdStrike, Tesla, SpaceX Among 17 Buys",
+              "datetime": 1797633197,
+              "headline": "SCHG vs QQQ vs VUG: Which Growth ETF Is the Better Buy for Investors in Their 30s?",
               "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=a224fd4108f5b020b3c89578d92c3787f96c1b7be2ac5b5b4b06f662e310509c"
+              "url": "https://finnhub.io/api/news?id=bc11f1720aac55145fe98eb1e4195586fba6bd9832ced766e297af04ce91fe25"
             },
             {
-              "datetime": 1797630000,
-              "headline": "S&P 500 Posts Weekly Gain as Consumer Sentiment Improves",
+              "datetime": 1797632609,
+              "headline": "Stock Market Today, Dec. 18: Broadcom Stock Shrugs Off Elon Musk's SpaceX Denial and Micron's Earnings Sell-Off",
               "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=57bbba9a4d7e3ba5ebf940ef93219e9ac7719c603139d7b03c0fb733029a97c0"
+              "url": "https://finnhub.io/api/news?id=26b6354e4b9e5c9d5ebd8121b40df27abae062e77c48cfe44e940fa7735a1387"
             },
             {
-              "datetime": 1797629830,
-              "headline": "Nvidia board talked to administration on Huang return day after removal: NYT",
+              "datetime": 1797632402,
+              "headline": "Anthropic Is Following SpaceX's Post-IPO Playbook. Investors Should Be Careful",
               "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=b628253de262cdd0ae601745149eb89e2abc678deebc74e0c5049e1041bcc4e0"
+              "url": "https://finnhub.io/api/news?id=fc34a9676f4b9a17e72630b942d783b4bc785916d910f0454673702139cb0690"
             },
             {
-              "datetime": 1797629522,
-              "headline": "If Apple and Nvidia Traded at the Same P/E Valuation, This Is How Much Nvidia's Stock Would Be Worth",
+              "datetime": 1797632220,
+              "headline": "The Bond Market Will Send You the Bill",
               "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=1ca0d49a7bd8ef795f5046476f622e4b41af504edea3543b31bbcd8ff67b6799"
+              "url": "https://finnhub.io/api/news?id=8e3deb3bb8e4becd4ded62cd27a8bd398b06c6d3f60b12b23d5a12a0c02fdbe2"
             },
             {
-              "datetime": 1797629442,
-              "headline": "Nancy Pelosi’s Happy Retirement News: Databricks Stake Up Over 5.49x in New Funding Round",
+              "datetime": 1797632214,
+              "headline": "Trump Brings Bessent, Lutnick In for ‘Unity’ Meeting Amid Feud",
               "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=267247d0030f3422a7cd032548423cac659a54fc7e7542dd46ecfa7e4c61ee41"
+              "url": "https://finnhub.io/api/news?id=4a28f766048e8ac5c8f0ded63d466ce7f0d0f85f3e81df0b0bf42cf6dd0bf924"
             }
           ],
-          "major_company_headline": "Darden Restaurants, Inc. Q2 2027 Earnings Call Summary",
+          "major_company_headline": "Is Solana Ahead in the Quantum Race? Its Co-Founder Just Shared a Timeline.",
           "news_count_24h": 20,
           "news_count_72h": 20,
           "news_risk_score": 100.0,
@@ -2931,9 +2931,9 @@
       },
       "market_context_for_stock": {
         "benchmark": "QQQ",
-        "benchmark_edge_status": "RISK_WARNING",
+        "benchmark_edge_status": "WEAK_EDGE",
         "benchmark_market_state": "oversold_bounce",
-        "benchmark_primary_probability": 0.33,
+        "benchmark_primary_probability": 0.2995,
         "benchmark_primary_scenario": "bearish_path",
         "context": "risk_off_pressure",
         "note": "Market context is an input to stock forecast probabilities; it does not modify the market baseline model.",
@@ -4350,7 +4350,7 @@
         "components": {
           "catalyst": {
             "evidence": [
-              "公司新闻已接入: Darden Restaurants, Inc. Q2 2027 Earnings Call Summary",
+              "公司新闻已接入: Is Solana Ahead in the Quantum Race? Its Co-Founder Just Shared a Timeline.",
               "增长数据具备 EPS 上修叙事基础"
             ],
             "max_points": 10,
@@ -4423,7 +4423,7 @@
           "valuation": {
             "evidence": [
               "估值没有明显过热",
-              "增长可部分解释估值，PEG proxy 0.19"
+              "增长可部分解释估值，PEG proxy 0.21"
             ],
             "max_points": 15,
             "missing_fields": [],
@@ -4463,7 +4463,7 @@
         },
         "thesis": {
           "capital_confirmation": "资金确认不足或仍需观察",
-          "catalyst": "Darden Restaurants, Inc. Q2 2027 Earnings Call Summary",
+          "catalyst": "Is Solana Ahead in the Quantum Race? Its Co-Founder Just Shared a Timeline.",
           "expectation_gap": [
             "收入增长较强，具备正向预期差基础",
             "EPS 增长较强，可能支持盈利上修叙事"
@@ -5128,11 +5128,11 @@
         "benchmark": "IWM",
         "benchmark_edge_status": "WEAK_EDGE",
         "benchmark_market_state": "downside_continuation",
-        "benchmark_primary_probability": 0.321,
-        "benchmark_primary_scenario": "bearish_path",
+        "benchmark_primary_probability": 0.2886,
+        "benchmark_primary_scenario": "bounce_path",
         "context": "risk_off_pressure",
         "note": "Market context is an input to stock forecast probabilities; it does not modify the market baseline model.",
-        "risk_alert_level": "HIGH_CONVICTION",
+        "risk_alert_level": "WARNING",
         "risk_alert_type": "Bounce Setup Alert",
         "symbol": "SMR"
       },
@@ -6814,13 +6814,13 @@
           "cash_flow_quality": 2.1644,
           "debt_risk": 0.051,
           "earnings_growth": -39.17,
-          "forward_pe": 378.773,
+          "forward_pe": 391.7648,
           "profitability": 3.11,
           "raw_metrics": {
             "current_ratio": 2.1644,
             "debt_to_equity": 0.102,
             "eps_growth_ttm_yoy": -39.17,
-            "forward_pe": 378.773,
+            "forward_pe": 391.7648,
             "gross_margin_ttm": 19.29,
             "net_margin_ttm": 3.11,
             "revenue_growth_ttm_yoy": 8.3
@@ -6840,6 +6840,12 @@
           "event_risk_flag": "high",
           "headlines": [
             {
+              "datetime": 1797633244,
+              "headline": "TSLA Recovers Bulk Of Losses From SpaceX Merger Talk Collapse This Week: Seaport Still Sees Near 23% Upside",
+              "source": "Yahoo",
+              "url": "https://finnhub.io/api/news?id=cb04a7f919d552dd797615fe40dce7ede2f50e559d017a737a4547200d76c587"
+            },
+            {
               "datetime": 1797630118,
               "headline": "Dow Jones Futures: Stock Market Keeps Running; CrowdStrike, Tesla, SpaceX Among 17 Buys",
               "source": "Yahoo",
@@ -6858,6 +6864,12 @@
               "url": "https://finnhub.io/api/news?id=b9240dc39be20833eaadbf98177fcdb444d06ed1c8d5ee70988eb0fe3dd019a4"
             },
             {
+              "datetime": 1797629405,
+              "headline": "‘No, I Doubled the Position’: Charlie Munger’s Epic Response After Elon Musk Tried to Talk Him Out of BYD",
+              "source": "Yahoo",
+              "url": "https://finnhub.io/api/news?id=46d2f0d076f0c5c6bd575b86722baacabb533fa44161947001fb29af639233d6"
+            },
+            {
               "datetime": 1797624488,
               "headline": "Tesla Rises 3% as Seaport Lifts Target to $483, Sees “Legitimate Multitrillion-Dollar Opportunity”",
               "source": "Yahoo",
@@ -6874,21 +6886,9 @@
               "headline": "Rivian’s Self-Driving Could Be “Only Six Months Behind” Tesla Next Year. Tesla’s FSD Lead Is Shrinking",
               "source": "Yahoo",
               "url": "https://finnhub.io/api/news?id=62dcb5d254ad5bcbb4d1c8bf7e0772d697ec581875cec78f0646d47443a11d8b"
-            },
-            {
-              "datetime": 1797621221,
-              "headline": "Does Tesla (TSLA) Face A Bigger Robotaxi Setback After The Texas Crash?",
-              "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=ce1d2bc8ef4d5181655d9b11d3e9b5c255aace6c7b115828673a1c0300d2e71d"
-            },
-            {
-              "datetime": 1797620406,
-              "headline": "Bill Ackman Bets on Uber as Robotaxis From Tesla, Waymo Threaten to Disrupt Ride-Hailing",
-              "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=35bab307f2de83f445b8e8331eb818bcd3d0a7da2f058c2331a47cedb5e32945"
             }
           ],
-          "major_company_headline": "Dow Jones Futures: Stock Market Keeps Running; CrowdStrike, Tesla, SpaceX Among 17 Buys",
+          "major_company_headline": "TSLA Recovers Bulk Of Losses From SpaceX Merger Talk Collapse This Week: Seaport Still Sees Near 23% Upside",
           "news_count_24h": 20,
           "news_count_72h": 20,
           "news_risk_score": 100.0,
@@ -7320,9 +7320,9 @@
       },
       "market_context_for_stock": {
         "benchmark": "QQQ",
-        "benchmark_edge_status": "RISK_WARNING",
+        "benchmark_edge_status": "WEAK_EDGE",
         "benchmark_market_state": "oversold_bounce",
-        "benchmark_primary_probability": 0.33,
+        "benchmark_primary_probability": 0.2995,
         "benchmark_primary_scenario": "bearish_path",
         "context": "risk_off_pressure",
         "note": "Market context is an input to stock forecast probabilities; it does not modify the market baseline model.",
@@ -8740,7 +8740,7 @@
         "components": {
           "catalyst": {
             "evidence": [
-              "公司新闻已接入: Dow Jones Futures: Stock Market Keeps Running; CrowdStrike, Tesla, SpaceX Among 17 Buys"
+              "公司新闻已接入: TSLA Recovers Bulk Of Losses From SpaceX Merger Talk Collapse This Week: Seaport Still Sees Near 23% Upside"
             ],
             "max_points": 10,
             "missing_fields": [],
@@ -8858,7 +8858,7 @@
         },
         "thesis": {
           "capital_confirmation": "资金/技术确认较强",
-          "catalyst": "Dow Jones Futures: Stock Market Keeps Running; CrowdStrike, Tesla, SpaceX Among 17 Buys",
+          "catalyst": "TSLA Recovers Bulk Of Losses From SpaceX Merger Talk Collapse This Week: Seaport Still Sees Near 23% Upside",
           "expectation_gap": [
             "暂未看到明确正向预期差证据"
           ],
@@ -8995,7 +8995,7 @@
       "top_candidate": "CEG",
       "validation_status": "not_yet_validated"
     },
-    "generated_at": "2026-12-18T23:49:01.111803+00:00",
+    "generated_at": "2026-12-19T00:53:27.203695+00:00",
     "model_version": "stock_baseline_v1",
     "notes": [
       "This radar ranks next-day high-elasticity forecast candidates, not trade recommendations.",
@@ -9017,7 +9017,7 @@
         "candidate_type": "failed_bounce_risk",
         "catalyst_score": 63.8,
         "company_name": "Constellation Energy Corp",
-        "confluence_score": 59.93,
+        "confluence_score": 60.12,
         "data_missing": [
           "single_stock_options"
         ],
@@ -9034,7 +9034,7 @@
           "mid": 273.35,
           "range_pct": 0.0418
         },
-        "final_radar_score": 75.72,
+        "final_radar_score": 75.75,
         "forecast_date": "2026-12-18",
         "invalidation_level": 225.43,
         "last_close": 273.6700134277344,
