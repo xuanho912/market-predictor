@@ -18,7 +18,7 @@
     },
     "version": "stock_data_provider_v1"
   },
-  "generated_at": "2026-12-19T17:09:27.051539+00:00",
+  "generated_at": "2026-12-20T17:23:08.909498+00:00",
   "guardrails": [
     "This is a probabilistic stock forecast module, not a trading system.",
     "Missing fundamentals, earnings, company news and single-stock options are labeled missing, not inferred.",
@@ -107,7 +107,7 @@
       },
       "question": "high final_radar_score 是否真的对应更大次日 range？"
     },
-    "generated_at": "2026-12-19T17:09:27.120563+00:00",
+    "generated_at": "2026-12-20T17:23:08.947905+00:00",
     "not_validated_warning": "not_enough_forward_samples",
     "pending_records": 525,
     "risk_score_effectiveness": {
@@ -179,8 +179,7 @@
       "benchmark": "SPY",
       "company_name": "Constellation Energy Corp",
       "conflicting_signals": [
-        "大盘背景对个股路径形成压力。",
-        "公司新闻或财报事件风险较高。"
+        "大盘背景对个股路径形成压力。"
       ],
       "current_price": 273.6700134277344,
       "data_quality": {
@@ -234,11 +233,17 @@
           "company_news": "available",
           "earnings": "available",
           "earnings_date": null,
-          "earnings_risk_flag": "high",
+          "earnings_risk_flag": "low",
           "earnings_within_30d": false,
           "earnings_within_7d": false,
-          "event_risk_flag": "high",
+          "event_risk_flag": "low",
           "headlines": [
+            {
+              "datetime": 1797767517,
+              "headline": "Constellation Energy Is Up 21% in a Week While Vistra Is Only Up 11%: Which Is the Better Buy?",
+              "source": "Yahoo",
+              "url": "https://finnhub.io/api/news?id=9135be0a7f4883b6d5a3ef96bdeac22fa79d576c626216e1e6dc729e93ebd773"
+            },
             {
               "datetime": 1797679596,
               "headline": "“The New American Nuclear Renaissance Is Here”: Oklo Just Gained 21% in a Week. Take Profits, or Buy More?",
@@ -280,18 +285,12 @@
               "headline": "Will Faster Nuclear Power Sales to AWS Boost Talen Energy's FCF?",
               "source": "Yahoo",
               "url": "https://finnhub.io/api/news?id=bf42b9c01391a8cb4b173db3274d57527c2435d25c36dd69aad6618f16305597"
-            },
-            {
-              "datetime": 1797564686,
-              "headline": "Jefferies Cut Its Vistra Target to $163. It Still Sees 20% Upside",
-              "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=221593112bc86a5fa40bd597b7d454c371f8a00fa5f34b055f9764baa0580753"
             }
           ],
-          "major_company_headline": "“The New American Nuclear Renaissance Is Here”: Oklo Just Gained 21% in a Week. Take Profits, or Buy More?",
-          "news_count_24h": 5,
-          "news_count_72h": 19,
-          "news_risk_score": 67.0,
+          "major_company_headline": "Constellation Energy Is Up 21% in a Week While Vistra Is Only Up 11%: Which Is the Better Buy?",
+          "news_count_24h": 1,
+          "news_count_72h": 13,
+          "news_risk_score": 35.0,
           "news_sentiment": "neutral"
         },
         "price_trend": {
@@ -345,69 +344,69 @@
         "forecast_price_table": {
           "10d": {
             "confidence_level": "low",
-            "expected_price": 271.37,
-            "expected_return": -0.0084,
-            "lower_confidence_price": 253.28,
+            "expected_price": 271.7,
+            "expected_return": -0.0072,
+            "lower_confidence_price": 253.61,
             "primary_scenario_price": 263.2,
-            "probability_of_reaching_primary_price": 0.2385,
+            "probability_of_reaching_primary_price": 0.2298,
             "risk_scenario_price": 261.46,
             "secondary_scenario_price": 282.74,
-            "upper_confidence_price": 289.47
+            "upper_confidence_price": 289.8
           },
           "1d": {
             "confidence_level": "low",
-            "expected_price": 273.35,
-            "expected_return": -0.0012,
-            "lower_confidence_price": 267.63,
+            "expected_price": 273.41,
+            "expected_return": -0.001,
+            "lower_confidence_price": 267.69,
             "primary_scenario_price": 272.74,
-            "probability_of_reaching_primary_price": 0.2385,
+            "probability_of_reaching_primary_price": 0.2298,
             "risk_scenario_price": 271.34,
             "secondary_scenario_price": 274.83,
-            "upper_confidence_price": 279.07
+            "upper_confidence_price": 279.13
           },
           "20d": {
             "confidence_level": "low",
-            "expected_price": 271.57,
-            "expected_return": -0.0077,
-            "lower_confidence_price": 245.98,
+            "expected_price": 271.98,
+            "expected_return": -0.0062,
+            "lower_confidence_price": 246.39,
             "primary_scenario_price": 261.46,
-            "probability_of_reaching_primary_price": 0.2385,
+            "probability_of_reaching_primary_price": 0.2298,
             "risk_scenario_price": 257.62,
             "secondary_scenario_price": 287.63,
-            "upper_confidence_price": 297.16
+            "upper_confidence_price": 297.56
           },
           "3d": {
             "confidence_level": "low",
-            "expected_price": 272.74,
-            "expected_return": -0.0034,
-            "lower_confidence_price": 262.83,
+            "expected_price": 272.89,
+            "expected_return": -0.0028,
+            "lower_confidence_price": 262.98,
             "primary_scenario_price": 270.41,
-            "probability_of_reaching_primary_price": 0.2385,
+            "probability_of_reaching_primary_price": 0.2298,
             "risk_scenario_price": 268.09,
             "secondary_scenario_price": 276.93,
-            "upper_confidence_price": 282.65
+            "upper_confidence_price": 282.81
           },
           "5d": {
             "confidence_level": "low",
-            "expected_price": 272.14,
-            "expected_return": -0.0056,
-            "lower_confidence_price": 259.34,
+            "expected_price": 272.37,
+            "expected_return": -0.0048,
+            "lower_confidence_price": 259.57,
             "primary_scenario_price": 267.62,
-            "probability_of_reaching_primary_price": 0.2385,
+            "probability_of_reaching_primary_price": 0.2298,
             "risk_scenario_price": 265.3,
             "secondary_scenario_price": 278.9,
-            "upper_confidence_price": 284.93
+            "upper_confidence_price": 285.16
           },
           "60d": {
             "confidence_level": "low",
-            "expected_price": 272.68,
-            "expected_return": -0.0036,
-            "lower_confidence_price": 228.36,
+            "expected_price": 273.13,
+            "expected_return": -0.002,
+            "lower_confidence_price": 228.81,
             "primary_scenario_price": 260.29,
-            "probability_of_reaching_primary_price": 0.2385,
+            "probability_of_reaching_primary_price": 0.2298,
             "risk_scenario_price": 253.9,
             "secondary_scenario_price": 295.19,
-            "upper_confidence_price": 317.0
+            "upper_confidence_price": 317.45
           }
         },
         "trigger_levels": {
@@ -717,12 +716,12 @@
         "benchmark": "SPY",
         "benchmark_edge_status": "MODERATE_EDGE",
         "benchmark_market_state": "oversold_bounce",
-        "benchmark_primary_probability": 0.3228,
-        "benchmark_primary_scenario": "bearish_path",
+        "benchmark_primary_probability": 0.3268,
+        "benchmark_primary_scenario": "bounce_path",
         "context": "risk_off_pressure",
         "note": "Market context is an input to stock forecast probabilities; it does not modify the market baseline model.",
         "risk_alert_level": "WARNING",
-        "risk_alert_type": "Risk Expansion Alert",
+        "risk_alert_type": "Bounce Setup Alert",
         "symbol": "CEG"
       },
       "missing_data": [
@@ -735,71 +734,70 @@
           {
             "confidence": "low",
             "label": "个股失败反抽",
-            "probability": 0.2385,
+            "probability": 0.2298,
             "reason": "反抽缺乏成交量/相对强弱确认或大盘风险上升时，失败反抽权重上升。",
             "scenario": "stock_failed_bounce"
           },
           {
             "confidence": "low",
             "label": "个股趋势修复",
-            "probability": 0.186,
+            "probability": 0.1977,
             "reason": "相对强弱和中期趋势修复信号较强时，该路径上升。",
             "scenario": "stock_trend_repair"
           },
           {
             "confidence": "low",
             "label": "个股下跌延续",
-            "probability": 0.1714,
+            "probability": 0.1823,
             "reason": "价格低于关键均线、相对弱势或大盘 risk-off 时，下跌延续权重上升。",
             "scenario": "stock_downside_continuation"
           },
           {
             "confidence": "low",
-            "label": "个股事件风险",
-            "probability": 0.1466,
-            "reason": "个股新闻、财报、估值或期权数据缺失时，事件风险保持为独立风险路径。",
-            "scenario": "stock_event_risk"
-          },
-          {
-            "confidence": "low",
             "label": "个股震荡",
-            "probability": 0.1341,
+            "probability": 0.1426,
             "reason": "信号分歧较大时，震荡路径权重上升。",
             "scenario": "stock_sideways"
           },
           {
             "confidence": "low",
             "label": "个股反抽",
-            "probability": 0.1234,
+            "probability": 0.1312,
             "reason": "结合回撤、成交量和大盘背景，短中期反抽权重较高；当前市场背景为 risk_off_pressure。",
             "scenario": "stock_bounce"
+          },
+          {
+            "confidence": "low",
+            "label": "个股事件风险",
+            "probability": 0.1163,
+            "reason": "个股新闻、财报、估值或期权数据缺失时，事件风险保持为独立风险路径。",
+            "scenario": "stock_event_risk"
           }
         ],
         "close_call": true,
         "conflicting_signals": [
-          "大盘背景对个股路径形成压力。",
-          "公司新闻或财报事件风险较高。"
+          "大盘背景对个股路径形成压力。"
         ],
         "primary": {
           "confidence": "low",
           "label": "个股失败反抽",
-          "probability": 0.2385,
+          "probability": 0.2298,
           "reason": "反抽缺乏成交量/相对强弱确认或大盘风险上升时，失败反抽权重上升。",
           "scenario": "stock_failed_bounce"
         },
-        "probability_gap": 0.0525,
+        "probability_gap": 0.0321,
         "ranking_note": "Stock scenario probabilities follow market -> sector -> stock hierarchy. Market risk sets confidence, sector/industry filters the setup, and stock evidence decides the final path. They are not validated alpha and not execution advice.",
         "risk": {
           "confidence": "low",
           "label": "个股下跌延续",
-          "probability": 0.1714,
+          "probability": 0.1823,
           "reason": "价格低于关键均线、相对弱势或大盘 risk-off 时，下跌延续权重上升。",
           "scenario": "stock_downside_continuation"
         },
         "secondary": {
           "confidence": "low",
           "label": "个股趋势修复",
-          "probability": 0.186,
+          "probability": 0.1977,
           "reason": "相对强弱和中期趋势修复信号较强时，该路径上升。",
           "scenario": "stock_trend_repair"
         },
@@ -1061,12 +1059,12 @@
           null,
           null,
           273.6700134277344,
-          273.35,
-          272.74,
-          272.14,
-          271.37,
-          271.57,
-          272.68
+          273.41,
+          272.89,
+          272.37,
+          271.7,
+          271.98,
+          273.13
         ],
         "historical_price": [
           236.5,
@@ -1200,21 +1198,21 @@
           "primary": {
             "confidence": "low",
             "label": "个股失败反抽",
-            "probability": 0.2385,
+            "probability": 0.2298,
             "reason": "反抽缺乏成交量/相对强弱确认或大盘风险上升时，失败反抽权重上升。",
             "scenario": "stock_failed_bounce"
           },
           "risk": {
             "confidence": "low",
             "label": "个股下跌延续",
-            "probability": 0.1714,
+            "probability": 0.1823,
             "reason": "价格低于关键均线、相对弱势或大盘 risk-off 时，下跌延续权重上升。",
             "scenario": "stock_downside_continuation"
           },
           "secondary": {
             "confidence": "low",
             "label": "个股趋势修复",
-            "probability": 0.186,
+            "probability": 0.1977,
             "reason": "相对强弱和中期趋势修复信号较强时，该路径上升。",
             "scenario": "stock_trend_repair"
           }
@@ -1666,7 +1664,7 @@
           {
             "affected_ticker": "CEG",
             "alert_level": "NO_ALERT",
-            "alert_score": 24.21,
+            "alert_score": 24.05,
             "alert_type": "Stock Failed Bounce Risk",
             "confirmation_needed": [
               "价格无法站上确认价",
@@ -1724,7 +1722,7 @@
           {
             "affected_ticker": "CEG",
             "alert_level": "NO_ALERT",
-            "alert_score": 20.76,
+            "alert_score": 21.34,
             "alert_type": "Stock Breakout Watch",
             "confirmation_needed": [
               "站上 breakout level",
@@ -1782,7 +1780,7 @@
           {
             "affected_ticker": "CEG",
             "alert_level": "NO_ALERT",
-            "alert_score": 13.42,
+            "alert_score": 13.72,
             "alert_type": "Stock Bounce Setup",
             "confirmation_needed": [
               "价格站上主路径确认价",
@@ -1842,7 +1840,7 @@
           {
             "affected_ticker": "CEG",
             "alert_level": "NO_ALERT",
-            "alert_score": 10.28,
+            "alert_score": 10.94,
             "alert_type": "Stock Breakdown Warning",
             "confirmation_needed": [
               "跌破 breakdown level",
@@ -1900,7 +1898,7 @@
           {
             "affected_ticker": "CEG",
             "alert_level": "NO_ALERT",
-            "alert_score": 8.06,
+            "alert_score": 6.4,
             "alert_type": "Earnings/Event Risk",
             "confirmation_needed": [
               "接入真实公司新闻/财报日期",
@@ -2134,7 +2132,7 @@
         "components": {
           "catalyst": {
             "evidence": [
-              "公司新闻已接入: “The New American Nuclear Renaissance Is Here”: Oklo Just Gained 21% in a Week. Take Profits, or Buy More?",
+              "公司新闻已接入: Constellation Energy Is Up 21% in a Week While Vistra Is Only Up 11%: Which Is the Better Buy?",
               "增长数据具备 EPS 上修叙事基础"
             ],
             "max_points": 10,
@@ -2228,15 +2226,15 @@
         "expected_alpha": {
           "benchmark": "SPY",
           "downside_risk_60d": 0.1615,
-          "expected_return_20d": -0.0077,
-          "expected_return_60d": -0.0036,
+          "expected_return_20d": -0.0062,
+          "expected_return_60d": -0.002,
           "max_drawdown_risk_20d": 0.0935,
           "max_drawdown_risk_60d": 0.1615,
-          "outperformance_probability_20d": 0.6818,
-          "risk_reward_ratio": 0.65,
-          "upside_potential_60d": 0.1052
+          "outperformance_probability_20d": 0.7018,
+          "risk_reward_ratio": 0.69,
+          "upside_potential_60d": 0.1118
         },
-        "forecast_grade": "wait_for_confirmation",
+        "forecast_grade": "watchlist_candidate",
         "missing_data": [
           "single_stock_options"
         ],
@@ -2245,16 +2243,15 @@
         "purpose": "Estimate whether the stock has positive expectation-gap alpha versus its benchmark over 20d/60d horizons.",
         "risk_penalty": {
           "max_points": 30,
-          "points": 11.5,
+          "points": 6.5,
           "reasons": [
             "大盘风险背景压制",
-            "财报/事件风险偏高",
             "关键个股数据缺失：single_stock_options"
           ]
         },
         "thesis": {
           "capital_confirmation": "资金/技术确认较强",
-          "catalyst": "“The New American Nuclear Renaissance Is Here”: Oklo Just Gained 21% in a Week. Take Profits, or Buy More?",
+          "catalyst": "Constellation Energy Is Up 21% in a Week While Vistra Is Only Up 11%: Which Is the Better Buy?",
           "expectation_gap": [
             "收入增长较强，具备正向预期差基础",
             "EPS 增长较强，可能支持盈利上修叙事"
@@ -2266,20 +2263,19 @@
             "成交量确认消失或出现放量下跌",
             "大盘风险背景继续恶化",
             "大盘风险背景压制",
-            "财报/事件风险偏高"
+            "关键个股数据缺失：single_stock_options"
           ],
           "main_logic": "电力/核能/能源基础设施逻辑：政策与订单催化、盈利兑现能力、利率敏感度和资金确认。",
           "primary_path": "stock_failed_bounce",
           "valuation_repricing": "估值有扩张条件"
         },
-        "total_score": 61.5,
+        "total_score": 66.5,
         "validation_status": "not_yet_validated",
         "version": "stock_alpha_score_v1"
       },
       "stock_confluence": {
         "conflicting_evidence": [
           "大盘风险背景压低个股置信度",
-          "公司新闻或财报事件风险上升",
           "主路径和第二路径差距较小"
         ],
         "confluence_level": "mixed",
@@ -2296,8 +2292,8 @@
         "module_scores": {
           "alpha_quality": {
             "evidence": "个股 Alpha 评分已接入",
-            "reason": "score=61.5; grade=wait_for_confirmation; benchmark=SPY",
-            "score": 61.5,
+            "reason": "score=66.5; grade=watchlist_candidate; benchmark=SPY",
+            "score": 66.5,
             "status": "neutral"
           },
           "fundamentals_earnings": {
@@ -2319,10 +2315,10 @@
             "status": "conflicting"
           },
           "news_event": {
-            "evidence": "公司新闻或财报事件风险上升",
-            "reason": "risk_score=67.0; earnings_date=None",
-            "score": 62.94,
-            "status": "conflicting"
+            "evidence": "公司新闻源已接入",
+            "reason": "Constellation Energy Is Up 21% in a Week While Vistra Is Only Up 11%: Which Is the Better Buy?",
+            "score": 52.7,
+            "status": "neutral"
           },
           "options_volatility": {
             "evidence": "个股期权/隐含波动率未完整接入",
@@ -2356,7 +2352,7 @@
           }
         },
         "requires_multi_source_confirmation": true,
-        "stock_confluence_score": 59.75,
+        "stock_confluence_score": 59.46,
         "summary": "个股强判断必须先通过大盘风险背景，再通过板块/行业过滤，最后才看个股价格、成交量、相对强弱、波动率、新闻/事件和历史相似共振。",
         "supporting_evidence": [
           "个股跑赢所属板块",
@@ -2419,20 +2415,20 @@
           "cash_flow_quality": 3.9053,
           "debt_risk": 0.0269,
           "earnings_growth": 130.51,
-          "forward_pe": 27.5386,
+          "forward_pe": 28.2282,
           "profitability": 62.53,
           "raw_metrics": {
             "current_ratio": 3.9053,
             "debt_to_equity": 0.0538,
             "eps_growth_ttm_yoy": 130.51,
-            "forward_pe": 27.5386,
+            "forward_pe": 28.2282,
             "gross_margin_ttm": 74.92,
             "net_margin_ttm": 62.53,
             "revenue_growth_ttm_yoy": 93.33
           },
           "revenue_growth": 93.33,
           "status": "available",
-          "valuation_percentile": 0.3442325
+          "valuation_percentile": 0.3528525
         },
         "news_event": {
           "analyst_rating_news": "missing",
@@ -2445,55 +2441,55 @@
           "event_risk_flag": "high",
           "headlines": [
             {
-              "datetime": 1797694382,
-              "headline": "America's Biggest Power Grid Just Warned of 2027 AI Blackouts: 3 Dividend Stocks Getting Paid to Keep the Lights On",
+              "datetime": 1797780127,
+              "headline": "Trump-Xi Chip Talk Likely Means “Memory Chips for Washing Machines,” per Nicholas Burns. AI-Grade Memory Still Needs a US License",
               "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=39a7665a2743631a5dc9c02a94c832595d4c98a6df6224a485cf3ad7d6d8987e"
+              "url": "https://finnhub.io/api/news?id=afe728c71e3de62056ade3c1c8ac86e5a2f8e3cc4b558e74af9cbeed558cca8d"
             },
             {
-              "datetime": 1797694142,
-              "headline": "Retiring in 2027? Your Last-Minute Checklist",
+              "datetime": 1797779309,
+              "headline": "3 AI Infrastructure Stocks With Data Center Demand in Focus",
               "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=063eb1c8eb0ef0797b389859b5c7b6dcf459e10027f6ef590f6e25da124e18dd"
+              "url": "https://finnhub.io/api/news?id=b67e5c69df18a141849d1c83632125c19e057da40e88d27af7090b6c7a5a86bc"
             },
             {
-              "datetime": 1797693698,
-              "headline": "Nvidia Can Pay a “$50 Billion Fine,” per Josh Brown. A Data Center Moratorium Is the Real Threat",
+              "datetime": 1797779102,
+              "headline": "Prediction: This 1 Vanguard ETF Will Outperform the S&P 500 for the Next Decade",
               "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=871a00fab798865a4e231bc4f751ab1814f358cbfc9c7c5afd4740b627811462"
+              "url": "https://finnhub.io/api/news?id=6d2e983a290fc11f4e8cbfd8a03968baef0247d509aafe36af91d2fca517cbab"
             },
             {
-              "datetime": 1797692972,
-              "headline": "Nvidia Selloff Puts Palo Alto Networks Stock And AI Software Growth Back On Watch",
+              "datetime": 1797778359,
+              "headline": "Tesla Stock Jumped 13% in a Week. At 432 Times Earnings, Time to Take Profits?",
               "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=570e4764d3a1aff4384dfc363b6a28fc21b43c26b4b1911670a798e44e0b95b4"
+              "url": "https://finnhub.io/api/news?id=7c8a210c7855a0ffdd2b3d88ab5134cb58a887bf8a26589c7f9aab5175d593a8"
             },
             {
-              "datetime": 1797692850,
-              "headline": "AI Is “Driving a Third of the Growth of the Economy,” per Rick Rieder. A Capex Pause Hits Everyone",
+              "datetime": 1797778262,
+              "headline": "History Says Nvidia's Stock Will Be Worth Over $10 Trillion in 2027 if This One Thing Happens (It's Worth Less Than $3.3 Trillion Now)",
               "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=261a4e15da2c472bc35e0d56edebd70d7c58ec42162129122ca637d8ae58be15"
+              "url": "https://finnhub.io/api/news?id=78230947f5b997bd863cdf6d02a42da16ca5f04525262f505d973bab9912a0f9"
             },
             {
-              "datetime": 1797691960,
-              "headline": "Nvidia’s Biggest China Rival Plans to Double Its AI Chip Shipments",
+              "datetime": 1797777550,
+              "headline": "Corning Is Up 31% in a Year but Down 56% From Its June High. Time to Load Up?",
               "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=8bf11b7ec668c2e24ebe793c41414cf777ce2d8ef4d1696c90ac0dd9ef9dc845"
+              "url": "https://finnhub.io/api/news?id=492003b4d6334559084d4a4b6035281016753c608b6d371c64f6c2c973c2f2da"
             },
             {
-              "datetime": 1797691802,
-              "headline": "Nvidia Is Having Its Worst Year Since 2022. History Says This Is What Happens Next.",
+              "datetime": 1797777467,
+              "headline": "Chip Stocks’ Squeeze “Smacks of a Bear Market Rally,” per Goldman’s Trading Desk. So Where Does That Leave Nvidia?",
               "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=2f581e6d3b3a46136a0af74d7cb2f0d8f3d7d95b70e85f5a14c5cc90b7a20f3c"
+              "url": "https://finnhub.io/api/news?id=4b0a847b4da1cf30c82c41a2a1e57c7387d1a13f4f1d56cc9e0c610490232bc8"
             },
             {
-              "datetime": 1797688800,
-              "headline": "AI Breather or Bust? A $4.5 Trillion Debate Looms Over Market",
+              "datetime": 1797777425,
+              "headline": "Trump Calls TSMC’s Taiwan Chips “Made in China”",
               "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=775a78815a7b97b0cd0e823890444a4021ac01138ec2d402f1e65706aae4b4fd"
+              "url": "https://finnhub.io/api/news?id=31409eb88883d633cb9092127d7bb543f1373b1fc86fdd9a96d46180bf6cf784"
             }
           ],
-          "major_company_headline": "America's Biggest Power Grid Just Warned of 2027 AI Blackouts: 3 Dividend Stocks Getting Paid to Keep the Lights On",
+          "major_company_headline": "Trump-Xi Chip Talk Likely Means “Memory Chips for Washing Machines,” per Nicholas Burns. AI-Grade Memory Still Needs a US License",
           "news_count_24h": 20,
           "news_count_72h": 20,
           "news_risk_score": 100.0,
@@ -4350,7 +4346,7 @@
         "components": {
           "catalyst": {
             "evidence": [
-              "公司新闻已接入: America's Biggest Power Grid Just Warned of 2027 AI Blackouts: 3 Dividend Stocks Getting Paid to Keep the Lights On",
+              "公司新闻已接入: Trump-Xi Chip Talk Likely Means “Memory Chips for Washing Machines,” per Nicholas Burns. AI-Grade Memory Still Needs a US License",
               "增长数据具备 EPS 上修叙事基础"
             ],
             "max_points": 10,
@@ -4423,7 +4419,7 @@
           "valuation": {
             "evidence": [
               "估值没有明显过热",
-              "增长可部分解释估值，PEG proxy 0.21"
+              "增长可部分解释估值，PEG proxy 0.22"
             ],
             "max_points": 15,
             "missing_fields": [],
@@ -4463,7 +4459,7 @@
         },
         "thesis": {
           "capital_confirmation": "资金确认不足或仍需观察",
-          "catalyst": "America's Biggest Power Grid Just Warned of 2027 AI Blackouts: 3 Dividend Stocks Getting Paid to Keep the Lights On",
+          "catalyst": "Trump-Xi Chip Talk Likely Means “Memory Chips for Washing Machines,” per Nicholas Burns. AI-Grade Memory Still Needs a US License",
           "expectation_gap": [
             "收入增长较强，具备正向预期差基础",
             "EPS 增长较强，可能支持盈利上修叙事"
@@ -4643,11 +4639,29 @@
           "company_news": "available",
           "earnings": "available",
           "earnings_date": null,
-          "earnings_risk_flag": "medium",
+          "earnings_risk_flag": "low",
           "earnings_within_30d": false,
           "earnings_within_7d": false,
-          "event_risk_flag": "medium",
+          "event_risk_flag": "low",
           "headlines": [
+            {
+              "datetime": 1797754205,
+              "headline": "3 Nuclear Power Stocks With Real SMR Projects Investors Can Watch",
+              "source": "Yahoo",
+              "url": "https://finnhub.io/api/news?id=fc2797195a32d04ac134e109bb9707ce389939fb816fc26c85132af6696b1de4"
+            },
+            {
+              "datetime": 1797686321,
+              "headline": "Nuclear Stock newcleo Soars 61% in a Day",
+              "source": "Yahoo",
+              "url": "https://finnhub.io/api/news?id=a7f75fb63c825937c414fcf2dbf7da5afc61fe94af0dca8c9518fcd20f1eee27"
+            },
+            {
+              "datetime": 1797679596,
+              "headline": "“The New American Nuclear Renaissance Is Here”: Oklo Just Gained 21% in a Week. Take Profits, or Buy More?",
+              "source": "Yahoo",
+              "url": "https://finnhub.io/api/news?id=24830ae48f0a645d9260818175f124f713f766442367c9735165354127bcb58c"
+            },
             {
               "datetime": 1797650402,
               "headline": "BWX Technologies vs. Oklo: Which Nuclear Stock Is the Better Buy After NuScale's Setback?",
@@ -4677,31 +4691,13 @@
               "headline": "On This Day in 1938, Otto Hahn Split the Uranium Atom and Released 100 Million Times the Energy of Burning Carbon, but the Stocks Built on That Discovery Are Down as Much as 81% in 2026.",
               "source": "Yahoo",
               "url": "https://finnhub.io/api/news?id=8d3ea6e66025a885b7532f8feccc7bd2fd64f6f9f6d6f2f5ab0091796076b08b"
-            },
-            {
-              "datetime": 1797453525,
-              "headline": "Oklo Is Down 74% This Year, and Rothschild Now Rates It a Sell With a $12 Target. What Will It Take to Get OKLO Stock Back to $23?",
-              "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=71edaa967a0ce43182e48d81513c16e8ec415cd6b7481a1a5e6db8fc530b3e97"
-            },
-            {
-              "datetime": 1797452269,
-              "headline": "Rothschild’s Fred Hill Rates NuScale a Sell With a $1.60 Target, Even Though He Says Small Reactors ‘Could Be the Answer.’ The Stock Is Down 81% This Year",
-              "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=cd834a79bfd60a3298e426c1d30a8832bf93f430550492db84857c9dc65eac2e"
-            },
-            {
-              "datetime": 1797451891,
-              "headline": "Small Nuclear Reactors Were Supposed to Solve AI’s Energy Crisis. The Numbers Aren’t Adding Up.",
-              "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=ef76609f5a1e027121e86777fc8b18f335f5e518a00a738d0ef43f51cabc647e"
             }
           ],
-          "major_company_headline": "BWX Technologies vs. Oklo: Which Nuclear Stock Is the Better Buy After NuScale's Setback?",
-          "news_count_24h": 2,
-          "news_count_72h": 9,
-          "news_risk_score": 50.0,
-          "news_sentiment": "neutral"
+          "major_company_headline": "3 Nuclear Power Stocks With Real SMR Projects Investors Can Watch",
+          "news_count_24h": 1,
+          "news_count_72h": 8,
+          "news_risk_score": 23.0,
+          "news_sentiment": "positive"
         },
         "price_trend": {
           "close": 3.0999999046325684,
@@ -5215,7 +5211,8 @@
           "scenario": "stock_bounce"
         },
         "supporting_signals": [
-          "成交量结构支持当前路径。"
+          "成交量结构支持当前路径。",
+          "近期公司新闻偏正面。"
         ]
       },
       "sector_etf": "XLU",
@@ -6543,14 +6540,15 @@
         "components": {
           "catalyst": {
             "evidence": [
-              "公司新闻已接入: BWX Technologies vs. Oklo: Which Nuclear Stock Is the Better Buy After NuScale's Setback?"
+              "公司新闻已接入: 3 Nuclear Power Stocks With Real SMR Projects Investors Can Watch",
+              "新闻情绪偏正"
             ],
             "max_points": 10,
             "missing_fields": [],
             "name": "catalyst",
-            "points": 4.0,
-            "score_pct": 40.0,
-            "status": "weak"
+            "points": 6.0,
+            "score_pct": 60.0,
+            "status": "neutral"
           },
           "flow": {
             "evidence": [
@@ -6631,7 +6629,7 @@
           "expected_return_60d": -0.0355,
           "max_drawdown_risk_20d": 0.213,
           "max_drawdown_risk_60d": 0.6318,
-          "outperformance_probability_20d": 0.223,
+          "outperformance_probability_20d": 0.225,
           "risk_reward_ratio": 0.33,
           "upside_potential_60d": 0.2063
         },
@@ -6657,7 +6655,7 @@
         },
         "thesis": {
           "capital_confirmation": "资金确认不足或仍需观察",
-          "catalyst": "BWX Technologies vs. Oklo: Which Nuclear Stock Is the Better Buy After NuScale's Setback?",
+          "catalyst": "3 Nuclear Power Stocks With Real SMR Projects Investors Can Watch",
           "expectation_gap": [
             "暂未看到明确正向预期差证据"
           ],
@@ -6674,7 +6672,7 @@
           "primary_path": "stock_downside_continuation",
           "valuation_repricing": "估值扩张证据不足或存在压力"
         },
-        "total_score": 0,
+        "total_score": 0.5,
         "validation_status": "not_yet_validated",
         "version": "stock_alpha_score_v1"
       },
@@ -6700,8 +6698,8 @@
         "module_scores": {
           "alpha_quality": {
             "evidence": "个股 Alpha 评分已接入",
-            "reason": "score=0.0; grade=weak_or_no_alpha_edge; benchmark=IWM",
-            "score": 0,
+            "reason": "score=0.5; grade=weak_or_no_alpha_edge; benchmark=IWM",
+            "score": 0.5,
             "status": "conflicting"
           },
           "fundamentals_earnings": {
@@ -6723,10 +6721,10 @@
             "status": "conflicting"
           },
           "news_event": {
-            "evidence": "公司新闻源已接入",
-            "reason": "BWX Technologies vs. Oklo: Which Nuclear Stock Is the Better Buy After NuScale's Setback?",
-            "score": 54.0,
-            "status": "neutral"
+            "evidence": "近期公司新闻偏支持",
+            "reason": "3 Nuclear Power Stocks With Real SMR Projects Investors Can Watch",
+            "score": 66.86,
+            "status": "supportive"
           },
           "options_volatility": {
             "evidence": "个股期权/隐含波动率未完整接入",
@@ -6760,16 +6758,18 @@
           }
         },
         "requires_multi_source_confirmation": true,
-        "stock_confluence_score": 42.86,
+        "stock_confluence_score": 39.29,
         "summary": "个股强判断必须先通过大盘风险背景，再通过板块/行业过滤，最后才看个股价格、成交量、相对强弱、波动率、新闻/事件和历史相似共振。",
         "supporting_evidence": [
           "成交量确认当前路径",
+          "近期公司新闻偏支持",
           "历史相似结构支持主路径"
         ],
         "validation_status": "not_yet_validated"
       },
       "supporting_signals": [
-        "成交量结构支持当前路径。"
+        "成交量结构支持当前路径。",
+        "近期公司新闻偏正面。"
       ],
       "symbol": "SMR",
       "validation_status": "not_yet_validated"
@@ -6814,13 +6814,13 @@
           "cash_flow_quality": 2.1644,
           "debt_risk": 0.051,
           "earnings_growth": -39.17,
-          "forward_pe": 391.7648,
+          "forward_pe": 409.7887,
           "profitability": 3.11,
           "raw_metrics": {
             "current_ratio": 2.1644,
             "debt_to_equity": 0.102,
             "eps_growth_ttm_yoy": -39.17,
-            "forward_pe": 391.7648,
+            "forward_pe": 409.7887,
             "gross_margin_ttm": 19.29,
             "net_margin_ttm": 3.11,
             "revenue_growth_ttm_yoy": 8.3
@@ -6840,55 +6840,55 @@
           "event_risk_flag": "high",
           "headlines": [
             {
-              "datetime": 1797694620,
-              "headline": "Elon Musk’s SpaceX stock giveaway just hit a new twist",
+              "datetime": 1797779321,
+              "headline": "Why Sunrun (RUN) Fell 58% Even As Profit Rose",
               "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=3cc32b9a259fa8275dcfbff068e91af2186c3447ef57d160d26a13d7d997c856"
+              "url": "https://finnhub.io/api/news?id=f36f1c3cfd920d2a70c01dda823daeaf4ac4270219ea6e9509556c486f1c5e86"
             },
             {
-              "datetime": 1797692598,
-              "headline": "Lucid’s Technology Could Be More Valuable Than Its Current Vehicle Sales Suggest",
+              "datetime": 1797778359,
+              "headline": "Tesla Stock Jumped 13% in a Week. At 432 Times Earnings, Time to Take Profits?",
               "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=89f4119309f0be3a8a1a5d4cc2683055d52923b41df52e1e240e3d18a4c6181e"
+              "url": "https://finnhub.io/api/news?id=7c8a210c7855a0ffdd2b3d88ab5134cb58a887bf8a26589c7f9aab5175d593a8"
             },
             {
-              "datetime": 1797688251,
-              "headline": "Tesla Earns 9X Waymo’s Profit Per Ride, Says Wells Fargo. Alphabet Has a Robotaxi Problem",
+              "datetime": 1797777482,
+              "headline": "\"Moats Are Lame\"? Musk's $1.8 Trillion SpaceX IPO Puts Warren Buffett's Favorite Idea to the Test.",
               "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=07e3318b80d1925b7b696c3c4d785e79159aacdf00313fbf8ce991da92340102"
+              "url": "https://finnhub.io/api/news?id=bc3d2b87f993680de0a891a8d10116789682dfd4ba4ccd42500b5741d5760fb4"
             },
             {
-              "datetime": 1797688201,
-              "headline": "Rivian Is Catching Up to Tesla Faster Than You Might Think",
+              "datetime": 1797774702,
+              "headline": "Tesla Just Gained 13% in a Week on Self-Driving Wins in Europe and South America: Take Profits, or Buy More?",
               "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=3691f275083993c0f6a32bc0190cc4a156004eb8b8cb15310380f6acf4bc2113"
+              "url": "https://finnhub.io/api/news?id=03e96fa41b604fa51652ee566fedf89060c160b3ae7dd00e0ba0f56d0bd17519"
             },
             {
-              "datetime": 1797683400,
-              "headline": "Howard Lutnick Grilled Over Nvidia’s China Chip Sales, Jassy Warns Of NYC Exit, Musk Maps Out Grok’s Next Models: Mag 7 Voices This Week",
+              "datetime": 1797770855,
+              "headline": "Dow Jones Futures Due After Market's Best 3 Days Since April 2025; CrowdStrike, Tesla, SpaceX Among 17 Buys",
               "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=4e7d77b330be9278fb4899dc388017c327bc70acdcc6d287ed53b79bc5d40fb0"
+              "url": "https://finnhub.io/api/news?id=f5ab423b8e29cfc4ee3734c6b3f2e7031f4408e74f733f01e3a15d63d22fa0a9"
             },
             {
-              "datetime": 1797683400,
-              "headline": "Elon Musk sends final warning to Americans before holidays amid chilling China news — will the US ‘1,000% go bankrupt’?",
+              "datetime": 1797763830,
+              "headline": "SpaceX-Tesla Merger Has a “Strong Likelihood” of Returning in 2027, per Gary Black. SpaceX Holders Would Foot the Bill",
               "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=959666fd79db7142d0f6f1f124b3879780641242a4e2f96443b021ac47f00b6b"
+              "url": "https://finnhub.io/api/news?id=cf710ea91bc00b91d922ed8176e00f8d6984b285aa441d7cfb2cbc725418f586"
             },
             {
-              "datetime": 1797683221,
-              "headline": "I Expected Tesla and SpaceX to Merge by Christmas. I Was Wrong, and This Is What I'm Doing With Both Stocks in 2027",
+              "datetime": 1797762301,
+              "headline": "SpaceX Tried to Buy Tesla and Failed. Jeff Bezos Has a Better Idea for Amazon and Blue Origin.",
               "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=9d16c19336b05735ea7918c4e2fd8d039138f6b9dc577dc7aa634d419d3cdf16"
+              "url": "https://finnhub.io/api/news?id=452f154937c578dd5989e794251103c97f6791496973981d5f9f850fda0c6e22"
             },
             {
-              "datetime": 1797682245,
-              "headline": "Tesla Stock And The China Minerals Question Investors Cannot Ignore",
-              "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=c5d38e20ceb5a7962496550352f80335497758e264ba0dc8b8689e657bd6f210"
+              "datetime": 1797759584,
+              "headline": "This Week in TSLA: Robotaxi Demand, Cybertruck's Bulletproof Moment, Musk’s European Win and More",
+              "source": "Benzinga",
+              "url": "https://finnhub.io/api/news?id=694761c7c2acb0e6eb8208051eed5c404d58c50c020d93048c23faf2617440c9"
             }
           ],
-          "major_company_headline": "Elon Musk’s SpaceX stock giveaway just hit a new twist",
+          "major_company_headline": "Why Sunrun (RUN) Fell 58% Even As Profit Rose",
           "news_count_24h": 20,
           "news_count_72h": 20,
           "news_risk_score": 100.0,
@@ -8740,7 +8740,7 @@
         "components": {
           "catalyst": {
             "evidence": [
-              "公司新闻已接入: Elon Musk’s SpaceX stock giveaway just hit a new twist"
+              "公司新闻已接入: Why Sunrun (RUN) Fell 58% Even As Profit Rose"
             ],
             "max_points": 10,
             "missing_fields": [],
@@ -8858,7 +8858,7 @@
         },
         "thesis": {
           "capital_confirmation": "资金/技术确认较强",
-          "catalyst": "Elon Musk’s SpaceX stock giveaway just hit a new twist",
+          "catalyst": "Why Sunrun (RUN) Fell 58% Even As Profit Rose",
           "expectation_gap": [
             "暂未看到明确正向预期差证据"
           ],
@@ -8995,7 +8995,7 @@
       "top_candidate": "CEG",
       "validation_status": "not_yet_validated"
     },
-    "generated_at": "2026-12-19T17:09:27.100560+00:00",
+    "generated_at": "2026-12-20T17:23:08.936525+00:00",
     "model_version": "stock_baseline_v1",
     "notes": [
       "This radar ranks next-day high-elasticity forecast candidates, not trade recommendations.",
@@ -9005,19 +9005,19 @@
     "top_candidates": [
       {
         "alpha_fields": {
-          "alpha_score": 61.5,
-          "expected_return_60d": -0.0036,
-          "forecast_grade": "wait_for_confirmation",
+          "alpha_score": 66.5,
+          "expected_return_60d": -0.002,
+          "forecast_grade": "watchlist_candidate",
           "main_logic": "电力/核能/能源基础设施逻辑：政策与订单催化、盈利兑现能力、利率敏感度和资金确认。",
-          "outperformance_probability_20d": 0.6818,
-          "risk_reward_ratio": 0.65
+          "outperformance_probability_20d": 0.7018,
+          "risk_reward_ratio": 0.69
         },
-        "alpha_quality_score": 61.5,
+        "alpha_quality_score": 66.5,
         "as_of": "2026-12-18",
         "candidate_type": "failed_bounce_risk",
-        "catalyst_score": 63.8,
+        "catalyst_score": 61.98,
         "company_name": "Constellation Energy Corp",
-        "confluence_score": 59.75,
+        "confluence_score": 59.46,
         "data_missing": [
           "single_stock_options"
         ],
@@ -9025,23 +9025,22 @@
         "data_status": "available",
         "downside_risk_level": 225.43,
         "elasticity_score": 100,
-        "expected_next_day_high": 279.07,
-        "expected_next_day_low": 267.63,
-        "expected_next_day_mid": 273.35,
+        "expected_next_day_high": 279.13,
+        "expected_next_day_low": 267.69,
+        "expected_next_day_mid": 273.41,
         "expected_next_day_range": {
-          "high": 279.07,
-          "low": 267.63,
-          "mid": 273.35,
+          "high": 279.13,
+          "low": 267.69,
+          "mid": 273.41,
           "range_pct": 0.0418
         },
-        "final_radar_score": 75.7,
+        "final_radar_score": 76.38,
         "forecast_date": "2026-12-18",
         "invalidation_level": 225.43,
         "last_close": 273.6700134277344,
         "logo": null,
         "main_conflicting_evidence": [
           "大盘风险背景压低个股置信度",
-          "公司新闻或财报事件风险上升",
           "主路径和第二路径差距较小"
         ],
         "main_supporting_evidence": [
@@ -9057,10 +9056,10 @@
           "company_news": "available",
           "earnings": "available"
         },
-        "next_day_move_probability": 0.9276,
-        "one_line_reason": "failed_bounce_risk: Alpha 62 / 弹性 100 / 成交量 100 / 相对强弱 84 / 催化 64 / 大盘 risk_off_pressure / 板块 supportive",
-        "outperformance_probability_20d": 0.6818,
-        "primary_probability": 0.2385,
+        "next_day_move_probability": 0.924,
+        "one_line_reason": "failed_bounce_risk: Alpha 66 / 弹性 100 / 成交量 100 / 相对强弱 84 / 催化 62 / 大盘 risk_off_pressure / 板块 supportive",
+        "outperformance_probability_20d": 0.7018,
+        "primary_probability": 0.2298,
         "primary_scenario": "stock_failed_bounce",
         "radar_level": "HIGH_ELASTICITY",
         "rank": 1,
@@ -9072,9 +9071,9 @@
           "stock_vs_sector_20d": 0.0868
         },
         "relative_strength_score": 83.93,
-        "risk_reward_ratio": 0.65,
+        "risk_reward_ratio": 0.69,
         "risk_scenario": "stock_downside_continuation",
-        "risk_score": 56.32,
+        "risk_score": 56.35,
         "secondary_scenario": "stock_trend_repair",
         "sector_context": "supportive",
         "squeeze_proxy_score": 65.0,
@@ -9179,19 +9178,19 @@
       },
       {
         "alpha_fields": {
-          "alpha_score": 35.0,
+          "alpha_score": 0.5,
           "expected_return_60d": -0.0355,
           "forecast_grade": "weak_or_no_alpha_edge",
           "main_logic": "电力/核能/能源基础设施逻辑：政策与订单催化、盈利兑现能力、利率敏感度和资金确认。",
-          "outperformance_probability_20d": 0.223,
+          "outperformance_probability_20d": 0.225,
           "risk_reward_ratio": 0.33
         },
-        "alpha_quality_score": 35.0,
+        "alpha_quality_score": 0.5,
         "as_of": "2026-12-18",
         "candidate_type": "downside_continuation",
         "catalyst_score": 62.46,
         "company_name": "Nuscale Power Corp",
-        "confluence_score": 42.86,
+        "confluence_score": 39.29,
         "data_missing": [
           "single_stock_options"
         ],
@@ -9208,7 +9207,7 @@
           "mid": 3.08,
           "range_pct": 0.0935
         },
-        "final_radar_score": 59.08,
+        "final_radar_score": 52.44,
         "forecast_date": "2026-12-18",
         "invalidation_level": 2.56,
         "last_close": 3.0999999046325684,
@@ -9221,6 +9220,7 @@
         ],
         "main_supporting_evidence": [
           "成交量确认当前路径",
+          "近期公司新闻偏支持",
           "历史相似结构支持主路径"
         ],
         "market_context": "risk_off_pressure",
@@ -9231,8 +9231,8 @@
           "earnings": "available"
         },
         "next_day_move_probability": 0.9249,
-        "one_line_reason": "downside_continuation: Alpha 35 / 弹性 100 / 成交量 100 / 相对强弱 15 / 催化 62 / 大盘 risk_off_pressure / 板块 conflicting",
-        "outperformance_probability_20d": 0.223,
+        "one_line_reason": "downside_continuation: Alpha 0 / 弹性 100 / 成交量 100 / 相对强弱 15 / 催化 62 / 大盘 risk_off_pressure / 板块 conflicting",
+        "outperformance_probability_20d": 0.225,
         "primary_probability": 0.3262,
         "primary_scenario": "stock_downside_continuation",
         "radar_level": "MODERATE_OPPORTUNITY",

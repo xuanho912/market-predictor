@@ -1,6 +1,6 @@
 # Forecast Price Levels
 
-Generated at: `2026-12-19T17:09:25.277130Z`
+Generated at: `2026-12-20T17:23:07.796697Z`
 
 These are probability-path scenario levels, not execution instructions, risk-control rules, or guaranteed targets.
 
@@ -10,16 +10,16 @@ These are probability-path scenario levels, not execution instructions, risk-con
 - primary confirmation: `730.11`
 - primary invalidation: `688.57`
 - risk activation: `688.57`
-- trend repair confirmation: `742.00`
+- trend repair confirmation: `767.87`
 
 | Horizon | Expected | Primary | Secondary | Risk | Upper | Lower |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 1d | 725.14 | 723.51 | 725.83 | 723.51 | 725.83 | 723.51 |
-| 3d | 720.65 | 715.74 | 722.70 | 715.74 | 722.70 | 715.74 |
-| 5d | 721.48 | 717.37 | 723.49 | 717.37 | 723.49 | 717.37 |
-| 10d | 729.79 | 716.48 | 736.11 | 716.48 | 736.11 | 716.48 |
-| 20d | 746.66 | 703.45 | 767.87 | 703.45 | 767.87 | 703.45 |
-| 60d | 753.66 | 668.76 | 795.14 | 668.76 | 795.14 | 668.76 |
+| 1d | 725.14 | 725.83 | 723.51 | 723.51 | 725.83 | 723.51 |
+| 3d | 720.65 | 722.70 | 715.74 | 715.74 | 722.70 | 715.74 |
+| 5d | 721.48 | 723.49 | 717.37 | 717.37 | 723.49 | 717.37 |
+| 10d | 729.79 | 736.11 | 716.48 | 716.48 | 736.11 | 716.48 |
+| 20d | 746.66 | 767.87 | 703.45 | 703.45 | 767.87 | 703.45 |
+| 60d | 753.66 | 795.14 | 668.76 | 668.76 | 795.14 | 668.76 |
 
 ## QQQ
 
@@ -58,17 +58,17 @@ These are probability-path scenario levels, not execution instructions, risk-con
 ## DIA
 
 - current price: `495.34`
-- primary confirmation: `496.95`
+- primary confirmation: `499.73`
 - primary invalidation: `477.56`
 - risk activation: `477.56`
-- trend repair confirmation: `512.61`
+- trend repair confirmation: `515.62`
 
 | Horizon | Expected | Primary | Secondary | Risk | Upper | Lower |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 1d | 496.11 | 495.68 | 496.50 | 495.68 | 496.50 | 494.64 |
-| 3d | 497.64 | 496.35 | 498.83 | 496.35 | 498.83 | 493.24 |
-| 5d | 496.62 | 491.63 | 499.73 | 491.63 | 499.73 | 490.81 |
-| 10d | 499.41 | 490.81 | 504.05 | 490.81 | 504.05 | 490.81 |
-| 20d | 503.75 | 479.08 | 515.62 | 479.08 | 515.62 | 479.08 |
-| 60d | 502.28 | 479.45 | 512.44 | 479.45 | 512.44 | 479.45 |
+| 1d | 496.11 | 496.50 | 495.68 | 495.68 | 496.50 | 494.64 |
+| 3d | 497.64 | 498.83 | 496.35 | 496.35 | 498.83 | 493.24 |
+| 5d | 496.62 | 499.73 | 491.63 | 491.63 | 499.73 | 490.81 |
+| 10d | 499.41 | 504.05 | 490.81 | 490.81 | 504.05 | 490.81 |
+| 20d | 503.75 | 515.62 | 479.08 | 479.08 | 515.62 | 479.08 |
+| 60d | 502.28 | 512.44 | 479.45 | 479.45 | 512.44 | 479.45 |
 

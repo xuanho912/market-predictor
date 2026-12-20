@@ -1,6 +1,6 @@
 # Breadth Data Status
 
-Generated at: 2026-12-19T17:08:55.878010+00:00
+Generated at: 2026-12-20T17:22:28.228997+00:00
 
 Provider available: True
 True breadth available: False
@@ -11,7 +11,7 @@ Stale data: True
 
 ## Market Internal Resonance
 
-- resonance_score: 27.25
+- resonance_score: 52.33
 - resonance_state: surface_only
 - label: index_surface_strength
 - aligned_symbols: none
@@ -26,19 +26,19 @@ Stale data: True
 
 - status: available
 - source: wikipedia-sp500
-- latest_date: 2026-12-14
+- latest_date: 2026-12-18
 - true_breadth: True
 - proxy: False
 - constituents used / expected: 503 / 503
 - coverage_ratio: 1.0
 - stale_constituents: False
 - stale_price_data: False
-- percent_above_20d / 50d / 200d: 0.2207 / 0.3499 / 0.466
-- advancers / decliners / A-D ratio: 142 / 359 / 0.3955
-- new highs/lows 20d: 9 / 141
-- new highs/lows 52w: 1 / 20
-- improvement / deterioration / confirmation / conflict / quality: 5.51 / 100.0 / 23.97 / 85.0 / 100.0
-- internal_resonance: surface_only / score 17.13 / SPY 指数表面强但内部没充分跟上：confirmation 24，conflict 85，RSP/SPY 0.00%，IWM/SPY -0.63%。
+- percent_above_20d / 50d / 200d: 0.4215 / 0.4175 / 0.496
+- advancers / decliners / A-D ratio: 405 / 97 / 4.1753
+- new highs/lows 20d: 56 / 12
+- new highs/lows 52w: 8 / 5
+- improvement / deterioration / confirmation / conflict / quality: 100.0 / 68.71 / 94.5 / 52.22 / 100.0
+- internal_resonance: surface_only / score 56.88 / SPY 指数表面强但内部没充分跟上：confirmation 94，conflict 52，RSP/SPY 0.00%，IWM/SPY -0.63%。
 
 ### QQQ
 
@@ -62,19 +62,19 @@ Stale data: True
 
 - status: available
 - source: static-dow30-list
-- latest_date: 2026-12-14
+- latest_date: 2026-12-18
 - true_breadth: True
 - proxy: False
 - constituents used / expected: 30 / 30
 - coverage_ratio: 1.0
 - stale_constituents: False
 - stale_price_data: False
-- percent_above_20d / 50d / 200d: 0.2333 / 0.4 / 0.6
-- advancers / decliners / A-D ratio: 9 / 21 / 0.4286
-- new highs/lows 20d: 1 / 12
-- new highs/lows 52w: 0 / 3
-- improvement / deterioration / confirmation / conflict / quality: 9.57 / 100.0 / 26.89 / 85.0 / 100.0
-- internal_resonance: surface_only / score 19.32 / DIA 指数表面强但内部没充分跟上：confirmation 27，conflict 85，RSP/SPY 0.00%，IWM/SPY -0.63%。
+- percent_above_20d / 50d / 200d: 0.4333 / 0.3667 / 0.7
+- advancers / decliners / A-D ratio: 26 / 4 / 6.5
+- new highs/lows 20d: 3 / 1
+- new highs/lows 52w: 1 / 1
+- improvement / deterioration / confirmation / conflict / quality: 100.0 / 70.66 / 94.35 / 53.7 / 100.0
+- internal_resonance: surface_only / score 54.81 / DIA 指数表面强但内部没充分跟上：confirmation 94，conflict 54，RSP/SPY 0.00%，IWM/SPY -0.63%。
 
 ### IWM
 

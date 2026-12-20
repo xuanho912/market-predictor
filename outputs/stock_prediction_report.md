@@ -1,6 +1,6 @@
 # Stock Prediction Report
 
-Generated at: `2026-12-19T17:09:27.051539+00:00`
+Generated at: `2026-12-20T17:23:08.909498+00:00`
 Model version: `stock_baseline_v1`
 
 This module extends the dashboard to watchlist stocks. It is not a trading system and does not produce execution instructions.
@@ -83,9 +83,9 @@ This module extends the dashboard to watchlist stocks. It is not a trading syste
 - primary: `stock_downside_continuation` / `32.6%`
 - secondary: `stock_bounce` / `17.6%`
 - risk: `stock_failed_bounce` / `17.5%`
-- stock_confluence_score: `42.86` / `weak`
-- stock_alpha_score_v1: `0` / `weak_or_no_alpha_edge`
-- 20d_outperformance_probability: `22.3%`
+- stock_confluence_score: `39.29` / `weak`
+- stock_alpha_score_v1: `0.5` / `weak_or_no_alpha_edge`
+- 20d_outperformance_probability: `22.5%`
 - 60d_expected_return: `-3.5%`
 - risk_reward_ratio: `0.33`
 - strongest_alert: `Stock Breakdown Warning` / `HIGH_CONVICTION` / `75.82`
@@ -109,14 +109,14 @@ This module extends the dashboard to watchlist stocks. It is not a trading syste
 - status: `available`
 - current_price: `273.67`
 - market_context: `risk_off_pressure`
-- primary: `stock_failed_bounce` / `23.8%`
-- secondary: `stock_trend_repair` / `18.6%`
-- risk: `stock_downside_continuation` / `17.1%`
-- stock_confluence_score: `59.75` / `mixed`
-- stock_alpha_score_v1: `61.5` / `wait_for_confirmation`
-- 20d_outperformance_probability: `68.2%`
-- 60d_expected_return: `-0.4%`
-- risk_reward_ratio: `0.65`
+- primary: `stock_failed_bounce` / `23.0%`
+- secondary: `stock_trend_repair` / `19.8%`
+- risk: `stock_downside_continuation` / `18.2%`
+- stock_confluence_score: `59.46` / `mixed`
+- stock_alpha_score_v1: `66.5` / `watchlist_candidate`
+- 20d_outperformance_probability: `70.2%`
+- 60d_expected_return: `-0.2%`
+- risk_reward_ratio: `0.69`
 - strongest_alert: `Relative Strength Alert` / `NO_ALERT` / `24.56`
 - historical_analog_support: `supportive` / samples `10`
 - validation_status: `not_yet_validated`
