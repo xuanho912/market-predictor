@@ -1,13 +1,13 @@
 {
   "disclaimer": "Market alerts are forecast warnings and scenario-confirmation notes only. They are not trading signals or buy/sell/entry/exit guidance.",
-  "generated_at": "2026-12-20T17:23:07.799713+00:00",
+  "generated_at": "2026-12-21T21:07:45.345789+00:00",
   "summary": {
     "alert_count_by_level": {
       "EXTREME": 0,
-      "HIGH_CONVICTION": 0,
-      "NO_ALERT": 4,
-      "WARNING": 9,
-      "WATCH": 7
+      "HIGH_CONVICTION": 1,
+      "NO_ALERT": 0,
+      "WARNING": 7,
+      "WATCH": 12
     },
     "alert_count_by_type": {
       "Bottoming Setup Alert": 4,
@@ -16,15 +16,15 @@
       "Risk Expansion Alert": 4,
       "Trend Repair Alert": 4
     },
-    "has_high_alert": false,
+    "has_high_alert": true,
     "strongest_alert": {
       "affected_symbols": [
         "IWM"
       ],
-      "alert_level": "WARNING",
-      "alert_score": 80,
+      "alert_level": "HIGH_CONVICTION",
+      "alert_score": 77,
       "alert_type": "Bounce Setup Alert",
-      "confidence": "medium",
+      "confidence": "high",
       "conflicting_evidence": [],
       "invalidation_conditions": [
         "跌破主路径失效价",
@@ -34,25 +34,25 @@
       "not_trading_advice": "Forecast alert only; not a trade signal, buy/sell instruction, or position recommendation.",
       "related_price_levels": {
         "bounce_target_zone": {
-          "base": 281.32,
-          "conservative": 271.46,
-          "extended": 299.11
+          "base": 278.39,
+          "conservative": 271.66,
+          "extended": 283.23
         },
         "failed_bounce_warning_zone": {
-          "critical_warning": 242.55,
+          "critical_warning": 236.21,
           "first_warning": 256.57
         },
         "primary_confirmation_level": {
           "confidence": "medium",
-          "distance_pct": 0.0174,
+          "distance_pct": 0.0034,
           "meaning": "若价格突破或收在该价位上方，说明主路径正在兑现；这不是操作建议。",
-          "price": 271.46,
+          "price": 268.52,
           "source": "primary_path_5d + recent_5d_high + realized_volatility_band",
           "source_type": "simulated_path"
         },
         "primary_invalidation_level": {
           "confidence": "medium",
-          "distance_pct": -0.0384,
+          "distance_pct": -0.0412,
           "meaning": "若价格跌破或收在该价位下方，主路径可信度下降，风险路径权重上升。",
           "price": 256.57,
           "source": "recent_10d_low + lower_confidence_band_3d + realized_volatility_band",
@@ -60,17 +60,17 @@
         },
         "risk_scenario_activation_level": {
           "confidence": "medium",
-          "distance_pct": -0.0909,
+          "distance_pct": -0.1173,
           "meaning": "若价格跌破该价位，失败反抽 / 下跌延续路径开始接管。",
-          "price": 242.55,
+          "price": 236.21,
           "source": "risk_path_10d + recent_20d_low + lower_confidence_band_20d",
           "source_type": "simulated_path"
         },
         "trend_reversal_confirmation_level": {
           "confidence": "medium",
-          "distance_pct": 0.0544,
+          "distance_pct": 0.035,
           "meaning": "若价格突破该价位，趋势修复概率上升；仍需后续前向验证。",
-          "price": 281.32,
+          "price": 276.97,
           "source": "primary_path_20d + recent_20d_high + 20d_or_50d_moving_average",
           "source_type": "price_structure"
         }
@@ -94,10 +94,22 @@
           "source": "options"
         },
         {
+          "detail": "信用压力未继续恶化",
+          "name": "信用压力未继续恶化",
+          "score": 70,
+          "source": "credit"
+        },
+        {
           "detail": "市场偏超卖",
           "name": "市场偏超卖",
-          "score": 58,
+          "score": 60,
           "source": "price"
+        },
+        {
+          "detail": "K线/成交量支持反抽确认",
+          "name": "K线/成交量支持反抽确认",
+          "score": 60,
+          "source": "price_volume"
         }
       ],
       "validation_status": "not_yet_forward_validated"
@@ -107,10 +119,10 @@
         "affected_symbols": [
           "IWM"
         ],
-        "alert_level": "WARNING",
-        "alert_score": 80,
+        "alert_level": "HIGH_CONVICTION",
+        "alert_score": 77,
         "alert_type": "Bounce Setup Alert",
-        "confidence": "medium",
+        "confidence": "high",
         "conflicting_evidence": [],
         "invalidation_conditions": [
           "跌破主路径失效价",
@@ -120,25 +132,25 @@
         "not_trading_advice": "Forecast alert only; not a trade signal, buy/sell instruction, or position recommendation.",
         "related_price_levels": {
           "bounce_target_zone": {
-            "base": 281.32,
-            "conservative": 271.46,
-            "extended": 299.11
+            "base": 278.39,
+            "conservative": 271.66,
+            "extended": 283.23
           },
           "failed_bounce_warning_zone": {
-            "critical_warning": 242.55,
+            "critical_warning": 236.21,
             "first_warning": 256.57
           },
           "primary_confirmation_level": {
             "confidence": "medium",
-            "distance_pct": 0.0174,
+            "distance_pct": 0.0034,
             "meaning": "若价格突破或收在该价位上方，说明主路径正在兑现；这不是操作建议。",
-            "price": 271.46,
+            "price": 268.52,
             "source": "primary_path_5d + recent_5d_high + realized_volatility_band",
             "source_type": "simulated_path"
           },
           "primary_invalidation_level": {
             "confidence": "medium",
-            "distance_pct": -0.0384,
+            "distance_pct": -0.0412,
             "meaning": "若价格跌破或收在该价位下方，主路径可信度下降，风险路径权重上升。",
             "price": 256.57,
             "source": "recent_10d_low + lower_confidence_band_3d + realized_volatility_band",
@@ -146,17 +158,17 @@
           },
           "risk_scenario_activation_level": {
             "confidence": "medium",
-            "distance_pct": -0.0909,
+            "distance_pct": -0.1173,
             "meaning": "若价格跌破该价位，失败反抽 / 下跌延续路径开始接管。",
-            "price": 242.55,
+            "price": 236.21,
             "source": "risk_path_10d + recent_20d_low + lower_confidence_band_20d",
             "source_type": "simulated_path"
           },
           "trend_reversal_confirmation_level": {
             "confidence": "medium",
-            "distance_pct": 0.0544,
+            "distance_pct": 0.035,
             "meaning": "若价格突破该价位，趋势修复概率上升；仍需后续前向验证。",
-            "price": 281.32,
+            "price": 276.97,
             "source": "primary_path_20d + recent_20d_high + 20d_or_50d_moving_average",
             "source_type": "price_structure"
           }
@@ -180,102 +192,22 @@
             "source": "options"
           },
           {
+            "detail": "信用压力未继续恶化",
+            "name": "信用压力未继续恶化",
+            "score": 70,
+            "source": "credit"
+          },
+          {
             "detail": "市场偏超卖",
             "name": "市场偏超卖",
-            "score": 58,
+            "score": 60,
             "source": "price"
-          }
-        ],
-        "validation_status": "not_yet_forward_validated"
-      },
-      {
-        "affected_symbols": [
-          "DIA"
-        ],
-        "alert_level": "WARNING",
-        "alert_score": 67,
-        "alert_type": "Trend Repair Alert",
-        "confidence": "medium",
-        "conflicting_evidence": [
-          {
-            "detail": "宽度冲突",
-            "name": "宽度冲突",
-            "score": 54,
-            "source": "breadth"
-          }
-        ],
-        "invalidation_conditions": [
-          "回落跌破主路径确认价",
-          "宽度和信用确认消失",
-          "VIX 重新上行"
-        ],
-        "not_trading_advice": "Forecast alert only; not a trade signal, buy/sell instruction, or position recommendation.",
-        "related_price_levels": {
-          "bounce_target_zone": {
-            "base": 515.62,
-            "conservative": 499.73,
-            "extended": 515.62
-          },
-          "failed_bounce_warning_zone": {
-            "critical_warning": 477.56,
-            "first_warning": 477.56
-          },
-          "primary_confirmation_level": {
-            "confidence": "medium",
-            "distance_pct": 0.0089,
-            "meaning": "若价格突破或收在该价位上方，说明主路径正在兑现；这不是操作建议。",
-            "price": 499.73,
-            "source": "primary_path_5d + recent_5d_high + realized_volatility_band",
-            "source_type": "simulated_path"
-          },
-          "primary_invalidation_level": {
-            "confidence": "medium",
-            "distance_pct": -0.0359,
-            "meaning": "若价格跌破或收在该价位下方，主路径可信度下降，风险路径权重上升。",
-            "price": 477.56,
-            "source": "recent_10d_low + lower_confidence_band_3d + realized_volatility_band",
-            "source_type": "price_structure"
-          },
-          "risk_scenario_activation_level": {
-            "confidence": "medium",
-            "distance_pct": -0.0359,
-            "meaning": "若价格跌破该价位，失败反抽 / 下跌延续路径开始接管。",
-            "price": 477.56,
-            "source": "risk_path_10d + recent_20d_low + lower_confidence_band_20d",
-            "source_type": "simulated_path"
-          },
-          "trend_reversal_confirmation_level": {
-            "confidence": "medium_high",
-            "distance_pct": 0.0409,
-            "meaning": "若价格突破该价位，趋势修复概率上升；仍需后续前向验证。",
-            "price": 515.62,
-            "source": "confluence",
-            "source_type": "confluence"
-          }
-        },
-        "required_confirmation": [
-          "价格站上趋势修复确认价",
-          "50d/200d 宽度继续改善",
-          "主路径概率相对次路径继续拉开"
-        ],
-        "supporting_evidence": [
-          {
-            "detail": "波动率结构修复",
-            "name": "波动率结构修复",
-            "score": 100,
-            "source": "options"
           },
           {
-            "detail": "risk-on rotation 扩散",
-            "name": "risk-on rotation 扩散",
-            "score": 100,
-            "source": "flow"
-          },
-          {
-            "detail": "50d/200d 宽度与内部参与修复",
-            "name": "50d/200d 宽度与内部参与修复",
-            "score": 94,
-            "source": "breadth"
+            "detail": "K线/成交量支持反抽确认",
+            "name": "K线/成交量支持反抽确认",
+            "score": 60,
+            "source": "price_volume"
           }
         ],
         "validation_status": "not_yet_forward_validated"
@@ -285,37 +217,37 @@
           "IWM"
         ],
         "alert_level": "WARNING",
-        "alert_score": 66,
-        "alert_type": "Risk Expansion Alert",
+        "alert_score": 80,
+        "alert_type": "Trend Repair Alert",
         "confidence": "medium",
         "conflicting_evidence": [],
         "invalidation_conditions": [
-          "VIX 回落且信用稳定",
-          "市场宽度重新改善",
-          "价格重新站回主路径确认价"
+          "回落跌破主路径确认价",
+          "宽度和信用确认消失",
+          "VIX 重新上行"
         ],
         "not_trading_advice": "Forecast alert only; not a trade signal, buy/sell instruction, or position recommendation.",
         "related_price_levels": {
           "bounce_target_zone": {
-            "base": 281.32,
-            "conservative": 271.46,
-            "extended": 299.11
+            "base": 278.39,
+            "conservative": 271.66,
+            "extended": 283.23
           },
           "failed_bounce_warning_zone": {
-            "critical_warning": 242.55,
+            "critical_warning": 236.21,
             "first_warning": 256.57
           },
           "primary_confirmation_level": {
             "confidence": "medium",
-            "distance_pct": 0.0174,
+            "distance_pct": 0.0034,
             "meaning": "若价格突破或收在该价位上方，说明主路径正在兑现；这不是操作建议。",
-            "price": 271.46,
+            "price": 268.52,
             "source": "primary_path_5d + recent_5d_high + realized_volatility_band",
             "source_type": "simulated_path"
           },
           "primary_invalidation_level": {
             "confidence": "medium",
-            "distance_pct": -0.0384,
+            "distance_pct": -0.0412,
             "meaning": "若价格跌破或收在该价位下方，主路径可信度下降，风险路径权重上升。",
             "price": 256.57,
             "source": "recent_10d_low + lower_confidence_band_3d + realized_volatility_band",
@@ -323,245 +255,44 @@
           },
           "risk_scenario_activation_level": {
             "confidence": "medium",
-            "distance_pct": -0.0909,
+            "distance_pct": -0.1173,
             "meaning": "若价格跌破该价位，失败反抽 / 下跌延续路径开始接管。",
-            "price": 242.55,
+            "price": 236.21,
             "source": "risk_path_10d + recent_20d_low + lower_confidence_band_20d",
             "source_type": "simulated_path"
           },
           "trend_reversal_confirmation_level": {
             "confidence": "medium",
-            "distance_pct": 0.0544,
+            "distance_pct": 0.035,
             "meaning": "若价格突破该价位，趋势修复概率上升；仍需后续前向验证。",
-            "price": 281.32,
+            "price": 276.97,
             "source": "primary_path_20d + recent_20d_high + 20d_or_50d_moving_average",
             "source_type": "price_structure"
           }
         },
         "required_confirmation": [
-          "VIX/VVIX/SKEW 继续上升",
-          "HYG/LQD 明显转弱",
-          "IWM 跌破近期低点或风险路径接管价"
+          "价格站上趋势修复确认价",
+          "50d/200d 宽度继续改善",
+          "主路径概率相对次路径继续拉开"
         ],
         "supporting_evidence": [
           {
-            "detail": "下跌延续概率升高",
-            "name": "下跌延续概率升高",
-            "score": 78,
-            "source": "downside_predictor"
+            "detail": "波动率结构修复",
+            "name": "波动率结构修复",
+            "score": 100,
+            "source": "options"
           },
           {
-            "detail": "IWM 新闻层与当前主路径冲突，但仍需结合 VIX、HYG/LQD 和价格触发位；价格反应尚未充分确认。",
-            "name": "新闻事件偏风险路径",
-            "score": 60,
-            "source": "news"
-          },
-          {
-            "detail": "信用压力升高",
-            "name": "信用压力升高",
-            "score": 57,
-            "source": "credit"
-          },
-          {
-            "detail": "市场宽度恶化或冲突",
-            "name": "市场宽度恶化或冲突",
-            "score": 47,
-            "source": "breadth"
-          }
-        ],
-        "validation_status": "not_yet_forward_validated"
-      },
-      {
-        "affected_symbols": [
-          "QQQ"
-        ],
-        "alert_level": "WARNING",
-        "alert_score": 66,
-        "alert_type": "Risk Expansion Alert",
-        "confidence": "medium",
-        "conflicting_evidence": [],
-        "invalidation_conditions": [
-          "VIX 回落且信用稳定",
-          "市场宽度重新改善",
-          "价格重新站回主路径确认价"
-        ],
-        "not_trading_advice": "Forecast alert only; not a trade signal, buy/sell instruction, or position recommendation.",
-        "related_price_levels": {
-          "bounce_target_zone": {
-            "base": 762.77,
-            "conservative": 702.06,
-            "extended": 763.28
-          },
-          "failed_bounce_warning_zone": {
-            "critical_warning": 608.45,
-            "first_warning": 626.53
-          },
-          "primary_confirmation_level": {
-            "confidence": "medium",
-            "distance_pct": 0.0059,
-            "meaning": "若价格突破或收在该价位上方，说明主路径正在兑现；这不是操作建议。",
-            "price": 681.9,
-            "source": "primary_path_5d + recent_5d_high + realized_volatility_band",
-            "source_type": "simulated_path"
-          },
-          "primary_invalidation_level": {
-            "confidence": "medium",
-            "distance_pct": -0.0758,
-            "meaning": "若价格跌破或收在该价位下方，主路径可信度下降，风险路径权重上升。",
-            "price": 626.53,
-            "source": "recent_10d_low + lower_confidence_band_3d + realized_volatility_band",
-            "source_type": "price_structure"
-          },
-          "risk_scenario_activation_level": {
-            "confidence": "medium",
-            "distance_pct": -0.1024,
-            "meaning": "若价格跌破该价位，失败反抽 / 下跌延续路径开始接管。",
-            "price": 608.45,
-            "source": "risk_path_10d + recent_20d_low + lower_confidence_band_20d",
-            "source_type": "simulated_path"
-          },
-          "trend_reversal_confirmation_level": {
-            "confidence": "medium",
-            "distance_pct": 0.0003,
-            "meaning": "若价格突破该价位，趋势修复概率上升；仍需后续前向验证。",
-            "price": 678.13,
-            "source": "primary_path_20d + recent_20d_high + 20d_or_50d_moving_average",
-            "source_type": "price_structure"
-          }
-        },
-        "required_confirmation": [
-          "VIX/VVIX/SKEW 继续上升",
-          "HYG/LQD 明显转弱",
-          "QQQ 跌破近期低点或风险路径接管价"
-        ],
-        "supporting_evidence": [
-          {
-            "detail": "市场宽度恶化或冲突",
-            "name": "市场宽度恶化或冲突",
-            "score": 69,
-            "source": "breadth"
-          },
-          {
-            "detail": "QQQ 新闻层与当前主路径冲突，但仍需结合 VIX、HYG/LQD 和价格触发位；价格反应尚未充分确认。",
-            "name": "新闻事件偏风险路径",
-            "score": 60,
-            "source": "news"
-          },
-          {
-            "detail": "下跌延续概率升高",
-            "name": "下跌延续概率升高",
-            "score": 58,
-            "source": "downside_predictor"
-          },
-          {
-            "detail": "信用压力升高",
-            "name": "信用压力升高",
-            "score": 57,
-            "source": "credit"
-          }
-        ],
-        "validation_status": "not_yet_forward_validated"
-      },
-      {
-        "affected_symbols": [
-          "SPY"
-        ],
-        "alert_level": "WARNING",
-        "alert_score": 63,
-        "alert_type": "Bounce Setup Alert",
-        "confidence": "medium",
-        "conflicting_evidence": [
-          {
-            "detail": "宽度冲突削弱反抽",
-            "name": "宽度冲突削弱反抽",
-            "score": 52,
-            "source": "breadth"
-          }
-        ],
-        "invalidation_conditions": [
-          "跌破主路径失效价",
-          "VIX 重新上升",
-          "宽度确认转弱"
-        ],
-        "not_trading_advice": "Forecast alert only; not a trade signal, buy/sell instruction, or position recommendation.",
-        "related_price_levels": {
-          "bounce_target_zone": {
-            "base": 767.87,
-            "conservative": 727.39,
-            "extended": 795.14
-          },
-          "failed_bounce_warning_zone": {
-            "critical_warning": 688.57,
-            "first_warning": 688.57
-          },
-          "primary_confirmation_level": {
-            "confidence": "medium",
-            "distance_pct": 0.0037,
-            "meaning": "若价格突破或收在该价位上方，说明主路径正在兑现；这不是操作建议。",
-            "price": 730.11,
-            "source": "primary_path_5d + recent_5d_high + realized_volatility_band",
-            "source_type": "simulated_path"
-          },
-          "primary_invalidation_level": {
-            "confidence": "medium",
-            "distance_pct": -0.0534,
-            "meaning": "若价格跌破或收在该价位下方，主路径可信度下降，风险路径权重上升。",
-            "price": 688.57,
-            "source": "recent_10d_low + lower_confidence_band_3d + realized_volatility_band",
-            "source_type": "price_structure"
-          },
-          "risk_scenario_activation_level": {
-            "confidence": "medium",
-            "distance_pct": -0.0534,
-            "meaning": "若价格跌破该价位，失败反抽 / 下跌延续路径开始接管。",
-            "price": 688.57,
-            "source": "risk_path_10d + recent_20d_low + lower_confidence_band_20d",
-            "source_type": "simulated_path"
-          },
-          "trend_reversal_confirmation_level": {
-            "confidence": "medium",
-            "distance_pct": 0.0557,
-            "meaning": "若价格突破该价位，趋势修复概率上升；仍需后续前向验证。",
-            "price": 767.87,
-            "source": "primary_path_20d + recent_20d_high + 20d_or_50d_moving_average",
-            "source_type": "price_structure"
-          }
-        },
-        "required_confirmation": [
-          "价格站上主路径确认价",
-          "成交量放大且收盘靠近高位",
-          "VIX 继续回落，HYG/LQD 保持稳定"
-        ],
-        "supporting_evidence": [
-          {
-            "detail": "risk-on flow proxy 改善",
-            "name": "risk-on flow proxy 改善",
+            "detail": "risk-on rotation 扩散",
+            "name": "risk-on rotation 扩散",
             "score": 100,
             "source": "flow"
           },
           {
-            "detail": "宽度改善支持反抽",
-            "name": "宽度改善支持反抽",
-            "score": 94,
-            "source": "breadth"
-          },
-          {
-            "detail": "VIX/波动率结构显示恐慌释放",
-            "name": "VIX/波动率结构显示恐慌释放",
-            "score": 78,
-            "source": "options"
-          },
-          {
-            "detail": "K线/成交量支持反抽确认",
-            "name": "K线/成交量支持反抽确认",
-            "score": 62,
-            "source": "price_volume"
-          },
-          {
-            "detail": "反抽概率偏高",
-            "name": "反抽概率偏高",
-            "score": 59,
-            "source": "bounce_probability"
+            "detail": "信用稳定支持修复",
+            "name": "信用稳定支持修复",
+            "score": 70,
+            "source": "credit"
           }
         ],
         "validation_status": "not_yet_forward_validated"
@@ -571,7 +302,7 @@
           "SPY"
         ],
         "alert_level": "WARNING",
-        "alert_score": 63,
+        "alert_score": 64,
         "alert_type": "Trend Repair Alert",
         "confidence": "medium",
         "conflicting_evidence": [
@@ -590,25 +321,25 @@
         "not_trading_advice": "Forecast alert only; not a trade signal, buy/sell instruction, or position recommendation.",
         "related_price_levels": {
           "bounce_target_zone": {
-            "base": 767.87,
-            "conservative": 727.39,
-            "extended": 795.14
+            "base": 770.01,
+            "conservative": 735.83,
+            "extended": 797.56
           },
           "failed_bounce_warning_zone": {
-            "critical_warning": 688.57,
+            "critical_warning": 673.17,
             "first_warning": 688.57
           },
           "primary_confirmation_level": {
-            "confidence": "medium",
-            "distance_pct": 0.0037,
+            "confidence": "medium_high",
+            "distance_pct": 0.0059,
             "meaning": "若价格突破或收在该价位上方，说明主路径正在兑现；这不是操作建议。",
-            "price": 730.11,
-            "source": "primary_path_5d + recent_5d_high + realized_volatility_band",
-            "source_type": "simulated_path"
+            "price": 735.83,
+            "source": "confluence",
+            "source_type": "confluence"
           },
           "primary_invalidation_level": {
             "confidence": "medium",
-            "distance_pct": -0.0534,
+            "distance_pct": -0.0588,
             "meaning": "若价格跌破或收在该价位下方，主路径可信度下降，风险路径权重上升。",
             "price": 688.57,
             "source": "recent_10d_low + lower_confidence_band_3d + realized_volatility_band",
@@ -616,17 +347,17 @@
           },
           "risk_scenario_activation_level": {
             "confidence": "medium",
-            "distance_pct": -0.0534,
+            "distance_pct": -0.0798,
             "meaning": "若价格跌破该价位，失败反抽 / 下跌延续路径开始接管。",
-            "price": 688.57,
+            "price": 673.17,
             "source": "risk_path_10d + recent_20d_low + lower_confidence_band_20d",
             "source_type": "simulated_path"
           },
           "trend_reversal_confirmation_level": {
             "confidence": "medium",
-            "distance_pct": 0.0557,
+            "distance_pct": 0.0526,
             "meaning": "若价格突破该价位，趋势修复概率上升；仍需后续前向验证。",
-            "price": 767.87,
+            "price": 770.01,
             "source": "primary_path_20d + recent_20d_high + 20d_or_50d_moving_average",
             "source_type": "price_structure"
           }
@@ -656,10 +387,10 @@
             "source": "breadth"
           },
           {
-            "detail": "突破/收复结构确认",
-            "name": "突破/收复结构确认",
-            "score": 62,
-            "source": "price_volume"
+            "detail": "信用稳定支持修复",
+            "name": "信用稳定支持修复",
+            "score": 70,
+            "source": "credit"
           }
         ],
         "validation_status": "not_yet_forward_validated"
@@ -669,14 +400,112 @@
           "DIA"
         ],
         "alert_level": "WARNING",
-        "alert_score": 61,
+        "alert_score": 63,
+        "alert_type": "Trend Repair Alert",
+        "confidence": "medium",
+        "conflicting_evidence": [
+          {
+            "detail": "宽度冲突",
+            "name": "宽度冲突",
+            "score": 54,
+            "source": "breadth"
+          }
+        ],
+        "invalidation_conditions": [
+          "回落跌破主路径确认价",
+          "宽度和信用确认消失",
+          "VIX 重新上行"
+        ],
+        "not_trading_advice": "Forecast alert only; not a trade signal, buy/sell instruction, or position recommendation.",
+        "related_price_levels": {
+          "bounce_target_zone": {
+            "base": 517.71,
+            "conservative": 503.47,
+            "extended": 517.71
+          },
+          "failed_bounce_warning_zone": {
+            "critical_warning": 461.6,
+            "first_warning": 477.56
+          },
+          "primary_confirmation_level": {
+            "confidence": "medium",
+            "distance_pct": 0.0124,
+            "meaning": "若价格突破或收在该价位上方，说明主路径正在兑现；这不是操作建议。",
+            "price": 503.47,
+            "source": "primary_path_5d + recent_5d_high + realized_volatility_band",
+            "source_type": "simulated_path"
+          },
+          "primary_invalidation_level": {
+            "confidence": "medium",
+            "distance_pct": -0.0397,
+            "meaning": "若价格跌破或收在该价位下方，主路径可信度下降，风险路径权重上升。",
+            "price": 477.56,
+            "source": "recent_10d_low + lower_confidence_band_3d + realized_volatility_band",
+            "source_type": "price_structure"
+          },
+          "risk_scenario_activation_level": {
+            "confidence": "medium",
+            "distance_pct": -0.0718,
+            "meaning": "若价格跌破该价位，失败反抽 / 下跌延续路径开始接管。",
+            "price": 461.6,
+            "source": "risk_path_10d + recent_20d_low + lower_confidence_band_20d",
+            "source_type": "simulated_path"
+          },
+          "trend_reversal_confirmation_level": {
+            "confidence": "medium",
+            "distance_pct": 0.041,
+            "meaning": "若价格突破该价位，趋势修复概率上升；仍需后续前向验证。",
+            "price": 517.71,
+            "source": "primary_path_20d + recent_20d_high + 20d_or_50d_moving_average",
+            "source_type": "price_structure"
+          }
+        },
+        "required_confirmation": [
+          "价格站上趋势修复确认价",
+          "50d/200d 宽度继续改善",
+          "主路径概率相对次路径继续拉开"
+        ],
+        "supporting_evidence": [
+          {
+            "detail": "波动率结构修复",
+            "name": "波动率结构修复",
+            "score": 100,
+            "source": "options"
+          },
+          {
+            "detail": "risk-on rotation 扩散",
+            "name": "risk-on rotation 扩散",
+            "score": 100,
+            "source": "flow"
+          },
+          {
+            "detail": "50d/200d 宽度与内部参与修复",
+            "name": "50d/200d 宽度与内部参与修复",
+            "score": 94,
+            "source": "breadth"
+          },
+          {
+            "detail": "信用稳定支持修复",
+            "name": "信用稳定支持修复",
+            "score": 70,
+            "source": "credit"
+          }
+        ],
+        "validation_status": "not_yet_forward_validated"
+      },
+      {
+        "affected_symbols": [
+          "SPY"
+        ],
+        "alert_level": "WARNING",
+        "alert_score": 62,
         "alert_type": "Bounce Setup Alert",
         "confidence": "medium",
         "conflicting_evidence": [
           {
             "detail": "宽度冲突削弱反抽",
             "name": "宽度冲突削弱反抽",
-            "score": 54,
+            "score": 52,
             "source": "breadth"
           }
         ],
@@ -688,45 +517,45 @@
         "not_trading_advice": "Forecast alert only; not a trade signal, buy/sell instruction, or position recommendation.",
         "related_price_levels": {
           "bounce_target_zone": {
-            "base": 515.62,
-            "conservative": 499.73,
-            "extended": 515.62
+            "base": 770.01,
+            "conservative": 735.83,
+            "extended": 797.56
           },
           "failed_bounce_warning_zone": {
-            "critical_warning": 477.56,
-            "first_warning": 477.56
+            "critical_warning": 673.17,
+            "first_warning": 688.57
           },
           "primary_confirmation_level": {
-            "confidence": "medium",
-            "distance_pct": 0.0089,
+            "confidence": "medium_high",
+            "distance_pct": 0.0059,
             "meaning": "若价格突破或收在该价位上方，说明主路径正在兑现；这不是操作建议。",
-            "price": 499.73,
-            "source": "primary_path_5d + recent_5d_high + realized_volatility_band",
-            "source_type": "simulated_path"
+            "price": 735.83,
+            "source": "confluence",
+            "source_type": "confluence"
           },
           "primary_invalidation_level": {
             "confidence": "medium",
-            "distance_pct": -0.0359,
+            "distance_pct": -0.0588,
             "meaning": "若价格跌破或收在该价位下方，主路径可信度下降，风险路径权重上升。",
-            "price": 477.56,
+            "price": 688.57,
             "source": "recent_10d_low + lower_confidence_band_3d + realized_volatility_band",
             "source_type": "price_structure"
           },
           "risk_scenario_activation_level": {
             "confidence": "medium",
-            "distance_pct": -0.0359,
+            "distance_pct": -0.0798,
             "meaning": "若价格跌破该价位，失败反抽 / 下跌延续路径开始接管。",
-            "price": 477.56,
+            "price": 673.17,
             "source": "risk_path_10d + recent_20d_low + lower_confidence_band_20d",
             "source_type": "simulated_path"
           },
           "trend_reversal_confirmation_level": {
-            "confidence": "medium_high",
-            "distance_pct": 0.0409,
+            "confidence": "medium",
+            "distance_pct": 0.0526,
             "meaning": "若价格突破该价位，趋势修复概率上升；仍需后续前向验证。",
-            "price": 515.62,
-            "source": "confluence",
-            "source_type": "confluence"
+            "price": 770.01,
+            "source": "primary_path_20d + recent_20d_high + 20d_or_50d_moving_average",
+            "source_type": "price_structure"
           }
         },
         "required_confirmation": [
@@ -754,6 +583,122 @@
             "source": "options"
           },
           {
+            "detail": "信用压力未继续恶化",
+            "name": "信用压力未继续恶化",
+            "score": 70,
+            "source": "credit"
+          },
+          {
+            "detail": "K线/成交量支持反抽确认",
+            "name": "K线/成交量支持反抽确认",
+            "score": 60,
+            "source": "price_volume"
+          },
+          {
+            "detail": "反抽概率偏高",
+            "name": "反抽概率偏高",
+            "score": 59,
+            "source": "bounce_probability"
+          }
+        ],
+        "validation_status": "not_yet_forward_validated"
+      },
+      {
+        "affected_symbols": [
+          "DIA"
+        ],
+        "alert_level": "WARNING",
+        "alert_score": 60,
+        "alert_type": "Bounce Setup Alert",
+        "confidence": "medium",
+        "conflicting_evidence": [
+          {
+            "detail": "宽度冲突削弱反抽",
+            "name": "宽度冲突削弱反抽",
+            "score": 54,
+            "source": "breadth"
+          }
+        ],
+        "invalidation_conditions": [
+          "跌破主路径失效价",
+          "VIX 重新上升",
+          "宽度确认转弱"
+        ],
+        "not_trading_advice": "Forecast alert only; not a trade signal, buy/sell instruction, or position recommendation.",
+        "related_price_levels": {
+          "bounce_target_zone": {
+            "base": 517.71,
+            "conservative": 503.47,
+            "extended": 517.71
+          },
+          "failed_bounce_warning_zone": {
+            "critical_warning": 461.6,
+            "first_warning": 477.56
+          },
+          "primary_confirmation_level": {
+            "confidence": "medium",
+            "distance_pct": 0.0124,
+            "meaning": "若价格突破或收在该价位上方，说明主路径正在兑现；这不是操作建议。",
+            "price": 503.47,
+            "source": "primary_path_5d + recent_5d_high + realized_volatility_band",
+            "source_type": "simulated_path"
+          },
+          "primary_invalidation_level": {
+            "confidence": "medium",
+            "distance_pct": -0.0397,
+            "meaning": "若价格跌破或收在该价位下方，主路径可信度下降，风险路径权重上升。",
+            "price": 477.56,
+            "source": "recent_10d_low + lower_confidence_band_3d + realized_volatility_band",
+            "source_type": "price_structure"
+          },
+          "risk_scenario_activation_level": {
+            "confidence": "medium",
+            "distance_pct": -0.0718,
+            "meaning": "若价格跌破该价位，失败反抽 / 下跌延续路径开始接管。",
+            "price": 461.6,
+            "source": "risk_path_10d + recent_20d_low + lower_confidence_band_20d",
+            "source_type": "simulated_path"
+          },
+          "trend_reversal_confirmation_level": {
+            "confidence": "medium",
+            "distance_pct": 0.041,
+            "meaning": "若价格突破该价位，趋势修复概率上升；仍需后续前向验证。",
+            "price": 517.71,
+            "source": "primary_path_20d + recent_20d_high + 20d_or_50d_moving_average",
+            "source_type": "price_structure"
+          }
+        },
+        "required_confirmation": [
+          "价格站上主路径确认价",
+          "成交量放大且收盘靠近高位",
+          "VIX 继续回落，HYG/LQD 保持稳定"
+        ],
+        "supporting_evidence": [
+          {
+            "detail": "risk-on flow proxy 改善",
+            "name": "risk-on flow proxy 改善",
+            "score": 100,
+            "source": "flow"
+          },
+          {
+            "detail": "宽度改善支持反抽",
+            "name": "宽度改善支持反抽",
+            "score": 94,
+            "source": "breadth"
+          },
+          {
+            "detail": "VIX/波动率结构显示恐慌释放",
+            "name": "VIX/波动率结构显示恐慌释放",
+            "score": 78,
+            "source": "options"
+          },
+          {
+            "detail": "信用压力未继续恶化",
+            "name": "信用压力未继续恶化",
+            "score": 70,
+            "source": "credit"
+          },
+          {
             "detail": "市场偏超卖",
             "name": "市场偏超卖",
             "score": 59,
@@ -773,7 +718,7 @@
           "QQQ"
         ],
         "alert_level": "WARNING",
-        "alert_score": 57,
+        "alert_score": 58,
         "alert_type": "Bounce Setup Alert",
         "confidence": "medium",
         "conflicting_evidence": [
@@ -792,25 +737,25 @@
         "not_trading_advice": "Forecast alert only; not a trade signal, buy/sell instruction, or position recommendation.",
         "related_price_levels": {
           "bounce_target_zone": {
-            "base": 762.77,
-            "conservative": 702.06,
-            "extended": 763.28
+            "base": 750.64,
+            "conservative": 694.14,
+            "extended": 786.16
           },
           "failed_bounce_warning_zone": {
-            "critical_warning": 608.45,
+            "critical_warning": 619.22,
             "first_warning": 626.53
           },
           "primary_confirmation_level": {
             "confidence": "medium",
-            "distance_pct": 0.0059,
+            "distance_pct": 0.0055,
             "meaning": "若价格突破或收在该价位上方，说明主路径正在兑现；这不是操作建议。",
-            "price": 681.9,
+            "price": 681.69,
             "source": "primary_path_5d + recent_5d_high + realized_volatility_band",
             "source_type": "simulated_path"
           },
           "primary_invalidation_level": {
             "confidence": "medium",
-            "distance_pct": -0.0758,
+            "distance_pct": -0.0759,
             "meaning": "若价格跌破或收在该价位下方，主路径可信度下降，风险路径权重上升。",
             "price": 626.53,
             "source": "recent_10d_low + lower_confidence_band_3d + realized_volatility_band",
@@ -818,17 +763,17 @@
           },
           "risk_scenario_activation_level": {
             "confidence": "medium",
-            "distance_pct": -0.1024,
+            "distance_pct": -0.0867,
             "meaning": "若价格跌破该价位，失败反抽 / 下跌延续路径开始接管。",
-            "price": 608.45,
+            "price": 619.22,
             "source": "risk_path_10d + recent_20d_low + lower_confidence_band_20d",
             "source_type": "simulated_path"
           },
           "trend_reversal_confirmation_level": {
             "confidence": "medium",
-            "distance_pct": 0.0003,
+            "distance_pct": 0.0,
             "meaning": "若价格突破该价位，趋势修复概率上升；仍需后续前向验证。",
-            "price": 678.13,
+            "price": 677.99,
             "source": "primary_path_20d + recent_20d_high + 20d_or_50d_moving_average",
             "source_type": "price_structure"
           }
@@ -852,10 +797,102 @@
             "source": "options"
           },
           {
-            "detail": "K线/成交量支持反抽确认",
-            "name": "K线/成交量支持反抽确认",
-            "score": 68,
-            "source": "price_volume"
+            "detail": "信用压力未继续恶化",
+            "name": "信用压力未继续恶化",
+            "score": 70,
+            "source": "credit"
+          }
+        ],
+        "validation_status": "not_yet_forward_validated"
+      },
+      {
+        "affected_symbols": [
+          "QQQ"
+        ],
+        "alert_level": "WARNING",
+        "alert_score": 56,
+        "alert_type": "Trend Repair Alert",
+        "confidence": "medium",
+        "conflicting_evidence": [
+          {
+            "detail": "宽度冲突",
+            "name": "宽度冲突",
+            "score": 69,
+            "source": "breadth"
+          }
+        ],
+        "invalidation_conditions": [
+          "回落跌破主路径确认价",
+          "宽度和信用确认消失",
+          "VIX 重新上行"
+        ],
+        "not_trading_advice": "Forecast alert only; not a trade signal, buy/sell instruction, or position recommendation.",
+        "related_price_levels": {
+          "bounce_target_zone": {
+            "base": 750.64,
+            "conservative": 694.14,
+            "extended": 786.16
+          },
+          "failed_bounce_warning_zone": {
+            "critical_warning": 619.22,
+            "first_warning": 626.53
+          },
+          "primary_confirmation_level": {
+            "confidence": "medium",
+            "distance_pct": 0.0055,
+            "meaning": "若价格突破或收在该价位上方，说明主路径正在兑现；这不是操作建议。",
+            "price": 681.69,
+            "source": "primary_path_5d + recent_5d_high + realized_volatility_band",
+            "source_type": "simulated_path"
+          },
+          "primary_invalidation_level": {
+            "confidence": "medium",
+            "distance_pct": -0.0759,
+            "meaning": "若价格跌破或收在该价位下方，主路径可信度下降，风险路径权重上升。",
+            "price": 626.53,
+            "source": "recent_10d_low + lower_confidence_band_3d + realized_volatility_band",
+            "source_type": "price_structure"
+          },
+          "risk_scenario_activation_level": {
+            "confidence": "medium",
+            "distance_pct": -0.0867,
+            "meaning": "若价格跌破该价位，失败反抽 / 下跌延续路径开始接管。",
+            "price": 619.22,
+            "source": "risk_path_10d + recent_20d_low + lower_confidence_band_20d",
+            "source_type": "simulated_path"
+          },
+          "trend_reversal_confirmation_level": {
+            "confidence": "medium",
+            "distance_pct": 0.0,
+            "meaning": "若价格突破该价位，趋势修复概率上升；仍需后续前向验证。",
+            "price": 677.99,
+            "source": "primary_path_20d + recent_20d_high + 20d_or_50d_moving_average",
+            "source_type": "price_structure"
+          }
+        },
+        "required_confirmation": [
+          "价格站上趋势修复确认价",
+          "50d/200d 宽度继续改善",
+          "主路径概率相对次路径继续拉开"
+        ],
+        "supporting_evidence": [
+          {
+            "detail": "波动率结构修复",
+            "name": "波动率结构修复",
+            "score": 100,
+            "source": "options"
+          },
+          {
+            "detail": "risk-on rotation 扩散",
+            "name": "risk-on rotation 扩散",
+            "score": 100,
+            "source": "flow"
+          },
+          {
+            "detail": "信用稳定支持修复",
+            "name": "信用稳定支持修复",
+            "score": 70,
+            "source": "credit"
           }
         ],
         "validation_status": "not_yet_forward_validated"
@@ -870,7 +907,7 @@
             "DIA"
           ],
           "alert_level": "WARNING",
-          "alert_score": 67,
+          "alert_score": 63,
           "alert_type": "Trend Repair Alert",
           "confidence": "medium",
           "conflicting_evidence": [
@@ -889,25 +926,25 @@
           "not_trading_advice": "Forecast alert only; not a trade signal, buy/sell instruction, or position recommendation.",
           "related_price_levels": {
             "bounce_target_zone": {
-              "base": 515.62,
-              "conservative": 499.73,
-              "extended": 515.62
+              "base": 517.71,
+              "conservative": 503.47,
+              "extended": 517.71
             },
             "failed_bounce_warning_zone": {
-              "critical_warning": 477.56,
+              "critical_warning": 461.6,
               "first_warning": 477.56
             },
             "primary_confirmation_level": {
               "confidence": "medium",
-              "distance_pct": 0.0089,
+              "distance_pct": 0.0124,
               "meaning": "若价格突破或收在该价位上方，说明主路径正在兑现；这不是操作建议。",
-              "price": 499.73,
+              "price": 503.47,
               "source": "primary_path_5d + recent_5d_high + realized_volatility_band",
               "source_type": "simulated_path"
             },
             "primary_invalidation_level": {
               "confidence": "medium",
-              "distance_pct": -0.0359,
+              "distance_pct": -0.0397,
               "meaning": "若价格跌破或收在该价位下方，主路径可信度下降，风险路径权重上升。",
               "price": 477.56,
               "source": "recent_10d_low + lower_confidence_band_3d + realized_volatility_band",
@@ -915,19 +952,19 @@
             },
             "risk_scenario_activation_level": {
               "confidence": "medium",
-              "distance_pct": -0.0359,
+              "distance_pct": -0.0718,
               "meaning": "若价格跌破该价位，失败反抽 / 下跌延续路径开始接管。",
-              "price": 477.56,
+              "price": 461.6,
               "source": "risk_path_10d + recent_20d_low + lower_confidence_band_20d",
               "source_type": "simulated_path"
             },
             "trend_reversal_confirmation_level": {
-              "confidence": "medium_high",
-              "distance_pct": 0.0409,
+              "confidence": "medium",
+              "distance_pct": 0.041,
               "meaning": "若价格突破该价位，趋势修复概率上升；仍需后续前向验证。",
-              "price": 515.62,
-              "source": "confluence",
-              "source_type": "confluence"
+              "price": 517.71,
+              "source": "primary_path_20d + recent_20d_high + 20d_or_50d_moving_average",
+              "source_type": "price_structure"
             }
           },
           "required_confirmation": [
@@ -953,6 +990,12 @@
               "name": "50d/200d 宽度与内部参与修复",
               "score": 94,
               "source": "breadth"
+            },
+            {
+              "detail": "信用稳定支持修复",
+              "name": "信用稳定支持修复",
+              "score": 70,
+              "source": "credit"
             }
           ],
           "validation_status": "not_yet_forward_validated"
@@ -962,7 +1005,7 @@
             "DIA"
           ],
           "alert_level": "WARNING",
-          "alert_score": 61,
+          "alert_score": 60,
           "alert_type": "Bounce Setup Alert",
           "confidence": "medium",
           "conflicting_evidence": [
@@ -981,25 +1024,25 @@
           "not_trading_advice": "Forecast alert only; not a trade signal, buy/sell instruction, or position recommendation.",
           "related_price_levels": {
             "bounce_target_zone": {
-              "base": 515.62,
-              "conservative": 499.73,
-              "extended": 515.62
+              "base": 517.71,
+              "conservative": 503.47,
+              "extended": 517.71
             },
             "failed_bounce_warning_zone": {
-              "critical_warning": 477.56,
+              "critical_warning": 461.6,
               "first_warning": 477.56
             },
             "primary_confirmation_level": {
               "confidence": "medium",
-              "distance_pct": 0.0089,
+              "distance_pct": 0.0124,
               "meaning": "若价格突破或收在该价位上方，说明主路径正在兑现；这不是操作建议。",
-              "price": 499.73,
+              "price": 503.47,
               "source": "primary_path_5d + recent_5d_high + realized_volatility_band",
               "source_type": "simulated_path"
             },
             "primary_invalidation_level": {
               "confidence": "medium",
-              "distance_pct": -0.0359,
+              "distance_pct": -0.0397,
               "meaning": "若价格跌破或收在该价位下方，主路径可信度下降，风险路径权重上升。",
               "price": 477.56,
               "source": "recent_10d_low + lower_confidence_band_3d + realized_volatility_band",
@@ -1007,19 +1050,19 @@
             },
             "risk_scenario_activation_level": {
               "confidence": "medium",
-              "distance_pct": -0.0359,
+              "distance_pct": -0.0718,
               "meaning": "若价格跌破该价位，失败反抽 / 下跌延续路径开始接管。",
-              "price": 477.56,
+              "price": 461.6,
               "source": "risk_path_10d + recent_20d_low + lower_confidence_band_20d",
               "source_type": "simulated_path"
             },
             "trend_reversal_confirmation_level": {
-              "confidence": "medium_high",
-              "distance_pct": 0.0409,
+              "confidence": "medium",
+              "distance_pct": 0.041,
               "meaning": "若价格突破该价位，趋势修复概率上升；仍需后续前向验证。",
-              "price": 515.62,
-              "source": "confluence",
-              "source_type": "confluence"
+              "price": 517.71,
+              "source": "primary_path_20d + recent_20d_high + 20d_or_50d_moving_average",
+              "source_type": "price_structure"
             }
           },
           "required_confirmation": [
@@ -1047,6 +1090,12 @@
               "source": "options"
             },
             {
+              "detail": "信用压力未继续恶化",
+              "name": "信用压力未继续恶化",
+              "score": 70,
+              "source": "credit"
+            },
+            {
               "detail": "市场偏超卖",
               "name": "市场偏超卖",
               "score": 59,
@@ -1066,16 +1115,10 @@
             "DIA"
           ],
           "alert_level": "WATCH",
-          "alert_score": 52,
+          "alert_score": 51,
           "alert_type": "Bottoming Setup Alert",
           "confidence": "medium",
           "conflicting_evidence": [
-            {
-              "detail": "信用压力仍高",
-              "name": "信用压力仍高",
-              "score": 57,
-              "source": "credit"
-            },
             {
               "detail": "DIA 新闻层与当前主路径冲突，但仍需结合 VIX、HYG/LQD 和价格触发位；价格反应尚未充分确认。",
               "name": "新闻仍偏风险",
@@ -1091,25 +1134,25 @@
           "not_trading_advice": "Forecast alert only; not a trade signal, buy/sell instruction, or position recommendation.",
           "related_price_levels": {
             "bounce_target_zone": {
-              "base": 515.62,
-              "conservative": 499.73,
-              "extended": 515.62
+              "base": 517.71,
+              "conservative": 503.47,
+              "extended": 517.71
             },
             "failed_bounce_warning_zone": {
-              "critical_warning": 477.56,
+              "critical_warning": 461.6,
               "first_warning": 477.56
             },
             "primary_confirmation_level": {
               "confidence": "medium",
-              "distance_pct": 0.0089,
+              "distance_pct": 0.0124,
               "meaning": "若价格突破或收在该价位上方，说明主路径正在兑现；这不是操作建议。",
-              "price": 499.73,
+              "price": 503.47,
               "source": "primary_path_5d + recent_5d_high + realized_volatility_band",
               "source_type": "simulated_path"
             },
             "primary_invalidation_level": {
               "confidence": "medium",
-              "distance_pct": -0.0359,
+              "distance_pct": -0.0397,
               "meaning": "若价格跌破或收在该价位下方，主路径可信度下降，风险路径权重上升。",
               "price": 477.56,
               "source": "recent_10d_low + lower_confidence_band_3d + realized_volatility_band",
@@ -1117,19 +1160,19 @@
             },
             "risk_scenario_activation_level": {
               "confidence": "medium",
-              "distance_pct": -0.0359,
+              "distance_pct": -0.0718,
               "meaning": "若价格跌破该价位，失败反抽 / 下跌延续路径开始接管。",
-              "price": 477.56,
+              "price": 461.6,
               "source": "risk_path_10d + recent_20d_low + lower_confidence_band_20d",
               "source_type": "simulated_path"
             },
             "trend_reversal_confirmation_level": {
-              "confidence": "medium_high",
-              "distance_pct": 0.0409,
+              "confidence": "medium",
+              "distance_pct": 0.041,
               "meaning": "若价格突破该价位，趋势修复概率上升；仍需后续前向验证。",
-              "price": 515.62,
-              "source": "confluence",
-              "source_type": "confluence"
+              "price": 517.71,
+              "source": "primary_path_20d + recent_20d_high + 20d_or_50d_moving_average",
+              "source_type": "price_structure"
             }
           },
           "required_confirmation": [
@@ -1151,9 +1194,15 @@
               "source": "options"
             },
             {
+              "detail": "信用压力停止恶化",
+              "name": "信用压力停止恶化",
+              "score": 70,
+              "source": "credit"
+            },
+            {
               "detail": "超卖/回撤释放",
               "name": "超卖/回撤释放",
-              "score": 54,
+              "score": 51,
               "source": "price"
             }
           ],
@@ -1163,8 +1212,106 @@
           "affected_symbols": [
             "DIA"
           ],
-          "alert_level": "NO_ALERT",
-          "alert_score": 33,
+          "alert_level": "WATCH",
+          "alert_score": 36,
+          "alert_type": "Risk Expansion Alert",
+          "confidence": "low",
+          "conflicting_evidence": [
+            {
+              "detail": "宽度仍有确认",
+              "name": "宽度仍有确认",
+              "score": 94,
+              "source": "breadth"
+            },
+            {
+              "detail": "信用仍稳定",
+              "name": "信用仍稳定",
+              "score": 70,
+              "source": "credit"
+            }
+          ],
+          "invalidation_conditions": [
+            "VIX 回落且信用稳定",
+            "市场宽度重新改善",
+            "价格重新站回主路径确认价"
+          ],
+          "not_trading_advice": "Forecast alert only; not a trade signal, buy/sell instruction, or position recommendation.",
+          "related_price_levels": {
+            "bounce_target_zone": {
+              "base": 517.71,
+              "conservative": 503.47,
+              "extended": 517.71
+            },
+            "failed_bounce_warning_zone": {
+              "critical_warning": 461.6,
+              "first_warning": 477.56
+            },
+            "primary_confirmation_level": {
+              "confidence": "medium",
+              "distance_pct": 0.0124,
+              "meaning": "若价格突破或收在该价位上方，说明主路径正在兑现；这不是操作建议。",
+              "price": 503.47,
+              "source": "primary_path_5d + recent_5d_high + realized_volatility_band",
+              "source_type": "simulated_path"
+            },
+            "primary_invalidation_level": {
+              "confidence": "medium",
+              "distance_pct": -0.0397,
+              "meaning": "若价格跌破或收在该价位下方，主路径可信度下降，风险路径权重上升。",
+              "price": 477.56,
+              "source": "recent_10d_low + lower_confidence_band_3d + realized_volatility_band",
+              "source_type": "price_structure"
+            },
+            "risk_scenario_activation_level": {
+              "confidence": "medium",
+              "distance_pct": -0.0718,
+              "meaning": "若价格跌破该价位，失败反抽 / 下跌延续路径开始接管。",
+              "price": 461.6,
+              "source": "risk_path_10d + recent_20d_low + lower_confidence_band_20d",
+              "source_type": "simulated_path"
+            },
+            "trend_reversal_confirmation_level": {
+              "confidence": "medium",
+              "distance_pct": 0.041,
+              "meaning": "若价格突破该价位，趋势修复概率上升；仍需后续前向验证。",
+              "price": 517.71,
+              "source": "primary_path_20d + recent_20d_high + 20d_or_50d_moving_average",
+              "source_type": "price_structure"
+            }
+          },
+          "required_confirmation": [
+            "VIX/VVIX/SKEW 继续上升",
+            "HYG/LQD 明显转弱",
+            "DIA 跌破近期低点或风险路径接管价"
+          ],
+          "supporting_evidence": [
+            {
+              "detail": "下跌延续概率升高",
+              "name": "下跌延续概率升高",
+              "score": 62,
+              "source": "downside_predictor"
+            },
+            {
+              "detail": "DIA 新闻层与当前主路径冲突，但仍需结合 VIX、HYG/LQD 和价格触发位；价格反应尚未充分确认。",
+              "name": "新闻事件偏风险路径",
+              "score": 60,
+              "source": "news"
+            },
+            {
+              "detail": "市场宽度恶化或冲突",
+              "name": "市场宽度恶化或冲突",
+              "score": 54,
+              "source": "breadth"
+            }
+          ],
+          "validation_status": "not_yet_forward_validated"
+        },
+        {
+          "affected_symbols": [
+            "DIA"
+          ],
+          "alert_level": "WATCH",
+          "alert_score": 36,
           "alert_type": "Failed Bounce Alert",
           "confidence": "low",
           "conflicting_evidence": [
@@ -1189,25 +1336,25 @@
           "not_trading_advice": "Forecast alert only; not a trade signal, buy/sell instruction, or position recommendation.",
           "related_price_levels": {
             "bounce_target_zone": {
-              "base": 515.62,
-              "conservative": 499.73,
-              "extended": 515.62
+              "base": 517.71,
+              "conservative": 503.47,
+              "extended": 517.71
             },
             "failed_bounce_warning_zone": {
-              "critical_warning": 477.56,
+              "critical_warning": 461.6,
               "first_warning": 477.56
             },
             "primary_confirmation_level": {
               "confidence": "medium",
-              "distance_pct": 0.0089,
+              "distance_pct": 0.0124,
               "meaning": "若价格突破或收在该价位上方，说明主路径正在兑现；这不是操作建议。",
-              "price": 499.73,
+              "price": 503.47,
               "source": "primary_path_5d + recent_5d_high + realized_volatility_band",
               "source_type": "simulated_path"
             },
             "primary_invalidation_level": {
               "confidence": "medium",
-              "distance_pct": -0.0359,
+              "distance_pct": -0.0397,
               "meaning": "若价格跌破或收在该价位下方，主路径可信度下降，风险路径权重上升。",
               "price": 477.56,
               "source": "recent_10d_low + lower_confidence_band_3d + realized_volatility_band",
@@ -1215,19 +1362,19 @@
             },
             "risk_scenario_activation_level": {
               "confidence": "medium",
-              "distance_pct": -0.0359,
+              "distance_pct": -0.0718,
               "meaning": "若价格跌破该价位，失败反抽 / 下跌延续路径开始接管。",
-              "price": 477.56,
+              "price": 461.6,
               "source": "risk_path_10d + recent_20d_low + lower_confidence_band_20d",
               "source_type": "simulated_path"
             },
             "trend_reversal_confirmation_level": {
-              "confidence": "medium_high",
-              "distance_pct": 0.0409,
+              "confidence": "medium",
+              "distance_pct": 0.041,
               "meaning": "若价格突破该价位，趋势修复概率上升；仍需后续前向验证。",
-              "price": 515.62,
-              "source": "confluence",
-              "source_type": "confluence"
+              "price": 517.71,
+              "source": "primary_path_20d + recent_20d_high + 20d_or_50d_moving_average",
+              "source_type": "price_structure"
             }
           },
           "required_confirmation": [
@@ -1237,6 +1384,12 @@
           ],
           "supporting_evidence": [
             {
+              "detail": "下跌延续/失败反抽风险偏高",
+              "name": "下跌延续/失败反抽风险偏高",
+              "score": 62,
+              "source": "downside_predictor"
+            },
+            {
               "detail": "DIA 新闻层与当前主路径冲突，但仍需结合 VIX、HYG/LQD 和价格触发位；价格反应尚未充分确认。",
               "name": "新闻事件削弱主路径",
               "score": 55,
@@ -1245,104 +1398,6 @@
             {
               "detail": "反抽缺少内部参与确认",
               "name": "反抽缺少内部参与确认",
-              "score": 54,
-              "source": "breadth"
-            },
-            {
-              "detail": "下跌延续/失败反抽风险偏高",
-              "name": "下跌延续/失败反抽风险偏高",
-              "score": 49,
-              "source": "downside_predictor"
-            }
-          ],
-          "validation_status": "not_yet_forward_validated"
-        },
-        {
-          "affected_symbols": [
-            "DIA"
-          ],
-          "alert_level": "NO_ALERT",
-          "alert_score": 31,
-          "alert_type": "Risk Expansion Alert",
-          "confidence": "low",
-          "conflicting_evidence": [
-            {
-              "detail": "宽度仍有确认",
-              "name": "宽度仍有确认",
-              "score": 94,
-              "source": "breadth"
-            }
-          ],
-          "invalidation_conditions": [
-            "VIX 回落且信用稳定",
-            "市场宽度重新改善",
-            "价格重新站回主路径确认价"
-          ],
-          "not_trading_advice": "Forecast alert only; not a trade signal, buy/sell instruction, or position recommendation.",
-          "related_price_levels": {
-            "bounce_target_zone": {
-              "base": 515.62,
-              "conservative": 499.73,
-              "extended": 515.62
-            },
-            "failed_bounce_warning_zone": {
-              "critical_warning": 477.56,
-              "first_warning": 477.56
-            },
-            "primary_confirmation_level": {
-              "confidence": "medium",
-              "distance_pct": 0.0089,
-              "meaning": "若价格突破或收在该价位上方，说明主路径正在兑现；这不是操作建议。",
-              "price": 499.73,
-              "source": "primary_path_5d + recent_5d_high + realized_volatility_band",
-              "source_type": "simulated_path"
-            },
-            "primary_invalidation_level": {
-              "confidence": "medium",
-              "distance_pct": -0.0359,
-              "meaning": "若价格跌破或收在该价位下方，主路径可信度下降，风险路径权重上升。",
-              "price": 477.56,
-              "source": "recent_10d_low + lower_confidence_band_3d + realized_volatility_band",
-              "source_type": "price_structure"
-            },
-            "risk_scenario_activation_level": {
-              "confidence": "medium",
-              "distance_pct": -0.0359,
-              "meaning": "若价格跌破该价位，失败反抽 / 下跌延续路径开始接管。",
-              "price": 477.56,
-              "source": "risk_path_10d + recent_20d_low + lower_confidence_band_20d",
-              "source_type": "simulated_path"
-            },
-            "trend_reversal_confirmation_level": {
-              "confidence": "medium_high",
-              "distance_pct": 0.0409,
-              "meaning": "若价格突破该价位，趋势修复概率上升；仍需后续前向验证。",
-              "price": 515.62,
-              "source": "confluence",
-              "source_type": "confluence"
-            }
-          },
-          "required_confirmation": [
-            "VIX/VVIX/SKEW 继续上升",
-            "HYG/LQD 明显转弱",
-            "DIA 跌破近期低点或风险路径接管价"
-          ],
-          "supporting_evidence": [
-            {
-              "detail": "DIA 新闻层与当前主路径冲突，但仍需结合 VIX、HYG/LQD 和价格触发位；价格反应尚未充分确认。",
-              "name": "新闻事件偏风险路径",
-              "score": 60,
-              "source": "news"
-            },
-            {
-              "detail": "信用压力升高",
-              "name": "信用压力升高",
-              "score": 57,
-              "source": "credit"
-            },
-            {
-              "detail": "市场宽度恶化或冲突",
-              "name": "市场宽度恶化或冲突",
               "score": 54,
               "source": "breadth"
             }
@@ -1355,7 +1410,7 @@
           "DIA"
         ],
         "alert_level": "WARNING",
-        "alert_score": 67,
+        "alert_score": 63,
         "alert_type": "Trend Repair Alert",
         "confidence": "medium",
         "conflicting_evidence": [
@@ -1374,25 +1429,25 @@
         "not_trading_advice": "Forecast alert only; not a trade signal, buy/sell instruction, or position recommendation.",
         "related_price_levels": {
           "bounce_target_zone": {
-            "base": 515.62,
-            "conservative": 499.73,
-            "extended": 515.62
+            "base": 517.71,
+            "conservative": 503.47,
+            "extended": 517.71
           },
           "failed_bounce_warning_zone": {
-            "critical_warning": 477.56,
+            "critical_warning": 461.6,
             "first_warning": 477.56
           },
           "primary_confirmation_level": {
             "confidence": "medium",
-            "distance_pct": 0.0089,
+            "distance_pct": 0.0124,
             "meaning": "若价格突破或收在该价位上方，说明主路径正在兑现；这不是操作建议。",
-            "price": 499.73,
+            "price": 503.47,
             "source": "primary_path_5d + recent_5d_high + realized_volatility_band",
             "source_type": "simulated_path"
           },
           "primary_invalidation_level": {
             "confidence": "medium",
-            "distance_pct": -0.0359,
+            "distance_pct": -0.0397,
             "meaning": "若价格跌破或收在该价位下方，主路径可信度下降，风险路径权重上升。",
             "price": 477.56,
             "source": "recent_10d_low + lower_confidence_band_3d + realized_volatility_band",
@@ -1400,19 +1455,19 @@
           },
           "risk_scenario_activation_level": {
             "confidence": "medium",
-            "distance_pct": -0.0359,
+            "distance_pct": -0.0718,
             "meaning": "若价格跌破该价位，失败反抽 / 下跌延续路径开始接管。",
-            "price": 477.56,
+            "price": 461.6,
             "source": "risk_path_10d + recent_20d_low + lower_confidence_band_20d",
             "source_type": "simulated_path"
           },
           "trend_reversal_confirmation_level": {
-            "confidence": "medium_high",
-            "distance_pct": 0.0409,
+            "confidence": "medium",
+            "distance_pct": 0.041,
             "meaning": "若价格突破该价位，趋势修复概率上升；仍需后续前向验证。",
-            "price": 515.62,
-            "source": "confluence",
-            "source_type": "confluence"
+            "price": 517.71,
+            "source": "primary_path_20d + recent_20d_high + 20d_or_50d_moving_average",
+            "source_type": "price_structure"
           }
         },
         "required_confirmation": [
@@ -1438,6 +1493,12 @@
             "name": "50d/200d 宽度与内部参与修复",
             "score": 94,
             "source": "breadth"
+          },
+          {
+            "detail": "信用稳定支持修复",
+            "name": "信用稳定支持修复",
+            "score": 70,
+            "source": "credit"
           }
         ],
         "validation_status": "not_yet_forward_validated"
@@ -1461,10 +1522,10 @@
           "affected_symbols": [
             "IWM"
           ],
-          "alert_level": "WARNING",
-          "alert_score": 80,
+          "alert_level": "HIGH_CONVICTION",
+          "alert_score": 77,
           "alert_type": "Bounce Setup Alert",
-          "confidence": "medium",
+          "confidence": "high",
           "conflicting_evidence": [],
           "invalidation_conditions": [
             "跌破主路径失效价",
@@ -1474,25 +1535,25 @@
           "not_trading_advice": "Forecast alert only; not a trade signal, buy/sell instruction, or position recommendation.",
           "related_price_levels": {
             "bounce_target_zone": {
-              "base": 281.32,
-              "conservative": 271.46,
-              "extended": 299.11
+              "base": 278.39,
+              "conservative": 271.66,
+              "extended": 283.23
             },
             "failed_bounce_warning_zone": {
-              "critical_warning": 242.55,
+              "critical_warning": 236.21,
               "first_warning": 256.57
             },
             "primary_confirmation_level": {
               "confidence": "medium",
-              "distance_pct": 0.0174,
+              "distance_pct": 0.0034,
               "meaning": "若价格突破或收在该价位上方，说明主路径正在兑现；这不是操作建议。",
-              "price": 271.46,
+              "price": 268.52,
               "source": "primary_path_5d + recent_5d_high + realized_volatility_band",
               "source_type": "simulated_path"
             },
             "primary_invalidation_level": {
               "confidence": "medium",
-              "distance_pct": -0.0384,
+              "distance_pct": -0.0412,
               "meaning": "若价格跌破或收在该价位下方，主路径可信度下降，风险路径权重上升。",
               "price": 256.57,
               "source": "recent_10d_low + lower_confidence_band_3d + realized_volatility_band",
@@ -1500,17 +1561,17 @@
             },
             "risk_scenario_activation_level": {
               "confidence": "medium",
-              "distance_pct": -0.0909,
+              "distance_pct": -0.1173,
               "meaning": "若价格跌破该价位，失败反抽 / 下跌延续路径开始接管。",
-              "price": 242.55,
+              "price": 236.21,
               "source": "risk_path_10d + recent_20d_low + lower_confidence_band_20d",
               "source_type": "simulated_path"
             },
             "trend_reversal_confirmation_level": {
               "confidence": "medium",
-              "distance_pct": 0.0544,
+              "distance_pct": 0.035,
               "meaning": "若价格突破该价位，趋势修复概率上升；仍需后续前向验证。",
-              "price": 281.32,
+              "price": 276.97,
               "source": "primary_path_20d + recent_20d_high + 20d_or_50d_moving_average",
               "source_type": "price_structure"
             }
@@ -1534,10 +1595,22 @@
               "source": "options"
             },
             {
+              "detail": "信用压力未继续恶化",
+              "name": "信用压力未继续恶化",
+              "score": 70,
+              "source": "credit"
+            },
+            {
               "detail": "市场偏超卖",
               "name": "市场偏超卖",
-              "score": 58,
+              "score": 60,
               "source": "price"
+            },
+            {
+              "detail": "K线/成交量支持反抽确认",
+              "name": "K线/成交量支持反抽确认",
+              "score": 60,
+              "source": "price_volume"
             }
           ],
           "validation_status": "not_yet_forward_validated"
@@ -1547,100 +1620,9 @@
             "IWM"
           ],
           "alert_level": "WARNING",
-          "alert_score": 66,
-          "alert_type": "Risk Expansion Alert",
-          "confidence": "medium",
-          "conflicting_evidence": [],
-          "invalidation_conditions": [
-            "VIX 回落且信用稳定",
-            "市场宽度重新改善",
-            "价格重新站回主路径确认价"
-          ],
-          "not_trading_advice": "Forecast alert only; not a trade signal, buy/sell instruction, or position recommendation.",
-          "related_price_levels": {
-            "bounce_target_zone": {
-              "base": 281.32,
-              "conservative": 271.46,
-              "extended": 299.11
-            },
-            "failed_bounce_warning_zone": {
-              "critical_warning": 242.55,
-              "first_warning": 256.57
-            },
-            "primary_confirmation_level": {
-              "confidence": "medium",
-              "distance_pct": 0.0174,
-              "meaning": "若价格突破或收在该价位上方，说明主路径正在兑现；这不是操作建议。",
-              "price": 271.46,
-              "source": "primary_path_5d + recent_5d_high + realized_volatility_band",
-              "source_type": "simulated_path"
-            },
-            "primary_invalidation_level": {
-              "confidence": "medium",
-              "distance_pct": -0.0384,
-              "meaning": "若价格跌破或收在该价位下方，主路径可信度下降，风险路径权重上升。",
-              "price": 256.57,
-              "source": "recent_10d_low + lower_confidence_band_3d + realized_volatility_band",
-              "source_type": "price_structure"
-            },
-            "risk_scenario_activation_level": {
-              "confidence": "medium",
-              "distance_pct": -0.0909,
-              "meaning": "若价格跌破该价位，失败反抽 / 下跌延续路径开始接管。",
-              "price": 242.55,
-              "source": "risk_path_10d + recent_20d_low + lower_confidence_band_20d",
-              "source_type": "simulated_path"
-            },
-            "trend_reversal_confirmation_level": {
-              "confidence": "medium",
-              "distance_pct": 0.0544,
-              "meaning": "若价格突破该价位，趋势修复概率上升；仍需后续前向验证。",
-              "price": 281.32,
-              "source": "primary_path_20d + recent_20d_high + 20d_or_50d_moving_average",
-              "source_type": "price_structure"
-            }
-          },
-          "required_confirmation": [
-            "VIX/VVIX/SKEW 继续上升",
-            "HYG/LQD 明显转弱",
-            "IWM 跌破近期低点或风险路径接管价"
-          ],
-          "supporting_evidence": [
-            {
-              "detail": "下跌延续概率升高",
-              "name": "下跌延续概率升高",
-              "score": 78,
-              "source": "downside_predictor"
-            },
-            {
-              "detail": "IWM 新闻层与当前主路径冲突，但仍需结合 VIX、HYG/LQD 和价格触发位；价格反应尚未充分确认。",
-              "name": "新闻事件偏风险路径",
-              "score": 60,
-              "source": "news"
-            },
-            {
-              "detail": "信用压力升高",
-              "name": "信用压力升高",
-              "score": 57,
-              "source": "credit"
-            },
-            {
-              "detail": "市场宽度恶化或冲突",
-              "name": "市场宽度恶化或冲突",
-              "score": 47,
-              "source": "breadth"
-            }
-          ],
-          "validation_status": "not_yet_forward_validated"
-        },
-        {
-          "affected_symbols": [
-            "IWM"
-          ],
-          "alert_level": "WATCH",
-          "alert_score": 58,
+          "alert_score": 80,
           "alert_type": "Trend Repair Alert",
-          "confidence": "low",
+          "confidence": "medium",
           "conflicting_evidence": [],
           "invalidation_conditions": [
             "回落跌破主路径确认价",
@@ -1650,25 +1632,25 @@
           "not_trading_advice": "Forecast alert only; not a trade signal, buy/sell instruction, or position recommendation.",
           "related_price_levels": {
             "bounce_target_zone": {
-              "base": 281.32,
-              "conservative": 271.46,
-              "extended": 299.11
+              "base": 278.39,
+              "conservative": 271.66,
+              "extended": 283.23
             },
             "failed_bounce_warning_zone": {
-              "critical_warning": 242.55,
+              "critical_warning": 236.21,
               "first_warning": 256.57
             },
             "primary_confirmation_level": {
               "confidence": "medium",
-              "distance_pct": 0.0174,
+              "distance_pct": 0.0034,
               "meaning": "若价格突破或收在该价位上方，说明主路径正在兑现；这不是操作建议。",
-              "price": 271.46,
+              "price": 268.52,
               "source": "primary_path_5d + recent_5d_high + realized_volatility_band",
               "source_type": "simulated_path"
             },
             "primary_invalidation_level": {
               "confidence": "medium",
-              "distance_pct": -0.0384,
+              "distance_pct": -0.0412,
               "meaning": "若价格跌破或收在该价位下方，主路径可信度下降，风险路径权重上升。",
               "price": 256.57,
               "source": "recent_10d_low + lower_confidence_band_3d + realized_volatility_band",
@@ -1676,17 +1658,17 @@
             },
             "risk_scenario_activation_level": {
               "confidence": "medium",
-              "distance_pct": -0.0909,
+              "distance_pct": -0.1173,
               "meaning": "若价格跌破该价位，失败反抽 / 下跌延续路径开始接管。",
-              "price": 242.55,
+              "price": 236.21,
               "source": "risk_path_10d + recent_20d_low + lower_confidence_band_20d",
               "source_type": "simulated_path"
             },
             "trend_reversal_confirmation_level": {
               "confidence": "medium",
-              "distance_pct": 0.0544,
+              "distance_pct": 0.035,
               "meaning": "若价格突破该价位，趋势修复概率上升；仍需后续前向验证。",
-              "price": 281.32,
+              "price": 276.97,
               "source": "primary_path_20d + recent_20d_high + 20d_or_50d_moving_average",
               "source_type": "price_structure"
             }
@@ -1708,6 +1690,12 @@
               "name": "risk-on rotation 扩散",
               "score": 100,
               "source": "flow"
+            },
+            {
+              "detail": "信用稳定支持修复",
+              "name": "信用稳定支持修复",
+              "score": 70,
+              "source": "credit"
             }
           ],
           "validation_status": "not_yet_forward_validated"
@@ -1717,50 +1705,44 @@
             "IWM"
           ],
           "alert_level": "WATCH",
-          "alert_score": 43,
-          "alert_type": "Bottoming Setup Alert",
+          "alert_score": 47,
+          "alert_type": "Risk Expansion Alert",
           "confidence": "low",
           "conflicting_evidence": [
             {
-              "detail": "信用压力仍高",
-              "name": "信用压力仍高",
-              "score": 57,
+              "detail": "信用仍稳定",
+              "name": "信用仍稳定",
+              "score": 70,
               "source": "credit"
-            },
-            {
-              "detail": "IWM 新闻层与当前主路径冲突，但仍需结合 VIX、HYG/LQD 和价格触发位；价格反应尚未充分确认。",
-              "name": "新闻仍偏风险",
-              "score": 55,
-              "source": "news"
             }
           ],
           "invalidation_conditions": [
-            "信用重新恶化",
-            "跌破风险路径接管价",
-            "VIX/VVIX 再度上行"
+            "VIX 回落且信用稳定",
+            "市场宽度重新改善",
+            "价格重新站回主路径确认价"
           ],
           "not_trading_advice": "Forecast alert only; not a trade signal, buy/sell instruction, or position recommendation.",
           "related_price_levels": {
             "bounce_target_zone": {
-              "base": 281.32,
-              "conservative": 271.46,
-              "extended": 299.11
+              "base": 278.39,
+              "conservative": 271.66,
+              "extended": 283.23
             },
             "failed_bounce_warning_zone": {
-              "critical_warning": 242.55,
+              "critical_warning": 236.21,
               "first_warning": 256.57
             },
             "primary_confirmation_level": {
               "confidence": "medium",
-              "distance_pct": 0.0174,
+              "distance_pct": 0.0034,
               "meaning": "若价格突破或收在该价位上方，说明主路径正在兑现；这不是操作建议。",
-              "price": 271.46,
+              "price": 268.52,
               "source": "primary_path_5d + recent_5d_high + realized_volatility_band",
               "source_type": "simulated_path"
             },
             "primary_invalidation_level": {
               "confidence": "medium",
-              "distance_pct": -0.0384,
+              "distance_pct": -0.0412,
               "meaning": "若价格跌破或收在该价位下方，主路径可信度下降，风险路径权重上升。",
               "price": 256.57,
               "source": "recent_10d_low + lower_confidence_band_3d + realized_volatility_band",
@@ -1768,38 +1750,38 @@
             },
             "risk_scenario_activation_level": {
               "confidence": "medium",
-              "distance_pct": -0.0909,
+              "distance_pct": -0.1173,
               "meaning": "若价格跌破该价位，失败反抽 / 下跌延续路径开始接管。",
-              "price": 242.55,
+              "price": 236.21,
               "source": "risk_path_10d + recent_20d_low + lower_confidence_band_20d",
               "source_type": "simulated_path"
             },
             "trend_reversal_confirmation_level": {
               "confidence": "medium",
-              "distance_pct": 0.0544,
+              "distance_pct": 0.035,
               "meaning": "若价格突破该价位，趋势修复概率上升；仍需后续前向验证。",
-              "price": 281.32,
+              "price": 276.97,
               "source": "primary_path_20d + recent_20d_high + 20d_or_50d_moving_average",
               "source_type": "price_structure"
             }
           },
           "required_confirmation": [
-            "坏消息不再打出新低",
-            "宽度继续改善",
-            "价格收复短期关键位"
+            "VIX/VVIX/SKEW 继续上升",
+            "HYG/LQD 明显转弱",
+            "IWM 跌破近期低点或风险路径接管价"
           ],
           "supporting_evidence": [
             {
-              "detail": "恐慌释放",
-              "name": "恐慌释放",
-              "score": 78,
-              "source": "options"
+              "detail": "下跌延续概率升高",
+              "name": "下跌延续概率升高",
+              "score": 86,
+              "source": "downside_predictor"
             },
             {
-              "detail": "超卖/回撤释放",
-              "name": "超卖/回撤释放",
-              "score": 48,
-              "source": "price"
+              "detail": "IWM 新闻层与当前主路径冲突，但仍需结合 VIX、HYG/LQD 和价格触发位；价格反应尚未充分确认。",
+              "name": "新闻事件偏风险路径",
+              "score": 60,
+              "source": "news"
             }
           ],
           "validation_status": "not_yet_forward_validated"
@@ -1809,7 +1791,7 @@
             "IWM"
           ],
           "alert_level": "WATCH",
-          "alert_score": 39,
+          "alert_score": 45,
           "alert_type": "Failed Bounce Alert",
           "confidence": "low",
           "conflicting_evidence": [
@@ -1828,25 +1810,25 @@
           "not_trading_advice": "Forecast alert only; not a trade signal, buy/sell instruction, or position recommendation.",
           "related_price_levels": {
             "bounce_target_zone": {
-              "base": 281.32,
-              "conservative": 271.46,
-              "extended": 299.11
+              "base": 278.39,
+              "conservative": 271.66,
+              "extended": 283.23
             },
             "failed_bounce_warning_zone": {
-              "critical_warning": 242.55,
+              "critical_warning": 236.21,
               "first_warning": 256.57
             },
             "primary_confirmation_level": {
               "confidence": "medium",
-              "distance_pct": 0.0174,
+              "distance_pct": 0.0034,
               "meaning": "若价格突破或收在该价位上方，说明主路径正在兑现；这不是操作建议。",
-              "price": 271.46,
+              "price": 268.52,
               "source": "primary_path_5d + recent_5d_high + realized_volatility_band",
               "source_type": "simulated_path"
             },
             "primary_invalidation_level": {
               "confidence": "medium",
-              "distance_pct": -0.0384,
+              "distance_pct": -0.0412,
               "meaning": "若价格跌破或收在该价位下方，主路径可信度下降，风险路径权重上升。",
               "price": 256.57,
               "source": "recent_10d_low + lower_confidence_band_3d + realized_volatility_band",
@@ -1854,17 +1836,17 @@
             },
             "risk_scenario_activation_level": {
               "confidence": "medium",
-              "distance_pct": -0.0909,
+              "distance_pct": -0.1173,
               "meaning": "若价格跌破该价位，失败反抽 / 下跌延续路径开始接管。",
-              "price": 242.55,
+              "price": 236.21,
               "source": "risk_path_10d + recent_20d_low + lower_confidence_band_20d",
               "source_type": "simulated_path"
             },
             "trend_reversal_confirmation_level": {
               "confidence": "medium",
-              "distance_pct": 0.0544,
+              "distance_pct": 0.035,
               "meaning": "若价格突破该价位，趋势修复概率上升；仍需后续前向验证。",
-              "price": 281.32,
+              "price": 276.97,
               "source": "primary_path_20d + recent_20d_high + 20d_or_50d_moving_average",
               "source_type": "price_structure"
             }
@@ -1878,7 +1860,7 @@
             {
               "detail": "下跌延续/失败反抽风险偏高",
               "name": "下跌延续/失败反抽风险偏高",
-              "score": 78,
+              "score": 86,
               "source": "downside_predictor"
             },
             {
@@ -1886,12 +1868,104 @@
               "name": "新闻事件削弱主路径",
               "score": 55,
               "source": "news"
+            }
+          ],
+          "validation_status": "not_yet_forward_validated"
+        },
+        {
+          "affected_symbols": [
+            "IWM"
+          ],
+          "alert_level": "WATCH",
+          "alert_score": 44,
+          "alert_type": "Bottoming Setup Alert",
+          "confidence": "low",
+          "conflicting_evidence": [
+            {
+              "detail": "IWM 新闻层与当前主路径冲突，但仍需结合 VIX、HYG/LQD 和价格触发位；价格反应尚未充分确认。",
+              "name": "新闻仍偏风险",
+              "score": 55,
+              "source": "news"
+            }
+          ],
+          "invalidation_conditions": [
+            "信用重新恶化",
+            "跌破风险路径接管价",
+            "VIX/VVIX 再度上行"
+          ],
+          "not_trading_advice": "Forecast alert only; not a trade signal, buy/sell instruction, or position recommendation.",
+          "related_price_levels": {
+            "bounce_target_zone": {
+              "base": 278.39,
+              "conservative": 271.66,
+              "extended": 283.23
+            },
+            "failed_bounce_warning_zone": {
+              "critical_warning": 236.21,
+              "first_warning": 256.57
+            },
+            "primary_confirmation_level": {
+              "confidence": "medium",
+              "distance_pct": 0.0034,
+              "meaning": "若价格突破或收在该价位上方，说明主路径正在兑现；这不是操作建议。",
+              "price": 268.52,
+              "source": "primary_path_5d + recent_5d_high + realized_volatility_band",
+              "source_type": "simulated_path"
+            },
+            "primary_invalidation_level": {
+              "confidence": "medium",
+              "distance_pct": -0.0412,
+              "meaning": "若价格跌破或收在该价位下方，主路径可信度下降，风险路径权重上升。",
+              "price": 256.57,
+              "source": "recent_10d_low + lower_confidence_band_3d + realized_volatility_band",
+              "source_type": "price_structure"
+            },
+            "risk_scenario_activation_level": {
+              "confidence": "medium",
+              "distance_pct": -0.1173,
+              "meaning": "若价格跌破该价位，失败反抽 / 下跌延续路径开始接管。",
+              "price": 236.21,
+              "source": "risk_path_10d + recent_20d_low + lower_confidence_band_20d",
+              "source_type": "simulated_path"
+            },
+            "trend_reversal_confirmation_level": {
+              "confidence": "medium",
+              "distance_pct": 0.035,
+              "meaning": "若价格突破该价位，趋势修复概率上升；仍需后续前向验证。",
+              "price": 276.97,
+              "source": "primary_path_20d + recent_20d_high + 20d_or_50d_moving_average",
+              "source_type": "price_structure"
+            }
+          },
+          "required_confirmation": [
+            "坏消息不再打出新低",
+            "宽度继续改善",
+            "价格收复短期关键位"
+          ],
+          "supporting_evidence": [
+            {
+              "detail": "恐慌释放",
+              "name": "恐慌释放",
+              "score": 78,
+              "source": "options"
             },
             {
-              "detail": "反抽缺少内部参与确认",
-              "name": "反抽缺少内部参与确认",
-              "score": 47,
-              "source": "breadth"
+              "detail": "信用压力停止恶化",
+              "name": "信用压力停止恶化",
+              "score": 70,
+              "source": "credit"
+            },
+            {
+              "detail": "反转K线/长下影",
+              "name": "反转K线/长下影",
+              "score": 60,
+              "source": "price_volume"
+            },
+            {
+              "detail": "超卖/回撤释放",
+              "name": "超卖/回撤释放",
+              "score": 50,
+              "source": "price"
             }
           ],
           "validation_status": "not_yet_forward_validated"
@@ -1901,10 +1975,10 @@
         "affected_symbols": [
           "IWM"
         ],
-        "alert_level": "WARNING",
-        "alert_score": 80,
+        "alert_level": "HIGH_CONVICTION",
+        "alert_score": 77,
         "alert_type": "Bounce Setup Alert",
-        "confidence": "medium",
+        "confidence": "high",
         "conflicting_evidence": [],
         "invalidation_conditions": [
           "跌破主路径失效价",
@@ -1914,25 +1988,25 @@
         "not_trading_advice": "Forecast alert only; not a trade signal, buy/sell instruction, or position recommendation.",
         "related_price_levels": {
           "bounce_target_zone": {
-            "base": 281.32,
-            "conservative": 271.46,
-            "extended": 299.11
+            "base": 278.39,
+            "conservative": 271.66,
+            "extended": 283.23
           },
           "failed_bounce_warning_zone": {
-            "critical_warning": 242.55,
+            "critical_warning": 236.21,
             "first_warning": 256.57
           },
           "primary_confirmation_level": {
             "confidence": "medium",
-            "distance_pct": 0.0174,
+            "distance_pct": 0.0034,
             "meaning": "若价格突破或收在该价位上方，说明主路径正在兑现；这不是操作建议。",
-            "price": 271.46,
+            "price": 268.52,
             "source": "primary_path_5d + recent_5d_high + realized_volatility_band",
             "source_type": "simulated_path"
           },
           "primary_invalidation_level": {
             "confidence": "medium",
-            "distance_pct": -0.0384,
+            "distance_pct": -0.0412,
             "meaning": "若价格跌破或收在该价位下方，主路径可信度下降，风险路径权重上升。",
             "price": 256.57,
             "source": "recent_10d_low + lower_confidence_band_3d + realized_volatility_band",
@@ -1940,17 +2014,17 @@
           },
           "risk_scenario_activation_level": {
             "confidence": "medium",
-            "distance_pct": -0.0909,
+            "distance_pct": -0.1173,
             "meaning": "若价格跌破该价位，失败反抽 / 下跌延续路径开始接管。",
-            "price": 242.55,
+            "price": 236.21,
             "source": "risk_path_10d + recent_20d_low + lower_confidence_band_20d",
             "source_type": "simulated_path"
           },
           "trend_reversal_confirmation_level": {
             "confidence": "medium",
-            "distance_pct": 0.0544,
+            "distance_pct": 0.035,
             "meaning": "若价格突破该价位，趋势修复概率上升；仍需后续前向验证。",
-            "price": 281.32,
+            "price": 276.97,
             "source": "primary_path_20d + recent_20d_high + 20d_or_50d_moving_average",
             "source_type": "price_structure"
           }
@@ -1974,10 +2048,22 @@
             "source": "options"
           },
           {
+            "detail": "信用压力未继续恶化",
+            "name": "信用压力未继续恶化",
+            "score": 70,
+            "source": "credit"
+          },
+          {
             "detail": "市场偏超卖",
             "name": "市场偏超卖",
-            "score": 58,
+            "score": 60,
             "source": "price"
+          },
+          {
+            "detail": "K线/成交量支持反抽确认",
+            "name": "K线/成交量支持反抽确认",
+            "score": 60,
+            "source": "price_volume"
           }
         ],
         "validation_status": "not_yet_forward_validated"
@@ -2002,98 +2088,7 @@
             "QQQ"
           ],
           "alert_level": "WARNING",
-          "alert_score": 66,
-          "alert_type": "Risk Expansion Alert",
-          "confidence": "medium",
-          "conflicting_evidence": [],
-          "invalidation_conditions": [
-            "VIX 回落且信用稳定",
-            "市场宽度重新改善",
-            "价格重新站回主路径确认价"
-          ],
-          "not_trading_advice": "Forecast alert only; not a trade signal, buy/sell instruction, or position recommendation.",
-          "related_price_levels": {
-            "bounce_target_zone": {
-              "base": 762.77,
-              "conservative": 702.06,
-              "extended": 763.28
-            },
-            "failed_bounce_warning_zone": {
-              "critical_warning": 608.45,
-              "first_warning": 626.53
-            },
-            "primary_confirmation_level": {
-              "confidence": "medium",
-              "distance_pct": 0.0059,
-              "meaning": "若价格突破或收在该价位上方，说明主路径正在兑现；这不是操作建议。",
-              "price": 681.9,
-              "source": "primary_path_5d + recent_5d_high + realized_volatility_band",
-              "source_type": "simulated_path"
-            },
-            "primary_invalidation_level": {
-              "confidence": "medium",
-              "distance_pct": -0.0758,
-              "meaning": "若价格跌破或收在该价位下方，主路径可信度下降，风险路径权重上升。",
-              "price": 626.53,
-              "source": "recent_10d_low + lower_confidence_band_3d + realized_volatility_band",
-              "source_type": "price_structure"
-            },
-            "risk_scenario_activation_level": {
-              "confidence": "medium",
-              "distance_pct": -0.1024,
-              "meaning": "若价格跌破该价位，失败反抽 / 下跌延续路径开始接管。",
-              "price": 608.45,
-              "source": "risk_path_10d + recent_20d_low + lower_confidence_band_20d",
-              "source_type": "simulated_path"
-            },
-            "trend_reversal_confirmation_level": {
-              "confidence": "medium",
-              "distance_pct": 0.0003,
-              "meaning": "若价格突破该价位，趋势修复概率上升；仍需后续前向验证。",
-              "price": 678.13,
-              "source": "primary_path_20d + recent_20d_high + 20d_or_50d_moving_average",
-              "source_type": "price_structure"
-            }
-          },
-          "required_confirmation": [
-            "VIX/VVIX/SKEW 继续上升",
-            "HYG/LQD 明显转弱",
-            "QQQ 跌破近期低点或风险路径接管价"
-          ],
-          "supporting_evidence": [
-            {
-              "detail": "市场宽度恶化或冲突",
-              "name": "市场宽度恶化或冲突",
-              "score": 69,
-              "source": "breadth"
-            },
-            {
-              "detail": "QQQ 新闻层与当前主路径冲突，但仍需结合 VIX、HYG/LQD 和价格触发位；价格反应尚未充分确认。",
-              "name": "新闻事件偏风险路径",
-              "score": 60,
-              "source": "news"
-            },
-            {
-              "detail": "下跌延续概率升高",
-              "name": "下跌延续概率升高",
-              "score": 58,
-              "source": "downside_predictor"
-            },
-            {
-              "detail": "信用压力升高",
-              "name": "信用压力升高",
-              "score": 57,
-              "source": "credit"
-            }
-          ],
-          "validation_status": "not_yet_forward_validated"
-        },
-        {
-          "affected_symbols": [
-            "QQQ"
-          ],
-          "alert_level": "WARNING",
-          "alert_score": 57,
+          "alert_score": 58,
           "alert_type": "Bounce Setup Alert",
           "confidence": "medium",
           "conflicting_evidence": [
@@ -2112,25 +2107,25 @@
           "not_trading_advice": "Forecast alert only; not a trade signal, buy/sell instruction, or position recommendation.",
           "related_price_levels": {
             "bounce_target_zone": {
-              "base": 762.77,
-              "conservative": 702.06,
-              "extended": 763.28
+              "base": 750.64,
+              "conservative": 694.14,
+              "extended": 786.16
             },
             "failed_bounce_warning_zone": {
-              "critical_warning": 608.45,
+              "critical_warning": 619.22,
               "first_warning": 626.53
             },
             "primary_confirmation_level": {
               "confidence": "medium",
-              "distance_pct": 0.0059,
+              "distance_pct": 0.0055,
               "meaning": "若价格突破或收在该价位上方，说明主路径正在兑现；这不是操作建议。",
-              "price": 681.9,
+              "price": 681.69,
               "source": "primary_path_5d + recent_5d_high + realized_volatility_band",
               "source_type": "simulated_path"
             },
             "primary_invalidation_level": {
               "confidence": "medium",
-              "distance_pct": -0.0758,
+              "distance_pct": -0.0759,
               "meaning": "若价格跌破或收在该价位下方，主路径可信度下降，风险路径权重上升。",
               "price": 626.53,
               "source": "recent_10d_low + lower_confidence_band_3d + realized_volatility_band",
@@ -2138,17 +2133,17 @@
             },
             "risk_scenario_activation_level": {
               "confidence": "medium",
-              "distance_pct": -0.1024,
+              "distance_pct": -0.0867,
               "meaning": "若价格跌破该价位，失败反抽 / 下跌延续路径开始接管。",
-              "price": 608.45,
+              "price": 619.22,
               "source": "risk_path_10d + recent_20d_low + lower_confidence_band_20d",
               "source_type": "simulated_path"
             },
             "trend_reversal_confirmation_level": {
               "confidence": "medium",
-              "distance_pct": 0.0003,
+              "distance_pct": 0.0,
               "meaning": "若价格突破该价位，趋势修复概率上升；仍需后续前向验证。",
-              "price": 678.13,
+              "price": 677.99,
               "source": "primary_path_20d + recent_20d_high + 20d_or_50d_moving_average",
               "source_type": "price_structure"
             }
@@ -2172,10 +2167,10 @@
               "source": "options"
             },
             {
-              "detail": "K线/成交量支持反抽确认",
-              "name": "K线/成交量支持反抽确认",
-              "score": 68,
-              "source": "price_volume"
+              "detail": "信用压力未继续恶化",
+              "name": "信用压力未继续恶化",
+              "score": 70,
+              "source": "credit"
             }
           ],
           "validation_status": "not_yet_forward_validated"
@@ -2185,7 +2180,7 @@
             "QQQ"
           ],
           "alert_level": "WARNING",
-          "alert_score": 55,
+          "alert_score": 56,
           "alert_type": "Trend Repair Alert",
           "confidence": "medium",
           "conflicting_evidence": [
@@ -2204,25 +2199,25 @@
           "not_trading_advice": "Forecast alert only; not a trade signal, buy/sell instruction, or position recommendation.",
           "related_price_levels": {
             "bounce_target_zone": {
-              "base": 762.77,
-              "conservative": 702.06,
-              "extended": 763.28
+              "base": 750.64,
+              "conservative": 694.14,
+              "extended": 786.16
             },
             "failed_bounce_warning_zone": {
-              "critical_warning": 608.45,
+              "critical_warning": 619.22,
               "first_warning": 626.53
             },
             "primary_confirmation_level": {
               "confidence": "medium",
-              "distance_pct": 0.0059,
+              "distance_pct": 0.0055,
               "meaning": "若价格突破或收在该价位上方，说明主路径正在兑现；这不是操作建议。",
-              "price": 681.9,
+              "price": 681.69,
               "source": "primary_path_5d + recent_5d_high + realized_volatility_band",
               "source_type": "simulated_path"
             },
             "primary_invalidation_level": {
               "confidence": "medium",
-              "distance_pct": -0.0758,
+              "distance_pct": -0.0759,
               "meaning": "若价格跌破或收在该价位下方，主路径可信度下降，风险路径权重上升。",
               "price": 626.53,
               "source": "recent_10d_low + lower_confidence_band_3d + realized_volatility_band",
@@ -2230,17 +2225,17 @@
             },
             "risk_scenario_activation_level": {
               "confidence": "medium",
-              "distance_pct": -0.1024,
+              "distance_pct": -0.0867,
               "meaning": "若价格跌破该价位，失败反抽 / 下跌延续路径开始接管。",
-              "price": 608.45,
+              "price": 619.22,
               "source": "risk_path_10d + recent_20d_low + lower_confidence_band_20d",
               "source_type": "simulated_path"
             },
             "trend_reversal_confirmation_level": {
               "confidence": "medium",
-              "distance_pct": 0.0003,
+              "distance_pct": 0.0,
               "meaning": "若价格突破该价位，趋势修复概率上升；仍需后续前向验证。",
-              "price": 678.13,
+              "price": 677.99,
               "source": "primary_path_20d + recent_20d_high + 20d_or_50d_moving_average",
               "source_type": "price_structure"
             }
@@ -2264,10 +2259,10 @@
               "source": "flow"
             },
             {
-              "detail": "突破/收复结构确认",
-              "name": "突破/收复结构确认",
-              "score": 68,
-              "source": "price_volume"
+              "detail": "信用稳定支持修复",
+              "name": "信用稳定支持修复",
+              "score": 70,
+              "source": "credit"
             }
           ],
           "validation_status": "not_yet_forward_validated"
@@ -2277,16 +2272,10 @@
             "QQQ"
           ],
           "alert_level": "WATCH",
-          "alert_score": 44,
+          "alert_score": 46,
           "alert_type": "Bottoming Setup Alert",
           "confidence": "low",
           "conflicting_evidence": [
-            {
-              "detail": "信用压力仍高",
-              "name": "信用压力仍高",
-              "score": 57,
-              "source": "credit"
-            },
             {
               "detail": "QQQ 新闻层与当前主路径冲突，但仍需结合 VIX、HYG/LQD 和价格触发位；价格反应尚未充分确认。",
               "name": "新闻仍偏风险",
@@ -2302,25 +2291,25 @@
           "not_trading_advice": "Forecast alert only; not a trade signal, buy/sell instruction, or position recommendation.",
           "related_price_levels": {
             "bounce_target_zone": {
-              "base": 762.77,
-              "conservative": 702.06,
-              "extended": 763.28
+              "base": 750.64,
+              "conservative": 694.14,
+              "extended": 786.16
             },
             "failed_bounce_warning_zone": {
-              "critical_warning": 608.45,
+              "critical_warning": 619.22,
               "first_warning": 626.53
             },
             "primary_confirmation_level": {
               "confidence": "medium",
-              "distance_pct": 0.0059,
+              "distance_pct": 0.0055,
               "meaning": "若价格突破或收在该价位上方，说明主路径正在兑现；这不是操作建议。",
-              "price": 681.9,
+              "price": 681.69,
               "source": "primary_path_5d + recent_5d_high + realized_volatility_band",
               "source_type": "simulated_path"
             },
             "primary_invalidation_level": {
               "confidence": "medium",
-              "distance_pct": -0.0758,
+              "distance_pct": -0.0759,
               "meaning": "若价格跌破或收在该价位下方，主路径可信度下降，风险路径权重上升。",
               "price": 626.53,
               "source": "recent_10d_low + lower_confidence_band_3d + realized_volatility_band",
@@ -2328,17 +2317,17 @@
             },
             "risk_scenario_activation_level": {
               "confidence": "medium",
-              "distance_pct": -0.1024,
+              "distance_pct": -0.0867,
               "meaning": "若价格跌破该价位，失败反抽 / 下跌延续路径开始接管。",
-              "price": 608.45,
+              "price": 619.22,
               "source": "risk_path_10d + recent_20d_low + lower_confidence_band_20d",
               "source_type": "simulated_path"
             },
             "trend_reversal_confirmation_level": {
               "confidence": "medium",
-              "distance_pct": 0.0003,
+              "distance_pct": 0.0,
               "meaning": "若价格突破该价位，趋势修复概率上升；仍需后续前向验证。",
-              "price": 678.13,
+              "price": 677.99,
               "source": "primary_path_20d + recent_20d_high + 20d_or_50d_moving_average",
               "source_type": "price_structure"
             }
@@ -2356,6 +2345,12 @@
               "source": "options"
             },
             {
+              "detail": "信用压力停止恶化",
+              "name": "信用压力停止恶化",
+              "score": 70,
+              "source": "credit"
+            },
+            {
               "detail": "超卖/回撤释放",
               "name": "超卖/回撤释放",
               "score": 53,
@@ -2369,7 +2364,99 @@
             "QQQ"
           ],
           "alert_level": "WATCH",
-          "alert_score": 40,
+          "alert_score": 42,
+          "alert_type": "Risk Expansion Alert",
+          "confidence": "low",
+          "conflicting_evidence": [
+            {
+              "detail": "信用仍稳定",
+              "name": "信用仍稳定",
+              "score": 70,
+              "source": "credit"
+            }
+          ],
+          "invalidation_conditions": [
+            "VIX 回落且信用稳定",
+            "市场宽度重新改善",
+            "价格重新站回主路径确认价"
+          ],
+          "not_trading_advice": "Forecast alert only; not a trade signal, buy/sell instruction, or position recommendation.",
+          "related_price_levels": {
+            "bounce_target_zone": {
+              "base": 750.64,
+              "conservative": 694.14,
+              "extended": 786.16
+            },
+            "failed_bounce_warning_zone": {
+              "critical_warning": 619.22,
+              "first_warning": 626.53
+            },
+            "primary_confirmation_level": {
+              "confidence": "medium",
+              "distance_pct": 0.0055,
+              "meaning": "若价格突破或收在该价位上方，说明主路径正在兑现；这不是操作建议。",
+              "price": 681.69,
+              "source": "primary_path_5d + recent_5d_high + realized_volatility_band",
+              "source_type": "simulated_path"
+            },
+            "primary_invalidation_level": {
+              "confidence": "medium",
+              "distance_pct": -0.0759,
+              "meaning": "若价格跌破或收在该价位下方，主路径可信度下降，风险路径权重上升。",
+              "price": 626.53,
+              "source": "recent_10d_low + lower_confidence_band_3d + realized_volatility_band",
+              "source_type": "price_structure"
+            },
+            "risk_scenario_activation_level": {
+              "confidence": "medium",
+              "distance_pct": -0.0867,
+              "meaning": "若价格跌破该价位，失败反抽 / 下跌延续路径开始接管。",
+              "price": 619.22,
+              "source": "risk_path_10d + recent_20d_low + lower_confidence_band_20d",
+              "source_type": "simulated_path"
+            },
+            "trend_reversal_confirmation_level": {
+              "confidence": "medium",
+              "distance_pct": 0.0,
+              "meaning": "若价格突破该价位，趋势修复概率上升；仍需后续前向验证。",
+              "price": 677.99,
+              "source": "primary_path_20d + recent_20d_high + 20d_or_50d_moving_average",
+              "source_type": "price_structure"
+            }
+          },
+          "required_confirmation": [
+            "VIX/VVIX/SKEW 继续上升",
+            "HYG/LQD 明显转弱",
+            "QQQ 跌破近期低点或风险路径接管价"
+          ],
+          "supporting_evidence": [
+            {
+              "detail": "市场宽度恶化或冲突",
+              "name": "市场宽度恶化或冲突",
+              "score": 69,
+              "source": "breadth"
+            },
+            {
+              "detail": "下跌延续概率升高",
+              "name": "下跌延续概率升高",
+              "score": 61,
+              "source": "downside_predictor"
+            },
+            {
+              "detail": "QQQ 新闻层与当前主路径冲突，但仍需结合 VIX、HYG/LQD 和价格触发位；价格反应尚未充分确认。",
+              "name": "新闻事件偏风险路径",
+              "score": 60,
+              "source": "news"
+            }
+          ],
+          "validation_status": "not_yet_forward_validated"
+        },
+        {
+          "affected_symbols": [
+            "QQQ"
+          ],
+          "alert_level": "WATCH",
+          "alert_score": 41,
           "alert_type": "Failed Bounce Alert",
           "confidence": "low",
           "conflicting_evidence": [
@@ -2388,25 +2475,25 @@
           "not_trading_advice": "Forecast alert only; not a trade signal, buy/sell instruction, or position recommendation.",
           "related_price_levels": {
             "bounce_target_zone": {
-              "base": 762.77,
-              "conservative": 702.06,
-              "extended": 763.28
+              "base": 750.64,
+              "conservative": 694.14,
+              "extended": 786.16
             },
             "failed_bounce_warning_zone": {
-              "critical_warning": 608.45,
+              "critical_warning": 619.22,
               "first_warning": 626.53
             },
             "primary_confirmation_level": {
               "confidence": "medium",
-              "distance_pct": 0.0059,
+              "distance_pct": 0.0055,
               "meaning": "若价格突破或收在该价位上方，说明主路径正在兑现；这不是操作建议。",
-              "price": 681.9,
+              "price": 681.69,
               "source": "primary_path_5d + recent_5d_high + realized_volatility_band",
               "source_type": "simulated_path"
             },
             "primary_invalidation_level": {
               "confidence": "medium",
-              "distance_pct": -0.0758,
+              "distance_pct": -0.0759,
               "meaning": "若价格跌破或收在该价位下方，主路径可信度下降，风险路径权重上升。",
               "price": 626.53,
               "source": "recent_10d_low + lower_confidence_band_3d + realized_volatility_band",
@@ -2414,17 +2501,17 @@
             },
             "risk_scenario_activation_level": {
               "confidence": "medium",
-              "distance_pct": -0.1024,
+              "distance_pct": -0.0867,
               "meaning": "若价格跌破该价位，失败反抽 / 下跌延续路径开始接管。",
-              "price": 608.45,
+              "price": 619.22,
               "source": "risk_path_10d + recent_20d_low + lower_confidence_band_20d",
               "source_type": "simulated_path"
             },
             "trend_reversal_confirmation_level": {
               "confidence": "medium",
-              "distance_pct": 0.0003,
+              "distance_pct": 0.0,
               "meaning": "若价格突破该价位，趋势修复概率上升；仍需后续前向验证。",
-              "price": 678.13,
+              "price": 677.99,
               "source": "primary_path_20d + recent_20d_high + 20d_or_50d_moving_average",
               "source_type": "price_structure"
             }
@@ -2444,7 +2531,7 @@
             {
               "detail": "下跌延续/失败反抽风险偏高",
               "name": "下跌延续/失败反抽风险偏高",
-              "score": 58,
+              "score": 61,
               "source": "downside_predictor"
             },
             {
@@ -2462,37 +2549,44 @@
           "QQQ"
         ],
         "alert_level": "WARNING",
-        "alert_score": 66,
-        "alert_type": "Risk Expansion Alert",
+        "alert_score": 58,
+        "alert_type": "Bounce Setup Alert",
         "confidence": "medium",
-        "conflicting_evidence": [],
+        "conflicting_evidence": [
+          {
+            "detail": "宽度冲突削弱反抽",
+            "name": "宽度冲突削弱反抽",
+            "score": 69,
+            "source": "breadth"
+          }
+        ],
         "invalidation_conditions": [
-          "VIX 回落且信用稳定",
-          "市场宽度重新改善",
-          "价格重新站回主路径确认价"
+          "跌破主路径失效价",
+          "VIX 重新上升",
+          "宽度确认转弱"
         ],
         "not_trading_advice": "Forecast alert only; not a trade signal, buy/sell instruction, or position recommendation.",
         "related_price_levels": {
           "bounce_target_zone": {
-            "base": 762.77,
-            "conservative": 702.06,
-            "extended": 763.28
+            "base": 750.64,
+            "conservative": 694.14,
+            "extended": 786.16
           },
           "failed_bounce_warning_zone": {
-            "critical_warning": 608.45,
+            "critical_warning": 619.22,
             "first_warning": 626.53
           },
           "primary_confirmation_level": {
             "confidence": "medium",
-            "distance_pct": 0.0059,
+            "distance_pct": 0.0055,
             "meaning": "若价格突破或收在该价位上方，说明主路径正在兑现；这不是操作建议。",
-            "price": 681.9,
+            "price": 681.69,
             "source": "primary_path_5d + recent_5d_high + realized_volatility_band",
             "source_type": "simulated_path"
           },
           "primary_invalidation_level": {
             "confidence": "medium",
-            "distance_pct": -0.0758,
+            "distance_pct": -0.0759,
             "meaning": "若价格跌破或收在该价位下方，主路径可信度下降，风险路径权重上升。",
             "price": 626.53,
             "source": "recent_10d_low + lower_confidence_band_3d + realized_volatility_band",
@@ -2500,49 +2594,43 @@
           },
           "risk_scenario_activation_level": {
             "confidence": "medium",
-            "distance_pct": -0.1024,
+            "distance_pct": -0.0867,
             "meaning": "若价格跌破该价位，失败反抽 / 下跌延续路径开始接管。",
-            "price": 608.45,
+            "price": 619.22,
             "source": "risk_path_10d + recent_20d_low + lower_confidence_band_20d",
             "source_type": "simulated_path"
           },
           "trend_reversal_confirmation_level": {
             "confidence": "medium",
-            "distance_pct": 0.0003,
+            "distance_pct": 0.0,
             "meaning": "若价格突破该价位，趋势修复概率上升；仍需后续前向验证。",
-            "price": 678.13,
+            "price": 677.99,
             "source": "primary_path_20d + recent_20d_high + 20d_or_50d_moving_average",
             "source_type": "price_structure"
           }
         },
         "required_confirmation": [
-          "VIX/VVIX/SKEW 继续上升",
-          "HYG/LQD 明显转弱",
-          "QQQ 跌破近期低点或风险路径接管价"
+          "价格站上主路径确认价",
+          "成交量放大且收盘靠近高位",
+          "VIX 继续回落，HYG/LQD 保持稳定"
         ],
         "supporting_evidence": [
           {
-            "detail": "市场宽度恶化或冲突",
-            "name": "市场宽度恶化或冲突",
-            "score": 69,
-            "source": "breadth"
+            "detail": "risk-on flow proxy 改善",
+            "name": "risk-on flow proxy 改善",
+            "score": 100,
+            "source": "flow"
           },
           {
-            "detail": "QQQ 新闻层与当前主路径冲突，但仍需结合 VIX、HYG/LQD 和价格触发位；价格反应尚未充分确认。",
-            "name": "新闻事件偏风险路径",
-            "score": 60,
-            "source": "news"
+            "detail": "VIX/波动率结构显示恐慌释放",
+            "name": "VIX/波动率结构显示恐慌释放",
+            "score": 78,
+            "source": "options"
           },
           {
-            "detail": "下跌延续概率升高",
-            "name": "下跌延续概率升高",
-            "score": 58,
-            "source": "downside_predictor"
-          },
-          {
-            "detail": "信用压力升高",
-            "name": "信用压力升高",
-            "score": 57,
+            "detail": "信用压力未继续恶化",
+            "name": "信用压力未继续恶化",
+            "score": 70,
             "source": "credit"
           }
         ],
@@ -2550,14 +2638,14 @@
       },
       "symbol": "QQQ",
       "top_invalidation_conditions": [
-        "VIX 回落且信用稳定",
-        "市场宽度重新改善",
-        "价格重新站回主路径确认价"
+        "跌破主路径失效价",
+        "VIX 重新上升",
+        "宽度确认转弱"
       ],
       "top_required_confirmation": [
-        "VIX/VVIX/SKEW 继续上升",
-        "HYG/LQD 明显转弱",
-        "QQQ 跌破近期低点或风险路径接管价"
+        "价格站上主路径确认价",
+        "成交量放大且收盘靠近高位",
+        "VIX 继续回落，HYG/LQD 保持稳定"
       ],
       "version": "market_alert_engine_v1"
     },
@@ -2568,111 +2656,7 @@
             "SPY"
           ],
           "alert_level": "WARNING",
-          "alert_score": 63,
-          "alert_type": "Bounce Setup Alert",
-          "confidence": "medium",
-          "conflicting_evidence": [
-            {
-              "detail": "宽度冲突削弱反抽",
-              "name": "宽度冲突削弱反抽",
-              "score": 52,
-              "source": "breadth"
-            }
-          ],
-          "invalidation_conditions": [
-            "跌破主路径失效价",
-            "VIX 重新上升",
-            "宽度确认转弱"
-          ],
-          "not_trading_advice": "Forecast alert only; not a trade signal, buy/sell instruction, or position recommendation.",
-          "related_price_levels": {
-            "bounce_target_zone": {
-              "base": 767.87,
-              "conservative": 727.39,
-              "extended": 795.14
-            },
-            "failed_bounce_warning_zone": {
-              "critical_warning": 688.57,
-              "first_warning": 688.57
-            },
-            "primary_confirmation_level": {
-              "confidence": "medium",
-              "distance_pct": 0.0037,
-              "meaning": "若价格突破或收在该价位上方，说明主路径正在兑现；这不是操作建议。",
-              "price": 730.11,
-              "source": "primary_path_5d + recent_5d_high + realized_volatility_band",
-              "source_type": "simulated_path"
-            },
-            "primary_invalidation_level": {
-              "confidence": "medium",
-              "distance_pct": -0.0534,
-              "meaning": "若价格跌破或收在该价位下方，主路径可信度下降，风险路径权重上升。",
-              "price": 688.57,
-              "source": "recent_10d_low + lower_confidence_band_3d + realized_volatility_band",
-              "source_type": "price_structure"
-            },
-            "risk_scenario_activation_level": {
-              "confidence": "medium",
-              "distance_pct": -0.0534,
-              "meaning": "若价格跌破该价位，失败反抽 / 下跌延续路径开始接管。",
-              "price": 688.57,
-              "source": "risk_path_10d + recent_20d_low + lower_confidence_band_20d",
-              "source_type": "simulated_path"
-            },
-            "trend_reversal_confirmation_level": {
-              "confidence": "medium",
-              "distance_pct": 0.0557,
-              "meaning": "若价格突破该价位，趋势修复概率上升；仍需后续前向验证。",
-              "price": 767.87,
-              "source": "primary_path_20d + recent_20d_high + 20d_or_50d_moving_average",
-              "source_type": "price_structure"
-            }
-          },
-          "required_confirmation": [
-            "价格站上主路径确认价",
-            "成交量放大且收盘靠近高位",
-            "VIX 继续回落，HYG/LQD 保持稳定"
-          ],
-          "supporting_evidence": [
-            {
-              "detail": "risk-on flow proxy 改善",
-              "name": "risk-on flow proxy 改善",
-              "score": 100,
-              "source": "flow"
-            },
-            {
-              "detail": "宽度改善支持反抽",
-              "name": "宽度改善支持反抽",
-              "score": 94,
-              "source": "breadth"
-            },
-            {
-              "detail": "VIX/波动率结构显示恐慌释放",
-              "name": "VIX/波动率结构显示恐慌释放",
-              "score": 78,
-              "source": "options"
-            },
-            {
-              "detail": "K线/成交量支持反抽确认",
-              "name": "K线/成交量支持反抽确认",
-              "score": 62,
-              "source": "price_volume"
-            },
-            {
-              "detail": "反抽概率偏高",
-              "name": "反抽概率偏高",
-              "score": 59,
-              "source": "bounce_probability"
-            }
-          ],
-          "validation_status": "not_yet_forward_validated"
-        },
-        {
-          "affected_symbols": [
-            "SPY"
-          ],
-          "alert_level": "WARNING",
-          "alert_score": 63,
+          "alert_score": 64,
           "alert_type": "Trend Repair Alert",
           "confidence": "medium",
           "conflicting_evidence": [
@@ -2691,25 +2675,25 @@
           "not_trading_advice": "Forecast alert only; not a trade signal, buy/sell instruction, or position recommendation.",
           "related_price_levels": {
             "bounce_target_zone": {
-              "base": 767.87,
-              "conservative": 727.39,
-              "extended": 795.14
+              "base": 770.01,
+              "conservative": 735.83,
+              "extended": 797.56
             },
             "failed_bounce_warning_zone": {
-              "critical_warning": 688.57,
+              "critical_warning": 673.17,
               "first_warning": 688.57
             },
             "primary_confirmation_level": {
-              "confidence": "medium",
-              "distance_pct": 0.0037,
+              "confidence": "medium_high",
+              "distance_pct": 0.0059,
               "meaning": "若价格突破或收在该价位上方，说明主路径正在兑现；这不是操作建议。",
-              "price": 730.11,
-              "source": "primary_path_5d + recent_5d_high + realized_volatility_band",
-              "source_type": "simulated_path"
+              "price": 735.83,
+              "source": "confluence",
+              "source_type": "confluence"
             },
             "primary_invalidation_level": {
               "confidence": "medium",
-              "distance_pct": -0.0534,
+              "distance_pct": -0.0588,
               "meaning": "若价格跌破或收在该价位下方，主路径可信度下降，风险路径权重上升。",
               "price": 688.57,
               "source": "recent_10d_low + lower_confidence_band_3d + realized_volatility_band",
@@ -2717,17 +2701,17 @@
             },
             "risk_scenario_activation_level": {
               "confidence": "medium",
-              "distance_pct": -0.0534,
+              "distance_pct": -0.0798,
               "meaning": "若价格跌破该价位，失败反抽 / 下跌延续路径开始接管。",
-              "price": 688.57,
+              "price": 673.17,
               "source": "risk_path_10d + recent_20d_low + lower_confidence_band_20d",
               "source_type": "simulated_path"
             },
             "trend_reversal_confirmation_level": {
               "confidence": "medium",
-              "distance_pct": 0.0557,
+              "distance_pct": 0.0526,
               "meaning": "若价格突破该价位，趋势修复概率上升；仍需后续前向验证。",
-              "price": 767.87,
+              "price": 770.01,
               "source": "primary_path_20d + recent_20d_high + 20d_or_50d_moving_average",
               "source_type": "price_structure"
             }
@@ -2757,10 +2741,120 @@
               "source": "breadth"
             },
             {
-              "detail": "突破/收复结构确认",
-              "name": "突破/收复结构确认",
-              "score": 62,
+              "detail": "信用稳定支持修复",
+              "name": "信用稳定支持修复",
+              "score": 70,
+              "source": "credit"
+            }
+          ],
+          "validation_status": "not_yet_forward_validated"
+        },
+        {
+          "affected_symbols": [
+            "SPY"
+          ],
+          "alert_level": "WARNING",
+          "alert_score": 62,
+          "alert_type": "Bounce Setup Alert",
+          "confidence": "medium",
+          "conflicting_evidence": [
+            {
+              "detail": "宽度冲突削弱反抽",
+              "name": "宽度冲突削弱反抽",
+              "score": 52,
+              "source": "breadth"
+            }
+          ],
+          "invalidation_conditions": [
+            "跌破主路径失效价",
+            "VIX 重新上升",
+            "宽度确认转弱"
+          ],
+          "not_trading_advice": "Forecast alert only; not a trade signal, buy/sell instruction, or position recommendation.",
+          "related_price_levels": {
+            "bounce_target_zone": {
+              "base": 770.01,
+              "conservative": 735.83,
+              "extended": 797.56
+            },
+            "failed_bounce_warning_zone": {
+              "critical_warning": 673.17,
+              "first_warning": 688.57
+            },
+            "primary_confirmation_level": {
+              "confidence": "medium_high",
+              "distance_pct": 0.0059,
+              "meaning": "若价格突破或收在该价位上方，说明主路径正在兑现；这不是操作建议。",
+              "price": 735.83,
+              "source": "confluence",
+              "source_type": "confluence"
+            },
+            "primary_invalidation_level": {
+              "confidence": "medium",
+              "distance_pct": -0.0588,
+              "meaning": "若价格跌破或收在该价位下方，主路径可信度下降，风险路径权重上升。",
+              "price": 688.57,
+              "source": "recent_10d_low + lower_confidence_band_3d + realized_volatility_band",
+              "source_type": "price_structure"
+            },
+            "risk_scenario_activation_level": {
+              "confidence": "medium",
+              "distance_pct": -0.0798,
+              "meaning": "若价格跌破该价位，失败反抽 / 下跌延续路径开始接管。",
+              "price": 673.17,
+              "source": "risk_path_10d + recent_20d_low + lower_confidence_band_20d",
+              "source_type": "simulated_path"
+            },
+            "trend_reversal_confirmation_level": {
+              "confidence": "medium",
+              "distance_pct": 0.0526,
+              "meaning": "若价格突破该价位，趋势修复概率上升；仍需后续前向验证。",
+              "price": 770.01,
+              "source": "primary_path_20d + recent_20d_high + 20d_or_50d_moving_average",
+              "source_type": "price_structure"
+            }
+          },
+          "required_confirmation": [
+            "价格站上主路径确认价",
+            "成交量放大且收盘靠近高位",
+            "VIX 继续回落，HYG/LQD 保持稳定"
+          ],
+          "supporting_evidence": [
+            {
+              "detail": "risk-on flow proxy 改善",
+              "name": "risk-on flow proxy 改善",
+              "score": 100,
+              "source": "flow"
+            },
+            {
+              "detail": "宽度改善支持反抽",
+              "name": "宽度改善支持反抽",
+              "score": 94,
+              "source": "breadth"
+            },
+            {
+              "detail": "VIX/波动率结构显示恐慌释放",
+              "name": "VIX/波动率结构显示恐慌释放",
+              "score": 78,
+              "source": "options"
+            },
+            {
+              "detail": "信用压力未继续恶化",
+              "name": "信用压力未继续恶化",
+              "score": 70,
+              "source": "credit"
+            },
+            {
+              "detail": "K线/成交量支持反抽确认",
+              "name": "K线/成交量支持反抽确认",
+              "score": 60,
               "source": "price_volume"
+            },
+            {
+              "detail": "反抽概率偏高",
+              "name": "反抽概率偏高",
+              "score": 59,
+              "source": "bounce_probability"
             }
           ],
           "validation_status": "not_yet_forward_validated"
@@ -2770,16 +2864,10 @@
             "SPY"
           ],
           "alert_level": "WATCH",
-          "alert_score": 50,
+          "alert_score": 48,
           "alert_type": "Bottoming Setup Alert",
-          "confidence": "medium",
+          "confidence": "low",
           "conflicting_evidence": [
-            {
-              "detail": "信用压力仍高",
-              "name": "信用压力仍高",
-              "score": 57,
-              "source": "credit"
-            },
             {
               "detail": "SPY 新闻层与当前主路径冲突，但仍需结合 VIX、HYG/LQD 和价格触发位；价格反应尚未充分确认。",
               "name": "新闻仍偏风险",
@@ -2795,25 +2883,25 @@
           "not_trading_advice": "Forecast alert only; not a trade signal, buy/sell instruction, or position recommendation.",
           "related_price_levels": {
             "bounce_target_zone": {
-              "base": 767.87,
-              "conservative": 727.39,
-              "extended": 795.14
+              "base": 770.01,
+              "conservative": 735.83,
+              "extended": 797.56
             },
             "failed_bounce_warning_zone": {
-              "critical_warning": 688.57,
+              "critical_warning": 673.17,
               "first_warning": 688.57
             },
             "primary_confirmation_level": {
-              "confidence": "medium",
-              "distance_pct": 0.0037,
+              "confidence": "medium_high",
+              "distance_pct": 0.0059,
               "meaning": "若价格突破或收在该价位上方，说明主路径正在兑现；这不是操作建议。",
-              "price": 730.11,
-              "source": "primary_path_5d + recent_5d_high + realized_volatility_band",
-              "source_type": "simulated_path"
+              "price": 735.83,
+              "source": "confluence",
+              "source_type": "confluence"
             },
             "primary_invalidation_level": {
               "confidence": "medium",
-              "distance_pct": -0.0534,
+              "distance_pct": -0.0588,
               "meaning": "若价格跌破或收在该价位下方，主路径可信度下降，风险路径权重上升。",
               "price": 688.57,
               "source": "recent_10d_low + lower_confidence_band_3d + realized_volatility_band",
@@ -2821,17 +2909,17 @@
             },
             "risk_scenario_activation_level": {
               "confidence": "medium",
-              "distance_pct": -0.0534,
+              "distance_pct": -0.0798,
               "meaning": "若价格跌破该价位，失败反抽 / 下跌延续路径开始接管。",
-              "price": 688.57,
+              "price": 673.17,
               "source": "risk_path_10d + recent_20d_low + lower_confidence_band_20d",
               "source_type": "simulated_path"
             },
             "trend_reversal_confirmation_level": {
               "confidence": "medium",
-              "distance_pct": 0.0557,
+              "distance_pct": 0.0526,
               "meaning": "若价格突破该价位，趋势修复概率上升；仍需后续前向验证。",
-              "price": 767.87,
+              "price": 770.01,
               "source": "primary_path_20d + recent_20d_high + 20d_or_50d_moving_average",
               "source_type": "price_structure"
             }
@@ -2855,9 +2943,21 @@
               "source": "options"
             },
             {
+              "detail": "信用压力停止恶化",
+              "name": "信用压力停止恶化",
+              "score": 70,
+              "source": "credit"
+            },
+            {
+              "detail": "反转K线/长下影",
+              "name": "反转K线/长下影",
+              "score": 60,
+              "source": "price_volume"
+            },
+            {
               "detail": "超卖/回撤释放",
               "name": "超卖/回撤释放",
-              "score": 38,
+              "score": 37,
               "source": "price"
             }
           ],
@@ -2867,8 +2967,106 @@
           "affected_symbols": [
             "SPY"
           ],
-          "alert_level": "NO_ALERT",
-          "alert_score": 33,
+          "alert_level": "WATCH",
+          "alert_score": 37,
+          "alert_type": "Risk Expansion Alert",
+          "confidence": "low",
+          "conflicting_evidence": [
+            {
+              "detail": "宽度仍有确认",
+              "name": "宽度仍有确认",
+              "score": 94,
+              "source": "breadth"
+            },
+            {
+              "detail": "信用仍稳定",
+              "name": "信用仍稳定",
+              "score": 70,
+              "source": "credit"
+            }
+          ],
+          "invalidation_conditions": [
+            "VIX 回落且信用稳定",
+            "市场宽度重新改善",
+            "价格重新站回主路径确认价"
+          ],
+          "not_trading_advice": "Forecast alert only; not a trade signal, buy/sell instruction, or position recommendation.",
+          "related_price_levels": {
+            "bounce_target_zone": {
+              "base": 770.01,
+              "conservative": 735.83,
+              "extended": 797.56
+            },
+            "failed_bounce_warning_zone": {
+              "critical_warning": 673.17,
+              "first_warning": 688.57
+            },
+            "primary_confirmation_level": {
+              "confidence": "medium_high",
+              "distance_pct": 0.0059,
+              "meaning": "若价格突破或收在该价位上方，说明主路径正在兑现；这不是操作建议。",
+              "price": 735.83,
+              "source": "confluence",
+              "source_type": "confluence"
+            },
+            "primary_invalidation_level": {
+              "confidence": "medium",
+              "distance_pct": -0.0588,
+              "meaning": "若价格跌破或收在该价位下方，主路径可信度下降，风险路径权重上升。",
+              "price": 688.57,
+              "source": "recent_10d_low + lower_confidence_band_3d + realized_volatility_band",
+              "source_type": "price_structure"
+            },
+            "risk_scenario_activation_level": {
+              "confidence": "medium",
+              "distance_pct": -0.0798,
+              "meaning": "若价格跌破该价位，失败反抽 / 下跌延续路径开始接管。",
+              "price": 673.17,
+              "source": "risk_path_10d + recent_20d_low + lower_confidence_band_20d",
+              "source_type": "simulated_path"
+            },
+            "trend_reversal_confirmation_level": {
+              "confidence": "medium",
+              "distance_pct": 0.0526,
+              "meaning": "若价格突破该价位，趋势修复概率上升；仍需后续前向验证。",
+              "price": 770.01,
+              "source": "primary_path_20d + recent_20d_high + 20d_or_50d_moving_average",
+              "source_type": "price_structure"
+            }
+          },
+          "required_confirmation": [
+            "VIX/VVIX/SKEW 继续上升",
+            "HYG/LQD 明显转弱",
+            "SPY 跌破近期低点或风险路径接管价"
+          ],
+          "supporting_evidence": [
+            {
+              "detail": "下跌延续概率升高",
+              "name": "下跌延续概率升高",
+              "score": 66,
+              "source": "downside_predictor"
+            },
+            {
+              "detail": "SPY 新闻层与当前主路径冲突，但仍需结合 VIX、HYG/LQD 和价格触发位；价格反应尚未充分确认。",
+              "name": "新闻事件偏风险路径",
+              "score": 60,
+              "source": "news"
+            },
+            {
+              "detail": "市场宽度恶化或冲突",
+              "name": "市场宽度恶化或冲突",
+              "score": 52,
+              "source": "breadth"
+            }
+          ],
+          "validation_status": "not_yet_forward_validated"
+        },
+        {
+          "affected_symbols": [
+            "SPY"
+          ],
+          "alert_level": "WATCH",
+          "alert_score": 36,
           "alert_type": "Failed Bounce Alert",
           "confidence": "low",
           "conflicting_evidence": [
@@ -2893,25 +3091,25 @@
           "not_trading_advice": "Forecast alert only; not a trade signal, buy/sell instruction, or position recommendation.",
           "related_price_levels": {
             "bounce_target_zone": {
-              "base": 767.87,
-              "conservative": 727.39,
-              "extended": 795.14
+              "base": 770.01,
+              "conservative": 735.83,
+              "extended": 797.56
             },
             "failed_bounce_warning_zone": {
-              "critical_warning": 688.57,
+              "critical_warning": 673.17,
               "first_warning": 688.57
             },
             "primary_confirmation_level": {
-              "confidence": "medium",
-              "distance_pct": 0.0037,
+              "confidence": "medium_high",
+              "distance_pct": 0.0059,
               "meaning": "若价格突破或收在该价位上方，说明主路径正在兑现；这不是操作建议。",
-              "price": 730.11,
-              "source": "primary_path_5d + recent_5d_high + realized_volatility_band",
-              "source_type": "simulated_path"
+              "price": 735.83,
+              "source": "confluence",
+              "source_type": "confluence"
             },
             "primary_invalidation_level": {
               "confidence": "medium",
-              "distance_pct": -0.0534,
+              "distance_pct": -0.0588,
               "meaning": "若价格跌破或收在该价位下方，主路径可信度下降，风险路径权重上升。",
               "price": 688.57,
               "source": "recent_10d_low + lower_confidence_band_3d + realized_volatility_band",
@@ -2919,17 +3117,17 @@
             },
             "risk_scenario_activation_level": {
               "confidence": "medium",
-              "distance_pct": -0.0534,
+              "distance_pct": -0.0798,
               "meaning": "若价格跌破该价位，失败反抽 / 下跌延续路径开始接管。",
-              "price": 688.57,
+              "price": 673.17,
               "source": "risk_path_10d + recent_20d_low + lower_confidence_band_20d",
               "source_type": "simulated_path"
             },
             "trend_reversal_confirmation_level": {
               "confidence": "medium",
-              "distance_pct": 0.0557,
+              "distance_pct": 0.0526,
               "meaning": "若价格突破该价位，趋势修复概率上升；仍需后续前向验证。",
-              "price": 767.87,
+              "price": 770.01,
               "source": "primary_path_20d + recent_20d_high + 20d_or_50d_moving_average",
               "source_type": "price_structure"
             }
@@ -2941,6 +3139,12 @@
           ],
           "supporting_evidence": [
             {
+              "detail": "下跌延续/失败反抽风险偏高",
+              "name": "下跌延续/失败反抽风险偏高",
+              "score": 66,
+              "source": "downside_predictor"
+            },
+            {
               "detail": "SPY 新闻层与当前主路径冲突，但仍需结合 VIX、HYG/LQD 和价格触发位；价格反应尚未充分确认。",
               "name": "新闻事件削弱主路径",
               "score": 55,
@@ -2949,104 +3153,6 @@
             {
               "detail": "反抽缺少内部参与确认",
               "name": "反抽缺少内部参与确认",
-              "score": 52,
-              "source": "breadth"
-            },
-            {
-              "detail": "下跌延续/失败反抽风险偏高",
-              "name": "下跌延续/失败反抽风险偏高",
-              "score": 47,
-              "source": "downside_predictor"
-            }
-          ],
-          "validation_status": "not_yet_forward_validated"
-        },
-        {
-          "affected_symbols": [
-            "SPY"
-          ],
-          "alert_level": "NO_ALERT",
-          "alert_score": 31,
-          "alert_type": "Risk Expansion Alert",
-          "confidence": "low",
-          "conflicting_evidence": [
-            {
-              "detail": "宽度仍有确认",
-              "name": "宽度仍有确认",
-              "score": 94,
-              "source": "breadth"
-            }
-          ],
-          "invalidation_conditions": [
-            "VIX 回落且信用稳定",
-            "市场宽度重新改善",
-            "价格重新站回主路径确认价"
-          ],
-          "not_trading_advice": "Forecast alert only; not a trade signal, buy/sell instruction, or position recommendation.",
-          "related_price_levels": {
-            "bounce_target_zone": {
-              "base": 767.87,
-              "conservative": 727.39,
-              "extended": 795.14
-            },
-            "failed_bounce_warning_zone": {
-              "critical_warning": 688.57,
-              "first_warning": 688.57
-            },
-            "primary_confirmation_level": {
-              "confidence": "medium",
-              "distance_pct": 0.0037,
-              "meaning": "若价格突破或收在该价位上方，说明主路径正在兑现；这不是操作建议。",
-              "price": 730.11,
-              "source": "primary_path_5d + recent_5d_high + realized_volatility_band",
-              "source_type": "simulated_path"
-            },
-            "primary_invalidation_level": {
-              "confidence": "medium",
-              "distance_pct": -0.0534,
-              "meaning": "若价格跌破或收在该价位下方，主路径可信度下降，风险路径权重上升。",
-              "price": 688.57,
-              "source": "recent_10d_low + lower_confidence_band_3d + realized_volatility_band",
-              "source_type": "price_structure"
-            },
-            "risk_scenario_activation_level": {
-              "confidence": "medium",
-              "distance_pct": -0.0534,
-              "meaning": "若价格跌破该价位，失败反抽 / 下跌延续路径开始接管。",
-              "price": 688.57,
-              "source": "risk_path_10d + recent_20d_low + lower_confidence_band_20d",
-              "source_type": "simulated_path"
-            },
-            "trend_reversal_confirmation_level": {
-              "confidence": "medium",
-              "distance_pct": 0.0557,
-              "meaning": "若价格突破该价位，趋势修复概率上升；仍需后续前向验证。",
-              "price": 767.87,
-              "source": "primary_path_20d + recent_20d_high + 20d_or_50d_moving_average",
-              "source_type": "price_structure"
-            }
-          },
-          "required_confirmation": [
-            "VIX/VVIX/SKEW 继续上升",
-            "HYG/LQD 明显转弱",
-            "SPY 跌破近期低点或风险路径接管价"
-          ],
-          "supporting_evidence": [
-            {
-              "detail": "SPY 新闻层与当前主路径冲突，但仍需结合 VIX、HYG/LQD 和价格触发位；价格反应尚未充分确认。",
-              "name": "新闻事件偏风险路径",
-              "score": 60,
-              "source": "news"
-            },
-            {
-              "detail": "信用压力升高",
-              "name": "信用压力升高",
-              "score": 57,
-              "source": "credit"
-            },
-            {
-              "detail": "市场宽度恶化或冲突",
-              "name": "市场宽度恶化或冲突",
               "score": 52,
               "source": "breadth"
             }
@@ -3059,44 +3165,44 @@
           "SPY"
         ],
         "alert_level": "WARNING",
-        "alert_score": 63,
-        "alert_type": "Bounce Setup Alert",
+        "alert_score": 64,
+        "alert_type": "Trend Repair Alert",
         "confidence": "medium",
         "conflicting_evidence": [
           {
-            "detail": "宽度冲突削弱反抽",
-            "name": "宽度冲突削弱反抽",
+            "detail": "宽度冲突",
+            "name": "宽度冲突",
             "score": 52,
             "source": "breadth"
           }
         ],
         "invalidation_conditions": [
-          "跌破主路径失效价",
-          "VIX 重新上升",
-          "宽度确认转弱"
+          "回落跌破主路径确认价",
+          "宽度和信用确认消失",
+          "VIX 重新上行"
         ],
         "not_trading_advice": "Forecast alert only; not a trade signal, buy/sell instruction, or position recommendation.",
         "related_price_levels": {
           "bounce_target_zone": {
-            "base": 767.87,
-            "conservative": 727.39,
-            "extended": 795.14
+            "base": 770.01,
+            "conservative": 735.83,
+            "extended": 797.56
           },
           "failed_bounce_warning_zone": {
-            "critical_warning": 688.57,
+            "critical_warning": 673.17,
             "first_warning": 688.57
           },
           "primary_confirmation_level": {
-            "confidence": "medium",
-            "distance_pct": 0.0037,
+            "confidence": "medium_high",
+            "distance_pct": 0.0059,
             "meaning": "若价格突破或收在该价位上方，说明主路径正在兑现；这不是操作建议。",
-            "price": 730.11,
-            "source": "primary_path_5d + recent_5d_high + realized_volatility_band",
-            "source_type": "simulated_path"
+            "price": 735.83,
+            "source": "confluence",
+            "source_type": "confluence"
           },
           "primary_invalidation_level": {
             "confidence": "medium",
-            "distance_pct": -0.0534,
+            "distance_pct": -0.0588,
             "meaning": "若价格跌破或收在该价位下方，主路径可信度下降，风险路径权重上升。",
             "price": 688.57,
             "source": "recent_10d_low + lower_confidence_band_3d + realized_volatility_band",
@@ -3104,70 +3210,64 @@
           },
           "risk_scenario_activation_level": {
             "confidence": "medium",
-            "distance_pct": -0.0534,
+            "distance_pct": -0.0798,
             "meaning": "若价格跌破该价位，失败反抽 / 下跌延续路径开始接管。",
-            "price": 688.57,
+            "price": 673.17,
             "source": "risk_path_10d + recent_20d_low + lower_confidence_band_20d",
             "source_type": "simulated_path"
           },
           "trend_reversal_confirmation_level": {
             "confidence": "medium",
-            "distance_pct": 0.0557,
+            "distance_pct": 0.0526,
             "meaning": "若价格突破该价位，趋势修复概率上升；仍需后续前向验证。",
-            "price": 767.87,
+            "price": 770.01,
             "source": "primary_path_20d + recent_20d_high + 20d_or_50d_moving_average",
             "source_type": "price_structure"
           }
         },
         "required_confirmation": [
-          "价格站上主路径确认价",
-          "成交量放大且收盘靠近高位",
-          "VIX 继续回落，HYG/LQD 保持稳定"
+          "价格站上趋势修复确认价",
+          "50d/200d 宽度继续改善",
+          "主路径概率相对次路径继续拉开"
         ],
         "supporting_evidence": [
           {
-            "detail": "risk-on flow proxy 改善",
-            "name": "risk-on flow proxy 改善",
+            "detail": "波动率结构修复",
+            "name": "波动率结构修复",
+            "score": 100,
+            "source": "options"
+          },
+          {
+            "detail": "risk-on rotation 扩散",
+            "name": "risk-on rotation 扩散",
             "score": 100,
             "source": "flow"
           },
           {
-            "detail": "宽度改善支持反抽",
-            "name": "宽度改善支持反抽",
+            "detail": "50d/200d 宽度与内部参与修复",
+            "name": "50d/200d 宽度与内部参与修复",
             "score": 94,
             "source": "breadth"
           },
           {
-            "detail": "VIX/波动率结构显示恐慌释放",
-            "name": "VIX/波动率结构显示恐慌释放",
-            "score": 78,
-            "source": "options"
-          },
-          {
-            "detail": "K线/成交量支持反抽确认",
-            "name": "K线/成交量支持反抽确认",
-            "score": 62,
-            "source": "price_volume"
-          },
-          {
-            "detail": "反抽概率偏高",
-            "name": "反抽概率偏高",
-            "score": 59,
-            "source": "bounce_probability"
+            "detail": "信用稳定支持修复",
+            "name": "信用稳定支持修复",
+            "score": 70,
+            "source": "credit"
           }
         ],
         "validation_status": "not_yet_forward_validated"
       },
       "symbol": "SPY",
       "top_invalidation_conditions": [
-        "跌破主路径失效价",
-        "VIX 重新上升",
-        "宽度确认转弱"
+        "回落跌破主路径确认价",
+        "宽度和信用确认消失",
+        "VIX 重新上行"
       ],
       "top_required_confirmation": [
-        "价格站上主路径确认价",
-        "成交量放大且收盘靠近高位",
-        "VIX 继续回落，HYG/LQD 保持稳定"
+        "价格站上趋势修复确认价",
+        "50d/200d 宽度继续改善",
+        "主路径概率相对次路径继续拉开"
       ],
       "version": "market_alert_engine_v1"
     }

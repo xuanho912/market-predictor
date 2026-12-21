@@ -1,16 +1,16 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-20T17:22:56.554783+00:00`
+- generated_at: `2026-12-21T21:07:32.966270+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `12`
-- event_detection_confidence: `72`
+- major_event_count: `6`
+- event_detection_confidence: `84`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
 - narrative_direction: `supports_risk_expansion`
 - narrative_strength: `100`
 - price_reaction_confirmed: `False`
-- confirmation_score: `50`
+- confirmation_score: `0`
 
 ## Dashboard Note
 
@@ -27,80 +27,48 @@
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: New Ukrainian strikes fully halt transport across Crimean Bridge, Kyiv says - Reuters
+- headline: Oil prices choppy as market assesses Middle East attacks and supply expectations - Reuters
 - source: Reuters
-- published_at: `2026-12-20T14:30:11+00:00`
+- published_at: `2026-12-21T18:46:17+00:00`
 - importance_score: `100`
 - confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says
+- headline: Volkswagen faces potential union warning strikes in new year - Reuters
+- source: Reuters
+- published_at: `2026-12-21T15:54:41+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Amazon strikes AI shopping deal with Instinct, ending ban on outside agents
 - source: CNBC
-- published_at: `2026-12-20T13:26:34+00:00`
+- published_at: `2026-12-21T14:40:52+00:00`
 - importance_score: `100`
 - confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Beware AI toys this holiday season: They could make raising successful kids harder, childhood development experts say
+- headline: Gulf stocks mixed as attacks, US rate hike concerns weigh - Reuters
+- source: Reuters
+- published_at: `2026-12-21T13:25:09+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Rwanda-backed rebels renew push towards strategic city in eastern Congo - Reuters
+- source: Reuters
+- published_at: `2026-12-21T12:18:42+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks
 - source: CNBC
-- published_at: `2026-12-20T13:00:01+00:00`
+- published_at: `2026-12-21T10:55:35+00:00`
 - importance_score: `100`
 - confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Jordan executes three men over deadly church attack - Reuters
-- source: Reuters
-- published_at: `2026-12-20T11:25:26+00:00`
-- importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_easing / risk_on
-
-- headline: Pope welcomes Christmas ceasefires for Ukraine, urges 'just and lasting peace' - Reuters
-- source: Reuters
-- published_at: `2026-12-20T11:39:44+00:00`
-- importance_score: `99`
-- confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Three people survive strike on drug boat in Pacific, US military says - Reuters
-- source: Reuters
-- published_at: `2026-12-20T05:09:23+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Jordan executes perpetrators of deadly church attack, state TV says - Reuters
-- source: Reuters
-- published_at: `2026-12-20T03:06:51+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Australia’s Home Affairs hit by cyber attack on online services - Reuters
-- source: Reuters
-- published_at: `2026-12-20T01:39:44+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: EXCLUSIVE: US Senate will probe how Trump took US to war in Iran, senior lawmaker says - Reuters
-- source: Reuters
-- published_at: `2026-12-19T15:26:28+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Cigarette-smuggling balloons strike parked Ryanair jet in Lithuania - Reuters
-- source: Reuters
-- published_at: `2026-12-19T13:26:20+00:00`
-- importance_score: `100`
-- confidence: `medium`
