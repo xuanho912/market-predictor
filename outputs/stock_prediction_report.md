@@ -1,6 +1,6 @@
 # Stock Prediction Report
 
-Generated at: `2026-12-21T21:07:46.590215+00:00`
+Generated at: `2026-12-22T02:53:30.293658+00:00`
 Model version: `stock_baseline_v1`
 
 This module extends the dashboard to watchlist stocks. It is not a trading system and does not produce execution instructions.
@@ -18,14 +18,14 @@ This module extends the dashboard to watchlist stocks. It is not a trading syste
 
 ### NVDA
 
-- company_name: `NVIDIA Corporation`
+- company_name: `Nvidia Corp`
 - status: `available`
 - current_price: `141.44`
 - market_context: `risk_off_pressure`
 - primary: `stock_downside_continuation` / `24.9%`
 - secondary: `stock_failed_bounce` / `23.7%`
 - risk: `stock_event_risk` / `13.8%`
-- stock_confluence_score: `41.75` / `weak`
+- stock_confluence_score: `41.79` / `weak`
 - stock_alpha_score_v1: `34.5` / `weak_or_no_alpha_edge`
 - 20d_outperformance_probability: `52.8%`
 - 60d_expected_return: `-1.7%`
@@ -54,12 +54,12 @@ This module extends the dashboard to watchlist stocks. It is not a trading syste
 - primary: `stock_failed_bounce` / `24.0%`
 - secondary: `stock_downside_continuation` / `17.3%`
 - risk: `stock_event_risk` / `15.1%`
-- stock_confluence_score: `43.68` / `weak`
+- stock_confluence_score: `43.77` / `weak`
 - stock_alpha_score_v1: `19.5` / `weak_or_no_alpha_edge`
 - 20d_outperformance_probability: `47.2%`
 - 60d_expected_return: `-0.5%`
 - risk_reward_ratio: `0.63`
-- strongest_alert: `Stock Failed Bounce Risk` / `NO_ALERT` / `25.21`
+- strongest_alert: `Stock Failed Bounce Risk` / `NO_ALERT` / `24.96`
 - historical_analog_support: `conflicting` / samples `10`
 - validation_status: `not_yet_validated`
 
@@ -80,15 +80,15 @@ This module extends the dashboard to watchlist stocks. It is not a trading syste
 - status: `available`
 - current_price: `3.01`
 - market_context: `risk_off_pressure`
-- primary: `stock_downside_continuation` / `31.2%`
-- secondary: `stock_failed_bounce` / `18.6%`
+- primary: `stock_downside_continuation` / `31.1%`
+- secondary: `stock_failed_bounce` / `18.7%`
 - risk: `stock_event_risk` / `13.5%`
-- stock_confluence_score: `38.84` / `weak`
+- stock_confluence_score: `39.43` / `weak`
 - stock_alpha_score_v1: `0` / `weak_or_no_alpha_edge`
-- 20d_outperformance_probability: `26.1%`
-- 60d_expected_return: `-4.2%`
+- 20d_outperformance_probability: `26.2%`
+- 60d_expected_return: `-4.0%`
 - risk_reward_ratio: `0.34`
-- strongest_alert: `Stock Breakdown Warning` / `HIGH_CONVICTION` / `76.48`
+- strongest_alert: `Stock Breakdown Warning` / `HIGH_CONVICTION` / `76.25`
 - historical_analog_support: `supportive` / samples `10`
 - validation_status: `not_yet_validated`
 
@@ -98,10 +98,10 @@ This module extends the dashboard to watchlist stocks. It is not a trading syste
 - trend_repair_confirmation_level: `4.03`
 - breakout_level: `4.03`
 - breakdown_level: `2.56`
-- nearest_support: `2.75`
-- nearest_resistance: `3.38`
-- bounce_target_zone: `{"conservative": 3.19, "base": 3.19, "extended": 4.28, "source": "scenario_path + atr + recent_resistance", "meaning": "概率反抽情景参考区间，不是目标价承诺。", "not_trading_instruction": true}`
-- failed_bounce_warning_zone: `{"first_warning": 2.86, "critical_warning": 2.56, "source": "risk_path + atr + recent_support", "meaning": "跌入该区间说明失败反抽风险上升。", "not_trading_instruction": true}`
+- nearest_support: `2.76`
+- nearest_resistance: `3.39`
+- bounce_target_zone: `{"conservative": 3.2, "base": 3.2, "extended": 4.28, "source": "scenario_path + atr + recent_resistance", "meaning": "概率反抽情景参考区间，不是目标价承诺。", "not_trading_instruction": true}`
+- failed_bounce_warning_zone: `{"first_warning": 2.87, "critical_warning": 2.56, "source": "risk_path + atr + recent_support", "meaning": "跌入该区间说明失败反抽风险上升。", "not_trading_instruction": true}`
 
 ### CEG
 
@@ -112,12 +112,12 @@ This module extends the dashboard to watchlist stocks. It is not a trading syste
 - primary: `stock_failed_bounce` / `23.8%`
 - secondary: `stock_trend_repair` / `21.8%`
 - risk: `stock_downside_continuation` / `17.1%`
-- stock_confluence_score: `55.73` / `mixed`
+- stock_confluence_score: `55.82` / `mixed`
 - stock_alpha_score_v1: `54.5` / `weak_or_no_alpha_edge`
 - 20d_outperformance_probability: `69.6%`
 - 60d_expected_return: `-0.3%`
 - risk_reward_ratio: `0.66`
-- strongest_alert: `Relative Strength Alert` / `WATCH` / `41.35`
+- strongest_alert: `Relative Strength Alert` / `WATCH` / `41.39`
 - historical_analog_support: `weak` / samples `10`
 - validation_status: `not_yet_validated`
 

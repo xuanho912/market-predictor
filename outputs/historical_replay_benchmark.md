@@ -1,6 +1,6 @@
 # Historical Replay Benchmark
 
-Generated at: `2026-12-21T21:07:46.252111+00:00`
+Generated at: `2026-12-22T02:53:29.917080+00:00`
 Validation type: `historical_replay`
 Status: `research_evaluation_only_not_forward_validation`
 Sample size: `80`
@@ -94,7 +94,7 @@ Overfit warning: `{'level': 'low', 'reasons': [], 'rule': 'If historical replay 
 - 3d: sample `80`, direction_hit `0.4625`, path_mae `0.017008`, as_primary `40`, as_primary_hit `0.525`, avg `-0.002493`, median `-0.003501`
 - 5d: sample `80`, direction_hit `0.425`, path_mae `0.027412`, as_primary `40`, as_primary_hit `0.5`, avg `-0.006307`, median `-0.005064`
 - 10d: sample `80`, direction_hit `0.375`, path_mae `0.049548`, as_primary `40`, as_primary_hit `0.375`, avg `-0.013432`, median `-0.014268`
-- 20d: sample `80`, direction_hit `0.475`, path_mae `0.078446`, as_primary `40`, as_primary_hit `0.5`, avg `-0.012528`, median `-0.00299`
+- 20d: sample `80`, direction_hit `0.475`, path_mae `0.078445`, as_primary `40`, as_primary_hit `0.5`, avg `-0.012528`, median `-0.00299`
 - 60d: sample `80`, direction_hit `0.575`, path_mae `0.097832`, as_primary `40`, as_primary_hit `0.525`, avg `0.000305`, median `0.008663`
 
 ### failed_bounce_path

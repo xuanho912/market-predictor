@@ -1,10 +1,10 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-21T21:07:32.966270+00:00`
+- generated_at: `2026-12-22T02:53:18.511753+00:00`
 - status: `available`
 - validation_type: `daily`
 - major_event_count: `6`
-- event_detection_confidence: `84`
+- event_detection_confidence: `80`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
 - narrative_direction: `supports_risk_expansion`
@@ -27,9 +27,33 @@
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Oil prices choppy as market assesses Middle East attacks and supply expectations - Reuters
+- headline: Iraq PM says drone hit vehicle after report of US strike targeting Iranians - Reuters
 - source: Reuters
-- published_at: `2026-12-21T18:46:17+00:00`
+- published_at: `2026-12-21T23:37:30+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Congress passes bill to ban prediction market event contracts on terrorism, death, war & military operations
+- source: CNBC
+- published_at: `2026-12-21T21:13:10+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Oil settles higher as Middle East attacks outweigh concerns about oversupply - Reuters
+- source: Reuters
+- published_at: `2026-12-21T20:26:06+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: US House adopts ban on prediction markets for war and terrorism - Reuters
+- source: Reuters
+- published_at: `2026-12-21T20:19:30+00:00`
 - importance_score: `100`
 - confidence: `high`
 
@@ -47,28 +71,4 @@
 - source: CNBC
 - published_at: `2026-12-21T14:40:52+00:00`
 - importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Gulf stocks mixed as attacks, US rate hike concerns weigh - Reuters
-- source: Reuters
-- published_at: `2026-12-21T13:25:09+00:00`
-- importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Rwanda-backed rebels renew push towards strategic city in eastern Congo - Reuters
-- source: Reuters
-- published_at: `2026-12-21T12:18:42+00:00`
-- importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks
-- source: CNBC
-- published_at: `2026-12-21T10:55:35+00:00`
-- importance_score: `100`
-- confidence: `high`
+- confidence: `medium`
