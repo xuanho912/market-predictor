@@ -1,6 +1,6 @@
 # Breadth Data Status
 
-Generated at: 2026-12-22T10:49:48.091378+00:00
+Generated at: 2026-12-22T19:22:46.179874+00:00
 
 Provider available: True
 True breadth available: False
@@ -11,14 +11,14 @@ Stale data: True
 
 ## Market Internal Resonance
 
-- resonance_score: 46.63
+- resonance_score: 53.98
 - resonance_state: surface_only
 - label: index_surface_strength
 - aligned_symbols: none
-- surface_only_symbols: SPY, QQQ, DIA, IWM
-- sector_score: 52.0
-- equal_weight_vs_cap_weight_20d: -0.024976
-- small_cap_vs_large_cap_20d: -0.017619
+- surface_only_symbols: SPY, QQQ, DIA
+- sector_score: 66.0
+- equal_weight_vs_cap_weight_20d: -0.001184
+- small_cap_vs_large_cap_20d: -0.006911
 
 ## Universe Status
 
@@ -38,7 +38,7 @@ Stale data: True
 - new highs/lows 20d: 56 / 12
 - new highs/lows 52w: 8 / 5
 - improvement / deterioration / confirmation / conflict / quality: 100.0 / 68.71 / 94.5 / 52.22 / 100.0
-- internal_resonance: surface_only / score 55.34 / SPY 指数表面强但内部没充分跟上：confirmation 94，conflict 52，RSP/SPY -2.50%，IWM/SPY -1.76%。
+- internal_resonance: surface_only / score 58.34 / SPY 指数表面强但内部没充分跟上：confirmation 94，conflict 52，RSP/SPY -0.12%，IWM/SPY -0.69%。
 
 ### QQQ
 
@@ -56,7 +56,7 @@ Stale data: True
 - new highs/lows 20d: 0 / 0
 - new highs/lows 52w: 0 / 0
 - improvement / deterioration / confirmation / conflict / quality: 8.67 / 70.67 / 9.39 / 69.07 / 4.0
-- internal_resonance: surface_only / score 7.22 / QQQ 指数表面强但内部没充分跟上：confirmation 9，conflict 69，RSP/SPY -2.50%，IWM/SPY -1.76%。
+- internal_resonance: surface_only / score 10.22 / QQQ 指数表面强但内部没充分跟上：confirmation 9，conflict 69，RSP/SPY -0.12%，IWM/SPY -0.69%。
 
 ### DIA
 
@@ -74,13 +74,13 @@ Stale data: True
 - new highs/lows 20d: 3 / 1
 - new highs/lows 52w: 1 / 1
 - improvement / deterioration / confirmation / conflict / quality: 100.0 / 70.66 / 94.35 / 53.7 / 100.0
-- internal_resonance: surface_only / score 53.27 / DIA 指数表面强但内部没充分跟上：confirmation 94，conflict 54，RSP/SPY -2.50%，IWM/SPY -1.76%。
+- internal_resonance: surface_only / score 56.27 / DIA 指数表面强但内部没充分跟上：confirmation 94，conflict 54，RSP/SPY -0.12%，IWM/SPY -0.69%。
 
 ### IWM
 
 - status: proxy
 - source: iwm-spy-relative-strength-proxy
-- latest_date: 2026-12-21
+- latest_date: 2026-12-22
 - true_breadth: False
 - proxy: True
 - constituents used / expected: None / None
@@ -91,8 +91,8 @@ Stale data: True
 - advancers / decliners / A-D ratio: None / None / None
 - new highs/lows 20d: None / None
 - new highs/lows 52w: None / None
-- improvement / deterioration / confirmation / conflict / quality: 45.73 / 46.35 / 50.3 / 43.76 / 64
-- internal_resonance: surface_only / score 31.28 / IWM 指数表面强但内部没充分跟上：confirmation 50，conflict 44，RSP/SPY -2.50%，IWM/SPY -1.76%。
+- improvement / deterioration / confirmation / conflict / quality: 56.4 / 52.68 / 58.3 / 48.51 / 64
+- internal_resonance: weak / score 47.34 / IWM 暂无内部共振：成分股参与度、行业参与或等权/小盘代理不足。
 
 ## Notes
 
