@@ -1,16 +1,16 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-22T03:53:09.732765+00:00`
+- generated_at: `2026-12-22T07:37:47.404327+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `7`
-- event_detection_confidence: `79`
+- major_event_count: `5`
+- event_detection_confidence: `80`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
 - narrative_direction: `supports_risk_expansion`
 - narrative_strength: `100`
 - price_reaction_confirmed: `False`
-- confirmation_score: `0`
+- confirmation_score: `25`
 
 ## Dashboard Note
 
@@ -24,6 +24,14 @@
 - high_importance_event_count: `0`
 
 ## Major Events
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: US approves possible sale to Saudi of ballistic missile warning, satellite communications system - Reuters
+- source: Reuters
+- published_at: `2026-12-22T00:44:11+00:00`
+- importance_score: `100`
+- confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
 
@@ -51,32 +59,8 @@
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Oil settles higher as Middle East attacks outweigh concerns about oversupply - Reuters
-- source: Reuters
-- published_at: `2026-12-21T20:26:06+00:00`
-- importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
 - headline: US House adopts ban on prediction markets for war and terrorism - Reuters
 - source: Reuters
 - published_at: `2026-12-21T20:19:30+00:00`
 - importance_score: `100`
 - confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Volkswagen faces potential union warning strikes in new year - Reuters
-- source: Reuters
-- published_at: `2026-12-21T15:54:41+00:00`
-- importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Amazon strikes AI shopping deal with Instinct, ending ban on outside agents
-- source: CNBC
-- published_at: `2026-12-21T14:40:52+00:00`
-- importance_score: `100`
-- confidence: `medium`
