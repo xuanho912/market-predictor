@@ -1,6 +1,6 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-22T07:37:47.404327+00:00`
+- generated_at: `2026-12-22T10:50:14.175802+00:00`
 - status: `available`
 - validation_type: `daily`
 - major_event_count: `5`
@@ -10,7 +10,7 @@
 - narrative_direction: `supports_risk_expansion`
 - narrative_strength: `100`
 - price_reaction_confirmed: `False`
-- confirmation_score: `25`
+- confirmation_score: `50`
 
 ## Dashboard Note
 
@@ -27,17 +27,17 @@
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: US approves possible sale to Saudi of ballistic missile warning, satellite communications system - Reuters
+- headline: Iraq PM says drone hit vehicle after report of US strike targeting Iranians - Reuters
 - source: Reuters
-- published_at: `2026-12-22T00:44:11+00:00`
+- published_at: `2026-12-22T07:20:54+00:00`
 - importance_score: `100`
 - confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Iraq PM says drone hit vehicle after report of US strike targeting Iranians - Reuters
+- headline: US approves possible sale to Saudi of ballistic missile warning, satellite communications system - Reuters
 - source: Reuters
-- published_at: `2026-12-21T23:37:30+00:00`
+- published_at: `2026-12-22T00:44:11+00:00`
 - importance_score: `100`
 - confidence: `high`
 
@@ -47,7 +47,7 @@
 - source: Reuters
 - published_at: `2026-12-21T21:54:06+00:00`
 - importance_score: `100`
-- confidence: `high`
+- confidence: `medium`
 
 ### geopolitical_risk_escalation / risk_off
 
@@ -55,12 +55,12 @@
 - source: CNBC
 - published_at: `2026-12-21T21:13:10+00:00`
 - importance_score: `100`
-- confidence: `high`
+- confidence: `medium`
 
-### geopolitical_risk_escalation / risk_off
+### growth_negative / risk_off
 
-- headline: US House adopts ban on prediction markets for war and terrorism - Reuters
+- headline: UK economic growth revised down in Q3 as slowdown signs mount - Reuters
 - source: Reuters
-- published_at: `2026-12-21T20:19:30+00:00`
-- importance_score: `100`
+- published_at: `2026-12-22T09:13:51+00:00`
+- importance_score: `85`
 - confidence: `high`
