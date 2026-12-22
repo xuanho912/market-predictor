@@ -6,10 +6,10 @@
     "can_append_forecast_record": true,
     "can_backfill_completed_outcomes": true,
     "current_date": "2026-12-21",
-    "current_time_us_eastern": "2026-12-21T21:53:29.109751-05:00",
+    "current_time_us_eastern": "2026-12-21T22:37:06.575183-05:00",
     "data_freshness_status": "fresh",
     "expected_latest_trading_date": "2026-12-21",
-    "generated_at": "2026-12-22T02:53:29.109751+00:00",
+    "generated_at": "2026-12-22T03:37:06.575183+00:00",
     "guardrails": [
       "If status is stale or provider_failed, the dashboard must not present the snapshot as a current-day forecast.",
       "If status is market_open_unconfirmed, the snapshot is intraday only and must not append a baseline forecast record.",
@@ -992,9 +992,9 @@
           "primary_scenario_changed": false,
           "primary_scenario_with_fred": "bounce_path",
           "primary_scenario_without_fred": "bounce_path",
-          "risk_expansion_delta": 0.0793,
-          "risk_expansion_with_fred": 0.4129,
-          "risk_expansion_without_fred": 0.3336
+          "risk_expansion_delta": 0.0794,
+          "risk_expansion_with_fred": 0.415,
+          "risk_expansion_without_fred": 0.3356
         },
         "IWM": {
           "edge_status_changed": false,
@@ -1007,8 +1007,8 @@
           "primary_scenario_with_fred": "bounce_path",
           "primary_scenario_without_fred": "bounce_path",
           "risk_expansion_delta": 0.0794,
-          "risk_expansion_with_fred": 0.4012,
-          "risk_expansion_without_fred": 0.3218
+          "risk_expansion_with_fred": 0.4033,
+          "risk_expansion_without_fred": 0.3239
         },
         "QQQ": {
           "edge_status_changed": false,
@@ -1021,8 +1021,8 @@
           "primary_scenario_with_fred": "bounce_path",
           "primary_scenario_without_fred": "bounce_path",
           "risk_expansion_delta": 0.0793,
-          "risk_expansion_with_fred": 0.452,
-          "risk_expansion_without_fred": 0.3727
+          "risk_expansion_with_fred": 0.4541,
+          "risk_expansion_without_fred": 0.3748
         },
         "SPY": {
           "edge_status_changed": false,
@@ -1034,9 +1034,9 @@
           "primary_scenario_changed": false,
           "primary_scenario_with_fred": "bounce_path",
           "primary_scenario_without_fred": "bounce_path",
-          "risk_expansion_delta": 0.0794,
-          "risk_expansion_with_fred": 0.4184,
-          "risk_expansion_without_fred": 0.339
+          "risk_expansion_delta": 0.0793,
+          "risk_expansion_with_fred": 0.4204,
+          "risk_expansion_without_fred": 0.3411
         }
       },
       "target_85_met_with_fred": true
@@ -1049,11 +1049,11 @@
     "fred_required": true,
     "fred_successful_series": [
       "IG_OAS",
-      "HY_OAS",
       "BAA_SPREAD",
       "DGS10",
-      "DGS2",
       "DGS3MO",
+      "DGS2",
+      "HY_OAS",
       "DFII10",
       "RECESSION",
       "FINANCIAL_STRESS"
@@ -1087,11 +1087,11 @@
     ],
     "news_event": {
       "available": true,
-      "event_detection_confidence": 80,
+      "event_detection_confidence": 79,
       "event_risk_level": "high",
       "headline_count": 40,
-      "last_update": "2026-12-22T02:53:18.511753+00:00",
-      "major_event_count": 6,
+      "last_update": "2026-12-22T03:36:54.862756+00:00",
+      "major_event_count": 7,
       "missing_reason": null,
       "news_direction": "risk_off",
       "news_event_partial": false,
@@ -1102,7 +1102,7 @@
     },
     "news_event_available": true,
     "news_event_event_risk_level": "high",
-    "news_event_major_count": 6,
+    "news_event_major_count": 7,
     "news_event_missing_reason": null,
     "news_event_narrative": "geopolitics_escalation_risk_off",
     "news_event_partial": false,
@@ -1272,7 +1272,7 @@
         "flow_quality": 1.0,
         "internal_resonance": 0.0722,
         "options_quality": 0.92,
-        "predictor_consistency": 0.9741,
+        "predictor_consistency": 0.9753000000000001,
         "prior_confidence": 0.75,
         "signal_confirmation": 0.7
       },
@@ -1318,7 +1318,7 @@
       "status": "failed"
     },
     "event_risk_level": "high",
-    "major_event_count": 6,
+    "major_event_count": 7,
     "market_narrative": {
       "affected_scenarios": [
         "bearish_path"
@@ -1348,6 +1348,18 @@
           "headline": "Iraq PM says drone hit vehicle after report of US strike targeting Iranians - Reuters",
           "importance_score": 100,
           "published_at": "2026-12-21T23:37:30+00:00",
+          "source": "Reuters"
+        },
+        {
+          "confidence": "high",
+          "detected_event_conditions": [
+            "geopolitical_risk_escalation"
+          ],
+          "event_type": "geopolitical_risk_escalation",
+          "expected_market_direction": "risk_off",
+          "headline": "US Senator Warren urges DOJ scrutiny of Nvidia's $13 billion Hugging Face acquisition - Reuters",
+          "importance_score": 100,
+          "published_at": "2026-12-21T21:54:06+00:00",
           "source": "Reuters"
         },
         {
@@ -1397,18 +1409,6 @@
           "importance_score": 100,
           "published_at": "2026-12-21T15:54:41+00:00",
           "source": "Reuters"
-        },
-        {
-          "confidence": "medium",
-          "detected_event_conditions": [
-            "geopolitical_risk_escalation"
-          ],
-          "event_type": "geopolitical_risk_escalation",
-          "expected_market_direction": "risk_off",
-          "headline": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
-          "importance_score": 100,
-          "published_at": "2026-12-21T14:40:52+00:00",
-          "source": "CNBC"
         }
       ]
     },
@@ -1418,14 +1418,14 @@
       "direction": "supports_risk_expansion",
       "event_risk_level": "high",
       "macro_event_risk_flag": false,
-      "major_event_count": 6,
+      "major_event_count": 7,
       "not_a_trading_signal": true,
       "price_reaction_confirmed": false,
       "symbols": {
         "DIA": {
           "after_primary_probability": 0.3326,
           "after_primary_scenario": "bounce_path",
-          "before_primary_probability": 0.3578,
+          "before_primary_probability": 0.3577,
           "before_primary_scenario": "bounce_path",
           "confirmation_delta": -5.0,
           "impact": "potential_conflict_unconfirmed",
@@ -1449,15 +1449,15 @@
             "risk_expansion_predictor": 0.025,
             "trend_reversal_predictor": 0.0
           },
-          "primary_probability_delta": -0.0252,
+          "primary_probability_delta": -0.0251,
           "primary_scenario_changed": false,
           "reason": "risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay",
           "validation_type": "daily"
         },
         "IWM": {
-          "after_primary_probability": 0.3215,
+          "after_primary_probability": 0.3216,
           "after_primary_scenario": "bearish_path",
-          "before_primary_probability": 0.3197,
+          "before_primary_probability": 0.3196,
           "before_primary_scenario": "bounce_path",
           "confirmation_delta": -5.0,
           "impact": "potential_conflict_unconfirmed",
@@ -1481,7 +1481,7 @@
             "risk_expansion_predictor": 0.025,
             "trend_reversal_predictor": 0.0
           },
-          "primary_probability_delta": 0.0018,
+          "primary_probability_delta": 0.002,
           "primary_scenario_changed": true,
           "reason": "risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay",
           "validation_type": "daily"
@@ -1519,9 +1519,9 @@
           "validation_type": "daily"
         },
         "SPY": {
-          "after_primary_probability": 0.3331,
+          "after_primary_probability": 0.333,
           "after_primary_scenario": "bounce_path",
-          "before_primary_probability": 0.3582,
+          "before_primary_probability": 0.3581,
           "before_primary_scenario": "bounce_path",
           "confirmation_delta": -5.0,
           "impact": "potential_conflict_unconfirmed",
@@ -1557,7 +1557,7 @@
     "price_reaction_confirmation": {
       "asset_reaction_summary": {
         "avg_equity_1d_return": 0.0032,
-        "avg_equity_futures_1d_return": 0.0246,
+        "avg_equity_futures_1d_return": 0.0009,
         "confirmed_checks": [],
         "equity_futures_symbols_used": [
           "ES=F",
@@ -1572,7 +1572,7 @@
           "美元走强"
         ],
         "hyg_lqd_1d_relative_return": 0.0038,
-        "oil_proxy_1d_return": 0.0067,
+        "oil_proxy_1d_return": 0.0018,
         "oil_proxy_symbols_used": [
           "USO",
           "CL=F"
@@ -2720,10 +2720,10 @@
   "strongest_symbol": "SPY",
   "symbols": {
     "DIA": {
-      "analog_path_weight": 0.2052,
+      "analog_path_weight": 0.2051,
       "as_of": "2026-12-21",
-      "base_path_weight": 0.1562,
-      "bearish_path_weight": 0.306,
+      "base_path_weight": 0.1561,
+      "bearish_path_weight": 0.3061,
       "bounce_path_weight": 0.3326,
       "bounce_probability": 0.57070947,
       "confluence": {
@@ -2767,7 +2767,7 @@
           {
             "detail": "路径分歧较大，不宜给强结论。",
             "name": "主次路径差距小",
-            "score": 2.66,
+            "score": 2.65,
             "source": "scenario_gap"
           },
           {
@@ -2804,7 +2804,7 @@
         "primary_label": "反抽情景",
         "primary_probability": 0.3326,
         "primary_scenario": "bounce_path",
-        "probability_gap": 0.0266,
+        "probability_gap": 0.0265,
         "related_price_levels": {
           "primary_confirmation_level": {
             "confidence": "medium",
@@ -2839,7 +2839,7 @@
             "source_type": "price_structure"
           }
         },
-        "secondary_probability": 0.306,
+        "secondary_probability": 0.3061,
         "secondary_scenario": "bearish_path",
         "strong_conclusion_allowed": false,
         "supporting_evidence": [
@@ -3068,10 +3068,10 @@
           "ig_oas_20d_change": -0.010000000000000009
         },
         "daily_market_brief": {
-          "brief": "Finnhub quote 497.38; news risk 25%; no major macro event flag; rates pressure 3%.",
+          "brief": "Finnhub quote 497.38; news risk 30%; no major macro event flag; rates pressure 3%.",
           "finnhub_quote_available": true,
           "macro_event_risk_flag": false,
-          "news_risk_score": 0.25,
+          "news_risk_score": 0.3,
           "rates_pressure_score": 0.02960661536850049,
           "symbol": "DIA"
         },
@@ -3138,7 +3138,7 @@
         "news": {
           "market_news_status": "available",
           "news_item_count": 40,
-          "news_risk_score": 0.25,
+          "news_risk_score": 0.3,
           "top_headlines": [
             "Iran's Revolutionary Guards says they struck US Patriot system at Kuwait airbase - Reuters",
             "Iraq PM says drone hit vehicle after report of US strike targeting Iranians - Reuters",
@@ -4130,14 +4130,14 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 80,
+            "confidence_score": 79,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 92,
+            "freshness_score": 90,
             "headline": "Iraq PM says drone hit vehicle after report of US strike targeting Iranians - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -4165,38 +4165,11 @@
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
             "freshness_score": 86,
-            "headline": "Congress passes bill to ban prediction market event contracts on terrorism, death, war & military operations",
+            "headline": "US Senator Warren urges DOJ scrutiny of Nvidia's $13 billion Hugging Face acquisition - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
-            "published_at": "2026-12-21T21:13:10+00:00",
-            "source": "CNBC"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "high",
-            "confidence_score": 78,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 85,
-            "headline": "Oil settles higher as Middle East attacks outweigh concerns about oversupply - Reuters",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-21T20:26:06+00:00",
+            "published_at": "2026-12-21T21:54:06+00:00",
             "source": "Reuters"
           },
           {
@@ -4218,7 +4191,61 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 84,
+            "freshness_score": 85,
+            "headline": "Congress passes bill to ban prediction market event contracts on terrorism, death, war & military operations",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
+            "provider": "finnhub",
+            "published_at": "2026-12-21T21:13:10+00:00",
+            "source": "CNBC"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
+            ],
+            "confidence": "high",
+            "confidence_score": 77,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
+            "expected_market_direction": "risk_off",
+            "freshness_score": 83,
+            "headline": "Oil settles higher as Middle East attacks outweigh concerns about oversupply - Reuters",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
+            "provider": "finnhub",
+            "published_at": "2026-12-21T20:26:06+00:00",
+            "source": "Reuters"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
+            ],
+            "confidence": "high",
+            "confidence_score": 77,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
+            "expected_market_direction": "risk_off",
+            "freshness_score": 83,
             "headline": "US House adopts ban on prediction markets for war and terrorism - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -4245,40 +4272,13 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 74,
+            "freshness_score": 72,
             "headline": "Volkswagen faces potential union warning strikes in new year - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
             "published_at": "2026-12-21T15:54:41+00:00",
             "source": "Reuters"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "medium",
-            "confidence_score": 74,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 71,
-            "headline": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-21T14:40:52+00:00",
-            "source": "CNBC"
           }
         ],
         "market_narrative": {
@@ -4310,6 +4310,18 @@
               "headline": "Iraq PM says drone hit vehicle after report of US strike targeting Iranians - Reuters",
               "importance_score": 100,
               "published_at": "2026-12-21T23:37:30+00:00",
+              "source": "Reuters"
+            },
+            {
+              "confidence": "high",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
+              "headline": "US Senator Warren urges DOJ scrutiny of Nvidia's $13 billion Hugging Face acquisition - Reuters",
+              "importance_score": 100,
+              "published_at": "2026-12-21T21:54:06+00:00",
               "source": "Reuters"
             },
             {
@@ -4359,18 +4371,6 @@
               "importance_score": 100,
               "published_at": "2026-12-21T15:54:41+00:00",
               "source": "Reuters"
-            },
-            {
-              "confidence": "medium",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
-              "importance_score": 100,
-              "published_at": "2026-12-21T14:40:52+00:00",
-              "source": "CNBC"
             }
           ]
         },
@@ -4378,7 +4378,7 @@
         "prediction_logic_effect": {
           "after_primary_probability": 0.3326,
           "after_primary_scenario": "bounce_path",
-          "before_primary_probability": 0.3578,
+          "before_primary_probability": 0.3577,
           "before_primary_scenario": "bounce_path",
           "confirmation_delta": -5.0,
           "impact": "potential_conflict_unconfirmed",
@@ -4402,7 +4402,7 @@
             "risk_expansion_predictor": 0.025,
             "trend_reversal_predictor": 0.0
           },
-          "primary_probability_delta": -0.0252,
+          "primary_probability_delta": -0.0251,
           "primary_scenario_changed": false,
           "reason": "risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay",
           "validation_type": "daily"
@@ -4410,7 +4410,7 @@
         "price_reaction_confirmation": {
           "asset_reaction_summary": {
             "avg_equity_1d_return": 0.0032,
-            "avg_equity_futures_1d_return": 0.0246,
+            "avg_equity_futures_1d_return": 0.0009,
             "confirmed_checks": [],
             "equity_futures_symbols_used": [
               "ES=F",
@@ -4425,7 +4425,7 @@
               "美元走强"
             ],
             "hyg_lqd_1d_relative_return": 0.0038,
-            "oil_proxy_1d_return": 0.0067,
+            "oil_proxy_1d_return": 0.0018,
             "oil_proxy_symbols_used": [
               "USO",
               "CL=F"
@@ -4459,9 +4459,9 @@
         "validation_type": "daily"
       },
       "path_weight_model": {
-        "analog_path_weight": 0.2052,
-        "base_path_weight": 0.1562,
-        "bearish_path_weight": 0.306,
+        "analog_path_weight": 0.2051,
+        "base_path_weight": 0.1561,
+        "bearish_path_weight": 0.3061,
         "bounce_path_weight": 0.3326,
         "low_confidence_simulation": false,
         "news_event_overlay_applied": true,
@@ -4488,12 +4488,12 @@
           "news_event_direction": "supports_risk_expansion",
           "news_event_macro_risk": 0.0,
           "news_event_price_confirmed": 0.0,
-          "news_risk": 0.25,
+          "news_risk": 0.3,
           "options_quality": 0.92,
           "options_stress": 0.2213,
           "panic_release": 0.78,
           "rates_pressure": 0.0296,
-          "risk_expansion": 0.4129,
+          "risk_expansion": 0.415,
           "signal_agreement": 0.75,
           "signal_confirmation": 0.7,
           "tail_risk": 0.3756,
@@ -4542,7 +4542,7 @@
           "failed_bounce_risk": 0.722003911322639,
           "historical_support": "weak",
           "market_edge_status": "MODERATE_EDGE",
-          "risk_expansion_probability": 0.4345,
+          "risk_expansion_probability": 0.4385,
           "trend_reversal_probability": 0.3095,
           "up_probability": 0.4589887100973714
         },
@@ -4601,7 +4601,7 @@
           "failed_bounce_risk": 0.722003911322639,
           "historical_support": "weak",
           "market_edge_status": "MODERATE_EDGE",
-          "risk_expansion_probability": 0.4345,
+          "risk_expansion_probability": 0.4385,
           "trend_reversal_probability": 0.3095,
           "up_probability": 0.4572530273796955
         }
@@ -4691,7 +4691,7 @@
           "best_horizon": "20d-60d",
           "breadth_quality": 1.0,
           "breadth_risk": 0.537,
-          "confidence": 0.6401,
+          "confidence": 0.6415,
           "credit_risk": 0.343,
           "crowding_proxy_score": 0.0837,
           "failed_bounce_options_risk": 0.2468,
@@ -4717,8 +4717,8 @@
             "news_event_overlay:+0.025"
           ],
           "options_quality": 0.92,
-          "probability": 0.4379,
-          "risk_expansion_probability": 0.4379,
+          "probability": 0.44,
+          "risk_expansion_probability": 0.44,
           "tail_risk_score": 0.3756,
           "term_structure_state": "contango",
           "volatility_risk": 0.2213
@@ -4846,7 +4846,7 @@
           "best_horizon": "20d-60d",
           "breadth_quality": 1.0,
           "breadth_risk": 0.537,
-          "confidence": 0.6401,
+          "confidence": 0.6415,
           "credit_risk": 0.343,
           "crowding_proxy_score": 0.0837,
           "failed_bounce_options_risk": 0.2468,
@@ -4872,8 +4872,8 @@
             "news_event_overlay:+0.025"
           ],
           "options_quality": 0.92,
-          "probability": 0.4379,
-          "risk_expansion_probability": 0.4379,
+          "probability": 0.44,
+          "risk_expansion_probability": 0.44,
           "tail_risk_score": 0.3756,
           "term_structure_state": "contango",
           "volatility_risk": 0.2213
@@ -4930,15 +4930,15 @@
             "confidence": "medium",
             "expected_horizon": "3d-10d",
             "label": "失败反抽情景",
-            "probability": 0.306,
-            "reason": "Downside/Risk predictors 为 46%/41%，若波动率、信用或价格低点恶化，反抽会失败。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay.",
+            "probability": 0.3061,
+            "reason": "Downside/Risk predictors 为 46%/42%，若波动率、信用或价格低点恶化，反抽会失败。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay.",
             "scenario": "bearish_path"
           },
           {
             "confidence": "medium",
             "expected_horizon": "20d-60d",
             "label": "历史均值情景",
-            "probability": 0.2052,
+            "probability": 0.2051,
             "reason": "历史相似样本质量 high，样本数 20，中期支持 weak。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay.",
             "scenario": "analog_average_path"
           },
@@ -4946,7 +4946,7 @@
             "confidence": "medium",
             "expected_horizon": "3d-20d",
             "label": "综合期望情景",
-            "probability": 0.1562,
+            "probability": 0.1561,
             "reason": "综合期望用于平衡反抽、失败反抽、历史均值和数据不完整带来的不确定性。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay.",
             "scenario": "expected_path"
           }
@@ -4963,7 +4963,7 @@
           "scenario": "bounce_path"
         },
         "primary_scenario": "bounce_path",
-        "primary_secondary_gap": 0.0266,
+        "primary_secondary_gap": 0.0265,
         "primary_to_secondary_switch_conditions": [
           "VIX 与新闻方向背离",
           "HYG/LQD 转弱",
@@ -4972,7 +4972,7 @@
           "油价或美元重新走强",
           "第二路径 bearish_path 获得多源确认"
         ],
-        "probability_gap": 0.0266,
+        "probability_gap": 0.0265,
         "ranking_note": "Scenario ranking includes a bounded News/Event overlay when a major event or macro calendar risk is detected. It is probabilistic, not deterministic.",
         "risk_scenario": "bearish_path",
         "scenario_probability": 0.3326,
@@ -4980,8 +4980,8 @@
           "confidence": "medium",
           "expected_horizon": "3d-10d",
           "label": "失败反抽情景",
-          "probability": 0.306,
-          "reason": "Downside/Risk predictors 为 46%/41%，若波动率、信用或价格低点恶化，反抽会失败。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay.",
+          "probability": 0.3061,
+          "reason": "Downside/Risk predictors 为 46%/42%，若波动率、信用或价格低点恶化，反抽会失败。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay.",
           "scenario": "bearish_path"
         },
         "secondary_scenario": "bearish_path",
@@ -4997,16 +4997,16 @@
           "confidence": "medium",
           "expected_horizon": "20d-60d",
           "label": "历史均值情景",
-          "probability": 0.2052,
+          "probability": 0.2051,
           "reason": "历史相似样本质量 high，样本数 20，中期支持 weak。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay.",
           "scenario": "analog_average_path"
         }
       },
       "scenario_weights": {
-        "base_scenario": 0.1517,
-        "bearish_scenario": 0.2782,
-        "bounce_scenario": 0.3578,
-        "historical_analog_average": 0.2124
+        "base_scenario": 0.1516,
+        "bearish_scenario": 0.2783,
+        "bounce_scenario": 0.3577,
+        "historical_analog_average": 0.2123
       },
       "shadow_evidence_v1": {
         "alert_status_by_type": {
@@ -5289,8 +5289,8 @@
       "analog_path_weight": 0.2075,
       "as_of": "2026-12-21",
       "base_path_weight": 0.1751,
-      "bearish_path_weight": 0.3215,
-      "bounce_path_weight": 0.2959,
+      "bearish_path_weight": 0.3216,
+      "bounce_path_weight": 0.2958,
       "bounce_probability": 0.40434541,
       "confluence": {
         "conflicting_evidence": [
@@ -5333,7 +5333,7 @@
           {
             "detail": "路径分歧较大，不宜给强结论。",
             "name": "主次路径差距小",
-            "score": 2.56,
+            "score": 2.58,
             "source": "scenario_gap"
           },
           {
@@ -5368,9 +5368,9 @@
         ],
         "not_trading_advice": "This is forecast confirmation only, not a buy/sell/entry/exit or position-sizing recommendation.",
         "primary_label": "失败反抽情景",
-        "primary_probability": 0.3215,
+        "primary_probability": 0.3216,
         "primary_scenario": "bearish_path",
-        "probability_gap": 0.0256,
+        "probability_gap": 0.0258,
         "related_price_levels": {
           "primary_confirmation_level": {
             "confidence": "medium",
@@ -5405,7 +5405,7 @@
             "source_type": "price_structure"
           }
         },
-        "secondary_probability": 0.2959,
+        "secondary_probability": 0.2958,
         "secondary_scenario": "bounce_path",
         "strong_conclusion_allowed": false,
         "supporting_evidence": [
@@ -5604,10 +5604,10 @@
           "ig_oas_20d_change": -0.010000000000000009
         },
         "daily_market_brief": {
-          "brief": "Finnhub quote 267.59; news risk 25%; no major macro event flag; rates pressure 3%.",
+          "brief": "Finnhub quote 267.59; news risk 30%; no major macro event flag; rates pressure 3%.",
           "finnhub_quote_available": true,
           "macro_event_risk_flag": false,
-          "news_risk_score": 0.25,
+          "news_risk_score": 0.3,
           "rates_pressure_score": 0.02960661536850049,
           "symbol": "IWM"
         },
@@ -5674,7 +5674,7 @@
         "news": {
           "market_news_status": "available",
           "news_item_count": 40,
-          "news_risk_score": 0.25,
+          "news_risk_score": 0.3,
           "top_headlines": [
             "Iran's Revolutionary Guards says they struck US Patriot system at Kuwait airbase - Reuters",
             "Iraq PM says drone hit vehicle after report of US strike targeting Iranians - Reuters",
@@ -6617,14 +6617,14 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 80,
+            "confidence_score": 79,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 92,
+            "freshness_score": 90,
             "headline": "Iraq PM says drone hit vehicle after report of US strike targeting Iranians - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -6652,38 +6652,11 @@
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
             "freshness_score": 86,
-            "headline": "Congress passes bill to ban prediction market event contracts on terrorism, death, war & military operations",
+            "headline": "US Senator Warren urges DOJ scrutiny of Nvidia's $13 billion Hugging Face acquisition - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
-            "published_at": "2026-12-21T21:13:10+00:00",
-            "source": "CNBC"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "high",
-            "confidence_score": 78,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 85,
-            "headline": "Oil settles higher as Middle East attacks outweigh concerns about oversupply - Reuters",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-21T20:26:06+00:00",
+            "published_at": "2026-12-21T21:54:06+00:00",
             "source": "Reuters"
           },
           {
@@ -6705,7 +6678,61 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 84,
+            "freshness_score": 85,
+            "headline": "Congress passes bill to ban prediction market event contracts on terrorism, death, war & military operations",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
+            "provider": "finnhub",
+            "published_at": "2026-12-21T21:13:10+00:00",
+            "source": "CNBC"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
+            ],
+            "confidence": "high",
+            "confidence_score": 77,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
+            "expected_market_direction": "risk_off",
+            "freshness_score": 83,
+            "headline": "Oil settles higher as Middle East attacks outweigh concerns about oversupply - Reuters",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
+            "provider": "finnhub",
+            "published_at": "2026-12-21T20:26:06+00:00",
+            "source": "Reuters"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
+            ],
+            "confidence": "high",
+            "confidence_score": 77,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
+            "expected_market_direction": "risk_off",
+            "freshness_score": 83,
             "headline": "US House adopts ban on prediction markets for war and terrorism - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -6732,40 +6759,13 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 74,
+            "freshness_score": 72,
             "headline": "Volkswagen faces potential union warning strikes in new year - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
             "published_at": "2026-12-21T15:54:41+00:00",
             "source": "Reuters"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "medium",
-            "confidence_score": 74,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 71,
-            "headline": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-21T14:40:52+00:00",
-            "source": "CNBC"
           }
         ],
         "market_narrative": {
@@ -6797,6 +6797,18 @@
               "headline": "Iraq PM says drone hit vehicle after report of US strike targeting Iranians - Reuters",
               "importance_score": 100,
               "published_at": "2026-12-21T23:37:30+00:00",
+              "source": "Reuters"
+            },
+            {
+              "confidence": "high",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
+              "headline": "US Senator Warren urges DOJ scrutiny of Nvidia's $13 billion Hugging Face acquisition - Reuters",
+              "importance_score": 100,
+              "published_at": "2026-12-21T21:54:06+00:00",
               "source": "Reuters"
             },
             {
@@ -6846,26 +6858,14 @@
               "importance_score": 100,
               "published_at": "2026-12-21T15:54:41+00:00",
               "source": "Reuters"
-            },
-            {
-              "confidence": "medium",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
-              "importance_score": 100,
-              "published_at": "2026-12-21T14:40:52+00:00",
-              "source": "CNBC"
             }
           ]
         },
         "news_direction": "risk_off",
         "prediction_logic_effect": {
-          "after_primary_probability": 0.3215,
+          "after_primary_probability": 0.3216,
           "after_primary_scenario": "bearish_path",
-          "before_primary_probability": 0.3197,
+          "before_primary_probability": 0.3196,
           "before_primary_scenario": "bounce_path",
           "confirmation_delta": -5.0,
           "impact": "potential_conflict_unconfirmed",
@@ -6889,7 +6889,7 @@
             "risk_expansion_predictor": 0.025,
             "trend_reversal_predictor": 0.0
           },
-          "primary_probability_delta": 0.0018,
+          "primary_probability_delta": 0.002,
           "primary_scenario_changed": true,
           "reason": "risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay",
           "validation_type": "daily"
@@ -6897,7 +6897,7 @@
         "price_reaction_confirmation": {
           "asset_reaction_summary": {
             "avg_equity_1d_return": 0.0032,
-            "avg_equity_futures_1d_return": 0.0246,
+            "avg_equity_futures_1d_return": 0.0009,
             "confirmed_checks": [],
             "equity_futures_symbols_used": [
               "ES=F",
@@ -6912,7 +6912,7 @@
               "美元走强"
             ],
             "hyg_lqd_1d_relative_return": 0.0038,
-            "oil_proxy_1d_return": 0.0067,
+            "oil_proxy_1d_return": 0.0018,
             "oil_proxy_symbols_used": [
               "USO",
               "CL=F"
@@ -6948,8 +6948,8 @@
       "path_weight_model": {
         "analog_path_weight": 0.2075,
         "base_path_weight": 0.1751,
-        "bearish_path_weight": 0.3215,
-        "bounce_path_weight": 0.2959,
+        "bearish_path_weight": 0.3216,
+        "bounce_path_weight": 0.2958,
         "low_confidence_simulation": false,
         "news_event_overlay_applied": true,
         "news_event_overlay_note": "risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay",
@@ -6975,12 +6975,12 @@
           "news_event_direction": "supports_risk_expansion",
           "news_event_macro_risk": 0.0,
           "news_event_price_confirmed": 0.0,
-          "news_risk": 0.25,
+          "news_risk": 0.3,
           "options_quality": 0.92,
           "options_stress": 0.2213,
           "panic_release": 0.78,
           "rates_pressure": 0.0296,
-          "risk_expansion": 0.4012,
+          "risk_expansion": 0.4033,
           "signal_agreement": 0.67,
           "signal_confirmation": 0.66,
           "tail_risk": 0.3756,
@@ -7029,7 +7029,7 @@
           "failed_bounce_risk": 0.9592584592203658,
           "historical_support": "weak",
           "market_edge_status": "MODERATE_EDGE",
-          "risk_expansion_probability": 0.4233,
+          "risk_expansion_probability": 0.4273,
           "trend_reversal_probability": 0.1968,
           "up_probability": 0.37320114222186496
         },
@@ -7088,7 +7088,7 @@
           "failed_bounce_risk": 0.9592584592203658,
           "historical_support": "weak",
           "market_edge_status": "MODERATE_EDGE",
-          "risk_expansion_probability": 0.4233,
+          "risk_expansion_probability": 0.4273,
           "trend_reversal_probability": 0.1968,
           "up_probability": 0.4065104605025308
         }
@@ -7184,7 +7184,7 @@
           "best_horizon": "20d-60d",
           "breadth_quality": 0.64,
           "breadth_risk": 0.4376,
-          "confidence": 0.6361,
+          "confidence": 0.6375,
           "credit_risk": 0.343,
           "crowding_proxy_score": 0.0534,
           "failed_bounce_options_risk": 0.2468,
@@ -7210,8 +7210,8 @@
             "news_event_overlay:+0.025"
           ],
           "options_quality": 0.92,
-          "probability": 0.4262,
-          "risk_expansion_probability": 0.4262,
+          "probability": 0.4283,
+          "risk_expansion_probability": 0.4283,
           "tail_risk_score": 0.3756,
           "term_structure_state": "contango",
           "volatility_risk": 0.2213
@@ -7345,7 +7345,7 @@
           "best_horizon": "20d-60d",
           "breadth_quality": 0.64,
           "breadth_risk": 0.4376,
-          "confidence": 0.6361,
+          "confidence": 0.6375,
           "credit_risk": 0.343,
           "crowding_proxy_score": 0.0534,
           "failed_bounce_options_risk": 0.2468,
@@ -7371,8 +7371,8 @@
             "news_event_overlay:+0.025"
           ],
           "options_quality": 0.92,
-          "probability": 0.4262,
-          "risk_expansion_probability": 0.4262,
+          "probability": 0.4283,
+          "risk_expansion_probability": 0.4283,
           "tail_risk_score": 0.3756,
           "term_structure_state": "contango",
           "volatility_risk": 0.2213
@@ -7421,7 +7421,7 @@
             "confidence": "medium",
             "expected_horizon": "3d-10d",
             "label": "失败反抽情景",
-            "probability": 0.3215,
+            "probability": 0.3216,
             "reason": "Downside/Risk predictors 为 50%/40%，若波动率、信用或价格低点恶化，反抽会失败。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay.",
             "scenario": "bearish_path"
           },
@@ -7429,7 +7429,7 @@
             "confidence": "medium",
             "expected_horizon": "10d-20d",
             "label": "反抽情景",
-            "probability": 0.2959,
+            "probability": 0.2958,
             "reason": "Bounce Predictor 51%，多源确认 66/100，20d/60d historical support 为 weak。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay.",
             "scenario": "bounce_path"
           },
@@ -7457,12 +7457,12 @@
           "confidence": "medium",
           "expected_horizon": "3d-10d",
           "label": "失败反抽情景",
-          "probability": 0.3215,
+          "probability": 0.3216,
           "reason": "Downside/Risk predictors 为 50%/40%，若波动率、信用或价格低点恶化，反抽会失败。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay.",
           "scenario": "bearish_path"
         },
         "primary_scenario": "bearish_path",
-        "primary_secondary_gap": 0.0256,
+        "primary_secondary_gap": 0.0258,
         "primary_to_secondary_switch_conditions": [
           "VIX 与新闻方向背离",
           "HYG/LQD 转弱",
@@ -7471,15 +7471,15 @@
           "IWM 重新站上主路径确认价",
           "第二路径 bounce_path 获得多源确认"
         ],
-        "probability_gap": 0.0256,
+        "probability_gap": 0.0258,
         "ranking_note": "Scenario ranking includes a bounded News/Event overlay when a major event or macro calendar risk is detected. It is probabilistic, not deterministic.",
         "risk_scenario": "bearish_path",
-        "scenario_probability": 0.3215,
+        "scenario_probability": 0.3216,
         "secondary": {
           "confidence": "medium",
           "expected_horizon": "10d-20d",
           "label": "反抽情景",
-          "probability": 0.2959,
+          "probability": 0.2958,
           "reason": "Bounce Predictor 51%，多源确认 66/100，20d/60d historical support 为 weak。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay.",
           "scenario": "bounce_path"
         },
@@ -7503,8 +7503,8 @@
       },
       "scenario_weights": {
         "base_scenario": 0.1712,
-        "bearish_scenario": 0.2943,
-        "bounce_scenario": 0.3197,
+        "bearish_scenario": 0.2944,
+        "bounce_scenario": 0.3196,
         "historical_analog_average": 0.2148
       },
       "shadow_evidence_v1": {
@@ -7784,7 +7784,7 @@
       "trend_reversal_probability": 0.13567167786986767
     },
     "QQQ": {
-      "analog_path_weight": 0.2436,
+      "analog_path_weight": 0.2435,
       "as_of": "2026-12-21",
       "base_path_weight": 0.1778,
       "bearish_path_weight": 0.3065,
@@ -8120,10 +8120,10 @@
           "ig_oas_20d_change": -0.010000000000000009
         },
         "daily_market_brief": {
-          "brief": "Finnhub quote 677.99; news risk 25%; no major macro event flag; rates pressure 3%.",
+          "brief": "Finnhub quote 677.99; news risk 30%; no major macro event flag; rates pressure 3%.",
           "finnhub_quote_available": true,
           "macro_event_risk_flag": false,
-          "news_risk_score": 0.25,
+          "news_risk_score": 0.3,
           "rates_pressure_score": 0.02960661536850049,
           "symbol": "QQQ"
         },
@@ -8190,7 +8190,7 @@
         "news": {
           "market_news_status": "available",
           "news_item_count": 40,
-          "news_risk_score": 0.25,
+          "news_risk_score": 0.3,
           "top_headlines": [
             "Iran's Revolutionary Guards says they struck US Patriot system at Kuwait airbase - Reuters",
             "Iraq PM says drone hit vehicle after report of US strike targeting Iranians - Reuters",
@@ -9102,7 +9102,7 @@
           "flow_quality": 1.0,
           "internal_resonance": 0.0722,
           "options_quality": 0.92,
-          "predictor_consistency": 0.9741,
+          "predictor_consistency": 0.9753000000000001,
           "prior_confidence": 0.75,
           "signal_confirmation": 0.7
         },
@@ -9141,14 +9141,14 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 80,
+            "confidence_score": 79,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 92,
+            "freshness_score": 90,
             "headline": "Iraq PM says drone hit vehicle after report of US strike targeting Iranians - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -9176,38 +9176,11 @@
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
             "freshness_score": 86,
-            "headline": "Congress passes bill to ban prediction market event contracts on terrorism, death, war & military operations",
+            "headline": "US Senator Warren urges DOJ scrutiny of Nvidia's $13 billion Hugging Face acquisition - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
-            "published_at": "2026-12-21T21:13:10+00:00",
-            "source": "CNBC"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "high",
-            "confidence_score": 78,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 85,
-            "headline": "Oil settles higher as Middle East attacks outweigh concerns about oversupply - Reuters",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-21T20:26:06+00:00",
+            "published_at": "2026-12-21T21:54:06+00:00",
             "source": "Reuters"
           },
           {
@@ -9229,7 +9202,61 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 84,
+            "freshness_score": 85,
+            "headline": "Congress passes bill to ban prediction market event contracts on terrorism, death, war & military operations",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
+            "provider": "finnhub",
+            "published_at": "2026-12-21T21:13:10+00:00",
+            "source": "CNBC"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
+            ],
+            "confidence": "high",
+            "confidence_score": 77,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
+            "expected_market_direction": "risk_off",
+            "freshness_score": 83,
+            "headline": "Oil settles higher as Middle East attacks outweigh concerns about oversupply - Reuters",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
+            "provider": "finnhub",
+            "published_at": "2026-12-21T20:26:06+00:00",
+            "source": "Reuters"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
+            ],
+            "confidence": "high",
+            "confidence_score": 77,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
+            "expected_market_direction": "risk_off",
+            "freshness_score": 83,
             "headline": "US House adopts ban on prediction markets for war and terrorism - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -9256,40 +9283,13 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 74,
+            "freshness_score": 72,
             "headline": "Volkswagen faces potential union warning strikes in new year - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
             "published_at": "2026-12-21T15:54:41+00:00",
             "source": "Reuters"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "medium",
-            "confidence_score": 74,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 71,
-            "headline": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-21T14:40:52+00:00",
-            "source": "CNBC"
           }
         ],
         "market_narrative": {
@@ -9321,6 +9321,18 @@
               "headline": "Iraq PM says drone hit vehicle after report of US strike targeting Iranians - Reuters",
               "importance_score": 100,
               "published_at": "2026-12-21T23:37:30+00:00",
+              "source": "Reuters"
+            },
+            {
+              "confidence": "high",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
+              "headline": "US Senator Warren urges DOJ scrutiny of Nvidia's $13 billion Hugging Face acquisition - Reuters",
+              "importance_score": 100,
+              "published_at": "2026-12-21T21:54:06+00:00",
               "source": "Reuters"
             },
             {
@@ -9370,18 +9382,6 @@
               "importance_score": 100,
               "published_at": "2026-12-21T15:54:41+00:00",
               "source": "Reuters"
-            },
-            {
-              "confidence": "medium",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
-              "importance_score": 100,
-              "published_at": "2026-12-21T14:40:52+00:00",
-              "source": "CNBC"
             }
           ]
         },
@@ -9421,7 +9421,7 @@
         "price_reaction_confirmation": {
           "asset_reaction_summary": {
             "avg_equity_1d_return": 0.0032,
-            "avg_equity_futures_1d_return": 0.0246,
+            "avg_equity_futures_1d_return": 0.0009,
             "confirmed_checks": [],
             "equity_futures_symbols_used": [
               "ES=F",
@@ -9436,7 +9436,7 @@
               "美元走强"
             ],
             "hyg_lqd_1d_relative_return": 0.0038,
-            "oil_proxy_1d_return": 0.0067,
+            "oil_proxy_1d_return": 0.0018,
             "oil_proxy_symbols_used": [
               "USO",
               "CL=F"
@@ -9470,7 +9470,7 @@
         "validation_type": "daily"
       },
       "path_weight_model": {
-        "analog_path_weight": 0.2436,
+        "analog_path_weight": 0.2435,
         "base_path_weight": 0.1778,
         "bearish_path_weight": 0.3065,
         "bounce_path_weight": 0.2722,
@@ -9499,12 +9499,12 @@
           "news_event_direction": "supports_risk_expansion",
           "news_event_macro_risk": 0.0,
           "news_event_price_confirmed": 0.0,
-          "news_risk": 0.25,
+          "news_risk": 0.3,
           "options_quality": 0.92,
           "options_stress": 0.2213,
           "panic_release": 0.78,
           "rates_pressure": 0.0296,
-          "risk_expansion": 0.452,
+          "risk_expansion": 0.4541,
           "signal_agreement": 0.74,
           "signal_confirmation": 0.7,
           "tail_risk": 0.3756,
@@ -9553,7 +9553,7 @@
           "failed_bounce_risk": 0.6096883065275396,
           "historical_support": "neutral",
           "market_edge_status": "STRONG_EDGE",
-          "risk_expansion_probability": 0.495,
+          "risk_expansion_probability": 0.499,
           "trend_reversal_probability": 0.4225,
           "up_probability": 0.5163990771905816
         },
@@ -9612,7 +9612,7 @@
           "failed_bounce_risk": 0.6096883065275396,
           "historical_support": "supportive",
           "market_edge_status": "STRONG_EDGE",
-          "risk_expansion_probability": 0.495,
+          "risk_expansion_probability": 0.499,
           "trend_reversal_probability": 0.4225,
           "up_probability": 0.5959112314661456
         }
@@ -9708,7 +9708,7 @@
           "best_horizon": "20d-60d",
           "breadth_quality": 0.04,
           "breadth_risk": 0.6907,
-          "confidence": 0.6613,
+          "confidence": 0.6627,
           "credit_risk": 0.343,
           "crowding_proxy_score": 0.0825,
           "failed_bounce_options_risk": 0.2468,
@@ -9734,8 +9734,8 @@
             "news_event_overlay:+0.025"
           ],
           "options_quality": 0.92,
-          "probability": 0.477,
-          "risk_expansion_probability": 0.477,
+          "probability": 0.4791,
+          "risk_expansion_probability": 0.4791,
           "tail_risk_score": 0.3756,
           "term_structure_state": "contango",
           "volatility_risk": 0.2213
@@ -9869,7 +9869,7 @@
           "best_horizon": "20d-60d",
           "breadth_quality": 0.04,
           "breadth_risk": 0.6907,
-          "confidence": 0.6613,
+          "confidence": 0.6627,
           "credit_risk": 0.343,
           "crowding_proxy_score": 0.0825,
           "failed_bounce_options_risk": 0.2468,
@@ -9895,8 +9895,8 @@
             "news_event_overlay:+0.025"
           ],
           "options_quality": 0.92,
-          "probability": 0.477,
-          "risk_expansion_probability": 0.477,
+          "probability": 0.4791,
+          "risk_expansion_probability": 0.4791,
           "tail_risk_score": 0.3756,
           "term_structure_state": "contango",
           "volatility_risk": 0.2213
@@ -9961,7 +9961,7 @@
             "confidence": "medium",
             "expected_horizon": "20d-60d",
             "label": "历史均值情景",
-            "probability": 0.2436,
+            "probability": 0.2435,
             "reason": "历史相似样本质量 high，样本数 20，中期支持 supportive。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay.",
             "scenario": "analog_average_path"
           },
@@ -10020,14 +10020,14 @@
           "confidence": "medium",
           "expected_horizon": "20d-60d",
           "label": "历史均值情景",
-          "probability": 0.2436,
+          "probability": 0.2435,
           "reason": "历史相似样本质量 high，样本数 20，中期支持 supportive。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay.",
           "scenario": "analog_average_path"
         }
       },
       "scenario_weights": {
         "base_scenario": 0.174,
-        "bearish_scenario": 0.2787,
+        "bearish_scenario": 0.2788,
         "bounce_scenario": 0.2952,
         "historical_analog_average": 0.2521
       },
@@ -10324,11 +10324,11 @@
       "trend_reversal_probability": 0.36591355210334836
     },
     "SPY": {
-      "analog_path_weight": 0.2052,
+      "analog_path_weight": 0.2051,
       "as_of": "2026-12-21",
       "base_path_weight": 0.1559,
-      "bearish_path_weight": 0.3058,
-      "bounce_path_weight": 0.3331,
+      "bearish_path_weight": 0.306,
+      "bounce_path_weight": 0.333,
       "bounce_probability": 0.59293002,
       "confluence": {
         "conflicting_evidence": [
@@ -10365,7 +10365,7 @@
           {
             "detail": "路径分歧较大，不宜给强结论。",
             "name": "主次路径差距小",
-            "score": 2.73,
+            "score": 2.7,
             "source": "scenario_gap"
           },
           {
@@ -10400,9 +10400,9 @@
         ],
         "not_trading_advice": "This is forecast confirmation only, not a buy/sell/entry/exit or position-sizing recommendation.",
         "primary_label": "反抽情景",
-        "primary_probability": 0.3331,
+        "primary_probability": 0.333,
         "primary_scenario": "bounce_path",
-        "probability_gap": 0.0273,
+        "probability_gap": 0.027,
         "related_price_levels": {
           "primary_confirmation_level": {
             "confidence": "medium_high",
@@ -10437,7 +10437,7 @@
             "source_type": "price_structure"
           }
         },
-        "secondary_probability": 0.3058,
+        "secondary_probability": 0.306,
         "secondary_scenario": "bearish_path",
         "strong_conclusion_allowed": false,
         "supporting_evidence": [
@@ -10517,7 +10517,7 @@
         "symbol": "SPY",
         "version": "confluence_engine_v1"
       },
-      "current_integrated_judgment": "SPY 当前 edge 状态：MODERATE_EDGE。最大概率路径是“反抽情景”(36%)，第二路径是“失败反抽情景”(28%)，差距 8%。多源确认分数 70/100，模型可信度 68/100。可以观察主路径，但仍需按失效条件动态切换。",
+      "current_integrated_judgment": "SPY 当前 edge 状态：MODERATE_EDGE。最大概率路径是“反抽情景”(36%)，第二路径是“失败反抽情景”(28%)，差距 8%。多源确认分数 70/100，模型可信度 68/100。路径分歧较大，不能重押单一路径。",
       "current_price": 731.47998046875,
       "data_source_status": "real_market_data",
       "distance_to_threshold": -0.26758691,
@@ -10666,10 +10666,10 @@
           "ig_oas_20d_change": -0.010000000000000009
         },
         "daily_market_brief": {
-          "brief": "Finnhub quote 731.48; news risk 25%; no major macro event flag; rates pressure 3%.",
+          "brief": "Finnhub quote 731.48; news risk 30%; no major macro event flag; rates pressure 3%.",
           "finnhub_quote_available": true,
           "macro_event_risk_flag": false,
-          "news_risk_score": 0.25,
+          "news_risk_score": 0.3,
           "rates_pressure_score": 0.02960661536850049,
           "symbol": "SPY"
         },
@@ -10736,7 +10736,7 @@
         "news": {
           "market_news_status": "available",
           "news_item_count": 40,
-          "news_risk_score": 0.25,
+          "news_risk_score": 0.3,
           "top_headlines": [
             "Iran's Revolutionary Guards says they struck US Patriot system at Kuwait airbase - Reuters",
             "Iraq PM says drone hit vehicle after report of US strike targeting Iranians - Reuters",
@@ -11734,14 +11734,14 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 80,
+            "confidence_score": 79,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 92,
+            "freshness_score": 90,
             "headline": "Iraq PM says drone hit vehicle after report of US strike targeting Iranians - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -11769,38 +11769,11 @@
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
             "freshness_score": 86,
-            "headline": "Congress passes bill to ban prediction market event contracts on terrorism, death, war & military operations",
+            "headline": "US Senator Warren urges DOJ scrutiny of Nvidia's $13 billion Hugging Face acquisition - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
-            "published_at": "2026-12-21T21:13:10+00:00",
-            "source": "CNBC"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "high",
-            "confidence_score": 78,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 85,
-            "headline": "Oil settles higher as Middle East attacks outweigh concerns about oversupply - Reuters",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-21T20:26:06+00:00",
+            "published_at": "2026-12-21T21:54:06+00:00",
             "source": "Reuters"
           },
           {
@@ -11822,7 +11795,61 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 84,
+            "freshness_score": 85,
+            "headline": "Congress passes bill to ban prediction market event contracts on terrorism, death, war & military operations",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
+            "provider": "finnhub",
+            "published_at": "2026-12-21T21:13:10+00:00",
+            "source": "CNBC"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
+            ],
+            "confidence": "high",
+            "confidence_score": 77,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
+            "expected_market_direction": "risk_off",
+            "freshness_score": 83,
+            "headline": "Oil settles higher as Middle East attacks outweigh concerns about oversupply - Reuters",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
+            "provider": "finnhub",
+            "published_at": "2026-12-21T20:26:06+00:00",
+            "source": "Reuters"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
+            ],
+            "confidence": "high",
+            "confidence_score": 77,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
+            "expected_market_direction": "risk_off",
+            "freshness_score": 83,
             "headline": "US House adopts ban on prediction markets for war and terrorism - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -11849,40 +11876,13 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 74,
+            "freshness_score": 72,
             "headline": "Volkswagen faces potential union warning strikes in new year - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
             "published_at": "2026-12-21T15:54:41+00:00",
             "source": "Reuters"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "medium",
-            "confidence_score": 74,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 71,
-            "headline": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-21T14:40:52+00:00",
-            "source": "CNBC"
           }
         ],
         "market_narrative": {
@@ -11914,6 +11914,18 @@
               "headline": "Iraq PM says drone hit vehicle after report of US strike targeting Iranians - Reuters",
               "importance_score": 100,
               "published_at": "2026-12-21T23:37:30+00:00",
+              "source": "Reuters"
+            },
+            {
+              "confidence": "high",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
+              "headline": "US Senator Warren urges DOJ scrutiny of Nvidia's $13 billion Hugging Face acquisition - Reuters",
+              "importance_score": 100,
+              "published_at": "2026-12-21T21:54:06+00:00",
               "source": "Reuters"
             },
             {
@@ -11963,26 +11975,14 @@
               "importance_score": 100,
               "published_at": "2026-12-21T15:54:41+00:00",
               "source": "Reuters"
-            },
-            {
-              "confidence": "medium",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
-              "importance_score": 100,
-              "published_at": "2026-12-21T14:40:52+00:00",
-              "source": "CNBC"
             }
           ]
         },
         "news_direction": "risk_off",
         "prediction_logic_effect": {
-          "after_primary_probability": 0.3331,
+          "after_primary_probability": 0.333,
           "after_primary_scenario": "bounce_path",
-          "before_primary_probability": 0.3582,
+          "before_primary_probability": 0.3581,
           "before_primary_scenario": "bounce_path",
           "confirmation_delta": -5.0,
           "impact": "potential_conflict_unconfirmed",
@@ -12014,7 +12014,7 @@
         "price_reaction_confirmation": {
           "asset_reaction_summary": {
             "avg_equity_1d_return": 0.0032,
-            "avg_equity_futures_1d_return": 0.0246,
+            "avg_equity_futures_1d_return": 0.0009,
             "confirmed_checks": [],
             "equity_futures_symbols_used": [
               "ES=F",
@@ -12029,7 +12029,7 @@
               "美元走强"
             ],
             "hyg_lqd_1d_relative_return": 0.0038,
-            "oil_proxy_1d_return": 0.0067,
+            "oil_proxy_1d_return": 0.0018,
             "oil_proxy_symbols_used": [
               "USO",
               "CL=F"
@@ -12063,10 +12063,10 @@
         "validation_type": "daily"
       },
       "path_weight_model": {
-        "analog_path_weight": 0.2052,
+        "analog_path_weight": 0.2051,
         "base_path_weight": 0.1559,
-        "bearish_path_weight": 0.3058,
-        "bounce_path_weight": 0.3331,
+        "bearish_path_weight": 0.306,
+        "bounce_path_weight": 0.333,
         "low_confidence_simulation": false,
         "news_event_overlay_applied": true,
         "news_event_overlay_note": "risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay",
@@ -12092,12 +12092,12 @@
           "news_event_direction": "supports_risk_expansion",
           "news_event_macro_risk": 0.0,
           "news_event_price_confirmed": 0.0,
-          "news_risk": 0.25,
+          "news_risk": 0.3,
           "options_quality": 0.92,
           "options_stress": 0.2213,
           "panic_release": 0.78,
           "rates_pressure": 0.0296,
-          "risk_expansion": 0.4184,
+          "risk_expansion": 0.4204,
           "signal_agreement": 0.75,
           "signal_confirmation": 0.7,
           "tail_risk": 0.3756,
@@ -12146,7 +12146,7 @@
           "failed_bounce_risk": 0.7580938395136355,
           "historical_support": "weak",
           "market_edge_status": "MODERATE_EDGE",
-          "risk_expansion_probability": 0.4472,
+          "risk_expansion_probability": 0.4512,
           "trend_reversal_probability": 0.3082,
           "up_probability": 0.45800927994173457
         },
@@ -12205,7 +12205,7 @@
           "failed_bounce_risk": 0.7580938395136355,
           "historical_support": "weak",
           "market_edge_status": "MODERATE_EDGE",
-          "risk_expansion_probability": 0.4472,
+          "risk_expansion_probability": 0.4512,
           "trend_reversal_probability": 0.3082,
           "up_probability": 0.44916625323729514
         }
@@ -12295,7 +12295,7 @@
           "best_horizon": "20d-60d",
           "breadth_quality": 1.0,
           "breadth_risk": 0.5222,
-          "confidence": 0.6445,
+          "confidence": 0.6459,
           "credit_risk": 0.343,
           "crowding_proxy_score": 0.0688,
           "failed_bounce_options_risk": 0.2468,
@@ -12321,8 +12321,8 @@
             "news_event_overlay:+0.025"
           ],
           "options_quality": 0.92,
-          "probability": 0.4434,
-          "risk_expansion_probability": 0.4434,
+          "probability": 0.4454,
+          "risk_expansion_probability": 0.4454,
           "tail_risk_score": 0.3756,
           "term_structure_state": "contango",
           "volatility_risk": 0.2213
@@ -12450,7 +12450,7 @@
           "best_horizon": "20d-60d",
           "breadth_quality": 1.0,
           "breadth_risk": 0.5222,
-          "confidence": 0.6445,
+          "confidence": 0.6459,
           "credit_risk": 0.343,
           "crowding_proxy_score": 0.0688,
           "failed_bounce_options_risk": 0.2468,
@@ -12476,8 +12476,8 @@
             "news_event_overlay:+0.025"
           ],
           "options_quality": 0.92,
-          "probability": 0.4434,
-          "risk_expansion_probability": 0.4434,
+          "probability": 0.4454,
+          "risk_expansion_probability": 0.4454,
           "tail_risk_score": 0.3756,
           "term_structure_state": "contango",
           "volatility_risk": 0.2213
@@ -12526,7 +12526,7 @@
             "confidence": "medium",
             "expected_horizon": "10d-20d",
             "label": "反抽情景",
-            "probability": 0.3331,
+            "probability": 0.333,
             "reason": "Bounce Predictor 64%，多源确认 70/100，20d/60d historical support 为 weak。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay.",
             "scenario": "bounce_path"
           },
@@ -12534,7 +12534,7 @@
             "confidence": "medium",
             "expected_horizon": "3d-10d",
             "label": "失败反抽情景",
-            "probability": 0.3058,
+            "probability": 0.306,
             "reason": "Downside/Risk predictors 为 46%/42%，若波动率、信用或价格低点恶化，反抽会失败。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay.",
             "scenario": "bearish_path"
           },
@@ -12542,7 +12542,7 @@
             "confidence": "medium",
             "expected_horizon": "20d-60d",
             "label": "历史均值情景",
-            "probability": 0.2052,
+            "probability": 0.2051,
             "reason": "历史相似样本质量 high，样本数 20，中期支持 weak。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay.",
             "scenario": "analog_average_path"
           },
@@ -12562,12 +12562,12 @@
           "confidence": "medium",
           "expected_horizon": "10d-20d",
           "label": "反抽情景",
-          "probability": 0.3331,
+          "probability": 0.333,
           "reason": "Bounce Predictor 64%，多源确认 70/100，20d/60d historical support 为 weak。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay.",
           "scenario": "bounce_path"
         },
         "primary_scenario": "bounce_path",
-        "primary_secondary_gap": 0.0273,
+        "primary_secondary_gap": 0.027,
         "primary_to_secondary_switch_conditions": [
           "VIX 与新闻方向背离",
           "HYG/LQD 转弱",
@@ -12576,15 +12576,15 @@
           "油价或美元重新走强",
           "第二路径 bearish_path 获得多源确认"
         ],
-        "probability_gap": 0.0273,
+        "probability_gap": 0.027,
         "ranking_note": "Scenario ranking includes a bounded News/Event overlay when a major event or macro calendar risk is detected. It is probabilistic, not deterministic.",
         "risk_scenario": "bearish_path",
-        "scenario_probability": 0.3331,
+        "scenario_probability": 0.333,
         "secondary": {
           "confidence": "medium",
           "expected_horizon": "3d-10d",
           "label": "失败反抽情景",
-          "probability": 0.3058,
+          "probability": 0.306,
           "reason": "Downside/Risk predictors 为 46%/42%，若波动率、信用或价格低点恶化，反抽会失败。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay.",
           "scenario": "bearish_path"
         },
@@ -12601,16 +12601,16 @@
           "confidence": "medium",
           "expected_horizon": "20d-60d",
           "label": "历史均值情景",
-          "probability": 0.2052,
+          "probability": 0.2051,
           "reason": "历史相似样本质量 high，样本数 20，中期支持 weak。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay.",
           "scenario": "analog_average_path"
         }
       },
       "scenario_weights": {
         "base_scenario": 0.1514,
-        "bearish_scenario": 0.278,
-        "bounce_scenario": 0.3582,
-        "historical_analog_average": 0.2124
+        "bearish_scenario": 0.2782,
+        "bounce_scenario": 0.3581,
+        "historical_analog_average": 0.2123
       },
       "shadow_evidence_v1": {
         "alert_status_by_type": {

@@ -1,10 +1,10 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-22T02:53:18.511753+00:00`
+- generated_at: `2026-12-22T03:36:54.862756+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `6`
-- event_detection_confidence: `80`
+- major_event_count: `7`
+- event_detection_confidence: `79`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
 - narrative_direction: `supports_risk_expansion`
@@ -30,6 +30,14 @@
 - headline: Iraq PM says drone hit vehicle after report of US strike targeting Iranians - Reuters
 - source: Reuters
 - published_at: `2026-12-21T23:37:30+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: US Senator Warren urges DOJ scrutiny of Nvidia's $13 billion Hugging Face acquisition - Reuters
+- source: Reuters
+- published_at: `2026-12-21T21:54:06+00:00`
 - importance_score: `100`
 - confidence: `high`
 
