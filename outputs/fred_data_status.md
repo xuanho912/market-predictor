@@ -1,6 +1,6 @@
 # FRED Data Status
 
-Generated at: `2026-12-23T07:38:49.999905Z`
+Generated at: `2026-12-23T11:12:16.144307Z`
 
 ## Provider
 
@@ -8,7 +8,7 @@ Generated at: `2026-12-23T07:38:49.999905Z`
 - provider available: `True`
 - fallback used: `False`
 - rate limited: `False`
-- successful series: `IG_OAS, DGS2, DGS3MO, HY_OAS, BAA_SPREAD, DGS10, DFII10, FINANCIAL_STRESS, RECESSION`
+- successful series: `IG_OAS, DGS10, DGS3MO, DFII10, FINANCIAL_STRESS, BAA_SPREAD, RECESSION, HY_OAS, DGS2`
 - failed series: `none`
 
 ## Series
@@ -31,15 +31,15 @@ Generated at: `2026-12-23T07:38:49.999905Z`
 - with current FRED status: `85`
 - delta: `6`
 - target 85 met: `True`
-- current report score: `85`
+- current report score: `87.0`
 
 ## Risk Expansion / Failed Bounce Effect
 
 | symbol | edge without | edge with | primary without | primary with | risk expansion delta | failed bounce delta |
 |---|---|---|---|---|---:|---:|
-| SPY | MODERATE_EDGE | MODERATE_EDGE | bounce_path | bounce_path | 0.0893 | 0.0272 |
-| QQQ | MODERATE_EDGE | MODERATE_EDGE | bounce_path | bounce_path | 0.0892 | 0.0271 |
-| IWM | MODERATE_EDGE | STRONG_EDGE | bounce_path | bounce_path | 0.0892 | 0.0272 |
+| SPY | MODERATE_EDGE | MODERATE_EDGE | bounce_path | bounce_path | 0.0892 | 0.0272 |
+| QQQ | MODERATE_EDGE | MODERATE_EDGE | bounce_path | bounce_path | 0.0892 | 0.0272 |
+| IWM | MODERATE_EDGE | STRONG_EDGE | bounce_path | bounce_path | 0.0893 | 0.0272 |
 | DIA | MODERATE_EDGE | MODERATE_EDGE | bounce_path | bounce_path | 0.0892 | 0.0272 |
 
 ## Warning
