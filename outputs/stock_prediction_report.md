@@ -1,6 +1,6 @@
 # Stock Prediction Report
 
-Generated at: `2026-12-23T03:16:15.844530+00:00`
+Generated at: `2026-12-23T07:38:49.668458+00:00`
 Model version: `stock_baseline_v1`
 
 This module extends the dashboard to watchlist stocks. It is not a trading system and does not produce execution instructions.
@@ -54,9 +54,9 @@ This module extends the dashboard to watchlist stocks. It is not a trading syste
 - primary: `stock_failed_bounce` / `24.5%`
 - secondary: `stock_downside_continuation` / `17.6%`
 - risk: `stock_event_risk` / `15.4%`
-- stock_confluence_score: `38.54` / `weak`
-- stock_alpha_score_v1: `9.5` / `weak_or_no_alpha_edge`
-- 20d_outperformance_probability: `41.0%`
+- stock_confluence_score: `38.72` / `weak`
+- stock_alpha_score_v1: `11.5` / `weak_or_no_alpha_edge`
+- 20d_outperformance_probability: `41.8%`
 - 60d_expected_return: `-0.9%`
 - risk_reward_ratio: `0.56`
 - strongest_alert: `Stock Failed Bounce Risk` / `NO_ALERT` / `30.48`
@@ -83,7 +83,7 @@ This module extends the dashboard to watchlist stocks. It is not a trading syste
 - primary: `stock_downside_continuation` / `35.8%`
 - secondary: `stock_failed_bounce` / `17.2%`
 - risk: `stock_event_risk` / `12.4%`
-- stock_confluence_score: `42.89` / `weak`
+- stock_confluence_score: `42.7` / `weak`
 - stock_alpha_score_v1: `0` / `weak_or_no_alpha_edge`
 - 20d_outperformance_probability: `19.9%`
 - 60d_expected_return: `-5.5%`

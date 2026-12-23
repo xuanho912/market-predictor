@@ -39,8 +39,8 @@
       "severity": "high"
     }
   ],
-  "data_completeness_score": 87.0,
-  "data_freshness_status": "fresh",
+  "data_completeness_score": 85.0,
+  "data_freshness_status": "market_open_unconfirmed",
   "expected_latest_trading_date": "2026-12-22",
   "forward_completed_samples": {
     "10d": 500,
@@ -50,7 +50,7 @@
     "5d": 512,
     "60d": 300
   },
-  "generated_at": "2026-12-23T03:16:15.355425+00:00",
+  "generated_at": "2026-12-23T07:38:49.324900+00:00",
   "guardrails": [
     "This gate does not modify Alpha v1 threshold, baseline_v1 or historical forecast records.",
     "This is forecast reliability assessment, not trading advice.",
@@ -70,7 +70,6 @@
     "Route repeated deviation themes into a challenger model rather than editing baseline_v1."
   ],
   "passes": [
-    "data_is_current_or_market_closed",
     "data_completeness_85_plus",
     "forward_sample_gate_passed"
   ],
@@ -78,58 +77,63 @@
   "symbol_readiness": {
     "DIA": {
       "confidence_score": 68.0,
-      "confluence_score": 53.0,
-      "edge_status": "RISK_WARNING",
-      "primary_probability": 0.3376,
+      "confluence_score": 54.0,
+      "edge_status": "MODERATE_EDGE",
+      "primary_probability": 0.3692,
       "primary_scenario": "bounce_path",
-      "probability_gap": 0.0629,
+      "probability_gap": 0.0936,
       "readiness": "blocked_by_global_gate",
       "reason": "Global trust gate is not ready.",
-      "secondary_probability": 0.2747,
-      "secondary_scenario": "bearish_path"
+      "secondary_probability": 0.2756,
+      "secondary_scenario": "analog_average_path"
     },
     "IWM": {
       "confidence_score": 75.0,
-      "confluence_score": 54.0,
-      "edge_status": "RISK_WARNING",
-      "primary_probability": 0.3231,
+      "confluence_score": 56.0,
+      "edge_status": "STRONG_EDGE",
+      "primary_probability": 0.3635,
       "primary_scenario": "bounce_path",
-      "probability_gap": 0.0631,
+      "probability_gap": 0.0754,
       "readiness": "blocked_by_global_gate",
       "reason": "Global trust gate is not ready.",
-      "secondary_probability": 0.26,
+      "secondary_probability": 0.2881,
       "secondary_scenario": "analog_average_path"
     },
     "QQQ": {
       "confidence_score": 64.0,
-      "confluence_score": 48.0,
-      "edge_status": "RISK_WARNING",
-      "primary_probability": 0.3001,
-      "primary_scenario": "bearish_path",
-      "probability_gap": 0.0213,
+      "confluence_score": 56.0,
+      "edge_status": "MODERATE_EDGE",
+      "primary_probability": 0.3075,
+      "primary_scenario": "bounce_path",
+      "probability_gap": 0.0362,
       "readiness": "blocked_by_global_gate",
       "reason": "Global trust gate is not ready.",
-      "secondary_probability": 0.2788,
-      "secondary_scenario": "bounce_path"
+      "secondary_probability": 0.2713,
+      "secondary_scenario": "analog_average_path"
     },
     "SPY": {
       "confidence_score": 68.0,
-      "confluence_score": 54.0,
-      "edge_status": "RISK_WARNING",
-      "primary_probability": 0.3411,
+      "confluence_score": 57.0,
+      "edge_status": "MODERATE_EDGE",
+      "primary_probability": 0.3729,
       "primary_scenario": "bounce_path",
-      "probability_gap": 0.0724,
+      "probability_gap": 0.0954,
       "readiness": "blocked_by_global_gate",
       "reason": "Global trust gate is not ready.",
-      "secondary_probability": 0.2687,
-      "secondary_scenario": "bearish_path"
+      "secondary_probability": 0.2775,
+      "secondary_scenario": "analog_average_path"
     }
   },
-  "trust_score": 57,
+  "trust_score": 45,
   "use_boundary": "Use as a research radar and scenario explainer only; do not treat it as a dependable forecasting edge.",
   "validation_type": "forecast_reliability_gate",
   "version": "forecast_trust_gate_v1",
   "warnings": [
+    {
+      "code": "market_open_unconfirmed",
+      "message": "Current data is an intraday or unconfirmed snapshot; do not freeze it as a validated daily forecast.",
+      "severity": "medium"
+    },
     {
       "code": "high_confidence_not_validated",
       "details": {

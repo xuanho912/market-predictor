@@ -1,6 +1,6 @@
 # Breadth Data Status
 
-Generated at: 2026-12-23T03:09:01.065315+00:00
+Generated at: 2026-12-23T07:31:37.990185+00:00
 
 Provider available: True
 True breadth available: False
@@ -11,7 +11,7 @@ Stale data: True
 
 ## Market Internal Resonance
 
-- resonance_score: 54.22
+- resonance_score: 54.18
 - resonance_state: surface_only
 - label: index_surface_strength
 - aligned_symbols: none
@@ -26,19 +26,19 @@ Stale data: True
 
 - status: available
 - source: wikipedia-sp500
-- latest_date: 2026-12-18
+- latest_date: 2026-12-21
 - true_breadth: True
 - proxy: False
 - constituents used / expected: 503 / 503
 - coverage_ratio: 1.0
 - stale_constituents: False
 - stale_price_data: False
-- percent_above_20d / 50d / 200d: 0.4215 / 0.4175 / 0.496
-- advancers / decliners / A-D ratio: 405 / 97 / 4.1753
+- percent_above_20d / 50d / 200d: 0.4215 / 0.4195 / 0.5
+- advancers / decliners / A-D ratio: 406 / 96 / 4.2292
 - new highs/lows 20d: 56 / 12
 - new highs/lows 52w: 8 / 5
-- improvement / deterioration / confirmation / conflict / quality: 100.0 / 68.71 / 94.5 / 52.22 / 100.0
-- internal_resonance: surface_only / score 58.7 / SPY 指数表面强但内部没充分跟上：confirmation 94，conflict 52，RSP/SPY -0.09%，IWM/SPY -0.95%。
+- improvement / deterioration / confirmation / conflict / quality: 100.0 / 68.63 / 94.51 / 52.16 / 100.0
+- internal_resonance: surface_only / score 58.57 / SPY 指数表面强但内部没充分跟上：confirmation 95，conflict 52，RSP/SPY -0.09%，IWM/SPY -0.95%。
 
 ### QQQ
 
