@@ -11,11 +11,11 @@ Alpha v1 remains a frozen research candidate until enough post-freeze observatio
 
 ## Summary
 
-- signal count: 536
-- pending signals: 240
+- signal count: 540
+- pending signals: 244
 - completed signals: 296
 - forecast signal: true
-- latest checked date: 2026-12-22
+- latest checked date: 2026-12-23
 - data source status: real_market_data
 - signal blocked reason: n/a
 
