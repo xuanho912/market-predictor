@@ -1,6 +1,6 @@
 # FRED Data Status
 
-Generated at: `2026-12-23T01:54:44.103734Z`
+Generated at: `2026-12-23T03:16:16.284746Z`
 
 ## Provider
 
@@ -8,7 +8,7 @@ Generated at: `2026-12-23T01:54:44.103734Z`
 - provider available: `True`
 - fallback used: `False`
 - rate limited: `False`
-- successful series: `DGS2, DGS3MO, HY_OAS, BAA_SPREAD, DGS10, IG_OAS, RECESSION, DFII10, FINANCIAL_STRESS`
+- successful series: `IG_OAS, HY_OAS, BAA_SPREAD, DGS2, DGS3MO, DFII10, DGS10, FINANCIAL_STRESS, RECESSION`
 - failed series: `none`
 
 ## Series
@@ -40,7 +40,7 @@ Generated at: `2026-12-23T01:54:44.103734Z`
 | SPY | MODERATE_EDGE | MODERATE_EDGE | bounce_path | bounce_path | 0.0892 | 0.0272 |
 | QQQ | MODERATE_EDGE | MODERATE_EDGE | bounce_path | bounce_path | 0.0892 | 0.0271 |
 | IWM | MODERATE_EDGE | STRONG_EDGE | bounce_path | bounce_path | 0.0892 | 0.0272 |
-| DIA | MODERATE_EDGE | MODERATE_EDGE | bounce_path | bounce_path | 0.0893 | 0.0272 |
+| DIA | MODERATE_EDGE | MODERATE_EDGE | bounce_path | bounce_path | 0.0892 | 0.0272 |
 
 ## Warning
 

@@ -6,10 +6,10 @@
     "can_append_forecast_record": true,
     "can_backfill_completed_outcomes": true,
     "current_date": "2026-12-22",
-    "current_time_us_eastern": "2026-12-22T20:54:41.517938-05:00",
+    "current_time_us_eastern": "2026-12-22T22:16:14.295841-05:00",
     "data_freshness_status": "fresh",
     "expected_latest_trading_date": "2026-12-22",
-    "generated_at": "2026-12-23T01:54:41.517938+00:00",
+    "generated_at": "2026-12-23T03:16:14.295841+00:00",
     "guardrails": [
       "If status is stale or provider_failed, the dashboard must not present the snapshot as a current-day forecast.",
       "If status is market_open_unconfirmed, the snapshot is intraday only and must not append a baseline forecast record.",
@@ -992,9 +992,9 @@
           "primary_scenario_changed": false,
           "primary_scenario_with_fred": "bounce_path",
           "primary_scenario_without_fred": "bounce_path",
-          "risk_expansion_delta": 0.0893,
-          "risk_expansion_with_fred": 0.4225,
-          "risk_expansion_without_fred": 0.3332
+          "risk_expansion_delta": 0.0892,
+          "risk_expansion_with_fred": 0.4204,
+          "risk_expansion_without_fred": 0.3312
         },
         "IWM": {
           "edge_status_changed": true,
@@ -1007,8 +1007,8 @@
           "primary_scenario_with_fred": "bounce_path",
           "primary_scenario_without_fred": "bounce_path",
           "risk_expansion_delta": 0.0892,
-          "risk_expansion_with_fred": 0.3816,
-          "risk_expansion_without_fred": 0.2924
+          "risk_expansion_with_fred": 0.3795,
+          "risk_expansion_without_fred": 0.2903
         },
         "QQQ": {
           "edge_status_changed": false,
@@ -1021,8 +1021,8 @@
           "primary_scenario_with_fred": "bounce_path",
           "primary_scenario_without_fred": "bounce_path",
           "risk_expansion_delta": 0.0892,
-          "risk_expansion_with_fred": 0.4666,
-          "risk_expansion_without_fred": 0.3774
+          "risk_expansion_with_fred": 0.4645,
+          "risk_expansion_without_fred": 0.3753
         },
         "SPY": {
           "edge_status_changed": false,
@@ -1035,8 +1035,8 @@
           "primary_scenario_with_fred": "bounce_path",
           "primary_scenario_without_fred": "bounce_path",
           "risk_expansion_delta": 0.0892,
-          "risk_expansion_with_fred": 0.3878,
-          "risk_expansion_without_fred": 0.2986
+          "risk_expansion_with_fred": 0.3857,
+          "risk_expansion_without_fred": 0.2965
         }
       },
       "target_85_met_with_fred": true
@@ -1048,15 +1048,15 @@
     "fred_rate_limited": false,
     "fred_required": true,
     "fred_successful_series": [
-      "DGS2",
-      "DGS3MO",
+      "IG_OAS",
       "HY_OAS",
       "BAA_SPREAD",
-      "DGS10",
-      "IG_OAS",
-      "RECESSION",
+      "DGS2",
+      "DGS3MO",
       "DFII10",
-      "FINANCIAL_STRESS"
+      "DGS10",
+      "FINANCIAL_STRESS",
+      "RECESSION"
     ],
     "freshness_warning_message": "核心行情已更新至最新应有交易日 2026-12-22。 部分辅助数据源使用缓存或存在 stale 标记，但核心 SPY/QQQ/IWM/DIA 行情已到最新应有交易日。",
     "gamma_available": false,
@@ -1087,11 +1087,11 @@
     ],
     "news_event": {
       "available": true,
-      "event_detection_confidence": 79,
+      "event_detection_confidence": 78,
       "event_risk_level": "high",
       "headline_count": 40,
-      "last_update": "2026-12-23T01:54:30.562415+00:00",
-      "major_event_count": 11,
+      "last_update": "2026-12-23T03:16:04.157787+00:00",
+      "major_event_count": 10,
       "missing_reason": null,
       "news_direction": "risk_off",
       "news_event_partial": false,
@@ -1102,7 +1102,7 @@
     },
     "news_event_available": true,
     "news_event_event_risk_level": "high",
-    "news_event_major_count": 11,
+    "news_event_major_count": 10,
     "news_event_missing_reason": null,
     "news_event_narrative": "geopolitics_escalation_risk_off",
     "news_event_partial": false,
@@ -1249,7 +1249,7 @@
         "flow_quality": 1.0,
         "internal_resonance": 0.4733,
         "options_quality": 0.92,
-        "predictor_consistency": 0.7902,
+        "predictor_consistency": 0.7881,
         "prior_confidence": 0.8,
         "signal_confirmation": 0.7
       },
@@ -1314,7 +1314,7 @@
       "status": "failed"
     },
     "event_risk_level": "high",
-    "major_event_count": 11,
+    "major_event_count": 10,
     "market_narrative": {
       "affected_scenarios": [
         "bearish_path"
@@ -1341,6 +1341,18 @@
           ],
           "event_type": "geopolitical_risk_escalation",
           "expected_market_direction": "risk_off",
+          "headline": "Iran says attack that killed Iranians in Iraq will not go unanswered - Reuters",
+          "importance_score": 100,
+          "published_at": "2026-12-23T00:52:08+00:00",
+          "source": "Reuters"
+        },
+        {
+          "confidence": "high",
+          "detected_event_conditions": [
+            "geopolitical_risk_escalation"
+          ],
+          "event_type": "geopolitical_risk_escalation",
+          "expected_market_direction": "risk_off",
           "headline": "Russian forces attack Kyiv with ballistic missiles, hit infrastructure, homes - Reuters",
           "importance_score": 100,
           "published_at": "2026-12-22T22:11:26+00:00",
@@ -1353,33 +1365,9 @@
           ],
           "event_type": "geopolitical_risk_escalation",
           "expected_market_direction": "risk_off",
-          "headline": "Iran says attack that killed Iranians in Iraq will not go unanswered - Reuters",
-          "importance_score": 100,
-          "published_at": "2026-12-22T21:17:10+00:00",
-          "source": "Reuters"
-        },
-        {
-          "confidence": "high",
-          "detected_event_conditions": [
-            "geopolitical_risk_escalation"
-          ],
-          "event_type": "geopolitical_risk_escalation",
-          "expected_market_direction": "risk_off",
           "headline": "IMF approves $1.6 billion for Ukraine as Russian attacks strain economy - Reuters",
           "importance_score": 100,
           "published_at": "2026-12-22T21:00:30+00:00",
-          "source": "Reuters"
-        },
-        {
-          "confidence": "high",
-          "detected_event_conditions": [
-            "geopolitical_risk_escalation"
-          ],
-          "event_type": "geopolitical_risk_escalation",
-          "expected_market_direction": "risk_off",
-          "headline": "Oil prices up more than 3% on escalating Middle East attacks - Reuters",
-          "importance_score": 100,
-          "published_at": "2026-12-22T20:54:20+00:00",
           "source": "Reuters"
         },
         {
@@ -1405,6 +1393,18 @@
           "importance_score": 100,
           "published_at": "2026-12-22T18:40:48+00:00",
           "source": "Reuters"
+        },
+        {
+          "confidence": "high",
+          "detected_event_conditions": [
+            "geopolitical_risk_escalation"
+          ],
+          "event_type": "geopolitical_risk_escalation",
+          "expected_market_direction": "risk_off",
+          "headline": "Why Jim Cramer is warming up to the idea of owning Elon Musk’s SpaceX",
+          "importance_score": 100,
+          "published_at": "2026-12-22T17:52:32+00:00",
+          "source": "CNBC"
         }
       ]
     },
@@ -1414,12 +1414,12 @@
       "direction": "supports_risk_expansion",
       "event_risk_level": "high",
       "macro_event_risk_flag": false,
-      "major_event_count": 11,
+      "major_event_count": 10,
       "not_a_trading_signal": true,
       "price_reaction_confirmed": true,
       "symbols": {
         "DIA": {
-          "after_primary_probability": 0.3375,
+          "after_primary_probability": 0.3376,
           "after_primary_scenario": "bounce_path",
           "before_primary_probability": 0.368,
           "before_primary_scenario": "bounce_path",
@@ -1449,7 +1449,7 @@
             "risk_expansion_predictor": 0.0348,
             "trend_reversal_predictor": 0.0
           },
-          "primary_probability_delta": -0.0305,
+          "primary_probability_delta": -0.0304,
           "primary_scenario_changed": false,
           "reason": "risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay",
           "validation_type": "daily"
@@ -1457,7 +1457,7 @@
         "IWM": {
           "after_primary_probability": 0.3231,
           "after_primary_scenario": "bounce_path",
-          "before_primary_probability": 0.353,
+          "before_primary_probability": 0.3531,
           "before_primary_scenario": "bounce_path",
           "confirmation_delta": -6.5,
           "impact": "conflicts_primary",
@@ -1485,15 +1485,15 @@
             "risk_expansion_predictor": 0.0348,
             "trend_reversal_predictor": 0.0
           },
-          "primary_probability_delta": -0.0299,
+          "primary_probability_delta": -0.03,
           "primary_scenario_changed": false,
           "reason": "risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay",
           "validation_type": "daily"
         },
         "QQQ": {
-          "after_primary_probability": 0.3003,
+          "after_primary_probability": 0.3001,
           "after_primary_scenario": "bearish_path",
-          "before_primary_probability": 0.3071,
+          "before_primary_probability": 0.3072,
           "before_primary_scenario": "bounce_path",
           "confirmation_delta": -6.5,
           "impact": "conflicts_primary",
@@ -1521,7 +1521,7 @@
             "risk_expansion_predictor": 0.0348,
             "trend_reversal_predictor": 0.0
           },
-          "primary_probability_delta": -0.0068,
+          "primary_probability_delta": -0.0071,
           "primary_scenario_changed": true,
           "reason": "risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay",
           "validation_type": "daily"
@@ -1569,7 +1569,7 @@
     "price_reaction_confirmation": {
       "asset_reaction_summary": {
         "avg_equity_1d_return": -0.0062,
-        "avg_equity_futures_1d_return": -0.0062,
+        "avg_equity_futures_1d_return": -0.0026,
         "confirmed_checks": [
           "股票ETF或股指期货下跌",
           "VIX 上升",
@@ -2726,11 +2726,11 @@
   "strongest_symbol": "SPY",
   "symbols": {
     "DIA": {
-      "analog_path_weight": 0.2655,
+      "analog_path_weight": 0.2656,
       "as_of": "2026-12-22",
       "base_path_weight": 0.1222,
-      "bearish_path_weight": 0.2748,
-      "bounce_path_weight": 0.3375,
+      "bearish_path_weight": 0.2747,
+      "bounce_path_weight": 0.3376,
       "bounce_probability": 0.57070947,
       "confluence": {
         "conflicting_evidence": [
@@ -2767,7 +2767,7 @@
           {
             "detail": "路径分歧较大，不宜给强结论。",
             "name": "主次路径差距小",
-            "score": 6.27,
+            "score": 6.29,
             "source": "scenario_gap"
           }
         ],
@@ -2796,9 +2796,9 @@
         ],
         "not_trading_advice": "This is forecast confirmation only, not a buy/sell/entry/exit or position-sizing recommendation.",
         "primary_label": "反抽情景",
-        "primary_probability": 0.3375,
+        "primary_probability": 0.3376,
         "primary_scenario": "bounce_path",
-        "probability_gap": 0.0627,
+        "probability_gap": 0.0629,
         "related_price_levels": {
           "primary_confirmation_level": {
             "confidence": "medium",
@@ -2833,7 +2833,7 @@
             "source_type": "price_structure"
           }
         },
-        "secondary_probability": 0.2748,
+        "secondary_probability": 0.2747,
         "secondary_scenario": "bearish_path",
         "strong_conclusion_allowed": false,
         "supporting_evidence": [
@@ -3062,10 +3062,10 @@
           "ig_oas_20d_change": -0.010000000000000009
         },
         "daily_market_brief": {
-          "brief": "Finnhub quote 497.12; news risk 15%; no major macro event flag; rates pressure 7%.",
+          "brief": "Finnhub quote 497.12; news risk 10%; no major macro event flag; rates pressure 7%.",
           "finnhub_quote_available": true,
           "macro_event_risk_flag": false,
-          "news_risk_score": 0.15,
+          "news_risk_score": 0.1,
           "rates_pressure_score": 0.06536655317059294,
           "symbol": "DIA"
         },
@@ -3132,13 +3132,13 @@
         "news": {
           "market_news_status": "available",
           "news_item_count": 40,
-          "news_risk_score": 0.15,
+          "news_risk_score": 0.1,
           "top_headlines": [
+            "Iran says attack that killed Iranians in Iraq will not go unanswered - Reuters",
             "Trump backs Israel against Hamas, expects Israeli pullback from Syria - Reuters",
             "Argentine court convicts members of Maradona's medical team in homicide trial - Reuters",
             "Jim Cramer identifies 5 stock market ‘no-fly zones’ for investors to avoid",
-            "Russian forces attack Kyiv with ballistic missiles, hit infrastructure, homes - Reuters",
-            "Iran says attack that killed Iranians in Iraq will not go unanswered - Reuters"
+            "US FDA approves Viatris' fast-acting non-opioid pill for acute pain - Reuters"
           ]
         },
         "price": {
@@ -4135,6 +4135,33 @@
               "TLT"
             ],
             "confidence": "high",
+            "confidence_score": 80,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
+            "expected_market_direction": "risk_off",
+            "freshness_score": 94,
+            "headline": "Iran says attack that killed Iranians in Iraq will not go unanswered - Reuters",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
+            "provider": "finnhub",
+            "published_at": "2026-12-23T00:52:08+00:00",
+            "source": "Reuters"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
+            ],
+            "confidence": "high",
             "confidence_score": 97,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
@@ -4142,93 +4169,12 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 91,
+            "freshness_score": 88,
             "headline": "Russian forces attack Kyiv with ballistic missiles, hit infrastructure, homes - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
             "published_at": "2026-12-22T22:11:26+00:00",
-            "source": "Reuters"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "high",
-            "confidence_score": 79,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 89,
-            "headline": "Iran says attack that killed Iranians in Iraq will not go unanswered - Reuters",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-22T21:17:10+00:00",
-            "source": "Reuters"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "high",
-            "confidence_score": 79,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 88,
-            "headline": "IMF approves $1.6 billion for Ukraine as Russian attacks strain economy - Reuters",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-22T21:00:30+00:00",
-            "source": "Reuters"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "high",
-            "confidence_score": 79,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 88,
-            "headline": "Oil prices up more than 3% on escalating Middle East attacks - Reuters",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-22T20:54:20+00:00",
             "source": "Reuters"
           },
           {
@@ -4250,7 +4196,34 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 87,
+            "freshness_score": 85,
+            "headline": "IMF approves $1.6 billion for Ukraine as Russian attacks strain economy - Reuters",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
+            "provider": "finnhub",
+            "published_at": "2026-12-22T21:00:30+00:00",
+            "source": "Reuters"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
+            ],
+            "confidence": "high",
+            "confidence_score": 78,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
+            "expected_market_direction": "risk_off",
+            "freshness_score": 84,
             "headline": "PODCAST: Iran vows revenge, Ukraine ballistic missile, Maradona verdict (updated) - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -4270,20 +4243,47 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 77,
+            "confidence_score": 76,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 83,
+            "freshness_score": 79,
             "headline": "Stocks slide as AI sentiment falters again, Middle East attacks push up oil prices - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
             "published_at": "2026-12-22T18:40:48+00:00",
             "source": "Reuters"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
+            ],
+            "confidence": "high",
+            "confidence_score": 76,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
+            "expected_market_direction": "risk_off",
+            "freshness_score": 77,
+            "headline": "Why Jim Cramer is warming up to the idea of owning Elon Musk’s SpaceX",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
+            "provider": "finnhub",
+            "published_at": "2026-12-22T17:52:32+00:00",
+            "source": "CNBC"
           }
         ],
         "market_narrative": {
@@ -4312,6 +4312,18 @@
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_market_direction": "risk_off",
+              "headline": "Iran says attack that killed Iranians in Iraq will not go unanswered - Reuters",
+              "importance_score": 100,
+              "published_at": "2026-12-23T00:52:08+00:00",
+              "source": "Reuters"
+            },
+            {
+              "confidence": "high",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
               "headline": "Russian forces attack Kyiv with ballistic missiles, hit infrastructure, homes - Reuters",
               "importance_score": 100,
               "published_at": "2026-12-22T22:11:26+00:00",
@@ -4324,33 +4336,9 @@
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_market_direction": "risk_off",
-              "headline": "Iran says attack that killed Iranians in Iraq will not go unanswered - Reuters",
-              "importance_score": 100,
-              "published_at": "2026-12-22T21:17:10+00:00",
-              "source": "Reuters"
-            },
-            {
-              "confidence": "high",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
               "headline": "IMF approves $1.6 billion for Ukraine as Russian attacks strain economy - Reuters",
               "importance_score": 100,
               "published_at": "2026-12-22T21:00:30+00:00",
-              "source": "Reuters"
-            },
-            {
-              "confidence": "high",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "Oil prices up more than 3% on escalating Middle East attacks - Reuters",
-              "importance_score": 100,
-              "published_at": "2026-12-22T20:54:20+00:00",
               "source": "Reuters"
             },
             {
@@ -4376,12 +4364,24 @@
               "importance_score": 100,
               "published_at": "2026-12-22T18:40:48+00:00",
               "source": "Reuters"
+            },
+            {
+              "confidence": "high",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
+              "headline": "Why Jim Cramer is warming up to the idea of owning Elon Musk’s SpaceX",
+              "importance_score": 100,
+              "published_at": "2026-12-22T17:52:32+00:00",
+              "source": "CNBC"
             }
           ]
         },
         "news_direction": "risk_off",
         "prediction_logic_effect": {
-          "after_primary_probability": 0.3375,
+          "after_primary_probability": 0.3376,
           "after_primary_scenario": "bounce_path",
           "before_primary_probability": 0.368,
           "before_primary_scenario": "bounce_path",
@@ -4411,7 +4411,7 @@
             "risk_expansion_predictor": 0.0348,
             "trend_reversal_predictor": 0.0
           },
-          "primary_probability_delta": -0.0305,
+          "primary_probability_delta": -0.0304,
           "primary_scenario_changed": false,
           "reason": "risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay",
           "validation_type": "daily"
@@ -4419,7 +4419,7 @@
         "price_reaction_confirmation": {
           "asset_reaction_summary": {
             "avg_equity_1d_return": -0.0062,
-            "avg_equity_futures_1d_return": -0.0062,
+            "avg_equity_futures_1d_return": -0.0026,
             "confirmed_checks": [
               "股票ETF或股指期货下跌",
               "VIX 上升",
@@ -4469,10 +4469,10 @@
         "validation_type": "daily"
       },
       "path_weight_model": {
-        "analog_path_weight": 0.2655,
+        "analog_path_weight": 0.2656,
         "base_path_weight": 0.1222,
-        "bearish_path_weight": 0.2748,
-        "bounce_path_weight": 0.3375,
+        "bearish_path_weight": 0.2747,
+        "bounce_path_weight": 0.3376,
         "low_confidence_simulation": false,
         "news_event_overlay_applied": true,
         "news_event_overlay_note": "risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay",
@@ -4498,12 +4498,12 @@
           "news_event_direction": "supports_risk_expansion",
           "news_event_macro_risk": 0.0,
           "news_event_price_confirmed": 1.0,
-          "news_risk": 0.15,
+          "news_risk": 0.1,
           "options_quality": 0.92,
           "options_stress": 0.2417,
           "panic_release": 0.78,
           "rates_pressure": 0.0654,
-          "risk_expansion": 0.4225,
+          "risk_expansion": 0.4204,
           "signal_agreement": 1.0,
           "signal_confirmation": 0.7,
           "tail_risk": 0.3929,
@@ -4552,7 +4552,7 @@
           "failed_bounce_risk": 0.43583718760609,
           "historical_support": "supportive",
           "market_edge_status": "STRONG_EDGE",
-          "risk_expansion_probability": 0.4418,
+          "risk_expansion_probability": 0.4378,
           "trend_reversal_probability": 0.6413,
           "up_probability": 0.6374092499401183
         },
@@ -4611,7 +4611,7 @@
           "failed_bounce_risk": 0.43583718760609,
           "historical_support": "supportive",
           "market_edge_status": "STRONG_EDGE",
-          "risk_expansion_probability": 0.4418,
+          "risk_expansion_probability": 0.4378,
           "trend_reversal_probability": 0.6413,
           "up_probability": 0.6821339565232136
         }
@@ -4701,7 +4701,7 @@
           "best_horizon": "20d-60d",
           "breadth_quality": 1.0,
           "breadth_risk": 0.537,
-          "confidence": 0.6426,
+          "confidence": 0.6412,
           "credit_risk": 0.339,
           "crowding_proxy_score": 0.0837,
           "failed_bounce_options_risk": 0.2615,
@@ -4727,8 +4727,8 @@
             "news_event_overlay:+0.035"
           ],
           "options_quality": 0.92,
-          "probability": 0.4573,
-          "risk_expansion_probability": 0.4573,
+          "probability": 0.4552,
+          "risk_expansion_probability": 0.4552,
           "tail_risk_score": 0.3929,
           "term_structure_state": "contango",
           "volatility_risk": 0.2417
@@ -4856,7 +4856,7 @@
           "best_horizon": "20d-60d",
           "breadth_quality": 1.0,
           "breadth_risk": 0.537,
-          "confidence": 0.6426,
+          "confidence": 0.6412,
           "credit_risk": 0.339,
           "crowding_proxy_score": 0.0837,
           "failed_bounce_options_risk": 0.2615,
@@ -4882,8 +4882,8 @@
             "news_event_overlay:+0.035"
           ],
           "options_quality": 0.92,
-          "probability": 0.4573,
-          "risk_expansion_probability": 0.4573,
+          "probability": 0.4552,
+          "risk_expansion_probability": 0.4552,
           "tail_risk_score": 0.3929,
           "term_structure_state": "contango",
           "volatility_risk": 0.2417
@@ -4932,7 +4932,7 @@
             "confidence": "medium",
             "expected_horizon": "10d-20d",
             "label": "反抽情景",
-            "probability": 0.3375,
+            "probability": 0.3376,
             "reason": "Bounce Predictor 72%，多源确认 70/100，20d/60d historical support 为 supportive。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay.",
             "scenario": "bounce_path"
           },
@@ -4940,7 +4940,7 @@
             "confidence": "medium",
             "expected_horizon": "3d-10d",
             "label": "失败反抽情景",
-            "probability": 0.2748,
+            "probability": 0.2747,
             "reason": "Downside/Risk predictors 为 37%/42%，若波动率、信用或价格低点恶化，反抽会失败。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay.",
             "scenario": "bearish_path"
           },
@@ -4948,7 +4948,7 @@
             "confidence": "medium",
             "expected_horizon": "20d-60d",
             "label": "历史均值情景",
-            "probability": 0.2655,
+            "probability": 0.2656,
             "reason": "历史相似样本质量 high，样本数 20，中期支持 supportive。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay.",
             "scenario": "analog_average_path"
           },
@@ -4968,12 +4968,12 @@
           "confidence": "medium",
           "expected_horizon": "10d-20d",
           "label": "反抽情景",
-          "probability": 0.3375,
+          "probability": 0.3376,
           "reason": "Bounce Predictor 72%，多源确认 70/100，20d/60d historical support 为 supportive。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay.",
           "scenario": "bounce_path"
         },
         "primary_scenario": "bounce_path",
-        "primary_secondary_gap": 0.0627,
+        "primary_secondary_gap": 0.0629,
         "primary_to_secondary_switch_conditions": [
           "VIX 与新闻方向背离",
           "HYG/LQD 转弱",
@@ -4982,15 +4982,15 @@
           "油价或美元重新走强",
           "第二路径 bearish_path 获得多源确认"
         ],
-        "probability_gap": 0.0627,
+        "probability_gap": 0.0629,
         "ranking_note": "Scenario ranking includes a bounded News/Event overlay when a major event or macro calendar risk is detected. It is probabilistic, not deterministic.",
         "risk_scenario": "bearish_path",
-        "scenario_probability": 0.3375,
+        "scenario_probability": 0.3376,
         "secondary": {
           "confidence": "medium",
           "expected_horizon": "3d-10d",
           "label": "失败反抽情景",
-          "probability": 0.2748,
+          "probability": 0.2747,
           "reason": "Downside/Risk predictors 为 37%/42%，若波动率、信用或价格低点恶化，反抽会失败。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay.",
           "scenario": "bearish_path"
         },
@@ -5007,16 +5007,16 @@
           "confidence": "medium",
           "expected_horizon": "20d-60d",
           "label": "历史均值情景",
-          "probability": 0.2655,
+          "probability": 0.2656,
           "reason": "历史相似样本质量 high，样本数 20，中期支持 supportive。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay.",
           "scenario": "analog_average_path"
         }
       },
       "scenario_weights": {
         "base_scenario": 0.1264,
-        "bearish_scenario": 0.2309,
+        "bearish_scenario": 0.2307,
         "bounce_scenario": 0.368,
-        "historical_analog_average": 0.2747
+        "historical_analog_average": 0.2748
       },
       "shadow_evidence_v1": {
         "alert_status_by_type": {
@@ -5295,10 +5295,10 @@
       "trend_reversal_probability": 0.6276315187573485
     },
     "IWM": {
-      "analog_path_weight": 0.2599,
+      "analog_path_weight": 0.26,
       "as_of": "2026-12-22",
       "base_path_weight": 0.1636,
-      "bearish_path_weight": 0.2534,
+      "bearish_path_weight": 0.2533,
       "bounce_path_weight": 0.3231,
       "bounce_probability": 0.40434541,
       "confluence": {
@@ -5336,7 +5336,7 @@
           {
             "detail": "路径分歧较大，不宜给强结论。",
             "name": "主次路径差距小",
-            "score": 6.32,
+            "score": 6.31,
             "source": "scenario_gap"
           }
         ],
@@ -5367,7 +5367,7 @@
         "primary_label": "反抽情景",
         "primary_probability": 0.3231,
         "primary_scenario": "bounce_path",
-        "probability_gap": 0.0632,
+        "probability_gap": 0.0631,
         "related_price_levels": {
           "primary_confirmation_level": {
             "confidence": "medium",
@@ -5402,7 +5402,7 @@
             "source_type": "price_structure"
           }
         },
-        "secondary_probability": 0.2599,
+        "secondary_probability": 0.26,
         "secondary_scenario": "analog_average_path",
         "strong_conclusion_allowed": false,
         "supporting_evidence": [
@@ -5631,10 +5631,10 @@
           "ig_oas_20d_change": -0.010000000000000009
         },
         "daily_market_brief": {
-          "brief": "Finnhub quote 265.58; news risk 15%; no major macro event flag; rates pressure 7%.",
+          "brief": "Finnhub quote 265.58; news risk 10%; no major macro event flag; rates pressure 7%.",
           "finnhub_quote_available": true,
           "macro_event_risk_flag": false,
-          "news_risk_score": 0.15,
+          "news_risk_score": 0.1,
           "rates_pressure_score": 0.06536655317059294,
           "symbol": "IWM"
         },
@@ -5701,13 +5701,13 @@
         "news": {
           "market_news_status": "available",
           "news_item_count": 40,
-          "news_risk_score": 0.15,
+          "news_risk_score": 0.1,
           "top_headlines": [
+            "Iran says attack that killed Iranians in Iraq will not go unanswered - Reuters",
             "Trump backs Israel against Hamas, expects Israeli pullback from Syria - Reuters",
             "Argentine court convicts members of Maradona's medical team in homicide trial - Reuters",
             "Jim Cramer identifies 5 stock market ‘no-fly zones’ for investors to avoid",
-            "Russian forces attack Kyiv with ballistic missiles, hit infrastructure, homes - Reuters",
-            "Iran says attack that killed Iranians in Iraq will not go unanswered - Reuters"
+            "US FDA approves Viatris' fast-acting non-opioid pill for acute pain - Reuters"
           ]
         },
         "price": {
@@ -6613,7 +6613,7 @@
           "flow_quality": 1.0,
           "internal_resonance": 0.4733,
           "options_quality": 0.92,
-          "predictor_consistency": 0.7902,
+          "predictor_consistency": 0.7881,
           "prior_confidence": 0.8,
           "signal_confirmation": 0.7
         },
@@ -6652,6 +6652,33 @@
               "TLT"
             ],
             "confidence": "high",
+            "confidence_score": 80,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
+            "expected_market_direction": "risk_off",
+            "freshness_score": 94,
+            "headline": "Iran says attack that killed Iranians in Iraq will not go unanswered - Reuters",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
+            "provider": "finnhub",
+            "published_at": "2026-12-23T00:52:08+00:00",
+            "source": "Reuters"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
+            ],
+            "confidence": "high",
             "confidence_score": 97,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
@@ -6659,93 +6686,12 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 91,
+            "freshness_score": 88,
             "headline": "Russian forces attack Kyiv with ballistic missiles, hit infrastructure, homes - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
             "published_at": "2026-12-22T22:11:26+00:00",
-            "source": "Reuters"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "high",
-            "confidence_score": 79,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 89,
-            "headline": "Iran says attack that killed Iranians in Iraq will not go unanswered - Reuters",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-22T21:17:10+00:00",
-            "source": "Reuters"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "high",
-            "confidence_score": 79,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 88,
-            "headline": "IMF approves $1.6 billion for Ukraine as Russian attacks strain economy - Reuters",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-22T21:00:30+00:00",
-            "source": "Reuters"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "high",
-            "confidence_score": 79,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 88,
-            "headline": "Oil prices up more than 3% on escalating Middle East attacks - Reuters",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-22T20:54:20+00:00",
             "source": "Reuters"
           },
           {
@@ -6767,7 +6713,34 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 87,
+            "freshness_score": 85,
+            "headline": "IMF approves $1.6 billion for Ukraine as Russian attacks strain economy - Reuters",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
+            "provider": "finnhub",
+            "published_at": "2026-12-22T21:00:30+00:00",
+            "source": "Reuters"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
+            ],
+            "confidence": "high",
+            "confidence_score": 78,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
+            "expected_market_direction": "risk_off",
+            "freshness_score": 84,
             "headline": "PODCAST: Iran vows revenge, Ukraine ballistic missile, Maradona verdict (updated) - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -6787,20 +6760,47 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 77,
+            "confidence_score": 76,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 83,
+            "freshness_score": 79,
             "headline": "Stocks slide as AI sentiment falters again, Middle East attacks push up oil prices - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
             "published_at": "2026-12-22T18:40:48+00:00",
             "source": "Reuters"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
+            ],
+            "confidence": "high",
+            "confidence_score": 76,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
+            "expected_market_direction": "risk_off",
+            "freshness_score": 77,
+            "headline": "Why Jim Cramer is warming up to the idea of owning Elon Musk’s SpaceX",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
+            "provider": "finnhub",
+            "published_at": "2026-12-22T17:52:32+00:00",
+            "source": "CNBC"
           }
         ],
         "market_narrative": {
@@ -6829,6 +6829,18 @@
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_market_direction": "risk_off",
+              "headline": "Iran says attack that killed Iranians in Iraq will not go unanswered - Reuters",
+              "importance_score": 100,
+              "published_at": "2026-12-23T00:52:08+00:00",
+              "source": "Reuters"
+            },
+            {
+              "confidence": "high",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
               "headline": "Russian forces attack Kyiv with ballistic missiles, hit infrastructure, homes - Reuters",
               "importance_score": 100,
               "published_at": "2026-12-22T22:11:26+00:00",
@@ -6841,33 +6853,9 @@
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_market_direction": "risk_off",
-              "headline": "Iran says attack that killed Iranians in Iraq will not go unanswered - Reuters",
-              "importance_score": 100,
-              "published_at": "2026-12-22T21:17:10+00:00",
-              "source": "Reuters"
-            },
-            {
-              "confidence": "high",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
               "headline": "IMF approves $1.6 billion for Ukraine as Russian attacks strain economy - Reuters",
               "importance_score": 100,
               "published_at": "2026-12-22T21:00:30+00:00",
-              "source": "Reuters"
-            },
-            {
-              "confidence": "high",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "Oil prices up more than 3% on escalating Middle East attacks - Reuters",
-              "importance_score": 100,
-              "published_at": "2026-12-22T20:54:20+00:00",
               "source": "Reuters"
             },
             {
@@ -6893,6 +6881,18 @@
               "importance_score": 100,
               "published_at": "2026-12-22T18:40:48+00:00",
               "source": "Reuters"
+            },
+            {
+              "confidence": "high",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
+              "headline": "Why Jim Cramer is warming up to the idea of owning Elon Musk’s SpaceX",
+              "importance_score": 100,
+              "published_at": "2026-12-22T17:52:32+00:00",
+              "source": "CNBC"
             }
           ]
         },
@@ -6900,7 +6900,7 @@
         "prediction_logic_effect": {
           "after_primary_probability": 0.3231,
           "after_primary_scenario": "bounce_path",
-          "before_primary_probability": 0.353,
+          "before_primary_probability": 0.3531,
           "before_primary_scenario": "bounce_path",
           "confirmation_delta": -6.5,
           "impact": "conflicts_primary",
@@ -6928,7 +6928,7 @@
             "risk_expansion_predictor": 0.0348,
             "trend_reversal_predictor": 0.0
           },
-          "primary_probability_delta": -0.0299,
+          "primary_probability_delta": -0.03,
           "primary_scenario_changed": false,
           "reason": "risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay",
           "validation_type": "daily"
@@ -6936,7 +6936,7 @@
         "price_reaction_confirmation": {
           "asset_reaction_summary": {
             "avg_equity_1d_return": -0.0062,
-            "avg_equity_futures_1d_return": -0.0062,
+            "avg_equity_futures_1d_return": -0.0026,
             "confirmed_checks": [
               "股票ETF或股指期货下跌",
               "VIX 上升",
@@ -6986,9 +6986,9 @@
         "validation_type": "daily"
       },
       "path_weight_model": {
-        "analog_path_weight": 0.2599,
+        "analog_path_weight": 0.26,
         "base_path_weight": 0.1636,
-        "bearish_path_weight": 0.2534,
+        "bearish_path_weight": 0.2533,
         "bounce_path_weight": 0.3231,
         "low_confidence_simulation": false,
         "news_event_overlay_applied": true,
@@ -7015,12 +7015,12 @@
           "news_event_direction": "supports_risk_expansion",
           "news_event_macro_risk": 0.0,
           "news_event_price_confirmed": 1.0,
-          "news_risk": 0.15,
+          "news_risk": 0.1,
           "options_quality": 0.92,
           "options_stress": 0.2417,
           "panic_release": 0.78,
           "rates_pressure": 0.0654,
-          "risk_expansion": 0.3816,
+          "risk_expansion": 0.3795,
           "signal_agreement": 0.9,
           "signal_confirmation": 0.7,
           "tail_risk": 0.3929,
@@ -7069,7 +7069,7 @@
           "failed_bounce_risk": 0.5760230900671894,
           "historical_support": "neutral",
           "market_edge_status": "STRONG_EDGE",
-          "risk_expansion_probability": 0.446,
+          "risk_expansion_probability": 0.442,
           "trend_reversal_probability": 0.495,
           "up_probability": 0.5333174053442229
         },
@@ -7128,7 +7128,7 @@
           "failed_bounce_risk": 0.5760230900671894,
           "historical_support": "supportive",
           "market_edge_status": "STRONG_EDGE",
-          "risk_expansion_probability": 0.446,
+          "risk_expansion_probability": 0.442,
           "trend_reversal_probability": 0.495,
           "up_probability": 0.6026140783492472
         }
@@ -7218,7 +7218,7 @@
           "best_horizon": "20d-60d",
           "breadth_quality": 0.64,
           "breadth_risk": 0.4946,
-          "confidence": 0.6441,
+          "confidence": 0.6427,
           "credit_risk": 0.339,
           "crowding_proxy_score": 0.053,
           "failed_bounce_options_risk": 0.2615,
@@ -7244,8 +7244,8 @@
             "news_event_overlay:+0.035"
           ],
           "options_quality": 0.92,
-          "probability": 0.4164,
-          "risk_expansion_probability": 0.4164,
+          "probability": 0.4143,
+          "risk_expansion_probability": 0.4143,
           "tail_risk_score": 0.3929,
           "term_structure_state": "contango",
           "volatility_risk": 0.2417
@@ -7373,7 +7373,7 @@
           "best_horizon": "20d-60d",
           "breadth_quality": 0.64,
           "breadth_risk": 0.4946,
-          "confidence": 0.6441,
+          "confidence": 0.6427,
           "credit_risk": 0.339,
           "crowding_proxy_score": 0.053,
           "failed_bounce_options_risk": 0.2615,
@@ -7399,8 +7399,8 @@
             "news_event_overlay:+0.035"
           ],
           "options_quality": 0.92,
-          "probability": 0.4164,
-          "risk_expansion_probability": 0.4164,
+          "probability": 0.4143,
+          "risk_expansion_probability": 0.4143,
           "tail_risk_score": 0.3929,
           "term_structure_state": "contango",
           "volatility_risk": 0.2417
@@ -7457,7 +7457,7 @@
             "confidence": "medium",
             "expected_horizon": "20d-60d",
             "label": "历史均值情景",
-            "probability": 0.2599,
+            "probability": 0.26,
             "reason": "历史相似样本质量 high，样本数 20，中期支持 supportive。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay.",
             "scenario": "analog_average_path"
           },
@@ -7465,7 +7465,7 @@
             "confidence": "medium",
             "expected_horizon": "3d-10d",
             "label": "失败反抽情景",
-            "probability": 0.2534,
+            "probability": 0.2533,
             "reason": "Downside/Risk predictors 为 39%/38%，若波动率、信用或价格低点恶化，反抽会失败。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay.",
             "scenario": "bearish_path"
           },
@@ -7490,7 +7490,7 @@
           "scenario": "bounce_path"
         },
         "primary_scenario": "bounce_path",
-        "primary_secondary_gap": 0.0632,
+        "primary_secondary_gap": 0.0631,
         "primary_to_secondary_switch_conditions": [
           "VIX 与新闻方向背离",
           "HYG/LQD 转弱",
@@ -7499,7 +7499,7 @@
           "油价或美元重新走强",
           "第二路径 analog_average_path 获得多源确认"
         ],
-        "probability_gap": 0.0632,
+        "probability_gap": 0.0631,
         "ranking_note": "Scenario ranking includes a bounded News/Event overlay when a major event or macro calendar risk is detected. It is probabilistic, not deterministic.",
         "risk_scenario": "bearish_path",
         "scenario_probability": 0.3231,
@@ -7507,7 +7507,7 @@
           "confidence": "medium",
           "expected_horizon": "20d-60d",
           "label": "历史均值情景",
-          "probability": 0.2599,
+          "probability": 0.26,
           "reason": "历史相似样本质量 high，样本数 20，中期支持 supportive。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay.",
           "scenario": "analog_average_path"
         },
@@ -7524,16 +7524,16 @@
           "confidence": "medium",
           "expected_horizon": "3d-10d",
           "label": "失败反抽情景",
-          "probability": 0.2534,
+          "probability": 0.2533,
           "reason": "Downside/Risk predictors 为 39%/38%，若波动率、信用或价格低点恶化，反抽会失败。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay.",
           "scenario": "bearish_path"
         }
       },
       "scenario_weights": {
         "base_scenario": 0.1693,
-        "bearish_scenario": 0.2087,
-        "bounce_scenario": 0.353,
-        "historical_analog_average": 0.2689
+        "bearish_scenario": 0.2086,
+        "bounce_scenario": 0.3531,
+        "historical_analog_average": 0.269
       },
       "shadow_evidence_v1": {
         "alert_status_by_type": {
@@ -7807,11 +7807,11 @@
       "trend_reversal_probability": 0.386603536697978
     },
     "QQQ": {
-      "analog_path_weight": 0.261,
+      "analog_path_weight": 0.2611,
       "as_of": "2026-12-22",
       "base_path_weight": 0.16,
-      "bearish_path_weight": 0.3003,
-      "bounce_path_weight": 0.2787,
+      "bearish_path_weight": 0.3001,
+      "bounce_path_weight": 0.2788,
       "bounce_probability": 0.38471703,
       "confluence": {
         "conflicting_evidence": [
@@ -7860,7 +7860,7 @@
           {
             "detail": "路径分歧较大，不宜给强结论。",
             "name": "主次路径差距小",
-            "score": 2.16,
+            "score": 2.13,
             "source": "scenario_gap"
           }
         ],
@@ -7889,9 +7889,9 @@
         ],
         "not_trading_advice": "This is forecast confirmation only, not a buy/sell/entry/exit or position-sizing recommendation.",
         "primary_label": "失败反抽情景",
-        "primary_probability": 0.3003,
+        "primary_probability": 0.3001,
         "primary_scenario": "bearish_path",
-        "probability_gap": 0.0216,
+        "probability_gap": 0.0213,
         "related_price_levels": {
           "primary_confirmation_level": {
             "confidence": "medium_high",
@@ -7926,7 +7926,7 @@
             "source_type": "price_structure"
           }
         },
-        "secondary_probability": 0.2787,
+        "secondary_probability": 0.2788,
         "secondary_scenario": "bounce_path",
         "strong_conclusion_allowed": false,
         "supporting_evidence": [
@@ -8143,10 +8143,10 @@
           "ig_oas_20d_change": -0.010000000000000009
         },
         "daily_market_brief": {
-          "brief": "Finnhub quote 669.19; news risk 15%; no major macro event flag; rates pressure 7%.",
+          "brief": "Finnhub quote 669.19; news risk 10%; no major macro event flag; rates pressure 7%.",
           "finnhub_quote_available": true,
           "macro_event_risk_flag": false,
-          "news_risk_score": 0.15,
+          "news_risk_score": 0.1,
           "rates_pressure_score": 0.06536655317059294,
           "symbol": "QQQ"
         },
@@ -8213,13 +8213,13 @@
         "news": {
           "market_news_status": "available",
           "news_item_count": 40,
-          "news_risk_score": 0.15,
+          "news_risk_score": 0.1,
           "top_headlines": [
+            "Iran says attack that killed Iranians in Iraq will not go unanswered - Reuters",
             "Trump backs Israel against Hamas, expects Israeli pullback from Syria - Reuters",
             "Argentine court convicts members of Maradona's medical team in homicide trial - Reuters",
             "Jim Cramer identifies 5 stock market ‘no-fly zones’ for investors to avoid",
-            "Russian forces attack Kyiv with ballistic missiles, hit infrastructure, homes - Reuters",
-            "Iran says attack that killed Iranians in Iraq will not go unanswered - Reuters"
+            "US FDA approves Viatris' fast-acting non-opioid pill for acute pain - Reuters"
           ]
         },
         "price": {
@@ -9148,6 +9148,33 @@
               "TLT"
             ],
             "confidence": "high",
+            "confidence_score": 80,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
+            "expected_market_direction": "risk_off",
+            "freshness_score": 94,
+            "headline": "Iran says attack that killed Iranians in Iraq will not go unanswered - Reuters",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
+            "provider": "finnhub",
+            "published_at": "2026-12-23T00:52:08+00:00",
+            "source": "Reuters"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
+            ],
+            "confidence": "high",
             "confidence_score": 97,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
@@ -9155,93 +9182,12 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 91,
+            "freshness_score": 88,
             "headline": "Russian forces attack Kyiv with ballistic missiles, hit infrastructure, homes - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
             "published_at": "2026-12-22T22:11:26+00:00",
-            "source": "Reuters"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "high",
-            "confidence_score": 79,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 89,
-            "headline": "Iran says attack that killed Iranians in Iraq will not go unanswered - Reuters",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-22T21:17:10+00:00",
-            "source": "Reuters"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "high",
-            "confidence_score": 79,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 88,
-            "headline": "IMF approves $1.6 billion for Ukraine as Russian attacks strain economy - Reuters",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-22T21:00:30+00:00",
-            "source": "Reuters"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "high",
-            "confidence_score": 79,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 88,
-            "headline": "Oil prices up more than 3% on escalating Middle East attacks - Reuters",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-22T20:54:20+00:00",
             "source": "Reuters"
           },
           {
@@ -9263,7 +9209,34 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 87,
+            "freshness_score": 85,
+            "headline": "IMF approves $1.6 billion for Ukraine as Russian attacks strain economy - Reuters",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
+            "provider": "finnhub",
+            "published_at": "2026-12-22T21:00:30+00:00",
+            "source": "Reuters"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
+            ],
+            "confidence": "high",
+            "confidence_score": 78,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
+            "expected_market_direction": "risk_off",
+            "freshness_score": 84,
             "headline": "PODCAST: Iran vows revenge, Ukraine ballistic missile, Maradona verdict (updated) - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -9283,20 +9256,47 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 77,
+            "confidence_score": 76,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 83,
+            "freshness_score": 79,
             "headline": "Stocks slide as AI sentiment falters again, Middle East attacks push up oil prices - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
             "published_at": "2026-12-22T18:40:48+00:00",
             "source": "Reuters"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
+            ],
+            "confidence": "high",
+            "confidence_score": 76,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
+            "expected_market_direction": "risk_off",
+            "freshness_score": 77,
+            "headline": "Why Jim Cramer is warming up to the idea of owning Elon Musk’s SpaceX",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
+            "provider": "finnhub",
+            "published_at": "2026-12-22T17:52:32+00:00",
+            "source": "CNBC"
           }
         ],
         "market_narrative": {
@@ -9325,6 +9325,18 @@
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_market_direction": "risk_off",
+              "headline": "Iran says attack that killed Iranians in Iraq will not go unanswered - Reuters",
+              "importance_score": 100,
+              "published_at": "2026-12-23T00:52:08+00:00",
+              "source": "Reuters"
+            },
+            {
+              "confidence": "high",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
               "headline": "Russian forces attack Kyiv with ballistic missiles, hit infrastructure, homes - Reuters",
               "importance_score": 100,
               "published_at": "2026-12-22T22:11:26+00:00",
@@ -9337,33 +9349,9 @@
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_market_direction": "risk_off",
-              "headline": "Iran says attack that killed Iranians in Iraq will not go unanswered - Reuters",
-              "importance_score": 100,
-              "published_at": "2026-12-22T21:17:10+00:00",
-              "source": "Reuters"
-            },
-            {
-              "confidence": "high",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
               "headline": "IMF approves $1.6 billion for Ukraine as Russian attacks strain economy - Reuters",
               "importance_score": 100,
               "published_at": "2026-12-22T21:00:30+00:00",
-              "source": "Reuters"
-            },
-            {
-              "confidence": "high",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "Oil prices up more than 3% on escalating Middle East attacks - Reuters",
-              "importance_score": 100,
-              "published_at": "2026-12-22T20:54:20+00:00",
               "source": "Reuters"
             },
             {
@@ -9389,14 +9377,26 @@
               "importance_score": 100,
               "published_at": "2026-12-22T18:40:48+00:00",
               "source": "Reuters"
+            },
+            {
+              "confidence": "high",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
+              "headline": "Why Jim Cramer is warming up to the idea of owning Elon Musk’s SpaceX",
+              "importance_score": 100,
+              "published_at": "2026-12-22T17:52:32+00:00",
+              "source": "CNBC"
             }
           ]
         },
         "news_direction": "risk_off",
         "prediction_logic_effect": {
-          "after_primary_probability": 0.3003,
+          "after_primary_probability": 0.3001,
           "after_primary_scenario": "bearish_path",
-          "before_primary_probability": 0.3071,
+          "before_primary_probability": 0.3072,
           "before_primary_scenario": "bounce_path",
           "confirmation_delta": -6.5,
           "impact": "conflicts_primary",
@@ -9424,7 +9424,7 @@
             "risk_expansion_predictor": 0.0348,
             "trend_reversal_predictor": 0.0
           },
-          "primary_probability_delta": -0.0068,
+          "primary_probability_delta": -0.0071,
           "primary_scenario_changed": true,
           "reason": "risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay",
           "validation_type": "daily"
@@ -9432,7 +9432,7 @@
         "price_reaction_confirmation": {
           "asset_reaction_summary": {
             "avg_equity_1d_return": -0.0062,
-            "avg_equity_futures_1d_return": -0.0062,
+            "avg_equity_futures_1d_return": -0.0026,
             "confirmed_checks": [
               "股票ETF或股指期货下跌",
               "VIX 上升",
@@ -9482,10 +9482,10 @@
         "validation_type": "daily"
       },
       "path_weight_model": {
-        "analog_path_weight": 0.261,
+        "analog_path_weight": 0.2611,
         "base_path_weight": 0.16,
-        "bearish_path_weight": 0.3003,
-        "bounce_path_weight": 0.2787,
+        "bearish_path_weight": 0.3001,
+        "bounce_path_weight": 0.2788,
         "low_confidence_simulation": false,
         "news_event_overlay_applied": true,
         "news_event_overlay_note": "risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay",
@@ -9511,12 +9511,12 @@
           "news_event_direction": "supports_risk_expansion",
           "news_event_macro_risk": 0.0,
           "news_event_price_confirmed": 1.0,
-          "news_risk": 0.15,
+          "news_risk": 0.1,
           "options_quality": 0.92,
           "options_stress": 0.2417,
           "panic_release": 0.78,
           "rates_pressure": 0.0654,
-          "risk_expansion": 0.4666,
+          "risk_expansion": 0.4645,
           "signal_agreement": 1.0,
           "signal_confirmation": 0.7,
           "tail_risk": 0.3929,
@@ -9565,7 +9565,7 @@
           "failed_bounce_risk": 0.41824664989084204,
           "historical_support": "supportive",
           "market_edge_status": "STRONG_EDGE",
-          "risk_expansion_probability": 0.512,
+          "risk_expansion_probability": 0.508,
           "trend_reversal_probability": 0.6136,
           "up_probability": 0.6727080520216243
         },
@@ -9624,7 +9624,7 @@
           "failed_bounce_risk": 0.41824664989084204,
           "historical_support": "supportive",
           "market_edge_status": "STRONG_EDGE",
-          "risk_expansion_probability": 0.512,
+          "risk_expansion_probability": 0.508,
           "trend_reversal_probability": 0.6136,
           "up_probability": 0.7027542216038266
         }
@@ -9720,7 +9720,7 @@
           "best_horizon": "20d-60d",
           "breadth_quality": 0.04,
           "breadth_risk": 0.6907,
-          "confidence": 0.6672,
+          "confidence": 0.6658,
           "credit_risk": 0.339,
           "crowding_proxy_score": 0.081,
           "failed_bounce_options_risk": 0.2615,
@@ -9746,8 +9746,8 @@
             "news_event_overlay:+0.035"
           ],
           "options_quality": 0.92,
-          "probability": 0.5014,
-          "risk_expansion_probability": 0.5014,
+          "probability": 0.4993,
+          "risk_expansion_probability": 0.4993,
           "tail_risk_score": 0.3929,
           "term_structure_state": "contango",
           "volatility_risk": 0.2417
@@ -9881,7 +9881,7 @@
           "best_horizon": "20d-60d",
           "breadth_quality": 0.04,
           "breadth_risk": 0.6907,
-          "confidence": 0.6672,
+          "confidence": 0.6658,
           "credit_risk": 0.339,
           "crowding_proxy_score": 0.081,
           "failed_bounce_options_risk": 0.2615,
@@ -9907,8 +9907,8 @@
             "news_event_overlay:+0.035"
           ],
           "options_quality": 0.92,
-          "probability": 0.5014,
-          "risk_expansion_probability": 0.5014,
+          "probability": 0.4993,
+          "risk_expansion_probability": 0.4993,
           "tail_risk_score": 0.3929,
           "term_structure_state": "contango",
           "volatility_risk": 0.2417
@@ -9957,15 +9957,15 @@
             "confidence": "medium",
             "expected_horizon": "3d-10d",
             "label": "失败反抽情景",
-            "probability": 0.3003,
-            "reason": "Downside/Risk predictors 为 39%/47%，若波动率、信用或价格低点恶化，反抽会失败。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay.",
+            "probability": 0.3001,
+            "reason": "Downside/Risk predictors 为 39%/46%，若波动率、信用或价格低点恶化，反抽会失败。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay.",
             "scenario": "bearish_path"
           },
           {
             "confidence": "medium",
             "expected_horizon": "10d-20d",
             "label": "反抽情景",
-            "probability": 0.2787,
+            "probability": 0.2788,
             "reason": "Bounce Predictor 54%，多源确认 70/100，20d/60d historical support 为 supportive。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay.",
             "scenario": "bounce_path"
           },
@@ -9973,7 +9973,7 @@
             "confidence": "medium",
             "expected_horizon": "20d-60d",
             "label": "历史均值情景",
-            "probability": 0.261,
+            "probability": 0.2611,
             "reason": "历史相似样本质量 high，样本数 20，中期支持 supportive。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay.",
             "scenario": "analog_average_path"
           },
@@ -9993,12 +9993,12 @@
           "confidence": "medium",
           "expected_horizon": "3d-10d",
           "label": "失败反抽情景",
-          "probability": 0.3003,
-          "reason": "Downside/Risk predictors 为 39%/47%，若波动率、信用或价格低点恶化，反抽会失败。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay.",
+          "probability": 0.3001,
+          "reason": "Downside/Risk predictors 为 39%/46%，若波动率、信用或价格低点恶化，反抽会失败。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay.",
           "scenario": "bearish_path"
         },
         "primary_scenario": "bearish_path",
-        "primary_secondary_gap": 0.0216,
+        "primary_secondary_gap": 0.0213,
         "primary_to_secondary_switch_conditions": [
           "VIX 与新闻方向背离",
           "HYG/LQD 转弱",
@@ -10007,15 +10007,15 @@
           "QQQ 重新站上主路径确认价",
           "第二路径 bounce_path 获得多源确认"
         ],
-        "probability_gap": 0.0216,
+        "probability_gap": 0.0213,
         "ranking_note": "Scenario ranking includes a bounded News/Event overlay when a major event or macro calendar risk is detected. It is probabilistic, not deterministic.",
         "risk_scenario": "bearish_path",
-        "scenario_probability": 0.3003,
+        "scenario_probability": 0.3001,
         "secondary": {
           "confidence": "medium",
           "expected_horizon": "10d-20d",
           "label": "反抽情景",
-          "probability": 0.2787,
+          "probability": 0.2788,
           "reason": "Bounce Predictor 54%，多源确认 70/100，20d/60d historical support 为 supportive。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay.",
           "scenario": "bounce_path"
         },
@@ -10032,16 +10032,16 @@
           "confidence": "medium",
           "expected_horizon": "20d-60d",
           "label": "历史均值情景",
-          "probability": 0.261,
+          "probability": 0.2611,
           "reason": "历史相似样本质量 high，样本数 20，中期支持 supportive。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay.",
           "scenario": "analog_average_path"
         }
       },
       "scenario_weights": {
         "base_scenario": 0.1656,
-        "bearish_scenario": 0.2572,
-        "bounce_scenario": 0.3071,
-        "historical_analog_average": 0.2701
+        "bearish_scenario": 0.257,
+        "bounce_scenario": 0.3072,
+        "historical_analog_average": 0.2702
       },
       "shadow_evidence_v1": {
         "alert_status_by_type": {
@@ -10339,7 +10339,7 @@
       "analog_path_weight": 0.2673,
       "as_of": "2026-12-22",
       "base_path_weight": 0.1228,
-      "bearish_path_weight": 0.2688,
+      "bearish_path_weight": 0.2687,
       "bounce_path_weight": 0.3411,
       "bounce_probability": 0.59293002,
       "confluence": {
@@ -10371,7 +10371,7 @@
           {
             "detail": "路径分歧较大，不宜给强结论。",
             "name": "主次路径差距小",
-            "score": 7.23,
+            "score": 7.24,
             "source": "scenario_gap"
           }
         ],
@@ -10402,7 +10402,7 @@
         "primary_label": "反抽情景",
         "primary_probability": 0.3411,
         "primary_scenario": "bounce_path",
-        "probability_gap": 0.0723,
+        "probability_gap": 0.0724,
         "related_price_levels": {
           "primary_confirmation_level": {
             "confidence": "medium",
@@ -10437,7 +10437,7 @@
             "source_type": "price_structure"
           }
         },
-        "secondary_probability": 0.2688,
+        "secondary_probability": 0.2687,
         "secondary_scenario": "bearish_path",
         "strong_conclusion_allowed": false,
         "supporting_evidence": [
@@ -10666,10 +10666,10 @@
           "ig_oas_20d_change": -0.010000000000000009
         },
         "daily_market_brief": {
-          "brief": "Finnhub quote 728.70; news risk 15%; no major macro event flag; rates pressure 7%.",
+          "brief": "Finnhub quote 728.70; news risk 10%; no major macro event flag; rates pressure 7%.",
           "finnhub_quote_available": true,
           "macro_event_risk_flag": false,
-          "news_risk_score": 0.15,
+          "news_risk_score": 0.1,
           "rates_pressure_score": 0.06536655317059294,
           "symbol": "SPY"
         },
@@ -10736,13 +10736,13 @@
         "news": {
           "market_news_status": "available",
           "news_item_count": 40,
-          "news_risk_score": 0.15,
+          "news_risk_score": 0.1,
           "top_headlines": [
+            "Iran says attack that killed Iranians in Iraq will not go unanswered - Reuters",
             "Trump backs Israel against Hamas, expects Israeli pullback from Syria - Reuters",
             "Argentine court convicts members of Maradona's medical team in homicide trial - Reuters",
             "Jim Cramer identifies 5 stock market ‘no-fly zones’ for investors to avoid",
-            "Russian forces attack Kyiv with ballistic missiles, hit infrastructure, homes - Reuters",
-            "Iran says attack that killed Iranians in Iraq will not go unanswered - Reuters"
+            "US FDA approves Viatris' fast-acting non-opioid pill for acute pain - Reuters"
           ]
         },
         "price": {
@@ -11718,6 +11718,33 @@
               "TLT"
             ],
             "confidence": "high",
+            "confidence_score": 80,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
+            "expected_market_direction": "risk_off",
+            "freshness_score": 94,
+            "headline": "Iran says attack that killed Iranians in Iraq will not go unanswered - Reuters",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
+            "provider": "finnhub",
+            "published_at": "2026-12-23T00:52:08+00:00",
+            "source": "Reuters"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
+            ],
+            "confidence": "high",
             "confidence_score": 97,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
@@ -11725,93 +11752,12 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 91,
+            "freshness_score": 88,
             "headline": "Russian forces attack Kyiv with ballistic missiles, hit infrastructure, homes - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
             "published_at": "2026-12-22T22:11:26+00:00",
-            "source": "Reuters"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "high",
-            "confidence_score": 79,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 89,
-            "headline": "Iran says attack that killed Iranians in Iraq will not go unanswered - Reuters",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-22T21:17:10+00:00",
-            "source": "Reuters"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "high",
-            "confidence_score": 79,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 88,
-            "headline": "IMF approves $1.6 billion for Ukraine as Russian attacks strain economy - Reuters",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-22T21:00:30+00:00",
-            "source": "Reuters"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "high",
-            "confidence_score": 79,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 88,
-            "headline": "Oil prices up more than 3% on escalating Middle East attacks - Reuters",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-22T20:54:20+00:00",
             "source": "Reuters"
           },
           {
@@ -11833,7 +11779,34 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 87,
+            "freshness_score": 85,
+            "headline": "IMF approves $1.6 billion for Ukraine as Russian attacks strain economy - Reuters",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
+            "provider": "finnhub",
+            "published_at": "2026-12-22T21:00:30+00:00",
+            "source": "Reuters"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
+            ],
+            "confidence": "high",
+            "confidence_score": 78,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
+            "expected_market_direction": "risk_off",
+            "freshness_score": 84,
             "headline": "PODCAST: Iran vows revenge, Ukraine ballistic missile, Maradona verdict (updated) - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -11853,20 +11826,47 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 77,
+            "confidence_score": 76,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 83,
+            "freshness_score": 79,
             "headline": "Stocks slide as AI sentiment falters again, Middle East attacks push up oil prices - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
             "published_at": "2026-12-22T18:40:48+00:00",
             "source": "Reuters"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
+            ],
+            "confidence": "high",
+            "confidence_score": 76,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
+            "expected_market_direction": "risk_off",
+            "freshness_score": 77,
+            "headline": "Why Jim Cramer is warming up to the idea of owning Elon Musk’s SpaceX",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
+            "provider": "finnhub",
+            "published_at": "2026-12-22T17:52:32+00:00",
+            "source": "CNBC"
           }
         ],
         "market_narrative": {
@@ -11895,6 +11895,18 @@
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_market_direction": "risk_off",
+              "headline": "Iran says attack that killed Iranians in Iraq will not go unanswered - Reuters",
+              "importance_score": 100,
+              "published_at": "2026-12-23T00:52:08+00:00",
+              "source": "Reuters"
+            },
+            {
+              "confidence": "high",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
               "headline": "Russian forces attack Kyiv with ballistic missiles, hit infrastructure, homes - Reuters",
               "importance_score": 100,
               "published_at": "2026-12-22T22:11:26+00:00",
@@ -11907,33 +11919,9 @@
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_market_direction": "risk_off",
-              "headline": "Iran says attack that killed Iranians in Iraq will not go unanswered - Reuters",
-              "importance_score": 100,
-              "published_at": "2026-12-22T21:17:10+00:00",
-              "source": "Reuters"
-            },
-            {
-              "confidence": "high",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
               "headline": "IMF approves $1.6 billion for Ukraine as Russian attacks strain economy - Reuters",
               "importance_score": 100,
               "published_at": "2026-12-22T21:00:30+00:00",
-              "source": "Reuters"
-            },
-            {
-              "confidence": "high",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "Oil prices up more than 3% on escalating Middle East attacks - Reuters",
-              "importance_score": 100,
-              "published_at": "2026-12-22T20:54:20+00:00",
               "source": "Reuters"
             },
             {
@@ -11959,6 +11947,18 @@
               "importance_score": 100,
               "published_at": "2026-12-22T18:40:48+00:00",
               "source": "Reuters"
+            },
+            {
+              "confidence": "high",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
+              "headline": "Why Jim Cramer is warming up to the idea of owning Elon Musk’s SpaceX",
+              "importance_score": 100,
+              "published_at": "2026-12-22T17:52:32+00:00",
+              "source": "CNBC"
             }
           ]
         },
@@ -12002,7 +12002,7 @@
         "price_reaction_confirmation": {
           "asset_reaction_summary": {
             "avg_equity_1d_return": -0.0062,
-            "avg_equity_futures_1d_return": -0.0062,
+            "avg_equity_futures_1d_return": -0.0026,
             "confirmed_checks": [
               "股票ETF或股指期货下跌",
               "VIX 上升",
@@ -12054,7 +12054,7 @@
       "path_weight_model": {
         "analog_path_weight": 0.2673,
         "base_path_weight": 0.1228,
-        "bearish_path_weight": 0.2688,
+        "bearish_path_weight": 0.2687,
         "bounce_path_weight": 0.3411,
         "low_confidence_simulation": false,
         "news_event_overlay_applied": true,
@@ -12081,12 +12081,12 @@
           "news_event_direction": "supports_risk_expansion",
           "news_event_macro_risk": 0.0,
           "news_event_price_confirmed": 1.0,
-          "news_risk": 0.15,
+          "news_risk": 0.1,
           "options_quality": 0.92,
           "options_stress": 0.2417,
           "panic_release": 0.78,
           "rates_pressure": 0.0654,
-          "risk_expansion": 0.3878,
+          "risk_expansion": 0.3857,
           "signal_agreement": 1.0,
           "signal_confirmation": 0.7,
           "tail_risk": 0.3929,
@@ -12135,7 +12135,7 @@
           "failed_bounce_risk": 0.3120614251772085,
           "historical_support": "supportive",
           "market_edge_status": "STRONG_EDGE",
-          "risk_expansion_probability": 0.3775,
+          "risk_expansion_probability": 0.3735,
           "trend_reversal_probability": 0.6822,
           "up_probability": 0.6835304719322649
         },
@@ -12194,7 +12194,7 @@
           "failed_bounce_risk": 0.3120614251772085,
           "historical_support": "supportive",
           "market_edge_status": "STRONG_EDGE",
-          "risk_expansion_probability": 0.3775,
+          "risk_expansion_probability": 0.3735,
           "trend_reversal_probability": 0.6822,
           "up_probability": 0.7197363453209438
         }
@@ -12284,7 +12284,7 @@
           "best_horizon": "20d-60d",
           "breadth_quality": 1.0,
           "breadth_risk": 0.5222,
-          "confidence": 0.6201,
+          "confidence": 0.6187,
           "credit_risk": 0.339,
           "crowding_proxy_score": 0.0682,
           "failed_bounce_options_risk": 0.2615,
@@ -12310,8 +12310,8 @@
             "news_event_overlay:+0.035"
           ],
           "options_quality": 0.92,
-          "probability": 0.4226,
-          "risk_expansion_probability": 0.4226,
+          "probability": 0.4205,
+          "risk_expansion_probability": 0.4205,
           "tail_risk_score": 0.3929,
           "term_structure_state": "contango",
           "volatility_risk": 0.2417
@@ -12439,7 +12439,7 @@
           "best_horizon": "20d-60d",
           "breadth_quality": 1.0,
           "breadth_risk": 0.5222,
-          "confidence": 0.6201,
+          "confidence": 0.6187,
           "credit_risk": 0.339,
           "crowding_proxy_score": 0.0682,
           "failed_bounce_options_risk": 0.2615,
@@ -12465,8 +12465,8 @@
             "news_event_overlay:+0.035"
           ],
           "options_quality": 0.92,
-          "probability": 0.4226,
-          "risk_expansion_probability": 0.4226,
+          "probability": 0.4205,
+          "risk_expansion_probability": 0.4205,
           "tail_risk_score": 0.3929,
           "term_structure_state": "contango",
           "volatility_risk": 0.2417
@@ -12523,7 +12523,7 @@
             "confidence": "medium",
             "expected_horizon": "3d-10d",
             "label": "失败反抽情景",
-            "probability": 0.2688,
+            "probability": 0.2687,
             "reason": "Downside/Risk predictors 为 34%/39%，若波动率、信用或价格低点恶化，反抽会失败。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay.",
             "scenario": "bearish_path"
           },
@@ -12556,7 +12556,7 @@
           "scenario": "bounce_path"
         },
         "primary_scenario": "bounce_path",
-        "primary_secondary_gap": 0.0723,
+        "primary_secondary_gap": 0.0724,
         "primary_to_secondary_switch_conditions": [
           "VIX 与新闻方向背离",
           "HYG/LQD 转弱",
@@ -12565,7 +12565,7 @@
           "油价或美元重新走强",
           "第二路径 bearish_path 获得多源确认"
         ],
-        "probability_gap": 0.0723,
+        "probability_gap": 0.0724,
         "ranking_note": "Scenario ranking includes a bounded News/Event overlay when a major event or macro calendar risk is detected. It is probabilistic, not deterministic.",
         "risk_scenario": "bearish_path",
         "scenario_probability": 0.3411,
@@ -12573,7 +12573,7 @@
           "confidence": "medium",
           "expected_horizon": "3d-10d",
           "label": "失败反抽情景",
-          "probability": 0.2688,
+          "probability": 0.2687,
           "reason": "Downside/Risk predictors 为 34%/39%，若波动率、信用或价格低点恶化，反抽会失败。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay.",
           "scenario": "bearish_path"
         },
@@ -12597,7 +12597,7 @@
       },
       "scenario_weights": {
         "base_scenario": 0.1271,
-        "bearish_scenario": 0.2247,
+        "bearish_scenario": 0.2245,
         "bounce_scenario": 0.3717,
         "historical_analog_average": 0.2766
       },

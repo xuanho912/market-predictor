@@ -1,10 +1,10 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-23T01:54:30.562415+00:00`
+- generated_at: `2026-12-23T03:16:04.157787+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `11`
-- event_detection_confidence: `79`
+- major_event_count: `10`
+- event_detection_confidence: `78`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
 - narrative_direction: `supports_risk_expansion`
@@ -27,6 +27,14 @@
 
 ### geopolitical_risk_escalation / risk_off
 
+- headline: Iran says attack that killed Iranians in Iraq will not go unanswered - Reuters
+- source: Reuters
+- published_at: `2026-12-23T00:52:08+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
 - headline: Russian forces attack Kyiv with ballistic missiles, hit infrastructure, homes - Reuters
 - source: Reuters
 - published_at: `2026-12-22T22:11:26+00:00`
@@ -35,25 +43,9 @@
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Iran says attack that killed Iranians in Iraq will not go unanswered - Reuters
-- source: Reuters
-- published_at: `2026-12-22T21:17:10+00:00`
-- importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
 - headline: IMF approves $1.6 billion for Ukraine as Russian attacks strain economy - Reuters
 - source: Reuters
 - published_at: `2026-12-22T21:00:30+00:00`
-- importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Oil prices up more than 3% on escalating Middle East attacks - Reuters
-- source: Reuters
-- published_at: `2026-12-22T20:54:20+00:00`
 - importance_score: `100`
 - confidence: `high`
 
@@ -104,3 +96,11 @@
 - published_at: `2026-12-22T16:14:54+00:00`
 - importance_score: `100`
 - confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Gunmen kill 24, abduct at least 40 in northern Nigeria attacks - Reuters
+- source: Reuters
+- published_at: `2026-12-22T13:36:17+00:00`
+- importance_score: `100`
+- confidence: `medium`
