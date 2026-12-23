@@ -6,29 +6,29 @@
         "checked_horizons": 5,
         "details": {
           "10d": {
-            "completed_count": 496,
-            "primary_closer_rate": 0.3891,
-            "primary_vs_secondary_spread": 0.006
+            "completed_count": 500,
+            "primary_closer_rate": 0.39,
+            "primary_vs_secondary_spread": 0.01
           },
           "1d": {
-            "completed_count": 524,
-            "primary_closer_rate": 0.3626,
-            "primary_vs_secondary_spread": -0.063
+            "completed_count": 528,
+            "primary_closer_rate": 0.3636,
+            "primary_vs_secondary_spread": -0.0625
           },
           "20d": {
-            "completed_count": 456,
-            "primary_closer_rate": 0.3947,
-            "primary_vs_secondary_spread": -0.0066
+            "completed_count": 460,
+            "primary_closer_rate": 0.3913,
+            "primary_vs_secondary_spread": -0.013
           },
           "3d": {
-            "completed_count": 516,
-            "primary_closer_rate": 0.3973,
-            "primary_vs_secondary_spread": -0.0078
+            "completed_count": 520,
+            "primary_closer_rate": 0.3942,
+            "primary_vs_secondary_spread": -0.0135
           },
           "5d": {
-            "completed_count": 508,
-            "primary_closer_rate": 0.3878,
-            "primary_vs_secondary_spread": -0.0079
+            "completed_count": 512,
+            "primary_closer_rate": 0.3848,
+            "primary_vs_secondary_spread": -0.0098
           }
         },
         "message": "Primary-vs-secondary path advantage is not yet proven on enough forward samples.",
@@ -40,17 +40,17 @@
     }
   ],
   "data_completeness_score": 87.0,
-  "data_freshness_status": "market_open_unconfirmed",
-  "expected_latest_trading_date": "2026-12-21",
+  "data_freshness_status": "fresh",
+  "expected_latest_trading_date": "2026-12-22",
   "forward_completed_samples": {
-    "10d": 496,
-    "1d": 524,
-    "20d": 456,
-    "3d": 516,
-    "5d": 508,
-    "60d": 296
+    "10d": 500,
+    "1d": 528,
+    "20d": 460,
+    "3d": 520,
+    "5d": 512,
+    "60d": 300
   },
-  "generated_at": "2026-12-22T19:23:12.720973+00:00",
+  "generated_at": "2026-12-23T00:37:05.565501+00:00",
   "guardrails": [
     "This gate does not modify Alpha v1 threshold, baseline_v1 or historical forecast records.",
     "This is forecast reliability assessment, not trading advice.",
@@ -70,6 +70,7 @@
     "Route repeated deviation themes into a challenger model rather than editing baseline_v1."
   ],
   "passes": [
+    "data_is_current_or_market_closed",
     "data_completeness_85_plus",
     "forward_sample_gate_passed"
   ],
@@ -81,59 +82,54 @@
       "edge_status": "RISK_WARNING",
       "primary_probability": 0.3267,
       "primary_scenario": "bearish_path",
-      "probability_gap": 0.005,
+      "probability_gap": 0.0048,
       "readiness": "blocked_by_global_gate",
       "reason": "Global trust gate is not ready.",
-      "secondary_probability": 0.3217,
+      "secondary_probability": 0.3219,
       "secondary_scenario": "bounce_path"
     },
     "IWM": {
       "confidence_score": 72.0,
-      "confluence_score": 52.0,
+      "confluence_score": 54.0,
       "edge_status": "RISK_WARNING",
-      "primary_probability": 0.3167,
+      "primary_probability": 0.3075,
       "primary_scenario": "bounce_path",
-      "probability_gap": 0.0306,
+      "probability_gap": 0.0167,
       "readiness": "blocked_by_global_gate",
       "reason": "Global trust gate is not ready.",
-      "secondary_probability": 0.2861,
+      "secondary_probability": 0.2908,
       "secondary_scenario": "bearish_path"
     },
     "QQQ": {
       "confidence_score": 64.0,
       "confluence_score": 50.0,
       "edge_status": "RISK_WARNING",
-      "primary_probability": 0.3246,
+      "primary_probability": 0.3229,
       "primary_scenario": "bearish_path",
-      "probability_gap": 0.0607,
+      "probability_gap": 0.0576,
       "readiness": "blocked_by_global_gate",
       "reason": "Global trust gate is not ready.",
-      "secondary_probability": 0.2639,
+      "secondary_probability": 0.2653,
       "secondary_scenario": "bounce_path"
     },
     "SPY": {
       "confidence_score": 68.0,
-      "confluence_score": 47.0,
+      "confluence_score": 54.0,
       "edge_status": "RISK_WARNING",
-      "primary_probability": 0.3252,
-      "primary_scenario": "bearish_path",
-      "probability_gap": 0.0022,
+      "primary_probability": 0.3244,
+      "primary_scenario": "bounce_path",
+      "probability_gap": 0.0009,
       "readiness": "blocked_by_global_gate",
       "reason": "Global trust gate is not ready.",
-      "secondary_probability": 0.323,
-      "secondary_scenario": "bounce_path"
+      "secondary_probability": 0.3235,
+      "secondary_scenario": "bearish_path"
     }
   },
-  "trust_score": 45,
+  "trust_score": 57,
   "use_boundary": "Use as a research radar and scenario explainer only; do not treat it as a dependable forecasting edge.",
   "validation_type": "forecast_reliability_gate",
   "version": "forecast_trust_gate_v1",
   "warnings": [
-    {
-      "code": "market_open_unconfirmed",
-      "message": "Current data is an intraday or unconfirmed snapshot; do not freeze it as a validated daily forecast.",
-      "severity": "medium"
-    },
     {
       "code": "high_confidence_not_validated",
       "details": {
@@ -147,11 +143,11 @@
     {
       "code": "deviation_learning_needed",
       "details": {
-        "material": 1610,
-        "material_rate": 0.5758,
+        "material": 1624,
+        "material_rate": 0.5759,
         "message": "Material deviation rate is too high; confidence must remain capped.",
         "passed": false,
-        "reviewed": 2796
+        "reviewed": 2820
       },
       "message": "Material deviation rate is too high; confidence must remain capped.",
       "severity": "medium"

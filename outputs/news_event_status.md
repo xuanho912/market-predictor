@@ -1,10 +1,10 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-22T19:23:00.833394+00:00`
+- generated_at: `2026-12-23T00:36:52.129509+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `9`
-- event_detection_confidence: `78`
+- major_event_count: `11`
+- event_detection_confidence: `80`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
 - narrative_direction: `supports_risk_expansion`
@@ -24,6 +24,54 @@
 - high_importance_event_count: `0`
 
 ## Major Events
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Russian forces attack Kyiv with ballistic missiles, hit infrastructure, homes - Reuters
+- source: Reuters
+- published_at: `2026-12-22T22:11:26+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Iran says attack that killed Iranians in Iraq will not go unanswered - Reuters
+- source: Reuters
+- published_at: `2026-12-22T21:17:10+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: IMF approves $1.6 billion for Ukraine as Russian attacks strain economy - Reuters
+- source: Reuters
+- published_at: `2026-12-22T21:00:30+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Oil prices up more than 3% on escalating Middle East attacks - Reuters
+- source: Reuters
+- published_at: `2026-12-22T20:54:20+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: PODCAST: Iran vows revenge, Ukraine ballistic missile, Maradona verdict (updated) - Reuters
+- source: Reuters
+- published_at: `2026-12-22T20:29:19+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Stocks slide as AI sentiment falters again, Middle East attacks push up oil prices - Reuters
+- source: Reuters
+- published_at: `2026-12-22T18:40:48+00:00`
+- importance_score: `100`
+- confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
 
@@ -51,48 +99,8 @@
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Iran says attack that killed Iranians in Iraq will not go unanswered - Reuters
+- headline: Attack in Sanaa kills 17, Houthis and Saudi-backed Yemeni government trade blame - Reuters
 - source: Reuters
-- published_at: `2026-12-22T16:05:37+00:00`
+- published_at: `2026-12-22T16:14:54+00:00`
 - importance_score: `100`
 - confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Oil prices jump 3% on escalating Middle East attacks - Reuters
-- source: Reuters
-- published_at: `2026-12-22T14:43:54+00:00`
-- importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Netanyahu move to strike Iran in last days in office failed, Army Radio reports - Reuters
-- source: Reuters
-- published_at: `2026-12-22T10:09:04+00:00`
-- importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Britain public finances risk huge hit from AI rollout, think tank warns - Reuters
-- source: Reuters
-- published_at: `2026-12-22T07:31:43+00:00`
-- importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Iraq PM says drone hit vehicle after report of US strike targeting Iranians - Reuters
-- source: Reuters
-- published_at: `2026-12-22T07:20:54+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
-### growth_negative / risk_off
-
-- headline: UK economic growth revised down in Q3 as slowdown signs mount - Reuters
-- source: Reuters
-- published_at: `2026-12-22T09:13:51+00:00`
-- importance_score: `83`
-- confidence: `medium`

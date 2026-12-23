@@ -1,6 +1,6 @@
 # Options / Volatility Structure Status
 
-Generated at: `2026-12-22T19:22:52.510102+00:00`
+Generated at: `2026-12-23T00:36:44.083821+00:00`
 
 ## Summary
 
@@ -18,29 +18,29 @@ Generated at: `2026-12-22T19:22:52.510102+00:00`
 
 ## Market Snapshot
 
-- VIX: `17.25`
-- VIX9D: `14.890000343322754`
-- VIX3M: `20.06999969482422`
-- VIX6M: `22.110000610351562`
-- VVIX: `87.73999786376953`
-- SKEW: `150.6999969482422`
+- VIX: `17.350000381469727`
+- VIX9D: `15.0`
+- VIX3M: `20.1299991607666`
+- VIX6M: `22.190000534057617`
+- VVIX: `87.3499984741211`
+- SKEW: `152.33999633789062`
 - term_structure_state: `contango`
 - volatility_reversal_score: `1.0`
 - panic_release_score: `0.78`
-- tail_risk_score: `0.3862`
-- option_stress_score: `0.2359`
-- failed_bounce_options_risk: `0.257`
+- tail_risk_score: `0.3929`
+- option_stress_score: `0.2417`
+- failed_bounce_options_risk: `0.2615`
 
 ## Sources
 
 | symbol | status | latest_date | latest_value | source | real_data | stale |
 |---|---|---|---:|---|---:|---:|
-| ^SKEW | available | 2026-12-21 | 150.6999969482422 | yahoo-chart | True | False |
-| ^VIX | available | 2026-12-22 | 17.25 | yahoo-chart | True | False |
-| ^VIX3M | available | 2026-12-22 | 20.06999969482422 | yahoo-chart | True | False |
-| ^VIX6M | available | 2026-12-22 | 22.110000610351562 | yahoo-chart | True | False |
-| ^VIX9D | available | 2026-12-22 | 14.890000343322754 | yahoo-chart | True | False |
-| ^VVIX | available | 2026-12-22 | 87.73999786376953 | yahoo-chart | True | False |
+| ^SKEW | available | 2026-12-22 | 152.33999633789062 | yahoo-chart | True | False |
+| ^VIX | available | 2026-12-22 | 17.350000381469727 | yahoo-chart | True | False |
+| ^VIX3M | available | 2026-12-22 | 20.1299991607666 | yahoo-chart | True | False |
+| ^VIX6M | available | 2026-12-22 | 22.190000534057617 | yahoo-chart | True | False |
+| ^VIX9D | available | 2026-12-22 | 15.0 | yahoo-chart | True | False |
+| ^VVIX | available | 2026-12-22 | 87.3499984741211 | yahoo-chart | True | False |
 
 ## Guardrails
 
