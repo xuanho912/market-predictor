@@ -5,10 +5,10 @@
     "can_append_forecast_record": true,
     "can_backfill_completed_outcomes": true,
     "current_date": "2026-12-23",
-    "current_time_us_eastern": "2026-12-23T22:01:45.583168-05:00",
+    "current_time_us_eastern": "2026-12-23T22:11:49.007313-05:00",
     "data_freshness_status": "fresh",
     "expected_latest_trading_date": "2026-12-23",
-    "generated_at": "2026-12-24T03:01:45.583168+00:00",
+    "generated_at": "2026-12-24T03:11:49.007313+00:00",
     "guardrails": [
       "If status is stale or provider_failed, the dashboard must not present the snapshot as a current-day forecast.",
       "If status is market_open_unconfirmed, the snapshot is intraday only and must not append a baseline forecast record.",
@@ -1047,15 +1047,15 @@
     "fred_rate_limited": false,
     "fred_required": true,
     "fred_successful_series": [
-      "DGS3MO",
       "HY_OAS",
-      "BAA_SPREAD",
-      "IG_OAS",
       "DGS2",
       "DGS10",
+      "DGS3MO",
+      "IG_OAS",
+      "BAA_SPREAD",
+      "DFII10",
       "RECESSION",
-      "FINANCIAL_STRESS",
-      "DFII10"
+      "FINANCIAL_STRESS"
     ],
     "freshness_warning_message": "核心行情已更新至最新应有交易日 2026-12-23。 部分辅助数据源使用缓存或存在 stale 标记，但核心 SPY/QQQ/IWM/DIA 行情已到最新应有交易日。",
     "gamma_available": false,
@@ -1089,8 +1089,8 @@
       "event_detection_confidence": 76,
       "event_risk_level": "high",
       "headline_count": 40,
-      "last_update": "2026-12-24T03:01:35.514550+00:00",
-      "major_event_count": 10,
+      "last_update": "2026-12-24T03:11:37.458588+00:00",
+      "major_event_count": 11,
       "missing_reason": null,
       "news_direction": "risk_off",
       "news_event_partial": false,
@@ -1101,7 +1101,7 @@
     },
     "news_event_available": true,
     "news_event_event_risk_level": "high",
-    "news_event_major_count": 10,
+    "news_event_major_count": 11,
     "news_event_missing_reason": null,
     "news_event_narrative": "geopolitics_escalation_risk_off",
     "news_event_partial": false,
@@ -1151,7 +1151,7 @@
       "status": "failed"
     },
     "event_risk_level": "high",
-    "major_event_count": 10,
+    "major_event_count": 11,
     "market_narrative": {
       "affected_scenarios": [
         "bearish_path"
@@ -1171,7 +1171,7 @@
           "event_type": "geopolitical_risk_easing",
           "expected_market_direction": "risk_on",
           "headline": "Kremlin says Russia will stick to holiday ceasefire if Kyiv does too - Reuters",
-          "importance_score": 97,
+          "importance_score": 96,
           "published_at": "2026-12-23T12:45:16+00:00",
           "source": "Reuters"
         }
@@ -1185,6 +1185,18 @@
       "narrative_strength": 100,
       "summary": "地缘风险升级会提高尾部风险和风险扩散概率，尤其需要观察油价、VIX、美元和信用代理。",
       "supporting_headlines": [
+        {
+          "confidence": "high",
+          "detected_event_conditions": [
+            "geopolitical_risk_escalation"
+          ],
+          "event_type": "geopolitical_risk_escalation",
+          "expected_market_direction": "risk_off",
+          "headline": "Iranian consul says Iraq drone attack victims targeted for their nationality - Reuters",
+          "importance_score": 100,
+          "published_at": "2026-12-23T21:03:51+00:00",
+          "source": "Reuters"
+        },
         {
           "confidence": "high",
           "detected_event_conditions": [
@@ -1244,18 +1256,6 @@
           "importance_score": 100,
           "published_at": "2026-12-23T14:39:51+00:00",
           "source": "Reuters"
-        },
-        {
-          "confidence": "medium",
-          "detected_event_conditions": [
-            "geopolitical_risk_escalation"
-          ],
-          "event_type": "geopolitical_risk_escalation",
-          "expected_market_direction": "risk_off",
-          "headline": "US-Iran war triggers profound shift in energy markets, IEA chief tells FT - Reuters",
-          "importance_score": 100,
-          "published_at": "2026-12-23T13:29:52+00:00",
-          "source": "Reuters"
         }
       ]
     },
@@ -1265,7 +1265,7 @@
       "direction": "supports_risk_expansion",
       "event_risk_level": "high",
       "macro_event_risk_flag": false,
-      "major_event_count": 10,
+      "major_event_count": 11,
       "not_a_trading_signal": true,
       "price_reaction_confirmed": false,
       "symbols": {
@@ -1404,7 +1404,7 @@
     "price_reaction_confirmation": {
       "asset_reaction_summary": {
         "avg_equity_1d_return": 0.0076,
-        "avg_equity_futures_1d_return": 0.001,
+        "avg_equity_futures_1d_return": 0.0014,
         "confirmed_checks": [
           "HYG/LQD 走弱",
           "美元走强"
@@ -1420,7 +1420,7 @@
           "VIX 上升"
         ],
         "hyg_lqd_1d_relative_return": -0.0,
-        "oil_proxy_1d_return": -0.0191,
+        "oil_proxy_1d_return": -0.0188,
         "oil_proxy_symbols_used": [
           "USO",
           "CL=F"
@@ -2309,8 +2309,8 @@
             "Israel agrees to Syria dialogue, Eisenkot says after meeting Trump - Reuters",
             "US drivers face highest pre-Christmas fuel prices since Y2K, data shows - Reuters",
             "Wall Street gains, oil dips after US inflation report - Reuters",
-            "Goldman Sachs' once-hot stock has cooled off. What could drive a rebound in 2027",
-            "Oil prices settle 3% lower after Trump rules out immediate military action against Iran - Reuters"
+            "Iranian consul says Iraq drone attack victims targeted for their nationality - Reuters",
+            "Goldman Sachs' once-hot stock has cooled off. What could drive a rebound in 2027"
           ]
         },
         "price": {
@@ -3741,6 +3741,33 @@
               "TLT"
             ],
             "confidence": "high",
+            "confidence_score": 78,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
+            "expected_market_direction": "risk_off",
+            "freshness_score": 85,
+            "headline": "Iranian consul says Iraq drone attack victims targeted for their nationality - Reuters",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
+            "provider": "finnhub",
+            "published_at": "2026-12-23T21:03:51+00:00",
+            "source": "Reuters"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
+            ],
+            "confidence": "high",
             "confidence_score": 77,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
@@ -3802,7 +3829,7 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 78,
+            "freshness_score": 77,
             "headline": "We're scooping up more of this consumer staples stock",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -3829,7 +3856,7 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 71,
+            "freshness_score": 70,
             "headline": "2027: The year of unfinished wars? - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -3863,33 +3890,6 @@
             "provider": "finnhub",
             "published_at": "2026-12-23T14:39:51+00:00",
             "source": "Reuters"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "medium",
-            "confidence_score": 74,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 68,
-            "headline": "US-Iran war triggers profound shift in energy markets, IEA chief tells FT - Reuters",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-23T13:29:52+00:00",
-            "source": "Reuters"
           }
         ],
         "market_narrative": {
@@ -3911,7 +3911,7 @@
               "event_type": "geopolitical_risk_easing",
               "expected_market_direction": "risk_on",
               "headline": "Kremlin says Russia will stick to holiday ceasefire if Kyiv does too - Reuters",
-              "importance_score": 97,
+              "importance_score": 96,
               "published_at": "2026-12-23T12:45:16+00:00",
               "source": "Reuters"
             }
@@ -3925,6 +3925,18 @@
           "narrative_strength": 100,
           "summary": "地缘风险升级会提高尾部风险和风险扩散概率，尤其需要观察油价、VIX、美元和信用代理。",
           "supporting_headlines": [
+            {
+              "confidence": "high",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
+              "headline": "Iranian consul says Iraq drone attack victims targeted for their nationality - Reuters",
+              "importance_score": 100,
+              "published_at": "2026-12-23T21:03:51+00:00",
+              "source": "Reuters"
+            },
             {
               "confidence": "high",
               "detected_event_conditions": [
@@ -3984,18 +3996,6 @@
               "importance_score": 100,
               "published_at": "2026-12-23T14:39:51+00:00",
               "source": "Reuters"
-            },
-            {
-              "confidence": "medium",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "US-Iran war triggers profound shift in energy markets, IEA chief tells FT - Reuters",
-              "importance_score": 100,
-              "published_at": "2026-12-23T13:29:52+00:00",
-              "source": "Reuters"
             }
           ]
         },
@@ -4035,7 +4035,7 @@
         "price_reaction_confirmation": {
           "asset_reaction_summary": {
             "avg_equity_1d_return": 0.0076,
-            "avg_equity_futures_1d_return": 0.001,
+            "avg_equity_futures_1d_return": 0.0014,
             "confirmed_checks": [
               "HYG/LQD 走弱",
               "美元走强"
@@ -4051,7 +4051,7 @@
               "VIX 上升"
             ],
             "hyg_lqd_1d_relative_return": -0.0,
-            "oil_proxy_1d_return": -0.0191,
+            "oil_proxy_1d_return": -0.0188,
             "oil_proxy_symbols_used": [
               "USO",
               "CL=F"
@@ -6529,8 +6529,8 @@
             "Israel agrees to Syria dialogue, Eisenkot says after meeting Trump - Reuters",
             "US drivers face highest pre-Christmas fuel prices since Y2K, data shows - Reuters",
             "Wall Street gains, oil dips after US inflation report - Reuters",
-            "Goldman Sachs' once-hot stock has cooled off. What could drive a rebound in 2027",
-            "Oil prices settle 3% lower after Trump rules out immediate military action against Iran - Reuters"
+            "Iranian consul says Iraq drone attack victims targeted for their nationality - Reuters",
+            "Goldman Sachs' once-hot stock has cooled off. What could drive a rebound in 2027"
           ]
         },
         "price": {
@@ -7933,6 +7933,33 @@
               "TLT"
             ],
             "confidence": "high",
+            "confidence_score": 78,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
+            "expected_market_direction": "risk_off",
+            "freshness_score": 85,
+            "headline": "Iranian consul says Iraq drone attack victims targeted for their nationality - Reuters",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
+            "provider": "finnhub",
+            "published_at": "2026-12-23T21:03:51+00:00",
+            "source": "Reuters"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
+            ],
+            "confidence": "high",
             "confidence_score": 77,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
@@ -7994,7 +8021,7 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 78,
+            "freshness_score": 77,
             "headline": "We're scooping up more of this consumer staples stock",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -8021,7 +8048,7 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 71,
+            "freshness_score": 70,
             "headline": "2027: The year of unfinished wars? - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -8055,33 +8082,6 @@
             "provider": "finnhub",
             "published_at": "2026-12-23T14:39:51+00:00",
             "source": "Reuters"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "medium",
-            "confidence_score": 74,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 68,
-            "headline": "US-Iran war triggers profound shift in energy markets, IEA chief tells FT - Reuters",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-23T13:29:52+00:00",
-            "source": "Reuters"
           }
         ],
         "market_narrative": {
@@ -8103,7 +8103,7 @@
               "event_type": "geopolitical_risk_easing",
               "expected_market_direction": "risk_on",
               "headline": "Kremlin says Russia will stick to holiday ceasefire if Kyiv does too - Reuters",
-              "importance_score": 97,
+              "importance_score": 96,
               "published_at": "2026-12-23T12:45:16+00:00",
               "source": "Reuters"
             }
@@ -8117,6 +8117,18 @@
           "narrative_strength": 100,
           "summary": "地缘风险升级会提高尾部风险和风险扩散概率，尤其需要观察油价、VIX、美元和信用代理。",
           "supporting_headlines": [
+            {
+              "confidence": "high",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
+              "headline": "Iranian consul says Iraq drone attack victims targeted for their nationality - Reuters",
+              "importance_score": 100,
+              "published_at": "2026-12-23T21:03:51+00:00",
+              "source": "Reuters"
+            },
             {
               "confidence": "high",
               "detected_event_conditions": [
@@ -8176,18 +8188,6 @@
               "importance_score": 100,
               "published_at": "2026-12-23T14:39:51+00:00",
               "source": "Reuters"
-            },
-            {
-              "confidence": "medium",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "US-Iran war triggers profound shift in energy markets, IEA chief tells FT - Reuters",
-              "importance_score": 100,
-              "published_at": "2026-12-23T13:29:52+00:00",
-              "source": "Reuters"
             }
           ]
         },
@@ -8227,7 +8227,7 @@
         "price_reaction_confirmation": {
           "asset_reaction_summary": {
             "avg_equity_1d_return": 0.0076,
-            "avg_equity_futures_1d_return": 0.001,
+            "avg_equity_futures_1d_return": 0.0014,
             "confirmed_checks": [
               "HYG/LQD 走弱",
               "美元走强"
@@ -8243,7 +8243,7 @@
               "VIX 上升"
             ],
             "hyg_lqd_1d_relative_return": -0.0,
-            "oil_proxy_1d_return": -0.0191,
+            "oil_proxy_1d_return": -0.0188,
             "oil_proxy_symbols_used": [
               "USO",
               "CL=F"
@@ -10759,8 +10759,8 @@
             "Israel agrees to Syria dialogue, Eisenkot says after meeting Trump - Reuters",
             "US drivers face highest pre-Christmas fuel prices since Y2K, data shows - Reuters",
             "Wall Street gains, oil dips after US inflation report - Reuters",
-            "Goldman Sachs' once-hot stock has cooled off. What could drive a rebound in 2027",
-            "Oil prices settle 3% lower after Trump rules out immediate military action against Iran - Reuters"
+            "Iranian consul says Iraq drone attack victims targeted for their nationality - Reuters",
+            "Goldman Sachs' once-hot stock has cooled off. What could drive a rebound in 2027"
           ]
         },
         "price": {
@@ -12170,6 +12170,33 @@
               "TLT"
             ],
             "confidence": "high",
+            "confidence_score": 78,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
+            "expected_market_direction": "risk_off",
+            "freshness_score": 85,
+            "headline": "Iranian consul says Iraq drone attack victims targeted for their nationality - Reuters",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
+            "provider": "finnhub",
+            "published_at": "2026-12-23T21:03:51+00:00",
+            "source": "Reuters"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
+            ],
+            "confidence": "high",
             "confidence_score": 77,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
@@ -12231,7 +12258,7 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 78,
+            "freshness_score": 77,
             "headline": "We're scooping up more of this consumer staples stock",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -12258,7 +12285,7 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 71,
+            "freshness_score": 70,
             "headline": "2027: The year of unfinished wars? - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -12292,33 +12319,6 @@
             "provider": "finnhub",
             "published_at": "2026-12-23T14:39:51+00:00",
             "source": "Reuters"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "medium",
-            "confidence_score": 74,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 68,
-            "headline": "US-Iran war triggers profound shift in energy markets, IEA chief tells FT - Reuters",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-23T13:29:52+00:00",
-            "source": "Reuters"
           }
         ],
         "market_narrative": {
@@ -12340,7 +12340,7 @@
               "event_type": "geopolitical_risk_easing",
               "expected_market_direction": "risk_on",
               "headline": "Kremlin says Russia will stick to holiday ceasefire if Kyiv does too - Reuters",
-              "importance_score": 97,
+              "importance_score": 96,
               "published_at": "2026-12-23T12:45:16+00:00",
               "source": "Reuters"
             }
@@ -12354,6 +12354,18 @@
           "narrative_strength": 100,
           "summary": "地缘风险升级会提高尾部风险和风险扩散概率，尤其需要观察油价、VIX、美元和信用代理。",
           "supporting_headlines": [
+            {
+              "confidence": "high",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
+              "headline": "Iranian consul says Iraq drone attack victims targeted for their nationality - Reuters",
+              "importance_score": 100,
+              "published_at": "2026-12-23T21:03:51+00:00",
+              "source": "Reuters"
+            },
             {
               "confidence": "high",
               "detected_event_conditions": [
@@ -12413,18 +12425,6 @@
               "importance_score": 100,
               "published_at": "2026-12-23T14:39:51+00:00",
               "source": "Reuters"
-            },
-            {
-              "confidence": "medium",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "US-Iran war triggers profound shift in energy markets, IEA chief tells FT - Reuters",
-              "importance_score": 100,
-              "published_at": "2026-12-23T13:29:52+00:00",
-              "source": "Reuters"
             }
           ]
         },
@@ -12464,7 +12464,7 @@
         "price_reaction_confirmation": {
           "asset_reaction_summary": {
             "avg_equity_1d_return": 0.0076,
-            "avg_equity_futures_1d_return": 0.001,
+            "avg_equity_futures_1d_return": 0.0014,
             "confirmed_checks": [
               "HYG/LQD 走弱",
               "美元走强"
@@ -12480,7 +12480,7 @@
               "VIX 上升"
             ],
             "hyg_lqd_1d_relative_return": -0.0,
-            "oil_proxy_1d_return": -0.0191,
+            "oil_proxy_1d_return": -0.0188,
             "oil_proxy_symbols_used": [
               "USO",
               "CL=F"
@@ -14991,8 +14991,8 @@
             "Israel agrees to Syria dialogue, Eisenkot says after meeting Trump - Reuters",
             "US drivers face highest pre-Christmas fuel prices since Y2K, data shows - Reuters",
             "Wall Street gains, oil dips after US inflation report - Reuters",
-            "Goldman Sachs' once-hot stock has cooled off. What could drive a rebound in 2027",
-            "Oil prices settle 3% lower after Trump rules out immediate military action against Iran - Reuters"
+            "Iranian consul says Iraq drone attack victims targeted for their nationality - Reuters",
+            "Goldman Sachs' once-hot stock has cooled off. What could drive a rebound in 2027"
           ]
         },
         "price": {
@@ -16393,6 +16393,33 @@
               "TLT"
             ],
             "confidence": "high",
+            "confidence_score": 78,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
+            "expected_market_direction": "risk_off",
+            "freshness_score": 85,
+            "headline": "Iranian consul says Iraq drone attack victims targeted for their nationality - Reuters",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
+            "provider": "finnhub",
+            "published_at": "2026-12-23T21:03:51+00:00",
+            "source": "Reuters"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
+            ],
+            "confidence": "high",
             "confidence_score": 77,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
@@ -16454,7 +16481,7 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 78,
+            "freshness_score": 77,
             "headline": "We're scooping up more of this consumer staples stock",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -16481,7 +16508,7 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 71,
+            "freshness_score": 70,
             "headline": "2027: The year of unfinished wars? - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -16515,33 +16542,6 @@
             "provider": "finnhub",
             "published_at": "2026-12-23T14:39:51+00:00",
             "source": "Reuters"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "medium",
-            "confidence_score": 74,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 68,
-            "headline": "US-Iran war triggers profound shift in energy markets, IEA chief tells FT - Reuters",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-23T13:29:52+00:00",
-            "source": "Reuters"
           }
         ],
         "market_narrative": {
@@ -16563,7 +16563,7 @@
               "event_type": "geopolitical_risk_easing",
               "expected_market_direction": "risk_on",
               "headline": "Kremlin says Russia will stick to holiday ceasefire if Kyiv does too - Reuters",
-              "importance_score": 97,
+              "importance_score": 96,
               "published_at": "2026-12-23T12:45:16+00:00",
               "source": "Reuters"
             }
@@ -16577,6 +16577,18 @@
           "narrative_strength": 100,
           "summary": "地缘风险升级会提高尾部风险和风险扩散概率，尤其需要观察油价、VIX、美元和信用代理。",
           "supporting_headlines": [
+            {
+              "confidence": "high",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
+              "headline": "Iranian consul says Iraq drone attack victims targeted for their nationality - Reuters",
+              "importance_score": 100,
+              "published_at": "2026-12-23T21:03:51+00:00",
+              "source": "Reuters"
+            },
             {
               "confidence": "high",
               "detected_event_conditions": [
@@ -16636,18 +16648,6 @@
               "importance_score": 100,
               "published_at": "2026-12-23T14:39:51+00:00",
               "source": "Reuters"
-            },
-            {
-              "confidence": "medium",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "US-Iran war triggers profound shift in energy markets, IEA chief tells FT - Reuters",
-              "importance_score": 100,
-              "published_at": "2026-12-23T13:29:52+00:00",
-              "source": "Reuters"
             }
           ]
         },
@@ -16687,7 +16687,7 @@
         "price_reaction_confirmation": {
           "asset_reaction_summary": {
             "avg_equity_1d_return": 0.0076,
-            "avg_equity_futures_1d_return": 0.001,
+            "avg_equity_futures_1d_return": 0.0014,
             "confirmed_checks": [
               "HYG/LQD 走弱",
               "美元走强"
@@ -16703,7 +16703,7 @@
               "VIX 上升"
             ],
             "hyg_lqd_1d_relative_return": -0.0,
-            "oil_proxy_1d_return": -0.0191,
+            "oil_proxy_1d_return": -0.0188,
             "oil_proxy_symbols_used": [
               "USO",
               "CL=F"

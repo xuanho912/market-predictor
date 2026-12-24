@@ -1,9 +1,9 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-24T03:01:35.514550+00:00`
+- generated_at: `2026-12-24T03:11:37.458588+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `10`
+- major_event_count: `11`
 - event_detection_confidence: `76`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
@@ -24,6 +24,14 @@
 - high_importance_event_count: `0`
 
 ## Major Events
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Iranian consul says Iraq drone attack victims targeted for their nationality - Reuters
+- source: Reuters
+- published_at: `2026-12-23T21:03:51+00:00`
+- importance_score: `100`
+- confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
 
@@ -94,13 +102,5 @@
 - headline: Kremlin says Russia will stick to holiday ceasefire if Kyiv does too - Reuters
 - source: Reuters
 - published_at: `2026-12-23T12:45:16+00:00`
-- importance_score: `97`
-- confidence: `medium`
-
-### fed_hawkish / risk_off
-
-- headline: Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand
-- source: CNBC
-- published_at: `2026-12-23T17:48:13+00:00`
-- importance_score: `87`
+- importance_score: `96`
 - confidence: `medium`
