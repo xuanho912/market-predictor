@@ -1,6 +1,6 @@
 # Historical Replay Benchmark
 
-Generated at: `2026-12-24T07:31:24.758739+00:00`
+Generated at: `2026-12-24T10:58:02.346015+00:00`
 Validation type: `historical_replay`
 Status: `research_evaluation_only_not_forward_validation`
 Sample size: `80`

@@ -1,6 +1,6 @@
 # Breadth Impact Audit
 
-Generated at: `2026-12-24T07:31:23.471023Z`
+Generated at: `2026-12-24T10:58:01.467785Z`
 
 ## Summary
 
@@ -18,7 +18,7 @@ Generated at: `2026-12-24T07:31:23.471023Z`
 |---|---:|---:|---|---|---|---|---:|---:|---:|---|---|
 | SPY | True | False | MODERATE_EDGE | MODERATE_EDGE | bounce_path | bounce_path | 0.0526 | 0 | 8 | SPY breadth supports bounce_path: internal resonance is mixed, support score 96%, above 20d/50d MA 50%/46%. | SPY index strength may be surface-only; failed-bounce risk should remain capped higher until participation broadens. |
 | QQQ | False | True | STRONG_EDGE | MODERATE_EDGE | bounce_path | bounce_path | 0.1609 | 0 | -7 | QQQ breadth conflicts with bounce_path: conflict score 69%, internal resonance is surface_only. | QQQ index strength may be surface-only; failed-bounce risk should remain capped higher until participation broadens. |
-| IWM | False | True | MODERATE_EDGE | WEAK_EDGE | bounce_path | bounce_path | 0.1538 | -14 | 0 | IWM breadth is mixed for bounce_path: support score 52%, conflict score 54%, internal resonance is surface_only. | IWM index strength may be surface-only; failed-bounce risk should remain capped higher until participation broadens. |
+| IWM | False | True | MODERATE_EDGE | WEAK_EDGE | bounce_path | bounce_path | 0.1539 | -14 | 0 | IWM breadth is mixed for bounce_path: support score 52%, conflict score 54%, internal resonance is surface_only. | IWM index strength may be surface-only; failed-bounce risk should remain capped higher until participation broadens. |
 | DIA | True | False | MODERATE_EDGE | MODERATE_EDGE | bounce_path | bounce_path | 0.0703 | 0 | 8 | DIA breadth supports bounce_path: internal resonance is mixed, support score 95%, above 20d/50d MA 50%/37%. | DIA index strength may be surface-only; failed-bounce risk should remain capped higher until participation broadens. |
 
 ## Forward Validation

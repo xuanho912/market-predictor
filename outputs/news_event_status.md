@@ -1,10 +1,10 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-24T07:31:12.372121+00:00`
+- generated_at: `2026-12-24T10:57:49.914502+00:00`
 - status: `available`
 - validation_type: `daily`
 - major_event_count: `13`
-- event_detection_confidence: `76`
+- event_detection_confidence: `74`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
 - narrative_direction: `supports_risk_expansion`
@@ -29,16 +29,16 @@
 
 - headline: Saudi-led coalition intercepts Houthi missile as group claims attacks on kingdom - Reuters
 - source: Reuters
-- published_at: `2026-12-24T02:43:35+00:00`
+- published_at: `2026-12-24T07:14:38+00:00`
 - importance_score: `100`
 - confidence: `high`
 
 ### oil_shock_relief / risk_on
 
-- headline: Oil falls on Trump comments ruling out immediate Iran action - Reuters
+- headline: Oil falls as Trump rules out immediate Iran action - Reuters
 - source: Reuters
-- published_at: `2026-12-24T04:03:40+00:00`
-- importance_score: `93`
+- published_at: `2026-12-24T09:08:30+00:00`
+- importance_score: `94`
 - confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
@@ -47,7 +47,7 @@
 - source: Reuters
 - published_at: `2026-12-23T21:03:51+00:00`
 - importance_score: `100`
-- confidence: `high`
+- confidence: `medium`
 
 ### geopolitical_risk_escalation / risk_off
 
@@ -55,7 +55,7 @@
 - source: CNBC
 - published_at: `2026-12-23T20:04:52+00:00`
 - importance_score: `100`
-- confidence: `high`
+- confidence: `medium`
 
 ### geopolitical_risk_escalation / risk_off
 
