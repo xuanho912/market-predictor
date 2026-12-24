@@ -1,10 +1,10 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-23T19:03:29.551704+00:00`
+- generated_at: `2026-12-24T00:34:29.988639+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `12`
-- event_detection_confidence: `82`
+- major_event_count: `10`
+- event_detection_confidence: `78`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
 - narrative_direction: `supports_risk_expansion`
@@ -24,6 +24,22 @@
 - high_importance_event_count: `0`
 
 ## Major Events
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation
+- source: CNBC
+- published_at: `2026-12-23T20:04:52+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Three oil tankers attacked off Iraq's Basra port - Reuters
+- source: Reuters
+- published_at: `2026-12-23T18:49:10+00:00`
+- importance_score: `100`
+- confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
 
@@ -71,22 +87,14 @@
 - source: Reuters
 - published_at: `2026-12-23T11:38:44+00:00`
 - importance_score: `100`
-- confidence: `high`
+- confidence: `medium`
 
-### geopolitical_risk_escalation / risk_off
+### geopolitical_risk_easing / risk_on
 
-- headline: PODCAST: Iran vows revenge, Ukraine ballistic missile, Maradona verdict (updated) - Reuters
+- headline: Kremlin says Russia will stick to holiday ceasefire if Kyiv does too - Reuters
 - source: Reuters
-- published_at: `2026-12-23T07:46:29+00:00`
-- importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Nepal receives bodies of four peacekeepers killed in Israeli strike - Reuters
-- source: Reuters
-- published_at: `2026-12-23T07:25:43+00:00`
-- importance_score: `100`
+- published_at: `2026-12-23T12:45:16+00:00`
+- importance_score: `97`
 - confidence: `high`
 
 ### fed_hawkish / risk_off
@@ -94,13 +102,5 @@
 - headline: Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand
 - source: CNBC
 - published_at: `2026-12-23T17:48:13+00:00`
-- importance_score: `89`
-- confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Russian forces attack Ukraine with ballistic missiles, hit infrastructure and homes ahead of ceasefire - Reuters
-- source: Reuters
-- published_at: `2026-12-23T05:53:38+00:00`
-- importance_score: `100`
-- confidence: `high`
+- importance_score: `87`
+- confidence: `medium`
