@@ -1,10 +1,10 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-24T00:34:29.988639+00:00`
+- generated_at: `2026-12-24T01:58:25.355036+00:00`
 - status: `available`
 - validation_type: `daily`
 - major_event_count: `10`
-- event_detection_confidence: `78`
+- event_detection_confidence: `77`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
 - narrative_direction: `supports_risk_expansion`
@@ -71,7 +71,7 @@
 - source: Reuters
 - published_at: `2026-12-23T13:29:52+00:00`
 - importance_score: `100`
-- confidence: `high`
+- confidence: `medium`
 
 ### geopolitical_risk_escalation / risk_off
 
@@ -95,7 +95,7 @@
 - source: Reuters
 - published_at: `2026-12-23T12:45:16+00:00`
 - importance_score: `97`
-- confidence: `high`
+- confidence: `medium`
 
 ### fed_hawkish / risk_off
 
