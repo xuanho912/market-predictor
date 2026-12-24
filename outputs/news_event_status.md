@@ -1,16 +1,16 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-24T10:57:49.914502+00:00`
+- generated_at: `2026-12-24T18:47:06.053416+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `13`
-- event_detection_confidence: `74`
+- major_event_count: `10`
+- event_detection_confidence: `70`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
 - narrative_direction: `supports_risk_expansion`
 - narrative_strength: `100`
 - price_reaction_confirmed: `False`
-- confirmation_score: `50`
+- confirmation_score: `0`
 
 ## Dashboard Note
 
@@ -25,20 +25,20 @@
 
 ## Major Events
 
+### geopolitical_risk_easing / risk_on
+
+- headline: Stocks get Christmas boost from US-China trade truce, dollar firm - Reuters
+- source: Reuters
+- published_at: `2026-12-24T15:31:26+00:00`
+- importance_score: `99`
+- confidence: `high`
+
 ### geopolitical_risk_escalation / risk_off
 
 - headline: Saudi-led coalition intercepts Houthi missile as group claims attacks on kingdom - Reuters
 - source: Reuters
 - published_at: `2026-12-24T07:14:38+00:00`
 - importance_score: `100`
-- confidence: `high`
-
-### oil_shock_relief / risk_on
-
-- headline: Oil falls as Trump rules out immediate Iran action - Reuters
-- source: Reuters
-- published_at: `2026-12-24T09:08:30+00:00`
-- importance_score: `94`
 - confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
@@ -54,6 +54,14 @@
 - headline: Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation
 - source: CNBC
 - published_at: `2026-12-23T20:04:52+00:00`
+- importance_score: `100`
+- confidence: `medium`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: US-Iran war triggers profound shift in energy markets, IEA chief tells FT - Reuters
+- source: Reuters
+- published_at: `2026-12-23T19:50:20+00:00`
 - importance_score: `100`
 - confidence: `medium`
 
@@ -89,18 +97,10 @@
 - importance_score: `100`
 - confidence: `medium`
 
-### geopolitical_risk_escalation / risk_off
+### fed_hawkish / risk_off
 
-- headline: US-Iran war triggers profound shift in energy markets, IEA chief tells FT - Reuters
-- source: Reuters
-- published_at: `2026-12-23T13:29:52+00:00`
-- importance_score: `100`
+- headline: Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand
+- source: CNBC
+- published_at: `2026-12-23T17:48:13+00:00`
+- importance_score: `83`
 - confidence: `medium`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Russia launches heavy missile attack on Ukraine hours before Christmas ceasefire - Reuters
-- source: Reuters
-- published_at: `2026-12-23T12:04:42+00:00`
-- importance_score: `100`
-- confidence: `high`

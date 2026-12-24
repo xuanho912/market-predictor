@@ -1,6 +1,6 @@
 # FRED Data Status
 
-Generated at: `2026-12-24T10:58:03.045686Z`
+Generated at: `2026-12-24T18:47:18.424153Z`
 
 ## Provider
 
@@ -8,7 +8,7 @@ Generated at: `2026-12-24T10:58:03.045686Z`
 - provider available: `True`
 - fallback used: `False`
 - rate limited: `False`
-- successful series: `IG_OAS, HY_OAS, DGS10, DGS2, DGS3MO, BAA_SPREAD, DFII10, RECESSION, FINANCIAL_STRESS`
+- successful series: `DGS3MO, IG_OAS, DGS10, DGS2, BAA_SPREAD, HY_OAS, RECESSION, FINANCIAL_STRESS, DFII10`
 - failed series: `none`
 
 ## Series
@@ -21,8 +21,8 @@ Generated at: `2026-12-24T10:58:03.045686Z`
 | DGS2 | DGS2 | True | 2026-12-22 | 4.85 | fred-api | False |  |
 | DGS3MO | DGS3MO | True | 2026-12-22 | 4.45 | fred-api | False |  |
 | FINANCIAL_STRESS | STLFSI4 | True | 2026-12-18 | -0.2358 | fred-api | False |  |
-| HY_OAS | BAMLH0A0HYM2 | True | 2026-12-22 | 3.58 | fred-api | False |  |
-| IG_OAS | BAMLC0A0CM | True | 2026-12-22 | 0.97 | fred-api | False |  |
+| HY_OAS | BAMLH0A0HYM2 | True | 2026-12-23 | 3.55 | fred-api | False |  |
+| IG_OAS | BAMLC0A0CM | True | 2026-12-23 | 0.96 | fred-api | False |  |
 | RECESSION | USREC | True | 2026-11-01 | 0.0 | fred-api | True |  |
 
 ## Data Completeness Effect
@@ -39,7 +39,7 @@ Generated at: `2026-12-24T10:58:03.045686Z`
 |---|---|---|---|---|---:|---:|
 | SPY | MODERATE_EDGE | MODERATE_EDGE | bounce_path | bounce_path | 0.0439 | 0.0124 |
 | QQQ | MODERATE_EDGE | MODERATE_EDGE | bounce_path | bounce_path | 0.0439 | 0.0124 |
-| IWM | MODERATE_EDGE | WEAK_EDGE | bounce_path | bounce_path | 0.0439 | 0.0257 |
+| IWM | WEAK_EDGE | WEAK_EDGE | bearish_path | bearish_path | 0.0438 | 0.0147 |
 | DIA | MODERATE_EDGE | MODERATE_EDGE | bounce_path | bounce_path | 0.0439 | 0.0124 |
 
 ## Warning
