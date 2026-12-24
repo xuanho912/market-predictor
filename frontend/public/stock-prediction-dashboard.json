@@ -18,7 +18,7 @@
     },
     "version": "stock_data_provider_v1"
   },
-  "generated_at": "2026-12-24T03:11:51.008383+00:00",
+  "generated_at": "2026-12-24T07:31:25.263585+00:00",
   "guardrails": [
     "This is a probabilistic stock forecast module, not a trading system.",
     "Missing fundamentals, earnings, company news and single-stock options are labeled missing, not inferred.",
@@ -107,7 +107,7 @@
       },
       "question": "high final_radar_score 是否真的对应更大次日 range？"
     },
-    "generated_at": "2026-12-24T03:11:51.081758+00:00",
+    "generated_at": "2026-12-24T07:31:25.284359+00:00",
     "not_validated_warning": "not_enough_forward_samples",
     "pending_records": 537,
     "risk_score_effectiveness": {
@@ -182,7 +182,7 @@
         "大盘背景对个股路径形成压力。",
         "公司新闻或财报事件风险较高。"
       ],
-      "current_price": 281.66,
+      "current_price": 281.6600036621094,
       "data_quality": {
         "available_fields": [
           "price",
@@ -295,23 +295,23 @@
           "news_sentiment": "negative"
         },
         "price_trend": {
-          "close": 281.66,
+          "close": 281.6600036621094,
           "distance_to_200d_ma": 0.0333,
           "distance_to_20d_ma": 0.1182,
           "distance_to_50d_ma": 0.0923,
           "distance_to_5d_ma": 0.0176,
           "drawdown_20d": 0.0,
-          "drawdown_60d": -0.062383469631301036,
+          "drawdown_60d": -0.062383457440523996,
           "gap_up_down": 0.0067,
-          "recent_swing_high": 283.53,
+          "recent_swing_high": 283.5299987792969,
           "recent_swing_low": 225.42999267578125,
           "returns": {
-            "10d": 0.16234727421060716,
-            "1d": 0.006611638102812514,
-            "20d": 0.1503839414018618,
-            "3d": 0.029195696204310288,
-            "5d": 0.1176984126984128,
-            "60d": 0.06455519802919514
+            "10d": 0.16234728932330622,
+            "1d": 0.006611651190655629,
+            "20d": 0.15038395635901505,
+            "3d": 0.029195709585788602,
+            "5d": 0.11769842723059276,
+            "60d": 0.06455521187041344
           },
           "trend_slope": 0.0739
         },
@@ -332,12 +332,12 @@
           "realized_volatility_20d": 0.525
         },
         "volume": {
-          "accumulation_distribution_proxy": 0.296,
+          "accumulation_distribution_proxy": 0.3165,
           "panic_volume_proxy": false,
-          "up_volume_down_volume_proxy": 1.8409,
-          "volume_confirmation_score": 40.53,
-          "volume_vs_20d_average": 0.0,
-          "volume_z_score": -2.4338
+          "up_volume_down_volume_proxy": 1.9262,
+          "volume_confirmation_score": 51.67,
+          "volume_vs_20d_average": 0.5827,
+          "volume_z_score": -1.0409
         }
       },
       "forecast_price_levels": {
@@ -495,39 +495,19 @@
       "historical_analogs": {
         "analog_support": "conflicting",
         "distribution": {
-          "avg_return_10d": -0.0462,
-          "avg_return_20d": -0.0563,
-          "avg_return_3d": -0.0236,
-          "avg_return_5d": -0.0215,
-          "avg_return_60d": -0.1205,
-          "best_path": 0.1301,
-          "hit_rate_20d": 0.3,
+          "avg_return_10d": -0.0191,
+          "avg_return_20d": -0.0319,
+          "avg_return_3d": -0.0095,
+          "avg_return_5d": -0.0089,
+          "avg_return_60d": -0.1221,
+          "best_path": 0.1512,
+          "hit_rate_20d": 0.4,
           "worst_path": -0.2894
         },
         "low_sample_warning": false,
         "note": "Historical analogs are explanatory and require forward validation; they are not proof of alpha.",
         "sample_count": 10,
         "top_similar_dates": [
-          {
-            "best_path_60d": 0.0634,
-            "date": "2026-08-14",
-            "forward_returns": {
-              "10d": -0.020353982300884955,
-              "1d": -0.015221195727323009,
-              "20d": -0.06346900062223451,
-              "3d": -0.02948667813191372,
-              "5d": -0.03405308006084071,
-              "60d": -0.02269027844994469
-            },
-            "key_differences": [],
-            "key_shared_features": [
-              "20d 回撤深度接近",
-              "波动率区间接近"
-            ],
-            "market_context": "risk_off_pressure",
-            "similarity_score": 0.648,
-            "worst_path_60d": -0.1517
-          },
           {
             "best_path_60d": 0.1301,
             "date": "2025-10-02",
@@ -543,11 +523,75 @@
             "key_shared_features": [
               "20d 回撤深度接近",
               "相对 benchmark 强弱接近",
-              "波动率区间接近"
+              "波动率区间接近",
+              "成交量异常程度接近"
             ],
             "market_context": "risk_off_pressure",
-            "similarity_score": 0.6152,
+            "similarity_score": 0.7675,
             "worst_path_60d": -0.0608
+          },
+          {
+            "best_path_60d": 0.0634,
+            "date": "2026-08-14",
+            "forward_returns": {
+              "10d": -0.020353982300884955,
+              "1d": -0.015221195727323009,
+              "20d": -0.06346900062223451,
+              "3d": -0.02948667813191372,
+              "5d": -0.03405308006084071,
+              "60d": -0.02269027844994469
+            },
+            "key_differences": [],
+            "key_shared_features": [
+              "20d 回撤深度接近",
+              "波动率区间接近",
+              "成交量异常程度接近"
+            ],
+            "market_context": "risk_off_pressure",
+            "similarity_score": 0.7023,
+            "worst_path_60d": -0.1517
+          },
+          {
+            "best_path_60d": 0.1278,
+            "date": "2025-10-07",
+            "forward_returns": {
+              "10d": 0.0017590040104166712,
+              "1d": 0.03584988889491962,
+              "20d": 0.013010954920878476,
+              "3d": 0.02884182060152927,
+              "5d": 0.08767029700532208,
+              "60d": 0.022587659859202993
+            },
+            "key_differences": [],
+            "key_shared_features": [
+              "20d 回撤深度接近",
+              "波动率区间接近",
+              "成交量异常程度接近"
+            ],
+            "market_context": "risk_off_pressure",
+            "similarity_score": 0.6904,
+            "worst_path_60d": -0.0626
+          },
+          {
+            "best_path_60d": 0.0263,
+            "date": "2025-10-27",
+            "forward_returns": {
+              "10d": -0.07725936774193247,
+              "1d": -0.015850650098933442,
+              "20d": -0.09470787035205731,
+              "3d": -0.022165366343967558,
+              "5d": -0.03436022664227133,
+              "60d": -0.2609996112256317
+            },
+            "key_differences": [],
+            "key_shared_features": [
+              "相对 benchmark 强弱接近",
+              "波动率区间接近",
+              "成交量异常程度接近"
+            ],
+            "market_context": "risk_off_pressure",
+            "similarity_score": 0.689,
+            "worst_path_60d": -0.2654
           },
           {
             "best_path_60d": -0.0472,
@@ -564,71 +608,12 @@
             "key_shared_features": [
               "20d 回撤深度接近",
               "相对 benchmark 强弱接近",
-              "波动率区间接近"
+              "波动率区间接近",
+              "成交量异常程度接近"
             ],
             "market_context": "risk_off_pressure",
-            "similarity_score": 0.5928,
+            "similarity_score": 0.6865,
             "worst_path_60d": -0.2894
-          },
-          {
-            "best_path_60d": 0.0781,
-            "date": "2026-08-13",
-            "forward_returns": {
-              "10d": 0.013529962731406336,
-              "1d": 0.013852946987648837,
-              "20d": 0.021927881963656658,
-              "3d": -0.04238453723551762,
-              "5d": -0.02052828351993916,
-              "60d": -0.10296445661759585
-            },
-            "key_differences": [],
-            "key_shared_features": [
-              "20d 回撤深度接近",
-              "波动率区间接近"
-            ],
-            "market_context": "risk_off_pressure",
-            "similarity_score": 0.5831,
-            "worst_path_60d": -0.1399
-          },
-          {
-            "best_path_60d": 0.0263,
-            "date": "2025-10-27",
-            "forward_returns": {
-              "10d": -0.07725936774193247,
-              "1d": -0.015850650098933442,
-              "20d": -0.09470787035205731,
-              "3d": -0.022165366343967558,
-              "5d": -0.03436022664227133,
-              "60d": -0.2609996112256317
-            },
-            "key_differences": [],
-            "key_shared_features": [
-              "相对 benchmark 强弱接近",
-              "波动率区间接近"
-            ],
-            "market_context": "risk_off_pressure",
-            "similarity_score": 0.5767,
-            "worst_path_60d": -0.2654
-          },
-          {
-            "best_path_60d": 0.1278,
-            "date": "2025-10-07",
-            "forward_returns": {
-              "10d": 0.0017590040104166712,
-              "1d": 0.03584988889491962,
-              "20d": 0.013010954920878476,
-              "3d": 0.02884182060152927,
-              "5d": 0.08767029700532208,
-              "60d": 0.022587659859202993
-            },
-            "key_differences": [],
-            "key_shared_features": [
-              "20d 回撤深度接近",
-              "波动率区间接近"
-            ],
-            "market_context": "risk_off_pressure",
-            "similarity_score": 0.5673,
-            "worst_path_60d": -0.0626
           },
           {
             "best_path_60d": 0.0428,
@@ -647,19 +632,19 @@
               "波动率区间接近"
             ],
             "market_context": "risk_off_pressure",
-            "similarity_score": 0.5366,
+            "similarity_score": 0.6768,
             "worst_path_60d": -0.2589
           },
           {
-            "best_path_60d": 0.0074,
-            "date": "2026-05-05",
+            "best_path_60d": 0.0781,
+            "date": "2026-08-13",
             "forward_returns": {
-              "10d": -0.18647399505672782,
-              "1d": 0.0073652869754178354,
-              "20d": -0.16596973024393585,
-              "3d": -0.052399999504739406,
-              "5d": -0.08370265963510914,
-              "60d": -0.1799825573028413
+              "10d": 0.013529962731406336,
+              "1d": 0.013852946987648837,
+              "20d": 0.021927881963656658,
+              "3d": -0.04238453723551762,
+              "5d": -0.02052828351993916,
+              "60d": -0.10296445661759585
             },
             "key_differences": [],
             "key_shared_features": [
@@ -668,8 +653,49 @@
               "成交量异常程度接近"
             ],
             "market_context": "risk_off_pressure",
-            "similarity_score": 0.5258,
-            "worst_path_60d": -0.2619
+            "similarity_score": 0.6547,
+            "worst_path_60d": -0.1399
+          },
+          {
+            "best_path_60d": 0.1512,
+            "date": "2025-10-01",
+            "forward_returns": {
+              "10d": 0.15118272793756915,
+              "1d": 0.01869477820660479,
+              "20d": 0.14400113895186684,
+              "3d": 0.037617590301028216,
+              "5d": 0.057281295107246805,
+              "60d": 0.02724422264143428
+            },
+            "key_differences": [],
+            "key_shared_features": [
+              "20d 回撤深度接近",
+              "相对 benchmark 强弱接近",
+              "波动率区间接近"
+            ],
+            "market_context": "risk_off_pressure",
+            "similarity_score": 0.6331,
+            "worst_path_60d": -0.0432
+          },
+          {
+            "best_path_60d": 0.0314,
+            "date": "2025-10-24",
+            "forward_returns": {
+              "10d": -0.07913869215488335,
+              "1d": 0.005036078631986976,
+              "20d": -0.13124699187907327,
+              "3d": 0.03144990918983786,
+              "5d": -0.03132146860129454,
+              "60d": -0.26167166602184994
+            },
+            "key_differences": [],
+            "key_shared_features": [
+              "相对 benchmark 强弱接近",
+              "波动率区间接近"
+            ],
+            "market_context": "risk_off_pressure",
+            "similarity_score": 0.63,
+            "worst_path_60d": -0.2617
           },
           {
             "best_path_60d": 0.0066,
@@ -685,33 +711,12 @@
             "key_differences": [],
             "key_shared_features": [
               "20d 回撤深度接近",
-              "波动率区间接近"
+              "波动率区间接近",
+              "成交量异常程度接近"
             ],
             "market_context": "risk_off_pressure",
-            "similarity_score": 0.523,
+            "similarity_score": 0.5955,
             "worst_path_60d": -0.2098
-          },
-          {
-            "best_path_60d": 0.0798,
-            "date": "2026-08-17",
-            "forward_returns": {
-              "10d": -0.012329342353899021,
-              "1d": -0.040869968137543664,
-              "20d": -0.06581594807755721,
-              "3d": -0.018979146468791664,
-              "5d": -0.01714600762741966,
-              "60d": -0.03752696615137815
-            },
-            "key_differences": [
-              "相对 benchmark 强弱差异较大"
-            ],
-            "key_shared_features": [
-              "20d 回撤深度接近",
-              "波动率区间接近"
-            ],
-            "market_context": "risk_off_pressure",
-            "similarity_score": 0.4779,
-            "worst_path_60d": -0.1386
           }
         ],
         "validation_type": "historical_analog_explanation_only"
@@ -1062,7 +1067,7 @@
           null,
           null,
           null,
-          281.66,
+          281.6600036621094,
           281.35,
           280.77,
           280.2,
@@ -1341,7 +1346,7 @@
           null,
           null,
           null,
-          281.66,
+          281.6600036621094,
           280.82,
           278.73,
           276.23,
@@ -1469,7 +1474,7 @@
           null,
           null,
           null,
-          281.66,
+          281.6600036621094,
           279.57,
           276.64,
           274.14,
@@ -1597,7 +1602,7 @@
           null,
           null,
           null,
-          281.66,
+          281.6600036621094,
           282.7,
           284.59,
           286.36,
@@ -1726,7 +1731,7 @@
           {
             "affected_ticker": "CEG",
             "alert_level": "NO_ALERT",
-            "alert_score": 28.7,
+            "alert_score": 25.35,
             "alert_type": "Stock Failed Bounce Risk",
             "confirmation_needed": [
               "价格无法站上确认价",
@@ -1842,7 +1847,7 @@
           {
             "affected_ticker": "CEG",
             "alert_level": "NO_ALERT",
-            "alert_score": 8.15,
+            "alert_score": 8.7,
             "alert_type": "Stock Bounce Setup",
             "confirmation_needed": [
               "价格站上主路径确认价",
@@ -2279,7 +2284,6 @@
       "stock_confluence": {
         "conflicting_evidence": [
           "大盘风险背景压低个股置信度",
-          "成交量不确认当前路径",
           "公司新闻或财报事件风险上升",
           "历史相似结构与主路径冲突",
           "个股 Alpha 评分已接入",
@@ -2352,14 +2356,14 @@
             "status": "supportive"
           },
           "volume_structure": {
-            "evidence": "成交量不确认当前路径",
-            "reason": "缩量反抽或下跌量能压力",
-            "score": 40.53,
-            "status": "conflicting"
+            "evidence": "成交量结构中性",
+            "reason": "量能没有明显共振",
+            "score": 51.67,
+            "status": "neutral"
           }
         },
         "requires_multi_source_confirmation": true,
-        "stock_confluence_score": 51.2,
+        "stock_confluence_score": 52.42,
         "summary": "个股强判断必须先通过大盘风险背景，再通过板块/行业过滤，最后才看个股价格、成交量、相对强弱、波动率、新闻/事件和历史相似共振。",
         "supporting_evidence": [
           "个股跑赢所属板块",
@@ -2444,55 +2448,55 @@
           "event_risk_flag": "high",
           "headlines": [
             {
-              "datetime": 1798076636,
-              "headline": "U.S. stock futures steady after Wall St gains on trade truce extension",
+              "datetime": 1798090668,
+              "headline": "The S&P 500 Growth Index Just Changed Its Rules. Here's What That Means for Millions of Investors.",
               "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=55fa3ea72e6dd986de1ffaa85d7a2a2d6497d4a38b25e446aba66276ae8c9e5a"
+              "url": "https://finnhub.io/api/news?id=da71845b32691b1d258425a989639a2e2e23f985dfa24796309604da3e68c7fb"
             },
             {
-              "datetime": 1798074357,
-              "headline": "Why Seabridge Gold Was a Golden Stock on Wednesday",
+              "datetime": 1798088627,
+              "headline": "Asian shares advance on US-China trade truce extension and a rally by US stocks",
               "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=1c5a799a255de4cc29545e95428a76682e72a962871cea6867d8d3473d4f5215"
+              "url": "https://finnhub.io/api/news?id=a3ef6be75c5ed0c701d66f33630bd0503a52d667177452dd5c3a4372327fc8aa"
             },
             {
-              "datetime": 1798072293,
-              "headline": "Taiwan’s Worst December in 26 Years Could Signal Trouble for Nvidia",
+              "datetime": 1798086058,
+              "headline": "Can GPGI (GPGI) Still Be Undervalued On Book Value?",
               "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=598dfe29188a577d232f2995342719c005ac879bc101e5e76186422e685e58e9"
+              "url": "https://finnhub.io/api/news?id=eab2335b4316ecf52458828af754977d095169a6e0d86f5157ec2408d422e5f8"
             },
             {
-              "datetime": 1798072291,
-              "headline": "Why Hub Group Stock Dived by Almost 12% Today",
+              "datetime": 1798085673,
+              "headline": "Nvidia Could Be The Mag 9's Best-Performing Stock In H1 2027 — Gene Munster Sees Revenue Growth Beating 75%",
               "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=9112f8b840af2ae1615deb9a09a540277b9512ecb4df685d4b7bf3503684d52f"
+              "url": "https://finnhub.io/api/news?id=eb58bb7914e8ea9b79231b59956bbb8387acf03d8af71e8f4e9885f0bcb23788"
             },
             {
-              "datetime": 1798070599,
-              "headline": "Altimeter’s Brad Gerstner Scoops Up Nvidia And CoreWeave After Steep Selloff, Says ‘Too Cheap To Ignore’",
+              "datetime": 1798084203,
+              "headline": "Is Sandisk Stock a Buy at About 70% Below Its June Peak?",
               "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=1b575b6c0664781fa2f2a96ecde28ae6cfbec7da587a3811ad5500546f7ae0ae"
+              "url": "https://finnhub.io/api/news?id=fae2acda7116f63617ab73c692e0e5eaa11925a75f08e6fd6f036f197f17d5d0"
             },
             {
-              "datetime": 1798070138,
-              "headline": "SpaceX Shorts Lose $700M After Dual Starship Catch And Report Of $250B Nvidia Chip Buy, Says S3 Partners: Longs Gain $1.9B",
+              "datetime": 1798082110,
+              "headline": "'Xi Holds All the Cards': Steve Hanke Says Trump Knows US 'Would Lose a Trade War With China' Over Chip Export Bill",
               "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=f96c582627b705fe463c2c306737890be8b0ba18844bec655ba0ac51ea05bf83"
+              "url": "https://finnhub.io/api/news?id=52f21d8dfbcf35bcdb02ce0c4bf89fd5d25929295845e82c4c9d48d384f47d4b"
             },
             {
-              "datetime": 1798068901,
-              "headline": "Nvidia Spent $70 Billion Backing Companies In 2026. What Happens To The AI Boom If It Stops Writing Checks?",
+              "datetime": 1798079820,
+              "headline": "Nvidia stumbled in China; now Intel wants its spot",
               "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=80a39fe61c236bcbb6e7f8c6a177464f44590991c9dc64f1dd20f95a837f0caf"
+              "url": "https://finnhub.io/api/news?id=8e7fa11771ae95f17df53455f40032df036d2c4d18679e8c5bd6a978525ad5d0"
             },
             {
-              "datetime": 1798067736,
-              "headline": "Is First AI Cloud Launch Altering The Investment Case For IREN (IREN)?",
+              "datetime": 1798079701,
+              "headline": "Here's Where Nvidia Will Be by 2030",
               "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=3ec7a060f860f1f55d70ee2aafd3d35720497d5694df1ba5abc845460ca1105f"
+              "url": "https://finnhub.io/api/news?id=fc068309971838154b1961a6c51b9af003c6ab1f28d7850403668541194ff6ee"
             }
           ],
-          "major_company_headline": "U.S. stock futures steady after Wall St gains on trade truce extension",
+          "major_company_headline": "The S&P 500 Growth Index Just Changed Its Rules. Here's What That Means for Millions of Investors.",
           "news_count_24h": 20,
           "news_count_72h": 20,
           "news_risk_score": 100.0,
@@ -4357,7 +4361,7 @@
         "components": {
           "catalyst": {
             "evidence": [
-              "公司新闻已接入: U.S. stock futures steady after Wall St gains on trade truce extension",
+              "公司新闻已接入: The S&P 500 Growth Index Just Changed Its Rules. Here's What That Means for Millions of Investors.",
               "新闻情绪偏正",
               "增长数据具备 EPS 上修叙事基础"
             ],
@@ -4471,7 +4475,7 @@
         },
         "thesis": {
           "capital_confirmation": "资金确认不足或仍需观察",
-          "catalyst": "U.S. stock futures steady after Wall St gains on trade truce extension",
+          "catalyst": "The S&P 500 Growth Index Just Changed Its Rules. Here's What That Means for Millions of Investors.",
           "expectation_gap": [
             "收入增长较强，具备正向预期差基础",
             "EPS 增长较强，可能支持盈利上修叙事"
@@ -4600,7 +4604,7 @@
         "大盘背景对个股路径形成压力。",
         "价格仍在 50d 均线下方。"
       ],
-      "current_price": 2.86,
+      "current_price": 2.859999895095825,
       "data_quality": {
         "available_fields": [
           "price",
@@ -4707,29 +4711,29 @@
             }
           ],
           "major_company_headline": "Smart Money Managers Are Finding NuScale Power (SMR) an Attractive Pick",
-          "news_count_24h": 2,
-          "news_count_72h": 11,
-          "news_risk_score": 36.0,
+          "news_count_24h": 1,
+          "news_count_72h": 10,
+          "news_risk_score": 28.0,
           "news_sentiment": "neutral"
         },
         "price_trend": {
-          "close": 2.86,
+          "close": 2.859999895095825,
           "distance_to_200d_ma": -0.6689,
           "distance_to_20d_ma": -0.0948,
           "distance_to_50d_ma": -0.3307,
           "distance_to_5d_ma": -0.0056,
-          "drawdown_20d": -0.2685422155451471,
-          "drawdown_60d": -0.6433915415514212,
+          "drawdown_20d": -0.26854224237485874,
+          "drawdown_60d": -0.6433915546317415,
           "gap_up_down": -0.0037,
           "recent_swing_high": 4.03000020980835,
           "recent_swing_low": 2.559999942779541,
           "returns": {
-            "10d": -0.06840388853721505,
-            "1d": 0.04761904029972617,
-            "20d": -0.1333333208103371,
-            "3d": -0.07741932645672607,
-            "5d": 0.07924524417930295,
-            "60d": -0.631443309839682
+            "10d": -0.06840392270795673,
+            "1d": 0.047619001873288824,
+            "20d": -0.13333335259948143,
+            "3d": -0.07741936029678345,
+            "5d": 0.07924520459282337,
+            "60d": -0.6314433233582608
           },
           "trend_slope": -0.646
         },
@@ -4750,12 +4754,12 @@
           "realized_volatility_20d": 1.0055
         },
         "volume": {
-          "accumulation_distribution_proxy": -0.2537,
+          "accumulation_distribution_proxy": -0.1985,
           "panic_volume_proxy": false,
-          "up_volume_down_volume_proxy": 0.5953,
-          "volume_confirmation_score": 20.82,
-          "volume_vs_20d_average": 0.0,
-          "volume_z_score": -2.897
+          "up_volume_down_volume_proxy": 0.6687,
+          "volume_confirmation_score": 41.25,
+          "volume_vs_20d_average": 0.8797,
+          "volume_z_score": -0.3432
         }
       },
       "forecast_price_levels": {
@@ -4913,11 +4917,11 @@
       "historical_analogs": {
         "analog_support": "supportive",
         "distribution": {
-          "avg_return_10d": 0.1528,
-          "avg_return_20d": 0.3028,
-          "avg_return_3d": -0.0043,
-          "avg_return_5d": 0.0035,
-          "avg_return_60d": 0.4885,
+          "avg_return_10d": 0.1586,
+          "avg_return_20d": 0.2383,
+          "avg_return_3d": 0.011,
+          "avg_return_5d": 0.0151,
+          "avg_return_60d": 0.2585,
           "best_path": 2.4333,
           "hit_rate_20d": 0.9,
           "worst_path": -0.4346
@@ -4926,26 +4930,6 @@
         "note": "Historical analogs are explanatory and require forward validation; they are not proof of alpha.",
         "sample_count": 10,
         "top_similar_dates": [
-          {
-            "best_path_60d": 0.2836,
-            "date": "2025-12-24",
-            "forward_returns": {
-              "10d": 0.2754975327235432,
-              "1d": -0.07649250920847285,
-              "20d": 0.14427858867113194,
-              "3d": -0.11007459654772268,
-              "5d": 0.014303454187039495,
-              "60d": -0.2891790821264233
-            },
-            "key_differences": [],
-            "key_shared_features": [
-              "20d 回撤深度接近",
-              "成交量异常程度接近"
-            ],
-            "market_context": "risk_off_pressure",
-            "similarity_score": 0.6337,
-            "worst_path_60d": -0.2892
-          },
           {
             "best_path_60d": 0.2562,
             "date": "2025-12-22",
@@ -4962,141 +4946,50 @@
             ],
             "key_shared_features": [
               "20d 回撤深度接近",
-              "波动率区间接近"
+              "波动率区间接近",
+              "成交量异常程度接近"
             ],
             "market_context": "risk_off_pressure",
-            "similarity_score": 0.409,
+            "similarity_score": 0.6343,
             "worst_path_60d": -0.3037
           },
           {
-            "best_path_60d": 2.4333,
-            "date": "2025-04-21",
+            "best_path_60d": 0.2836,
+            "date": "2025-12-24",
             "forward_returns": {
-              "10d": 0.25439884015307174,
-              "1d": 0.10630496867802215,
-              "20d": 0.7976539472571971,
-              "3d": 0.2140761766218773,
-              "5d": 0.24340166111323855,
-              "60d": 2.433284505302786
-            },
-            "key_differences": [
-              "20d 动量差异较大"
-            ],
-            "key_shared_features": [
-              "20d 回撤深度接近",
-              "相对 benchmark 强弱接近",
-              "波动率区间接近"
-            ],
-            "market_context": "risk_off_pressure",
-            "similarity_score": 0.2843,
-            "worst_path_60d": 0.1063
-          },
-          {
-            "best_path_60d": 0.2924,
-            "date": "2025-12-23",
-            "forward_returns": {
-              "10d": 0.23168439244826108,
-              "1d": 0.006887893227174713,
-              "20d": 0.23794615699413804,
-              "3d": -0.09329998120718207,
-              "5d": -0.11271134380949828,
-              "60d": -0.26737635481317984
-            },
-            "key_differences": [
-              "20d 动量差异较大",
-              "相对 benchmark 强弱差异较大"
-            ],
-            "key_shared_features": [
-              "波动率区间接近"
-            ],
-            "market_context": "risk_off_pressure",
-            "similarity_score": 0.2642,
-            "worst_path_60d": -0.2837
-          },
-          {
-            "best_path_60d": 2.1547,
-            "date": "2025-04-17",
-            "forward_returns": {
-              "10d": 0.19507183400191713,
-              "1d": -0.06639283614980586,
-              "20d": 0.6543463822223615,
-              "3d": 0.056810399945951925,
-              "5d": 0.1403148691928919,
-              "60d": 2.1546886540495747
-            },
-            "key_differences": [
-              "20d 动量差异较大"
-            ],
-            "key_shared_features": [
-              "相对 benchmark 强弱接近",
-              "波动率区间接近"
-            ],
-            "market_context": "risk_off_pressure",
-            "similarity_score": 0.2635,
-            "worst_path_60d": -0.0664
-          },
-          {
-            "best_path_60d": 0.2056,
-            "date": "2025-12-16",
-            "forward_returns": {
-              "10d": -0.17231312022947007,
-              "1d": -0.08119166056415404,
-              "20d": 0.10397188621730115,
-              "3d": -0.061331839540738994,
-              "5d": -0.06717292732656692,
-              "60d": -0.30081777568623047
-            },
-            "key_differences": [
-              "相对 benchmark 强弱差异较大"
-            ],
-            "key_shared_features": [
-              "20d 回撤深度接近",
-              "波动率区间接近"
-            ],
-            "market_context": "risk_off_pressure",
-            "similarity_score": 0.248,
-            "worst_path_60d": -0.3183
-          },
-          {
-            "best_path_60d": 0.0914,
-            "date": "2026-02-04",
-            "forward_returns": {
-              "10d": -0.09629631766348391,
-              "1d": -0.08395065100631474,
-              "20d": -0.24814816471862017,
-              "3d": 0.09135799213183404,
-              "5d": -0.03888895299045172,
-              "60d": -0.250617298050054
+              "10d": 0.2754975327235432,
+              "1d": -0.07649250920847285,
+              "20d": 0.14427858867113194,
+              "3d": -0.11007459654772268,
+              "5d": 0.014303454187039495,
+              "60d": -0.2891790821264233
             },
             "key_differences": [],
             "key_shared_features": [
-              "波动率区间接近"
+              "20d 回撤深度接近"
             ],
             "market_context": "risk_off_pressure",
-            "similarity_score": 0.2384,
-            "worst_path_60d": -0.4346
+            "similarity_score": 0.5359,
+            "worst_path_60d": -0.2892
           },
           {
-            "best_path_60d": 1.9821,
-            "date": "2025-04-16",
+            "best_path_60d": 0.2655,
+            "date": "2026-01-02",
             "forward_returns": {
-              "10d": 0.18000004209321122,
-              "1d": 0.00758618321912042,
-              "20d": 0.6551724137931034,
-              "3d": 0.040689665695716595,
-              "5d": 0.14206892868568158,
-              "60d": 1.9641378994645744
+              "10d": 0.23789093777821593,
+              "1d": 0.15144091364692205,
+              "20d": 0.010423058360543165,
+              "3d": 0.1937461649836741,
+              "5d": 0.2575107848231177,
+              "60d": -0.3353770381646324
             },
-            "key_differences": [
-              "20d 动量差异较大"
-            ],
+            "key_differences": [],
             "key_shared_features": [
-              "相对 benchmark 强弱接近",
-              "波动率区间接近"
+              "20d 回撤深度接近"
             ],
             "market_context": "risk_off_pressure",
-            "similarity_score": 0.2255,
-            "worst_path_60d": -0.0593
+            "similarity_score": 0.4487,
+            "worst_path_60d": -0.3716
           },
           {
             "best_path_60d": 0.2844,
@@ -5117,8 +5010,98 @@
               "波动率区间接近"
             ],
             "market_context": "risk_off_pressure",
-            "similarity_score": 0.2211,
+            "similarity_score": 0.4333,
             "worst_path_60d": -0.2738
+          },
+          {
+            "best_path_60d": 0.0914,
+            "date": "2026-02-04",
+            "forward_returns": {
+              "10d": -0.09629631766348391,
+              "1d": -0.08395065100631474,
+              "20d": -0.24814816471862017,
+              "3d": 0.09135799213183404,
+              "5d": -0.03888895299045172,
+              "60d": -0.250617298050054
+            },
+            "key_differences": [],
+            "key_shared_features": [
+              "波动率区间接近",
+              "成交量异常程度接近"
+            ],
+            "market_context": "risk_off_pressure",
+            "similarity_score": 0.3625,
+            "worst_path_60d": -0.4346
+          },
+          {
+            "best_path_60d": 2.4333,
+            "date": "2025-04-21",
+            "forward_returns": {
+              "10d": 0.25439884015307174,
+              "1d": 0.10630496867802215,
+              "20d": 0.7976539472571971,
+              "3d": 0.2140761766218773,
+              "5d": 0.24340166111323855,
+              "60d": 2.433284505302786
+            },
+            "key_differences": [
+              "20d 动量差异较大"
+            ],
+            "key_shared_features": [
+              "20d 回撤深度接近",
+              "相对 benchmark 强弱接近",
+              "波动率区间接近",
+              "成交量异常程度接近"
+            ],
+            "market_context": "risk_off_pressure",
+            "similarity_score": 0.3314,
+            "worst_path_60d": 0.1063
+          },
+          {
+            "best_path_60d": 0.2056,
+            "date": "2025-12-16",
+            "forward_returns": {
+              "10d": -0.17231312022947007,
+              "1d": -0.08119166056415404,
+              "20d": 0.10397188621730115,
+              "3d": -0.061331839540738994,
+              "5d": -0.06717292732656692,
+              "60d": -0.30081777568623047
+            },
+            "key_differences": [
+              "相对 benchmark 强弱差异较大"
+            ],
+            "key_shared_features": [
+              "20d 回撤深度接近",
+              "波动率区间接近",
+              "成交量异常程度接近"
+            ],
+            "market_context": "risk_off_pressure",
+            "similarity_score": 0.3289,
+            "worst_path_60d": -0.3183
+          },
+          {
+            "best_path_60d": 0.2924,
+            "date": "2025-12-23",
+            "forward_returns": {
+              "10d": 0.23168439244826108,
+              "1d": 0.006887893227174713,
+              "20d": 0.23794615699413804,
+              "3d": -0.09329998120718207,
+              "5d": -0.11271134380949828,
+              "60d": -0.26737635481317984
+            },
+            "key_differences": [
+              "20d 动量差异较大",
+              "相对 benchmark 强弱差异较大"
+            ],
+            "key_shared_features": [
+              "波动率区间接近",
+              "成交量异常程度接近"
+            ],
+            "market_context": "risk_off_pressure",
+            "similarity_score": 0.3136,
+            "worst_path_60d": -0.2837
           },
           {
             "best_path_60d": 0.3717,
@@ -5135,11 +5118,35 @@
               "波动率状态差异较大"
             ],
             "key_shared_features": [
-              "相对 benchmark 强弱接近"
+              "相对 benchmark 强弱接近",
+              "成交量异常程度接近"
             ],
             "market_context": "risk_off_pressure",
-            "similarity_score": 0.2181,
+            "similarity_score": 0.3094,
             "worst_path_60d": -0.0993
+          },
+          {
+            "best_path_60d": 2.1547,
+            "date": "2025-04-17",
+            "forward_returns": {
+              "10d": 0.19507183400191713,
+              "1d": -0.06639283614980586,
+              "20d": 0.6543463822223615,
+              "3d": 0.056810399945951925,
+              "5d": 0.1403148691928919,
+              "60d": 2.1546886540495747
+            },
+            "key_differences": [
+              "20d 动量差异较大"
+            ],
+            "key_shared_features": [
+              "相对 benchmark 强弱接近",
+              "波动率区间接近",
+              "成交量异常程度接近"
+            ],
+            "market_context": "risk_off_pressure",
+            "similarity_score": 0.3055,
+            "worst_path_60d": -0.0664
           }
         ],
         "validation_type": "historical_analog_explanation_only"
@@ -5488,7 +5495,7 @@
           null,
           null,
           null,
-          2.86,
+          2.859999895095825,
           2.84,
           2.82,
           2.79,
@@ -5767,7 +5774,7 @@
           null,
           null,
           null,
-          2.86,
+          2.859999895095825,
           2.8,
           2.71,
           2.63,
@@ -5895,7 +5902,7 @@
           null,
           null,
           null,
-          2.86,
+          2.859999895095825,
           2.82,
           2.77,
           2.73,
@@ -6023,7 +6030,7 @@
           null,
           null,
           null,
-          2.86,
+          2.859999895095825,
           2.83,
           2.77,
           2.7,
@@ -6153,7 +6160,7 @@
           {
             "affected_ticker": "SMR",
             "alert_level": "NO_ALERT",
-            "alert_score": 35.37,
+            "alert_score": 29.25,
             "alert_type": "Stock Failed Bounce Risk",
             "confirmation_needed": [
               "价格无法站上确认价",
@@ -6746,7 +6753,7 @@
           "news_event": {
             "evidence": "公司新闻源已接入",
             "reason": "Smart Money Managers Are Finding NuScale Power (SMR) an Attractive Pick",
-            "score": 56.52,
+            "score": 53.96,
             "status": "neutral"
           },
           "options_volatility": {
@@ -6776,12 +6783,12 @@
           "volume_structure": {
             "evidence": "成交量不确认当前路径",
             "reason": "缩量反抽或下跌量能压力",
-            "score": 20.82,
+            "score": 41.25,
             "status": "conflicting"
           }
         },
         "requires_multi_source_confirmation": true,
-        "stock_confluence_score": 34.14,
+        "stock_confluence_score": 36.18,
         "summary": "个股强判断必须先通过大盘风险背景，再通过板块/行业过滤，最后才看个股价格、成交量、相对强弱、波动率、新闻/事件和历史相似共振。",
         "supporting_evidence": [
           "历史相似结构支持主路径"
@@ -6860,6 +6867,18 @@
           "event_risk_flag": "high",
           "headlines": [
             {
+              "datetime": 1798085102,
+              "headline": "Rivian Reports Fourth-Quarter Deliveries in Early January. Here's the Number That Would Change My Mind About the Stock.",
+              "source": "Yahoo",
+              "url": "https://finnhub.io/api/news?id=6127d6ef700a89153060972655f0f605005b023d98af1358542ba6a0772d6bd3"
+            },
+            {
+              "datetime": 1798083006,
+              "headline": "Elon Musk May be Pulling the Plug on Tesla’s Cybertruck, but Prices of Used Models Have Soared 21% in Three Months to Above $97,000",
+              "source": "Yahoo",
+              "url": "https://finnhub.io/api/news?id=f506bc6554c46dc69f6c9bf201ec7faf3cd5a4fb865b64e942512337e821b32e"
+            },
+            {
               "datetime": 1798069160,
               "headline": "ARK Sees Tesla Robotaxis Boosting Demand For Musk’s Boring Company Tunnels: Says Traffic Will Worsen Before Improving",
               "source": "Yahoo",
@@ -6894,21 +6913,9 @@
               "headline": "He Trusts His EV’s Self-Driving at 66, and After the Fatal Accident a Jury Adds $8 Million to Punish the Carmaker. That Money Goes to His Estate, and the IRS Treats It as Income at the Top Tax Rate",
               "source": "Yahoo",
               "url": "https://finnhub.io/api/news?id=9d3a1a1148f926262b09cb36950a6185ca6a27971e71f690b9d3278e29509e83"
-            },
-            {
-              "datetime": 1798062437,
-              "headline": "Tesla delivers its first Cybercab to a private owner",
-              "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=3cc0da295eb3f78798809ebe4971e730bdc02521c196367e1f632b5515fe282c"
-            },
-            {
-              "datetime": 1798061404,
-              "headline": "Tom Lee Calls Tesla a ‘Granny Shot’ After Elon Musk Predicts Used Model S, X Could Outprice New Ones",
-              "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=b6c69fafd6991aa10f0fa56fefecde42dee35d1f5e265462801aba9449e787ac"
             }
           ],
-          "major_company_headline": "ARK Sees Tesla Robotaxis Boosting Demand For Musk’s Boring Company Tunnels: Says Traffic Will Worsen Before Improving",
+          "major_company_headline": "Rivian Reports Fourth-Quarter Deliveries in Early January. Here's the Number That Would Change My Mind About the Stock.",
           "news_count_24h": 20,
           "news_count_72h": 20,
           "news_risk_score": 100.0,
@@ -8770,7 +8777,7 @@
         "components": {
           "catalyst": {
             "evidence": [
-              "公司新闻已接入: ARK Sees Tesla Robotaxis Boosting Demand For Musk’s Boring Company Tunnels: Says Traffic Will Worsen Before Improving"
+              "公司新闻已接入: Rivian Reports Fourth-Quarter Deliveries in Early January. Here's the Number That Would Change My Mind About the Stock."
             ],
             "max_points": 10,
             "missing_fields": [],
@@ -8885,7 +8892,7 @@
         },
         "thesis": {
           "capital_confirmation": "资金/技术确认较强",
-          "catalyst": "ARK Sees Tesla Robotaxis Boosting Demand For Musk’s Boring Company Tunnels: Says Traffic Will Worsen Before Improving",
+          "catalyst": "Rivian Reports Fourth-Quarter Deliveries in Early January. Here's the Number That Would Change My Mind About the Stock.",
           "expectation_gap": [
             "暂未看到明确正向预期差证据"
           ],
@@ -9014,13 +9021,13 @@
       "top10_count": 4,
       "top3_candidates": [
         "CEG",
-        "NVDA",
-        "TSLA"
+        "SMR",
+        "NVDA"
       ],
       "top_candidate": "CEG",
       "validation_status": "not_yet_validated"
     },
-    "generated_at": "2026-12-24T03:11:51.059198+00:00",
+    "generated_at": "2026-12-24T07:31:25.263851+00:00",
     "model_version": "stock_baseline_v1",
     "notes": [
       "This radar ranks next-day high-elasticity forecast candidates, not trade recommendations.",
@@ -9042,14 +9049,14 @@
         "candidate_type": "failed_bounce_risk",
         "catalyst_score": 63.61,
         "company_name": "Constellation Energy Corp",
-        "confluence_score": 51.2,
+        "confluence_score": 52.42,
         "data_missing": [
           "single_stock_options"
         ],
         "data_quality": 87.5,
         "data_status": "available",
         "downside_risk_level": 225.43,
-        "elasticity_score": 93.76,
+        "elasticity_score": 82.61,
         "expected_next_day_high": 286.49,
         "expected_next_day_low": 276.21,
         "expected_next_day_mid": 281.35,
@@ -9059,16 +9066,16 @@
           "mid": 281.35,
           "range_pct": 0.0365
         },
-        "final_radar_score": 60.32,
+        "final_radar_score": 63.05,
         "forecast_date": "2026-12-23",
         "invalidation_level": 225.43,
-        "last_close": 281.66,
+        "last_close": 281.6600036621094,
         "logo": null,
         "main_conflicting_evidence": [
           "大盘风险背景压低个股置信度",
-          "成交量不确认当前路径",
           "公司新闻或财报事件风险上升",
-          "历史相似结构与主路径冲突"
+          "历史相似结构与主路径冲突",
+          "个股 Alpha 评分已接入"
         ],
         "main_supporting_evidence": [
           "个股跑赢所属板块",
@@ -9083,8 +9090,8 @@
           "company_news": "available",
           "earnings": "available"
         },
-        "next_day_move_probability": 0.6702,
-        "one_line_reason": "failed_bounce_risk: Alpha 54 / 弹性 94 / 成交量 11 / 相对强弱 100 / 催化 64 / 大盘 risk_off_pressure / 板块 supportive",
+        "next_day_move_probability": 0.6897,
+        "one_line_reason": "failed_bounce_risk: Alpha 54 / 弹性 83 / 成交量 43 / 相对强弱 100 / 催化 64 / 大盘 risk_off_pressure / 板块 supportive",
         "outperformance_probability_20d": 0.7009,
         "primary_probability": 0.2406,
         "primary_scenario": "stock_failed_bounce",
@@ -9100,19 +9107,104 @@
         "relative_strength_score": 100,
         "risk_reward_ratio": 0.65,
         "risk_scenario": "stock_downside_continuation",
-        "risk_score": 55.12,
+        "risk_score": 52.67,
         "secondary_scenario": "stock_trend_repair",
         "sector_context": "supportive",
-        "squeeze_proxy_score": 36.09,
+        "squeeze_proxy_score": 41.89,
         "ticker": "CEG",
         "upside_trigger_level": 286.36,
         "validation_status": "not_yet_validated",
-        "volume_anomaly_score": 10.93,
+        "volume_anomaly_score": 43.25,
         "volume_fields": {
-          "abnormal_volume_flag": false,
-          "relative_volume_20d": 0.0,
+          "abnormal_volume_flag": true,
+          "relative_volume_20d": 0.5827,
           "relative_volume_5d": null,
-          "volume_z_score": -2.4338
+          "volume_z_score": -1.0409
+        },
+        "whether_top10_candidate": true
+      },
+      {
+        "alpha_fields": {
+          "alpha_score": 35.0,
+          "expected_return_60d": -0.042,
+          "forecast_grade": "weak_or_no_alpha_edge",
+          "main_logic": "电力/核能/能源基础设施逻辑：政策与订单催化、盈利兑现能力、利率敏感度和资金确认。",
+          "outperformance_probability_20d": 0.2745,
+          "risk_reward_ratio": 0.35
+        },
+        "alpha_quality_score": 35.0,
+        "as_of": "2026-12-23",
+        "candidate_type": "downside_continuation",
+        "catalyst_score": 62.9,
+        "company_name": "Nuscale Power Corp",
+        "confluence_score": 36.18,
+        "data_missing": [
+          "single_stock_options"
+        ],
+        "data_quality": 87.5,
+        "data_status": "available",
+        "downside_risk_level": 2.51,
+        "elasticity_score": 100,
+        "expected_next_day_high": 3.0,
+        "expected_next_day_low": 2.69,
+        "expected_next_day_mid": 2.84,
+        "expected_next_day_range": {
+          "high": 3.0,
+          "low": 2.69,
+          "mid": 2.84,
+          "range_pct": 0.1084
+        },
+        "final_radar_score": 53.83,
+        "forecast_date": "2026-12-23",
+        "invalidation_level": 2.56,
+        "last_close": 2.859999895095825,
+        "logo": null,
+        "main_conflicting_evidence": [
+          "大盘风险背景压低个股置信度",
+          "个股弱于所属板块",
+          "价格结构与主路径冲突",
+          "成交量不确认当前路径"
+        ],
+        "main_supporting_evidence": [
+          "历史相似结构支持主路径"
+        ],
+        "market_context": "risk_off_pressure",
+        "model_version": "stock_baseline_v1",
+        "news_fields": {
+          "catalyst_note": "catalyst data present or event risk proxy elevated",
+          "company_news": "available",
+          "earnings": "available"
+        },
+        "next_day_move_probability": 0.8247,
+        "one_line_reason": "downside_continuation: Alpha 35 / 弹性 100 / 成交量 60 / 相对强弱 26 / 催化 63 / 大盘 risk_off_pressure / 板块 conflicting",
+        "outperformance_probability_20d": 0.2745,
+        "primary_probability": 0.321,
+        "primary_scenario": "stock_downside_continuation",
+        "radar_level": "MODERATE_OPPORTUNITY",
+        "rank": 2,
+        "relative_strength_fields": {
+          "relative_strength_rank": 26.26,
+          "stock_vs_QQQ_20d": -0.1947,
+          "stock_vs_SPY_20d": -0.1551,
+          "stock_vs_benchmark_20d": -0.1319,
+          "stock_vs_sector_20d": -0.1322
+        },
+        "relative_strength_score": 26.26,
+        "risk_reward_ratio": 0.35,
+        "risk_scenario": "stock_event_risk",
+        "risk_score": 59.78,
+        "secondary_scenario": "stock_failed_bounce",
+        "sector_context": "conflicting",
+        "squeeze_proxy_score": 79.78,
+        "ticker": "SMR",
+        "upside_trigger_level": 4.03,
+        "validation_status": "not_yet_validated",
+        "volume_anomaly_score": 59.55,
+        "volume_fields": {
+          "abnormal_volume_flag": true,
+          "relative_volume_20d": 0.8797,
+          "relative_volume_5d": null,
+          "volume_z_score": -0.3432
         },
         "whether_top10_candidate": true
       },
@@ -9175,7 +9267,7 @@
         "primary_probability": 0.2769,
         "primary_scenario": "stock_downside_continuation",
         "radar_level": "WATCH",
-        "rank": 2,
+        "rank": 3,
         "relative_strength_fields": {
           "relative_strength_rank": 22.08,
           "stock_vs_QQQ_20d": -0.1551,
@@ -9260,7 +9352,7 @@
         "primary_probability": 0.2487,
         "primary_scenario": "stock_failed_bounce",
         "radar_level": "WATCH",
-        "rank": 3,
+        "rank": 4,
         "relative_strength_fields": {
           "relative_strength_rank": 54.55,
           "stock_vs_QQQ_20d": -0.0371,
@@ -9284,91 +9376,6 @@
           "relative_volume_20d": 0.598,
           "relative_volume_5d": null,
           "volume_z_score": -1.1644
-        },
-        "whether_top10_candidate": true
-      },
-      {
-        "alpha_fields": {
-          "alpha_score": 35.0,
-          "expected_return_60d": -0.042,
-          "forecast_grade": "weak_or_no_alpha_edge",
-          "main_logic": "电力/核能/能源基础设施逻辑：政策与订单催化、盈利兑现能力、利率敏感度和资金确认。",
-          "outperformance_probability_20d": 0.2745,
-          "risk_reward_ratio": 0.35
-        },
-        "alpha_quality_score": 35.0,
-        "as_of": "2026-12-23",
-        "candidate_type": "downside_continuation",
-        "catalyst_score": 62.9,
-        "company_name": "Nuscale Power Corp",
-        "confluence_score": 34.14,
-        "data_missing": [
-          "single_stock_options"
-        ],
-        "data_quality": 87.5,
-        "data_status": "available",
-        "downside_risk_level": 2.51,
-        "elasticity_score": 100,
-        "expected_next_day_high": 3.0,
-        "expected_next_day_low": 2.69,
-        "expected_next_day_mid": 2.84,
-        "expected_next_day_range": {
-          "high": 3.0,
-          "low": 2.69,
-          "mid": 2.84,
-          "range_pct": 0.1084
-        },
-        "final_radar_score": 45.04,
-        "forecast_date": "2026-12-23",
-        "invalidation_level": 2.56,
-        "last_close": 2.86,
-        "logo": null,
-        "main_conflicting_evidence": [
-          "大盘风险背景压低个股置信度",
-          "个股弱于所属板块",
-          "价格结构与主路径冲突",
-          "成交量不确认当前路径"
-        ],
-        "main_supporting_evidence": [
-          "历史相似结构支持主路径"
-        ],
-        "market_context": "risk_off_pressure",
-        "model_version": "stock_baseline_v1",
-        "news_fields": {
-          "catalyst_note": "catalyst data present or event risk proxy elevated",
-          "company_news": "available",
-          "earnings": "available"
-        },
-        "next_day_move_probability": 0.6869,
-        "one_line_reason": "downside_continuation: Alpha 35 / 弹性 100 / 成交量 4 / 相对强弱 26 / 催化 63 / 大盘 risk_off_pressure / 板块 conflicting",
-        "outperformance_probability_20d": 0.2745,
-        "primary_probability": 0.321,
-        "primary_scenario": "stock_downside_continuation",
-        "radar_level": "WATCH",
-        "rank": 4,
-        "relative_strength_fields": {
-          "relative_strength_rank": 26.26,
-          "stock_vs_QQQ_20d": -0.1947,
-          "stock_vs_SPY_20d": -0.1551,
-          "stock_vs_benchmark_20d": -0.1319,
-          "stock_vs_sector_20d": -0.1322
-        },
-        "relative_strength_score": 26.26,
-        "risk_reward_ratio": 0.35,
-        "risk_scenario": "stock_event_risk",
-        "risk_score": 59.78,
-        "secondary_scenario": "stock_failed_bounce",
-        "sector_context": "conflicting",
-        "squeeze_proxy_score": 63.25,
-        "ticker": "SMR",
-        "upside_trigger_level": 4.03,
-        "validation_status": "not_yet_validated",
-        "volume_anomaly_score": 4.44,
-        "volume_fields": {
-          "abnormal_volume_flag": false,
-          "relative_volume_20d": 0.0,
-          "relative_volume_5d": null,
-          "volume_z_score": -2.897
         },
         "whether_top10_candidate": true
       }

@@ -1,15 +1,20 @@
 {
   "as_of": "2026-12-23",
-  "dashboard_status": "forecast_validation",
+  "dashboard_status": "market_open_unconfirmed",
   "data_freshness_status": {
-    "affected_symbols": [],
-    "can_append_forecast_record": true,
+    "affected_symbols": [
+      "SPY",
+      "QQQ",
+      "IWM",
+      "DIA"
+    ],
+    "can_append_forecast_record": false,
     "can_backfill_completed_outcomes": true,
-    "current_date": "2026-12-23",
-    "current_time_us_eastern": "2026-12-23T22:11:49.007313-05:00",
-    "data_freshness_status": "fresh",
+    "current_date": "2026-12-24",
+    "current_time_us_eastern": "2026-12-24T02:31:23.479883-05:00",
+    "data_freshness_status": "market_open_unconfirmed",
     "expected_latest_trading_date": "2026-12-23",
-    "generated_at": "2026-12-24T03:11:49.007313+00:00",
+    "generated_at": "2026-12-24T07:31:23.479883+00:00",
     "guardrails": [
       "If status is stale or provider_failed, the dashboard must not present the snapshot as a current-day forecast.",
       "If status is market_open_unconfirmed, the snapshot is intraday only and must not append a baseline forecast record.",
@@ -23,7 +28,7 @@
     "last_successful_update": "2026-12-23",
     "latest_confirmed_market_date": "2026-12-23",
     "latest_market_date": "2026-12-23",
-    "latest_market_session_status": "completed_or_prior_session",
+    "latest_market_session_status": "intraday_unconfirmed",
     "provider_status": {
       "BAA_SPREAD": {
         "fallback_used": false,
@@ -296,7 +301,7 @@
         "point_in_time_safe": true,
         "real_data": true,
         "rows": 520,
-        "source": "finnhub-quote-patch",
+        "source": "yahoo-chart",
         "stale_data": false,
         "status": "available",
         "symbol": "XLC"
@@ -368,7 +373,7 @@
         "point_in_time_safe": true,
         "real_data": true,
         "rows": 520,
-        "source": "finnhub-quote-patch",
+        "source": "yahoo-chart",
         "stale_data": false,
         "status": "available",
         "symbol": "XLRE"
@@ -940,7 +945,7 @@
     },
     "stale_days": 0,
     "version": "data_freshness_gate_v3",
-    "warning_message": "核心行情已更新至最新应有交易日 2026-12-23。 部分辅助数据源使用缓存或存在 stale 标记，但核心 SPY/QQQ/IWM/DIA 行情已到最新应有交易日。"
+    "warning_message": "当前仍处于美股盘中或收盘确认前，尚未形成完整收盘数据。 当前盘中快照日期为 2026-12-23，最近完整收盘交易日为 2026-12-23；正式 baseline_v1 预测记录应等美东 16:30 后重新生成。"
   },
   "data_quality_summary": {
     "average_breadth_quality_score": 67.0,
@@ -961,10 +966,10 @@
       "IWM"
     ],
     "breadth_required": true,
-    "can_append_forecast_record": true,
+    "can_append_forecast_record": false,
     "data_completeness_score": 87.0,
     "data_completeness_score_before_news_event": 85.0,
-    "data_freshness_status": "fresh",
+    "data_freshness_status": "market_open_unconfirmed",
     "data_source_status": "real_core_with_proxies",
     "expected_latest_trading_date": "2026-12-23",
     "fallback_used": true,
@@ -1049,16 +1054,16 @@
     "fred_required": true,
     "fred_successful_series": [
       "HY_OAS",
-      "DGS2",
       "DGS10",
-      "DGS3MO",
       "IG_OAS",
+      "DGS3MO",
+      "DGS2",
       "BAA_SPREAD",
-      "DFII10",
       "RECESSION",
-      "FINANCIAL_STRESS"
+      "FINANCIAL_STRESS",
+      "DFII10"
     ],
-    "freshness_warning_message": "核心行情已更新至最新应有交易日 2026-12-23。 部分辅助数据源使用缓存或存在 stale 标记，但核心 SPY/QQQ/IWM/DIA 行情已到最新应有交易日。",
+    "freshness_warning_message": "当前仍处于美股盘中或收盘确认前，尚未形成完整收盘数据。 当前盘中快照日期为 2026-12-23，最近完整收盘交易日为 2026-12-23；正式 baseline_v1 预测记录应等美东 16:30 后重新生成。",
     "gamma_available": false,
     "gamma_exposure_available": false,
     "latest_confirmed_market_date": "2026-12-23",
@@ -1090,8 +1095,8 @@
       "event_detection_confidence": 76,
       "event_risk_level": "high",
       "headline_count": 40,
-      "last_update": "2026-12-24T03:11:37.458588+00:00",
-      "major_event_count": 11,
+      "last_update": "2026-12-24T07:31:12.372121+00:00",
+      "major_event_count": 13,
       "missing_reason": null,
       "news_direction": "risk_off",
       "news_event_partial": false,
@@ -1102,7 +1107,7 @@
     },
     "news_event_available": true,
     "news_event_event_risk_level": "high",
-    "news_event_major_count": 11,
+    "news_event_major_count": 13,
     "news_event_missing_reason": null,
     "news_event_narrative": "geopolitics_escalation_risk_off",
     "news_event_partial": false,
@@ -1317,7 +1322,7 @@
       "status": "failed"
     },
     "event_risk_level": "high",
-    "major_event_count": 11,
+    "major_event_count": 13,
     "market_narrative": {
       "affected_scenarios": [
         "bearish_path"
@@ -1329,6 +1334,18 @@
         "SPY"
       ],
       "conflicting_headlines": [
+        {
+          "confidence": "high",
+          "detected_event_conditions": [
+            "oil_shock_relief"
+          ],
+          "event_type": "oil_shock_relief",
+          "expected_market_direction": "risk_on",
+          "headline": "Oil falls on Trump comments ruling out immediate Iran action - Reuters",
+          "importance_score": 93,
+          "published_at": "2026-12-24T04:03:40+00:00",
+          "source": "Reuters"
+        },
         {
           "confidence": "medium",
           "detected_event_conditions": [
@@ -1358,6 +1375,18 @@
           ],
           "event_type": "geopolitical_risk_escalation",
           "expected_market_direction": "risk_off",
+          "headline": "Saudi-led coalition intercepts Houthi missile as group claims attacks on kingdom - Reuters",
+          "importance_score": 100,
+          "published_at": "2026-12-24T02:43:35+00:00",
+          "source": "Reuters"
+        },
+        {
+          "confidence": "high",
+          "detected_event_conditions": [
+            "geopolitical_risk_escalation"
+          ],
+          "event_type": "geopolitical_risk_escalation",
+          "expected_market_direction": "risk_off",
           "headline": "Iranian consul says Iraq drone attack victims targeted for their nationality - Reuters",
           "importance_score": 100,
           "published_at": "2026-12-23T21:03:51+00:00",
@@ -1376,7 +1405,7 @@
           "source": "CNBC"
         },
         {
-          "confidence": "high",
+          "confidence": "medium",
           "detected_event_conditions": [
             "geopolitical_risk_escalation"
           ],
@@ -1388,7 +1417,7 @@
           "source": "Reuters"
         },
         {
-          "confidence": "high",
+          "confidence": "medium",
           "detected_event_conditions": [
             "geopolitical_risk_escalation"
           ],
@@ -1410,18 +1439,6 @@
           "importance_score": 100,
           "published_at": "2026-12-23T14:47:44+00:00",
           "source": "Reuters"
-        },
-        {
-          "confidence": "medium",
-          "detected_event_conditions": [
-            "geopolitical_risk_escalation"
-          ],
-          "event_type": "geopolitical_risk_escalation",
-          "expected_market_direction": "risk_off",
-          "headline": "Israeli strikes kill five people in Gaza, health ministry says - Reuters",
-          "importance_score": 100,
-          "published_at": "2026-12-23T14:39:51+00:00",
-          "source": "Reuters"
         }
       ]
     },
@@ -1431,7 +1448,7 @@
       "direction": "supports_risk_expansion",
       "event_risk_level": "high",
       "macro_event_risk_flag": false,
-      "major_event_count": 11,
+      "major_event_count": 13,
       "not_a_trading_signal": true,
       "price_reaction_confirmed": false,
       "symbols": {
@@ -1570,7 +1587,7 @@
     "price_reaction_confirmation": {
       "asset_reaction_summary": {
         "avg_equity_1d_return": 0.0076,
-        "avg_equity_futures_1d_return": 0.0014,
+        "avg_equity_futures_1d_return": 0.0016,
         "confirmed_checks": [
           "HYG/LQD 走弱",
           "美元走强"
@@ -1586,7 +1603,7 @@
           "VIX 上升"
         ],
         "hyg_lqd_1d_relative_return": -0.0,
-        "oil_proxy_1d_return": -0.0188,
+        "oil_proxy_1d_return": -0.021,
         "oil_proxy_symbols_used": [
           "USO",
           "CL=F"
@@ -2708,7 +2725,7 @@
       ]
     }
   },
-  "status_note": "Alpha v1 is still a research candidate and only a bounce scenario input. The dashboard is for probability-path forecasting, not execution recommendations.",
+  "status_note": "当前仍处于美股盘中或收盘确认前，尚未形成完整收盘数据。 当前盘中快照日期为 2026-12-23，最近完整收盘交易日为 2026-12-23；正式 baseline_v1 预测记录应等美东 16:30 后重新生成。",
   "strongest_symbol": "SPY",
   "symbols": {
     "DIA": {
@@ -3114,11 +3131,11 @@
           "news_item_count": 40,
           "news_risk_score": 0.4,
           "top_headlines": [
-            "Israel agrees to Syria dialogue, Eisenkot says after meeting Trump - Reuters",
+            "Oil falls on Trump comments ruling out immediate Iran action - Reuters",
+            "Saudi-led coalition intercepts Houthi missile as group claims attacks on kingdom - Reuters",
+            "Bahrain says threat has passed after issuing security alert - Reuters",
             "US drivers face highest pre-Christmas fuel prices since Y2K, data shows - Reuters",
-            "Wall Street gains, oil dips after US inflation report - Reuters",
-            "Iranian consul says Iraq drone attack victims targeted for their nationality - Reuters",
-            "Goldman Sachs' once-hot stock has cooled off. What could drive a rebound in 2027"
+            "Wall Street gains, oil dips after US inflation report - Reuters"
           ]
         },
         "price": {
@@ -4101,14 +4118,68 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 78,
+            "confidence_score": 97,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 85,
+            "freshness_score": 88,
+            "headline": "Saudi-led coalition intercepts Houthi missile as group claims attacks on kingdom - Reuters",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
+            "provider": "finnhub",
+            "published_at": "2026-12-24T02:43:35+00:00",
+            "source": "Reuters"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "USO",
+              "CL=F",
+              "XLE",
+              "^VIX"
+            ],
+            "confidence": "high",
+            "confidence_score": 80,
+            "detected_event_conditions": [
+              "oil_shock_relief"
+            ],
+            "event_type": "oil_shock_relief",
+            "expected_horizon": "1d-5d",
+            "expected_market_direction": "risk_on",
+            "freshness_score": 92,
+            "headline": "Oil falls on Trump comments ruling out immediate Iran action - Reuters",
+            "importance_score": 93,
+            "narrative": "oil_relief_rally",
+            "provider": "finnhub",
+            "published_at": "2026-12-24T04:03:40+00:00",
+            "source": "Reuters"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
+            ],
+            "confidence": "high",
+            "confidence_score": 75,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
+            "expected_market_direction": "risk_off",
+            "freshness_score": 75,
             "headline": "Iranian consul says Iraq drone attack victims targeted for their nationality - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -4128,14 +4199,14 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 77,
+            "confidence_score": 75,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 83,
+            "freshness_score": 73,
             "headline": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -4154,15 +4225,15 @@
               "UUP",
               "TLT"
             ],
-            "confidence": "high",
-            "confidence_score": 77,
+            "confidence": "medium",
+            "confidence_score": 74,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 80,
+            "freshness_score": 70,
             "headline": "Three oil tankers attacked off Iraq's Basra port - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -4181,75 +4252,21 @@
               "UUP",
               "TLT"
             ],
-            "confidence": "high",
-            "confidence_score": 76,
+            "confidence": "medium",
+            "confidence_score": 73,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 77,
+            "freshness_score": 67,
             "headline": "We're scooping up more of this consumer staples stock",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
             "published_at": "2026-12-23T17:40:38+00:00",
             "source": "CNBC"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "medium",
-            "confidence_score": 74,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 70,
-            "headline": "2027: The year of unfinished wars? - Reuters",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-23T14:47:44+00:00",
-            "source": "Reuters"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "medium",
-            "confidence_score": 74,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 70,
-            "headline": "Israeli strikes kill five people in Gaza, health ministry says - Reuters",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-23T14:39:51+00:00",
-            "source": "Reuters"
           }
         ],
         "market_narrative": {
@@ -4263,6 +4280,18 @@
             "SPY"
           ],
           "conflicting_headlines": [
+            {
+              "confidence": "high",
+              "detected_event_conditions": [
+                "oil_shock_relief"
+              ],
+              "event_type": "oil_shock_relief",
+              "expected_market_direction": "risk_on",
+              "headline": "Oil falls on Trump comments ruling out immediate Iran action - Reuters",
+              "importance_score": 93,
+              "published_at": "2026-12-24T04:03:40+00:00",
+              "source": "Reuters"
+            },
             {
               "confidence": "medium",
               "detected_event_conditions": [
@@ -4292,6 +4321,18 @@
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_market_direction": "risk_off",
+              "headline": "Saudi-led coalition intercepts Houthi missile as group claims attacks on kingdom - Reuters",
+              "importance_score": 100,
+              "published_at": "2026-12-24T02:43:35+00:00",
+              "source": "Reuters"
+            },
+            {
+              "confidence": "high",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
               "headline": "Iranian consul says Iraq drone attack victims targeted for their nationality - Reuters",
               "importance_score": 100,
               "published_at": "2026-12-23T21:03:51+00:00",
@@ -4310,7 +4351,7 @@
               "source": "CNBC"
             },
             {
-              "confidence": "high",
+              "confidence": "medium",
               "detected_event_conditions": [
                 "geopolitical_risk_escalation"
               ],
@@ -4322,7 +4363,7 @@
               "source": "Reuters"
             },
             {
-              "confidence": "high",
+              "confidence": "medium",
               "detected_event_conditions": [
                 "geopolitical_risk_escalation"
               ],
@@ -4343,18 +4384,6 @@
               "headline": "2027: The year of unfinished wars? - Reuters",
               "importance_score": 100,
               "published_at": "2026-12-23T14:47:44+00:00",
-              "source": "Reuters"
-            },
-            {
-              "confidence": "medium",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "Israeli strikes kill five people in Gaza, health ministry says - Reuters",
-              "importance_score": 100,
-              "published_at": "2026-12-23T14:39:51+00:00",
               "source": "Reuters"
             }
           ]
@@ -4395,7 +4424,7 @@
         "price_reaction_confirmation": {
           "asset_reaction_summary": {
             "avg_equity_1d_return": 0.0076,
-            "avg_equity_futures_1d_return": 0.0014,
+            "avg_equity_futures_1d_return": 0.0016,
             "confirmed_checks": [
               "HYG/LQD 走弱",
               "美元走强"
@@ -4411,7 +4440,7 @@
               "VIX 上升"
             ],
             "hyg_lqd_1d_relative_return": -0.0,
-            "oil_proxy_1d_return": -0.0188,
+            "oil_proxy_1d_return": -0.021,
             "oil_proxy_symbols_used": [
               "USO",
               "CL=F"
@@ -5662,11 +5691,11 @@
           "news_item_count": 40,
           "news_risk_score": 0.4,
           "top_headlines": [
-            "Israel agrees to Syria dialogue, Eisenkot says after meeting Trump - Reuters",
+            "Oil falls on Trump comments ruling out immediate Iran action - Reuters",
+            "Saudi-led coalition intercepts Houthi missile as group claims attacks on kingdom - Reuters",
+            "Bahrain says threat has passed after issuing security alert - Reuters",
             "US drivers face highest pre-Christmas fuel prices since Y2K, data shows - Reuters",
-            "Wall Street gains, oil dips after US inflation report - Reuters",
-            "Iranian consul says Iraq drone attack victims targeted for their nationality - Reuters",
-            "Goldman Sachs' once-hot stock has cooled off. What could drive a rebound in 2027"
+            "Wall Street gains, oil dips after US inflation report - Reuters"
           ]
         },
         "price": {
@@ -6621,14 +6650,68 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 78,
+            "confidence_score": 97,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 85,
+            "freshness_score": 88,
+            "headline": "Saudi-led coalition intercepts Houthi missile as group claims attacks on kingdom - Reuters",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
+            "provider": "finnhub",
+            "published_at": "2026-12-24T02:43:35+00:00",
+            "source": "Reuters"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "USO",
+              "CL=F",
+              "XLE",
+              "^VIX"
+            ],
+            "confidence": "high",
+            "confidence_score": 80,
+            "detected_event_conditions": [
+              "oil_shock_relief"
+            ],
+            "event_type": "oil_shock_relief",
+            "expected_horizon": "1d-5d",
+            "expected_market_direction": "risk_on",
+            "freshness_score": 92,
+            "headline": "Oil falls on Trump comments ruling out immediate Iran action - Reuters",
+            "importance_score": 93,
+            "narrative": "oil_relief_rally",
+            "provider": "finnhub",
+            "published_at": "2026-12-24T04:03:40+00:00",
+            "source": "Reuters"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
+            ],
+            "confidence": "high",
+            "confidence_score": 75,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
+            "expected_market_direction": "risk_off",
+            "freshness_score": 75,
             "headline": "Iranian consul says Iraq drone attack victims targeted for their nationality - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -6648,14 +6731,14 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 77,
+            "confidence_score": 75,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 83,
+            "freshness_score": 73,
             "headline": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -6674,15 +6757,15 @@
               "UUP",
               "TLT"
             ],
-            "confidence": "high",
-            "confidence_score": 77,
+            "confidence": "medium",
+            "confidence_score": 74,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 80,
+            "freshness_score": 70,
             "headline": "Three oil tankers attacked off Iraq's Basra port - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -6701,75 +6784,21 @@
               "UUP",
               "TLT"
             ],
-            "confidence": "high",
-            "confidence_score": 76,
+            "confidence": "medium",
+            "confidence_score": 73,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 77,
+            "freshness_score": 67,
             "headline": "We're scooping up more of this consumer staples stock",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
             "published_at": "2026-12-23T17:40:38+00:00",
             "source": "CNBC"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "medium",
-            "confidence_score": 74,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 70,
-            "headline": "2027: The year of unfinished wars? - Reuters",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-23T14:47:44+00:00",
-            "source": "Reuters"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "medium",
-            "confidence_score": 74,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 70,
-            "headline": "Israeli strikes kill five people in Gaza, health ministry says - Reuters",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-23T14:39:51+00:00",
-            "source": "Reuters"
           }
         ],
         "market_narrative": {
@@ -6783,6 +6812,18 @@
             "SPY"
           ],
           "conflicting_headlines": [
+            {
+              "confidence": "high",
+              "detected_event_conditions": [
+                "oil_shock_relief"
+              ],
+              "event_type": "oil_shock_relief",
+              "expected_market_direction": "risk_on",
+              "headline": "Oil falls on Trump comments ruling out immediate Iran action - Reuters",
+              "importance_score": 93,
+              "published_at": "2026-12-24T04:03:40+00:00",
+              "source": "Reuters"
+            },
             {
               "confidence": "medium",
               "detected_event_conditions": [
@@ -6812,6 +6853,18 @@
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_market_direction": "risk_off",
+              "headline": "Saudi-led coalition intercepts Houthi missile as group claims attacks on kingdom - Reuters",
+              "importance_score": 100,
+              "published_at": "2026-12-24T02:43:35+00:00",
+              "source": "Reuters"
+            },
+            {
+              "confidence": "high",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
               "headline": "Iranian consul says Iraq drone attack victims targeted for their nationality - Reuters",
               "importance_score": 100,
               "published_at": "2026-12-23T21:03:51+00:00",
@@ -6830,7 +6883,7 @@
               "source": "CNBC"
             },
             {
-              "confidence": "high",
+              "confidence": "medium",
               "detected_event_conditions": [
                 "geopolitical_risk_escalation"
               ],
@@ -6842,7 +6895,7 @@
               "source": "Reuters"
             },
             {
-              "confidence": "high",
+              "confidence": "medium",
               "detected_event_conditions": [
                 "geopolitical_risk_escalation"
               ],
@@ -6863,18 +6916,6 @@
               "headline": "2027: The year of unfinished wars? - Reuters",
               "importance_score": 100,
               "published_at": "2026-12-23T14:47:44+00:00",
-              "source": "Reuters"
-            },
-            {
-              "confidence": "medium",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "Israeli strikes kill five people in Gaza, health ministry says - Reuters",
-              "importance_score": 100,
-              "published_at": "2026-12-23T14:39:51+00:00",
               "source": "Reuters"
             }
           ]
@@ -6915,7 +6956,7 @@
         "price_reaction_confirmation": {
           "asset_reaction_summary": {
             "avg_equity_1d_return": 0.0076,
-            "avg_equity_futures_1d_return": 0.0014,
+            "avg_equity_futures_1d_return": 0.0016,
             "confirmed_checks": [
               "HYG/LQD 走弱",
               "美元走强"
@@ -6931,7 +6972,7 @@
               "VIX 上升"
             ],
             "hyg_lqd_1d_relative_return": -0.0,
-            "oil_proxy_1d_return": -0.0188,
+            "oil_proxy_1d_return": -0.021,
             "oil_proxy_symbols_used": [
               "USO",
               "CL=F"
@@ -8219,11 +8260,11 @@
           "news_item_count": 40,
           "news_risk_score": 0.4,
           "top_headlines": [
-            "Israel agrees to Syria dialogue, Eisenkot says after meeting Trump - Reuters",
+            "Oil falls on Trump comments ruling out immediate Iran action - Reuters",
+            "Saudi-led coalition intercepts Houthi missile as group claims attacks on kingdom - Reuters",
+            "Bahrain says threat has passed after issuing security alert - Reuters",
             "US drivers face highest pre-Christmas fuel prices since Y2K, data shows - Reuters",
-            "Wall Street gains, oil dips after US inflation report - Reuters",
-            "Iranian consul says Iraq drone attack victims targeted for their nationality - Reuters",
-            "Goldman Sachs' once-hot stock has cooled off. What could drive a rebound in 2027"
+            "Wall Street gains, oil dips after US inflation report - Reuters"
           ]
         },
         "price": {
@@ -9185,14 +9226,68 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 78,
+            "confidence_score": 97,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 85,
+            "freshness_score": 88,
+            "headline": "Saudi-led coalition intercepts Houthi missile as group claims attacks on kingdom - Reuters",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
+            "provider": "finnhub",
+            "published_at": "2026-12-24T02:43:35+00:00",
+            "source": "Reuters"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "USO",
+              "CL=F",
+              "XLE",
+              "^VIX"
+            ],
+            "confidence": "high",
+            "confidence_score": 80,
+            "detected_event_conditions": [
+              "oil_shock_relief"
+            ],
+            "event_type": "oil_shock_relief",
+            "expected_horizon": "1d-5d",
+            "expected_market_direction": "risk_on",
+            "freshness_score": 92,
+            "headline": "Oil falls on Trump comments ruling out immediate Iran action - Reuters",
+            "importance_score": 93,
+            "narrative": "oil_relief_rally",
+            "provider": "finnhub",
+            "published_at": "2026-12-24T04:03:40+00:00",
+            "source": "Reuters"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
+            ],
+            "confidence": "high",
+            "confidence_score": 75,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
+            "expected_market_direction": "risk_off",
+            "freshness_score": 75,
             "headline": "Iranian consul says Iraq drone attack victims targeted for their nationality - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -9212,14 +9307,14 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 77,
+            "confidence_score": 75,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 83,
+            "freshness_score": 73,
             "headline": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -9238,15 +9333,15 @@
               "UUP",
               "TLT"
             ],
-            "confidence": "high",
-            "confidence_score": 77,
+            "confidence": "medium",
+            "confidence_score": 74,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 80,
+            "freshness_score": 70,
             "headline": "Three oil tankers attacked off Iraq's Basra port - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -9265,75 +9360,21 @@
               "UUP",
               "TLT"
             ],
-            "confidence": "high",
-            "confidence_score": 76,
+            "confidence": "medium",
+            "confidence_score": 73,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 77,
+            "freshness_score": 67,
             "headline": "We're scooping up more of this consumer staples stock",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
             "published_at": "2026-12-23T17:40:38+00:00",
             "source": "CNBC"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "medium",
-            "confidence_score": 74,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 70,
-            "headline": "2027: The year of unfinished wars? - Reuters",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-23T14:47:44+00:00",
-            "source": "Reuters"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "medium",
-            "confidence_score": 74,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 70,
-            "headline": "Israeli strikes kill five people in Gaza, health ministry says - Reuters",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-23T14:39:51+00:00",
-            "source": "Reuters"
           }
         ],
         "market_narrative": {
@@ -9347,6 +9388,18 @@
             "SPY"
           ],
           "conflicting_headlines": [
+            {
+              "confidence": "high",
+              "detected_event_conditions": [
+                "oil_shock_relief"
+              ],
+              "event_type": "oil_shock_relief",
+              "expected_market_direction": "risk_on",
+              "headline": "Oil falls on Trump comments ruling out immediate Iran action - Reuters",
+              "importance_score": 93,
+              "published_at": "2026-12-24T04:03:40+00:00",
+              "source": "Reuters"
+            },
             {
               "confidence": "medium",
               "detected_event_conditions": [
@@ -9376,6 +9429,18 @@
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_market_direction": "risk_off",
+              "headline": "Saudi-led coalition intercepts Houthi missile as group claims attacks on kingdom - Reuters",
+              "importance_score": 100,
+              "published_at": "2026-12-24T02:43:35+00:00",
+              "source": "Reuters"
+            },
+            {
+              "confidence": "high",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
               "headline": "Iranian consul says Iraq drone attack victims targeted for their nationality - Reuters",
               "importance_score": 100,
               "published_at": "2026-12-23T21:03:51+00:00",
@@ -9394,7 +9459,7 @@
               "source": "CNBC"
             },
             {
-              "confidence": "high",
+              "confidence": "medium",
               "detected_event_conditions": [
                 "geopolitical_risk_escalation"
               ],
@@ -9406,7 +9471,7 @@
               "source": "Reuters"
             },
             {
-              "confidence": "high",
+              "confidence": "medium",
               "detected_event_conditions": [
                 "geopolitical_risk_escalation"
               ],
@@ -9427,18 +9492,6 @@
               "headline": "2027: The year of unfinished wars? - Reuters",
               "importance_score": 100,
               "published_at": "2026-12-23T14:47:44+00:00",
-              "source": "Reuters"
-            },
-            {
-              "confidence": "medium",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "Israeli strikes kill five people in Gaza, health ministry says - Reuters",
-              "importance_score": 100,
-              "published_at": "2026-12-23T14:39:51+00:00",
               "source": "Reuters"
             }
           ]
@@ -9479,7 +9532,7 @@
         "price_reaction_confirmation": {
           "asset_reaction_summary": {
             "avg_equity_1d_return": 0.0076,
-            "avg_equity_futures_1d_return": 0.0014,
+            "avg_equity_futures_1d_return": 0.0016,
             "confirmed_checks": [
               "HYG/LQD 走弱",
               "美元走强"
@@ -9495,7 +9548,7 @@
               "VIX 上升"
             ],
             "hyg_lqd_1d_relative_return": -0.0,
-            "oil_proxy_1d_return": -0.0188,
+            "oil_proxy_1d_return": -0.021,
             "oil_proxy_symbols_used": [
               "USO",
               "CL=F"
@@ -10779,11 +10832,11 @@
           "news_item_count": 40,
           "news_risk_score": 0.4,
           "top_headlines": [
-            "Israel agrees to Syria dialogue, Eisenkot says after meeting Trump - Reuters",
+            "Oil falls on Trump comments ruling out immediate Iran action - Reuters",
+            "Saudi-led coalition intercepts Houthi missile as group claims attacks on kingdom - Reuters",
+            "Bahrain says threat has passed after issuing security alert - Reuters",
             "US drivers face highest pre-Christmas fuel prices since Y2K, data shows - Reuters",
-            "Wall Street gains, oil dips after US inflation report - Reuters",
-            "Iranian consul says Iraq drone attack victims targeted for their nationality - Reuters",
-            "Goldman Sachs' once-hot stock has cooled off. What could drive a rebound in 2027"
+            "Wall Street gains, oil dips after US inflation report - Reuters"
           ]
         },
         "price": {
@@ -11736,14 +11789,68 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 78,
+            "confidence_score": 97,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 85,
+            "freshness_score": 88,
+            "headline": "Saudi-led coalition intercepts Houthi missile as group claims attacks on kingdom - Reuters",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
+            "provider": "finnhub",
+            "published_at": "2026-12-24T02:43:35+00:00",
+            "source": "Reuters"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "USO",
+              "CL=F",
+              "XLE",
+              "^VIX"
+            ],
+            "confidence": "high",
+            "confidence_score": 80,
+            "detected_event_conditions": [
+              "oil_shock_relief"
+            ],
+            "event_type": "oil_shock_relief",
+            "expected_horizon": "1d-5d",
+            "expected_market_direction": "risk_on",
+            "freshness_score": 92,
+            "headline": "Oil falls on Trump comments ruling out immediate Iran action - Reuters",
+            "importance_score": 93,
+            "narrative": "oil_relief_rally",
+            "provider": "finnhub",
+            "published_at": "2026-12-24T04:03:40+00:00",
+            "source": "Reuters"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
+            ],
+            "confidence": "high",
+            "confidence_score": 75,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
+            "expected_market_direction": "risk_off",
+            "freshness_score": 75,
             "headline": "Iranian consul says Iraq drone attack victims targeted for their nationality - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -11763,14 +11870,14 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 77,
+            "confidence_score": 75,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 83,
+            "freshness_score": 73,
             "headline": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -11789,15 +11896,15 @@
               "UUP",
               "TLT"
             ],
-            "confidence": "high",
-            "confidence_score": 77,
+            "confidence": "medium",
+            "confidence_score": 74,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 80,
+            "freshness_score": 70,
             "headline": "Three oil tankers attacked off Iraq's Basra port - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -11816,75 +11923,21 @@
               "UUP",
               "TLT"
             ],
-            "confidence": "high",
-            "confidence_score": 76,
+            "confidence": "medium",
+            "confidence_score": 73,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 77,
+            "freshness_score": 67,
             "headline": "We're scooping up more of this consumer staples stock",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
             "published_at": "2026-12-23T17:40:38+00:00",
             "source": "CNBC"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "medium",
-            "confidence_score": 74,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 70,
-            "headline": "2027: The year of unfinished wars? - Reuters",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-23T14:47:44+00:00",
-            "source": "Reuters"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "medium",
-            "confidence_score": 74,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 70,
-            "headline": "Israeli strikes kill five people in Gaza, health ministry says - Reuters",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-23T14:39:51+00:00",
-            "source": "Reuters"
           }
         ],
         "market_narrative": {
@@ -11898,6 +11951,18 @@
             "SPY"
           ],
           "conflicting_headlines": [
+            {
+              "confidence": "high",
+              "detected_event_conditions": [
+                "oil_shock_relief"
+              ],
+              "event_type": "oil_shock_relief",
+              "expected_market_direction": "risk_on",
+              "headline": "Oil falls on Trump comments ruling out immediate Iran action - Reuters",
+              "importance_score": 93,
+              "published_at": "2026-12-24T04:03:40+00:00",
+              "source": "Reuters"
+            },
             {
               "confidence": "medium",
               "detected_event_conditions": [
@@ -11927,6 +11992,18 @@
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_market_direction": "risk_off",
+              "headline": "Saudi-led coalition intercepts Houthi missile as group claims attacks on kingdom - Reuters",
+              "importance_score": 100,
+              "published_at": "2026-12-24T02:43:35+00:00",
+              "source": "Reuters"
+            },
+            {
+              "confidence": "high",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
               "headline": "Iranian consul says Iraq drone attack victims targeted for their nationality - Reuters",
               "importance_score": 100,
               "published_at": "2026-12-23T21:03:51+00:00",
@@ -11945,7 +12022,7 @@
               "source": "CNBC"
             },
             {
-              "confidence": "high",
+              "confidence": "medium",
               "detected_event_conditions": [
                 "geopolitical_risk_escalation"
               ],
@@ -11957,7 +12034,7 @@
               "source": "Reuters"
             },
             {
-              "confidence": "high",
+              "confidence": "medium",
               "detected_event_conditions": [
                 "geopolitical_risk_escalation"
               ],
@@ -11978,18 +12055,6 @@
               "headline": "2027: The year of unfinished wars? - Reuters",
               "importance_score": 100,
               "published_at": "2026-12-23T14:47:44+00:00",
-              "source": "Reuters"
-            },
-            {
-              "confidence": "medium",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "Israeli strikes kill five people in Gaza, health ministry says - Reuters",
-              "importance_score": 100,
-              "published_at": "2026-12-23T14:39:51+00:00",
               "source": "Reuters"
             }
           ]
@@ -12030,7 +12095,7 @@
         "price_reaction_confirmation": {
           "asset_reaction_summary": {
             "avg_equity_1d_return": 0.0076,
-            "avg_equity_futures_1d_return": 0.0014,
+            "avg_equity_futures_1d_return": 0.0016,
             "confirmed_checks": [
               "HYG/LQD 走弱",
               "美元走强"
@@ -12046,7 +12111,7 @@
               "VIX 上升"
             ],
             "hyg_lqd_1d_relative_return": -0.0,
-            "oil_proxy_1d_return": -0.0188,
+            "oil_proxy_1d_return": -0.021,
             "oil_proxy_symbols_used": [
               "USO",
               "CL=F"

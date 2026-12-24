@@ -1,9 +1,9 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-24T03:11:37.458588+00:00`
+- generated_at: `2026-12-24T07:31:12.372121+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `11`
+- major_event_count: `13`
 - event_detection_confidence: `76`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
@@ -27,6 +27,22 @@
 
 ### geopolitical_risk_escalation / risk_off
 
+- headline: Saudi-led coalition intercepts Houthi missile as group claims attacks on kingdom - Reuters
+- source: Reuters
+- published_at: `2026-12-24T02:43:35+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### oil_shock_relief / risk_on
+
+- headline: Oil falls on Trump comments ruling out immediate Iran action - Reuters
+- source: Reuters
+- published_at: `2026-12-24T04:03:40+00:00`
+- importance_score: `93`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
 - headline: Iranian consul says Iraq drone attack victims targeted for their nationality - Reuters
 - source: Reuters
 - published_at: `2026-12-23T21:03:51+00:00`
@@ -47,7 +63,7 @@
 - source: Reuters
 - published_at: `2026-12-23T18:49:10+00:00`
 - importance_score: `100`
-- confidence: `high`
+- confidence: `medium`
 
 ### geopolitical_risk_escalation / risk_off
 
@@ -55,7 +71,7 @@
 - source: CNBC
 - published_at: `2026-12-23T17:40:38+00:00`
 - importance_score: `100`
-- confidence: `high`
+- confidence: `medium`
 
 ### geopolitical_risk_escalation / risk_off
 
@@ -88,19 +104,3 @@
 - published_at: `2026-12-23T12:04:42+00:00`
 - importance_score: `100`
 - confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Fertilizer maker CF faces dimmer outlook after Iran war windfall - Reuters
-- source: Reuters
-- published_at: `2026-12-23T11:38:44+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
-### geopolitical_risk_easing / risk_on
-
-- headline: Kremlin says Russia will stick to holiday ceasefire if Kyiv does too - Reuters
-- source: Reuters
-- published_at: `2026-12-23T12:45:16+00:00`
-- importance_score: `96`
-- confidence: `medium`
