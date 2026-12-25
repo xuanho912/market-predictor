@@ -1,10 +1,10 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-25T07:44:11.159036+00:00`
+- generated_at: `2026-12-25T11:07:19.217456+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `8`
-- event_detection_confidence: `67`
+- major_event_count: `6`
+- event_detection_confidence: `73`
 - event_risk_level: `medium`
 - narrative: `geopolitics_easing_risk_on`
 - narrative_direction: `supports_bounce`
@@ -29,8 +29,16 @@
 
 - headline: Ukraine and Russia trade blame over violations as Christmas truce begins - Reuters
 - source: Reuters
-- published_at: `2026-12-24T23:57:18+00:00`
-- importance_score: `98`
+- published_at: `2026-12-25T08:39:43+00:00`
+- importance_score: `99`
+- confidence: `high`
+
+### geopolitical_risk_easing / risk_on
+
+- headline: PODCAST: Trade truce extension, rare earths and Russia-Ukraine Christmas ceasefire - Reuters
+- source: Reuters
+- published_at: `2026-12-24T11:46:17+00:00`
+- importance_score: `100`
 - confidence: `high`
 
 ### geopolitical_risk_easing / risk_on
@@ -38,7 +46,7 @@
 - headline: Stocks get Christmas boost from US-China trade truce, dollar firm - Reuters
 - source: Reuters
 - published_at: `2026-12-24T15:31:26+00:00`
-- importance_score: `96`
+- importance_score: `95`
 - confidence: `medium`
 
 ### geopolitical_risk_escalation / risk_off
@@ -49,36 +57,12 @@
 - importance_score: `100`
 - confidence: `high`
 
-### geopolitical_risk_escalation / risk_off
-
-- headline: Iranian consul says Iraq drone attack victims targeted for their nationality - Reuters
-- source: Reuters
-- published_at: `2026-12-23T21:03:51+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
 ### geopolitical_risk_easing / risk_on
 
 - headline: Rare-Earth stocks retreat after US-China trade truce extension
 - source: Bloomberg
 - published_at: `2026-12-24T03:35:47+00:00`
-- importance_score: `93`
-- confidence: `medium`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation
-- source: CNBC
-- published_at: `2026-12-23T20:04:52+00:00`
-- importance_score: `99`
-- confidence: `medium`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: US-Iran war triggers profound shift in energy markets, IEA chief tells FT - Reuters
-- source: Reuters
-- published_at: `2026-12-23T19:50:20+00:00`
-- importance_score: `99`
+- importance_score: `92`
 - confidence: `medium`
 
 ### geopolitical_risk_easing / risk_on
