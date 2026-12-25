@@ -1,10 +1,10 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-25T00:28:44.294387+00:00`
+- generated_at: `2026-12-25T01:52:07.568603+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `8`
-- event_detection_confidence: `69`
+- major_event_count: `6`
+- event_detection_confidence: `70`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
 - narrative_direction: `supports_risk_expansion`
@@ -65,26 +65,10 @@
 - importance_score: `100`
 - confidence: `medium`
 
-### geopolitical_risk_escalation / risk_off
-
-- headline: Three oil tankers attacked off Iraq's Basra port - Reuters
-- source: Reuters
-- published_at: `2026-12-23T18:49:10+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
 ### geopolitical_risk_easing / risk_on
 
 - headline: Ukraine ready to extend ceasefire past holidays, Zelenskiy tells Axios - Reuters
 - source: Reuters
 - published_at: `2026-12-23T23:48:04+00:00`
 - importance_score: `94`
-- confidence: `medium`
-
-### fed_hawkish / risk_off
-
-- headline: Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand
-- source: CNBC
-- published_at: `2026-12-23T17:48:13+00:00`
-- importance_score: `82`
 - confidence: `medium`

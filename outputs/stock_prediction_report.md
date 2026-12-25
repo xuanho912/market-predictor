@@ -1,6 +1,6 @@
 # Stock Prediction Report
 
-Generated at: `2026-12-25T00:28:55.334614+00:00`
+Generated at: `2026-12-25T01:52:18.940261+00:00`
 Model version: `stock_baseline_v1`
 
 This module extends the dashboard to watchlist stocks. It is not a trading system and does not produce execution instructions.
@@ -25,7 +25,7 @@ This module extends the dashboard to watchlist stocks. It is not a trading syste
 - primary: `stock_downside_continuation` / `27.6%`
 - secondary: `stock_failed_bounce` / `24.8%`
 - risk: `stock_event_risk` / `14.1%`
-- stock_confluence_score: `32.73` / `weak`
+- stock_confluence_score: `31.07` / `weak`
 - stock_alpha_score_v1: `30.5` / `weak_or_no_alpha_edge`
 - 20d_outperformance_probability: `40.3%`
 - 60d_expected_return: `-2.3%`
@@ -40,9 +40,9 @@ This module extends the dashboard to watchlist stocks. It is not a trading syste
 - trend_repair_confirmation_level: `159.98`
 - breakout_level: `159.98`
 - breakdown_level: `118.25`
-- nearest_support: `136.19`
+- nearest_support: `136.18`
 - nearest_resistance: `150.30`
-- bounce_target_zone: `{"conservative": 146.06, "base": 146.06, "extended": 165.62, "source": "scenario_path + atr + recent_resistance", "meaning": "概率反抽情景参考区间，不是目标价承诺。", "not_trading_instruction": true}`
+- bounce_target_zone: `{"conservative": 146.06, "base": 146.06, "extended": 165.63, "source": "scenario_path + atr + recent_resistance", "meaning": "概率反抽情景参考区间，不是目标价承诺。", "not_trading_instruction": true}`
 - failed_bounce_warning_zone: `{"first_warning": 138.65, "critical_warning": 118.25, "source": "risk_path + atr + recent_support", "meaning": "跌入该区间说明失败反抽风险上升。", "not_trading_instruction": true}`
 
 ### TSLA
@@ -54,12 +54,12 @@ This module extends the dashboard to watchlist stocks. It is not a trading syste
 - primary: `stock_failed_bounce` / `25.1%`
 - secondary: `stock_downside_continuation` / `18.1%`
 - risk: `stock_event_risk` / `15.6%`
-- stock_confluence_score: `41.72` / `weak`
+- stock_confluence_score: `40.77` / `weak`
 - stock_alpha_score_v1: `18.5` / `weak_or_no_alpha_edge`
 - 20d_outperformance_probability: `42.3%`
 - 60d_expected_return: `-0.9%`
 - risk_reward_ratio: `0.56`
-- strongest_alert: `Stock Failed Bounce Risk` / `NO_ALERT` / `27.57`
+- strongest_alert: `Stock Failed Bounce Risk` / `NO_ALERT` / `30.18`
 - historical_analog_support: `conflicting` / samples `10`
 - validation_status: `not_yet_validated`
 
@@ -69,9 +69,9 @@ This module extends the dashboard to watchlist stocks. It is not a trading syste
 - trend_repair_confirmation_level: `430.50`
 - breakout_level: `430.50`
 - breakdown_level: `343.60`
-- nearest_support: `379.76`
-- nearest_resistance: `414.16`
-- bounce_target_zone: `{"conservative": 403.84, "base": 403.84, "extended": 444.26, "source": "scenario_path + atr + recent_resistance", "meaning": "概率反抽情景参考区间，不是目标价承诺。", "not_trading_instruction": true}`
+- nearest_support: `379.75`
+- nearest_resistance: `414.17`
+- bounce_target_zone: `{"conservative": 403.84, "base": 403.84, "extended": 444.27, "source": "scenario_path + atr + recent_resistance", "meaning": "概率反抽情景参考区间，不是目标价承诺。", "not_trading_instruction": true}`
 - failed_bounce_warning_zone: `{"first_warning": 385.78, "critical_warning": 343.6, "source": "risk_path + atr + recent_support", "meaning": "跌入该区间说明失败反抽风险上升。", "not_trading_instruction": true}`
 
 ### SMR
@@ -83,7 +83,7 @@ This module extends the dashboard to watchlist stocks. It is not a trading syste
 - primary: `stock_downside_continuation` / `29.0%`
 - secondary: `stock_failed_bounce` / `19.3%`
 - risk: `stock_event_risk` / `14.0%`
-- stock_confluence_score: `38.51` / `weak`
+- stock_confluence_score: `37.18` / `weak`
 - stock_alpha_score_v1: `0` / `weak_or_no_alpha_edge`
 - 20d_outperformance_probability: `32.8%`
 - 60d_expected_return: `-3.6%`
@@ -112,7 +112,7 @@ This module extends the dashboard to watchlist stocks. It is not a trading syste
 - primary: `stock_trend_repair` / `24.9%`
 - secondary: `stock_failed_bounce` / `22.5%`
 - risk: `stock_downside_continuation` / `17.8%`
-- stock_confluence_score: `50.5` / `mixed`
+- stock_confluence_score: `50.03` / `mixed`
 - stock_alpha_score_v1: `59.5` / `wait_for_confirmation`
 - 20d_outperformance_probability: `74.6%`
 - 60d_expected_return: `0.1%`
