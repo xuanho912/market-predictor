@@ -1,6 +1,6 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-25T01:52:07.568603+00:00`
+- generated_at: `2026-12-25T02:49:40.611795+00:00`
 - status: `available`
 - validation_type: `daily`
 - major_event_count: `6`
@@ -30,7 +30,7 @@
 - headline: Stocks get Christmas boost from US-China trade truce, dollar firm - Reuters
 - source: Reuters
 - published_at: `2026-12-24T15:31:26+00:00`
-- importance_score: `98`
+- importance_score: `97`
 - confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
