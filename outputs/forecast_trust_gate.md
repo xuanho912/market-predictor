@@ -1,6 +1,6 @@
 # Forecast Trust Gate
 
-Generated at: `2026-12-25T11:07:32.150132+00:00`
+Generated at: `2026-12-25T18:45:53.577046+00:00`
 
 This report answers whether the current Market Prediction Dashboard is dependable as a forecasting tool. It is not trading advice.
 
@@ -34,10 +34,10 @@ This report answers whether the current Market Prediction Dashboard is dependabl
 
 ## Symbol Readiness
 
-- SPY: `blocked_by_global_gate` | primary `bounce_path` 0.442 | reason: Global trust gate is not ready.
+- SPY: `blocked_by_global_gate` | primary `bounce_path` 0.4419 | reason: Global trust gate is not ready.
 - QQQ: `blocked_by_global_gate` | primary `bounce_path` 0.3412 | reason: Global trust gate is not ready.
 - IWM: `blocked_by_global_gate` | primary `bounce_path` 0.324 | reason: Global trust gate is not ready.
-- DIA: `blocked_by_global_gate` | primary `bounce_path` 0.4382 | reason: Global trust gate is not ready.
+- DIA: `blocked_by_global_gate` | primary `bounce_path` 0.4381 | reason: Global trust gate is not ready.
 
 ## Next Actions
 
