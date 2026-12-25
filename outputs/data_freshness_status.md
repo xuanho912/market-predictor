@@ -1,11 +1,11 @@
 # Data Freshness Status
 
-Generated at: `2026-12-25T03:01:35.381298+00:00`
+Generated at: `2026-12-25T07:44:22.536317+00:00`
 
 ## Summary
 
-- current_date: `2026-12-24`
-- current_time_us_eastern: `2026-12-24T22:01:35.381298-05:00`
+- current_date: `2026-12-25`
+- current_time_us_eastern: `2026-12-25T02:44:22.536317-05:00`
 - latest_market_date: `2026-12-24`
 - latest_confirmed_market_date: `2026-12-24`
 - expected_latest_trading_date: `2026-12-24`
@@ -14,10 +14,10 @@ Generated at: `2026-12-25T03:01:35.381298+00:00`
 - can_append_forecast_record: `True`
 - can_backfill_completed_outcomes: `True`
 - stale_days: `0`
-- data_freshness_status: `fresh`
+- data_freshness_status: `market_closed`
 - last_successful_core_market_update: `2026-12-24`
 - last_successful_update: `2026-12-24`
-- warning_message: 核心行情已更新至最新应有交易日 2026-12-24。 部分辅助数据源使用缓存或存在 stale 标记，但核心 SPY/QQQ/IWM/DIA 行情已到最新应有交易日。
+- warning_message: 美股当前没有新的完整交易日，使用最近完成交易日 2026-12-24 的数据。 当前美东时间 2026-12-25 02:44。
 
 ## Affected Symbols
 

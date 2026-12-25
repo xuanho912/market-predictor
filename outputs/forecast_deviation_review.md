@@ -1,6 +1,6 @@
 # Forecast Deviation Review
 
-Generated at: `2026-12-25T03:01:36.822435+00:00`
+Generated at: `2026-12-25T07:44:23.445090+00:00`
 
 This report reviews forecast-vs-actual deviations after horizons complete. It is not a trading, PnL or execution report.
 
@@ -14,7 +14,7 @@ This report reviews forecast-vs-actual deviations after horizons complete. It is
 - latest_forecast_date: `2026-12-24`
 - latest_reviewed_forecast_date: `2026-12-23`
 - latest_market_date: `2026-12-24`
-- data_freshness_status: `fresh`
+- data_freshness_status: `market_closed`
 - largest_absolute_error: `0.318363`
 - dominant_error_theme: `news_data_gap_limited_attribution`
 - evidence_level: `stronger_evidence`
@@ -36,10 +36,10 @@ This report reviews forecast-vs-actual deviations after horizons complete. It is
 - severity: `moderate`
 - primary_hit: `False`
 - best_matching_scenario: `bearish_path`
-- likely_error_drivers: `model_underestimated_upside_or_repair, risk_off_news_overweighted_or_resolved, volatility_repair_underweighted, breadth_follow_through_underweighted, risk_on_flow_underweighted, news_data_gap_limited_attribution`
-- underweighted_factors: `volatility_repair_underweighted, breadth_follow_through_underweighted, risk_on_flow_underweighted`
+- likely_error_drivers: `model_underestimated_upside_or_repair, news_event_driver_underweighted, risk_off_news_overweighted_or_resolved, volatility_repair_underweighted, breadth_follow_through_underweighted, risk_on_flow_underweighted, news_data_gap_limited_attribution`
+- underweighted_factors: `news_event_driver_underweighted, volatility_repair_underweighted, breadth_follow_through_underweighted, risk_on_flow_underweighted`
 - overweighted_factors: `risk_off_news_or_macro_risk`
-- diagnostic_note: 实际走势强于预测，说明 risk-off 新闻可能未被价格确认、已被市场消化，或风险快速缓和。
+- diagnostic_note: 实际走势强于预测，优先检查是否低估了新闻/事件催化，例如地缘风险缓和、油价回落、政策或期货风险偏好改善。
 
 ### SPY 1d from 2026-12-23
 
@@ -52,10 +52,10 @@ This report reviews forecast-vs-actual deviations after horizons complete. It is
 - severity: `moderate`
 - primary_hit: `False`
 - best_matching_scenario: `analog_average_path`
-- likely_error_drivers: `model_underestimated_upside_or_repair, risk_off_news_overweighted_or_resolved, volatility_repair_underweighted, breadth_follow_through_underweighted, risk_on_flow_underweighted, news_data_gap_limited_attribution`
-- underweighted_factors: `volatility_repair_underweighted, breadth_follow_through_underweighted, risk_on_flow_underweighted`
+- likely_error_drivers: `model_underestimated_upside_or_repair, news_event_driver_underweighted, risk_off_news_overweighted_or_resolved, volatility_repair_underweighted, breadth_follow_through_underweighted, risk_on_flow_underweighted, news_data_gap_limited_attribution`
+- underweighted_factors: `news_event_driver_underweighted, volatility_repair_underweighted, breadth_follow_through_underweighted, risk_on_flow_underweighted`
 - overweighted_factors: `risk_off_news_or_macro_risk`
-- diagnostic_note: 实际走势强于预测，说明 risk-off 新闻可能未被价格确认、已被市场消化，或风险快速缓和。
+- diagnostic_note: 实际走势强于预测，优先检查是否低估了新闻/事件催化，例如地缘风险缓和、油价回落、政策或期货风险偏好改善。
 
 ### QQQ 1d from 2026-12-23
 
@@ -68,10 +68,10 @@ This report reviews forecast-vs-actual deviations after horizons complete. It is
 - severity: `moderate`
 - primary_hit: `False`
 - best_matching_scenario: `expected_path`
-- likely_error_drivers: `model_underestimated_upside_or_repair, risk_off_news_overweighted_or_resolved, volatility_repair_underweighted, risk_on_flow_underweighted, news_data_gap_limited_attribution`
-- underweighted_factors: `volatility_repair_underweighted, risk_on_flow_underweighted`
+- likely_error_drivers: `model_underestimated_upside_or_repair, news_event_driver_underweighted, risk_off_news_overweighted_or_resolved, volatility_repair_underweighted, risk_on_flow_underweighted, news_data_gap_limited_attribution`
+- underweighted_factors: `news_event_driver_underweighted, volatility_repair_underweighted, risk_on_flow_underweighted`
 - overweighted_factors: `risk_off_news_or_macro_risk`
-- diagnostic_note: 实际走势强于预测，说明 risk-off 新闻可能未被价格确认、已被市场消化，或风险快速缓和。
+- diagnostic_note: 实际走势强于预测，优先检查是否低估了新闻/事件催化，例如地缘风险缓和、油价回落、政策或期货风险偏好改善。
 
 ### QQQ 1d from 2026-12-22
 
@@ -84,10 +84,10 @@ This report reviews forecast-vs-actual deviations after horizons complete. It is
 - severity: `extreme`
 - primary_hit: `False`
 - best_matching_scenario: `bounce_path`
-- likely_error_drivers: `model_underestimated_upside_or_repair, risk_off_news_overweighted_or_resolved, volatility_repair_underweighted, risk_on_flow_underweighted, news_data_gap_limited_attribution`
-- underweighted_factors: `volatility_repair_underweighted, risk_on_flow_underweighted`
+- likely_error_drivers: `model_underestimated_upside_or_repair, news_event_driver_underweighted, risk_off_news_overweighted_or_resolved, volatility_repair_underweighted, risk_on_flow_underweighted, news_data_gap_limited_attribution`
+- underweighted_factors: `news_event_driver_underweighted, volatility_repair_underweighted, risk_on_flow_underweighted`
 - overweighted_factors: `risk_off_news_or_macro_risk`
-- diagnostic_note: 实际走势强于预测，说明 risk-off 新闻可能未被价格确认、已被市场消化，或风险快速缓和。
+- diagnostic_note: 实际走势强于预测，优先检查是否低估了新闻/事件催化，例如地缘风险缓和、油价回落、政策或期货风险偏好改善。
 
 ### DIA 1d from 2026-12-22
 
@@ -100,10 +100,10 @@ This report reviews forecast-vs-actual deviations after horizons complete. It is
 - severity: `large`
 - primary_hit: `False`
 - best_matching_scenario: `bounce_path`
-- likely_error_drivers: `model_underestimated_upside_or_repair, risk_off_news_overweighted_or_resolved, volatility_repair_underweighted, breadth_follow_through_underweighted, risk_on_flow_underweighted, news_data_gap_limited_attribution`
-- underweighted_factors: `volatility_repair_underweighted, breadth_follow_through_underweighted, risk_on_flow_underweighted`
+- likely_error_drivers: `model_underestimated_upside_or_repair, news_event_driver_underweighted, risk_off_news_overweighted_or_resolved, volatility_repair_underweighted, breadth_follow_through_underweighted, risk_on_flow_underweighted, news_data_gap_limited_attribution`
+- underweighted_factors: `news_event_driver_underweighted, volatility_repair_underweighted, breadth_follow_through_underweighted, risk_on_flow_underweighted`
 - overweighted_factors: `risk_off_news_or_macro_risk`
-- diagnostic_note: 实际走势强于预测，说明 risk-off 新闻可能未被价格确认、已被市场消化，或风险快速缓和。
+- diagnostic_note: 实际走势强于预测，优先检查是否低估了新闻/事件催化，例如地缘风险缓和、油价回落、政策或期货风险偏好改善。
 
 ### SPY 1d from 2026-12-22
 
@@ -116,10 +116,10 @@ This report reviews forecast-vs-actual deviations after horizons complete. It is
 - severity: `moderate`
 - primary_hit: `True`
 - best_matching_scenario: `bounce_path`
-- likely_error_drivers: `model_underestimated_upside_or_repair, risk_off_news_overweighted_or_resolved, volatility_repair_underweighted, breadth_follow_through_underweighted, risk_on_flow_underweighted, news_data_gap_limited_attribution`
-- underweighted_factors: `volatility_repair_underweighted, breadth_follow_through_underweighted, risk_on_flow_underweighted`
+- likely_error_drivers: `model_underestimated_upside_or_repair, news_event_driver_underweighted, risk_off_news_overweighted_or_resolved, volatility_repair_underweighted, breadth_follow_through_underweighted, risk_on_flow_underweighted, news_data_gap_limited_attribution`
+- underweighted_factors: `news_event_driver_underweighted, volatility_repair_underweighted, breadth_follow_through_underweighted, risk_on_flow_underweighted`
 - overweighted_factors: `risk_off_news_or_macro_risk`
-- diagnostic_note: 实际走势强于预测，说明 risk-off 新闻可能未被价格确认、已被市场消化，或风险快速缓和。
+- diagnostic_note: 实际走势强于预测，优先检查是否低估了新闻/事件催化，例如地缘风险缓和、油价回落、政策或期货风险偏好改善。
 
 ### IWM 1d from 2026-12-22
 
@@ -132,10 +132,10 @@ This report reviews forecast-vs-actual deviations after horizons complete. It is
 - severity: `moderate`
 - primary_hit: `True`
 - best_matching_scenario: `bounce_path`
-- likely_error_drivers: `model_underestimated_upside_or_repair, risk_off_news_overweighted_or_resolved, volatility_repair_underweighted, risk_on_flow_underweighted, news_data_gap_limited_attribution`
-- underweighted_factors: `volatility_repair_underweighted, risk_on_flow_underweighted`
+- likely_error_drivers: `model_underestimated_upside_or_repair, news_event_driver_underweighted, risk_off_news_overweighted_or_resolved, volatility_repair_underweighted, risk_on_flow_underweighted, news_data_gap_limited_attribution`
+- underweighted_factors: `news_event_driver_underweighted, volatility_repair_underweighted, risk_on_flow_underweighted`
 - overweighted_factors: `risk_off_news_or_macro_risk`
-- diagnostic_note: 实际走势强于预测，说明 risk-off 新闻可能未被价格确认、已被市场消化，或风险快速缓和。
+- diagnostic_note: 实际走势强于预测，优先检查是否低估了新闻/事件催化，例如地缘风险缓和、油价回落、政策或期货风险偏好改善。
 
 ### QQQ 1d from 2026-12-21
 
@@ -164,10 +164,10 @@ This report reviews forecast-vs-actual deviations after horizons complete. It is
 - severity: `large`
 - primary_hit: `False`
 - best_matching_scenario: `bounce_path`
-- likely_error_drivers: `model_underestimated_upside_or_repair, risk_off_news_overweighted_or_resolved, volatility_repair_underweighted, risk_on_flow_underweighted, news_data_gap_limited_attribution`
-- underweighted_factors: `volatility_repair_underweighted, risk_on_flow_underweighted`
+- likely_error_drivers: `model_underestimated_upside_or_repair, news_event_driver_underweighted, risk_off_news_overweighted_or_resolved, volatility_repair_underweighted, risk_on_flow_underweighted, news_data_gap_limited_attribution`
+- underweighted_factors: `news_event_driver_underweighted, volatility_repair_underweighted, risk_on_flow_underweighted`
 - overweighted_factors: `risk_off_news_or_macro_risk`
-- diagnostic_note: 实际走势强于预测，说明 risk-off 新闻可能未被价格确认、已被市场消化，或风险快速缓和。
+- diagnostic_note: 实际走势强于预测，优先检查是否低估了新闻/事件催化，例如地缘风险缓和、油价回落、政策或期货风险偏好改善。
 
 ### SPY 1d from 2026-12-18
 
@@ -180,10 +180,10 @@ This report reviews forecast-vs-actual deviations after horizons complete. It is
 - severity: `moderate`
 - primary_hit: `False`
 - best_matching_scenario: `bounce_path`
-- likely_error_drivers: `model_underestimated_upside_or_repair, risk_off_news_overweighted_or_resolved, volatility_repair_underweighted, risk_on_flow_underweighted, news_data_gap_limited_attribution`
-- underweighted_factors: `volatility_repair_underweighted, risk_on_flow_underweighted`
+- likely_error_drivers: `model_underestimated_upside_or_repair, news_event_driver_underweighted, risk_off_news_overweighted_or_resolved, volatility_repair_underweighted, risk_on_flow_underweighted, news_data_gap_limited_attribution`
+- underweighted_factors: `news_event_driver_underweighted, volatility_repair_underweighted, risk_on_flow_underweighted`
 - overweighted_factors: `risk_off_news_or_macro_risk`
-- diagnostic_note: 实际走势强于预测，说明 risk-off 新闻可能未被价格确认、已被市场消化，或风险快速缓和。
+- diagnostic_note: 实际走势强于预测，优先检查是否低估了新闻/事件催化，例如地缘风险缓和、油价回落、政策或期货风险偏好改善。
 
 ### QQQ 5d from 2026-12-17
 
@@ -196,10 +196,10 @@ This report reviews forecast-vs-actual deviations after horizons complete. It is
 - severity: `large`
 - primary_hit: `False`
 - best_matching_scenario: `bounce_path`
-- likely_error_drivers: `model_underestimated_upside_or_repair, risk_off_news_overweighted_or_resolved, volatility_repair_underweighted, risk_on_flow_underweighted, news_data_gap_limited_attribution`
-- underweighted_factors: `volatility_repair_underweighted, risk_on_flow_underweighted`
+- likely_error_drivers: `model_underestimated_upside_or_repair, news_event_driver_underweighted, risk_off_news_overweighted_or_resolved, volatility_repair_underweighted, risk_on_flow_underweighted, news_data_gap_limited_attribution`
+- underweighted_factors: `news_event_driver_underweighted, volatility_repair_underweighted, risk_on_flow_underweighted`
 - overweighted_factors: `risk_off_news_or_macro_risk`
-- diagnostic_note: 实际走势强于预测，说明 risk-off 新闻可能未被价格确认、已被市场消化，或风险快速缓和。
+- diagnostic_note: 实际走势强于预测，优先检查是否低估了新闻/事件催化，例如地缘风险缓和、油价回落、政策或期货风险偏好改善。
 
 ### DIA 5d from 2026-12-17
 
@@ -212,10 +212,10 @@ This report reviews forecast-vs-actual deviations after horizons complete. It is
 - severity: `large`
 - primary_hit: `False`
 - best_matching_scenario: `bounce_path`
-- likely_error_drivers: `model_underestimated_upside_or_repair, risk_off_news_overweighted_or_resolved, volatility_repair_underweighted, news_data_gap_limited_attribution`
-- underweighted_factors: `volatility_repair_underweighted`
+- likely_error_drivers: `model_underestimated_upside_or_repair, news_event_driver_underweighted, risk_off_news_overweighted_or_resolved, volatility_repair_underweighted, news_data_gap_limited_attribution`
+- underweighted_factors: `news_event_driver_underweighted, volatility_repair_underweighted`
 - overweighted_factors: `risk_off_news_or_macro_risk`
-- diagnostic_note: 实际走势强于预测，说明 risk-off 新闻可能未被价格确认、已被市场消化，或风险快速缓和。
+- diagnostic_note: 实际走势强于预测，优先检查是否低估了新闻/事件催化，例如地缘风险缓和、油价回落、政策或期货风险偏好改善。
 
 ### SPY 5d from 2026-12-17
 
@@ -228,10 +228,10 @@ This report reviews forecast-vs-actual deviations after horizons complete. It is
 - severity: `large`
 - primary_hit: `True`
 - best_matching_scenario: `bearish_path`
-- likely_error_drivers: `model_underestimated_upside_or_repair, risk_off_news_overweighted_or_resolved, volatility_repair_underweighted, risk_on_flow_underweighted, news_data_gap_limited_attribution`
-- underweighted_factors: `volatility_repair_underweighted, risk_on_flow_underweighted`
+- likely_error_drivers: `model_underestimated_upside_or_repair, news_event_driver_underweighted, risk_off_news_overweighted_or_resolved, volatility_repair_underweighted, risk_on_flow_underweighted, news_data_gap_limited_attribution`
+- underweighted_factors: `news_event_driver_underweighted, volatility_repair_underweighted, risk_on_flow_underweighted`
 - overweighted_factors: `risk_off_news_or_macro_risk`
-- diagnostic_note: 实际走势强于预测，说明 risk-off 新闻可能未被价格确认、已被市场消化，或风险快速缓和。
+- diagnostic_note: 实际走势强于预测，优先检查是否低估了新闻/事件催化，例如地缘风险缓和、油价回落、政策或期货风险偏好改善。
 
 ### IWM 5d from 2026-12-17
 
@@ -244,10 +244,10 @@ This report reviews forecast-vs-actual deviations after horizons complete. It is
 - severity: `large`
 - primary_hit: `False`
 - best_matching_scenario: `bounce_path`
-- likely_error_drivers: `model_underestimated_upside_or_repair, risk_off_news_overweighted_or_resolved, volatility_repair_underweighted, risk_on_flow_underweighted, news_data_gap_limited_attribution`
-- underweighted_factors: `volatility_repair_underweighted, risk_on_flow_underweighted`
+- likely_error_drivers: `model_underestimated_upside_or_repair, news_event_driver_underweighted, risk_off_news_overweighted_or_resolved, volatility_repair_underweighted, risk_on_flow_underweighted, news_data_gap_limited_attribution`
+- underweighted_factors: `news_event_driver_underweighted, volatility_repair_underweighted, risk_on_flow_underweighted`
 - overweighted_factors: `risk_off_news_or_macro_risk`
-- diagnostic_note: 实际走势强于预测，说明 risk-off 新闻可能未被价格确认、已被市场消化，或风险快速缓和。
+- diagnostic_note: 实际走势强于预测，优先检查是否低估了新闻/事件催化，例如地缘风险缓和、油价回落、政策或期货风险偏好改善。
 
 ### SPY 3d from 2026-12-17
 
@@ -260,10 +260,10 @@ This report reviews forecast-vs-actual deviations after horizons complete. It is
 - severity: `large`
 - primary_hit: `False`
 - best_matching_scenario: `bounce_path`
-- likely_error_drivers: `model_underestimated_upside_or_repair, risk_off_news_overweighted_or_resolved, volatility_repair_underweighted, risk_on_flow_underweighted, news_data_gap_limited_attribution`
-- underweighted_factors: `volatility_repair_underweighted, risk_on_flow_underweighted`
+- likely_error_drivers: `model_underestimated_upside_or_repair, news_event_driver_underweighted, risk_off_news_overweighted_or_resolved, volatility_repair_underweighted, risk_on_flow_underweighted, news_data_gap_limited_attribution`
+- underweighted_factors: `news_event_driver_underweighted, volatility_repair_underweighted, risk_on_flow_underweighted`
 - overweighted_factors: `risk_off_news_or_macro_risk`
-- diagnostic_note: 实际走势强于预测，说明 risk-off 新闻可能未被价格确认、已被市场消化，或风险快速缓和。
+- diagnostic_note: 实际走势强于预测，优先检查是否低估了新闻/事件催化，例如地缘风险缓和、油价回落、政策或期货风险偏好改善。
 
 ### DIA 3d from 2026-12-17
 
@@ -276,10 +276,10 @@ This report reviews forecast-vs-actual deviations after horizons complete. It is
 - severity: `large`
 - primary_hit: `False`
 - best_matching_scenario: `bounce_path`
-- likely_error_drivers: `model_underestimated_upside_or_repair, risk_off_news_overweighted_or_resolved, volatility_repair_underweighted, news_data_gap_limited_attribution`
-- underweighted_factors: `volatility_repair_underweighted`
+- likely_error_drivers: `model_underestimated_upside_or_repair, news_event_driver_underweighted, risk_off_news_overweighted_or_resolved, volatility_repair_underweighted, news_data_gap_limited_attribution`
+- underweighted_factors: `news_event_driver_underweighted, volatility_repair_underweighted`
 - overweighted_factors: `risk_off_news_or_macro_risk`
-- diagnostic_note: 实际走势强于预测，说明 risk-off 新闻可能未被价格确认、已被市场消化，或风险快速缓和。
+- diagnostic_note: 实际走势强于预测，优先检查是否低估了新闻/事件催化，例如地缘风险缓和、油价回落、政策或期货风险偏好改善。
 
 ### QQQ 1d from 2026-12-17
 
@@ -292,10 +292,10 @@ This report reviews forecast-vs-actual deviations after horizons complete. It is
 - severity: `large`
 - primary_hit: `False`
 - best_matching_scenario: `bounce_path`
-- likely_error_drivers: `model_underestimated_upside_or_repair, risk_off_news_overweighted_or_resolved, volatility_repair_underweighted, risk_on_flow_underweighted, news_data_gap_limited_attribution`
-- underweighted_factors: `volatility_repair_underweighted, risk_on_flow_underweighted`
+- likely_error_drivers: `model_underestimated_upside_or_repair, news_event_driver_underweighted, risk_off_news_overweighted_or_resolved, volatility_repair_underweighted, risk_on_flow_underweighted, news_data_gap_limited_attribution`
+- underweighted_factors: `news_event_driver_underweighted, volatility_repair_underweighted, risk_on_flow_underweighted`
 - overweighted_factors: `risk_off_news_or_macro_risk`
-- diagnostic_note: 实际走势强于预测，说明 risk-off 新闻可能未被价格确认、已被市场消化，或风险快速缓和。
+- diagnostic_note: 实际走势强于预测，优先检查是否低估了新闻/事件催化，例如地缘风险缓和、油价回落、政策或期货风险偏好改善。
 
 ### SPY 1d from 2026-12-17
 
@@ -308,10 +308,10 @@ This report reviews forecast-vs-actual deviations after horizons complete. It is
 - severity: `large`
 - primary_hit: `False`
 - best_matching_scenario: `bounce_path`
-- likely_error_drivers: `model_underestimated_upside_or_repair, risk_off_news_overweighted_or_resolved, volatility_repair_underweighted, risk_on_flow_underweighted, news_data_gap_limited_attribution`
-- underweighted_factors: `volatility_repair_underweighted, risk_on_flow_underweighted`
+- likely_error_drivers: `model_underestimated_upside_or_repair, news_event_driver_underweighted, risk_off_news_overweighted_or_resolved, volatility_repair_underweighted, risk_on_flow_underweighted, news_data_gap_limited_attribution`
+- underweighted_factors: `news_event_driver_underweighted, volatility_repair_underweighted, risk_on_flow_underweighted`
 - overweighted_factors: `risk_off_news_or_macro_risk`
-- diagnostic_note: 实际走势强于预测，说明 risk-off 新闻可能未被价格确认、已被市场消化，或风险快速缓和。
+- diagnostic_note: 实际走势强于预测，优先检查是否低估了新闻/事件催化，例如地缘风险缓和、油价回落、政策或期货风险偏好改善。
 
 ### DIA 1d from 2026-12-17
 
@@ -324,10 +324,10 @@ This report reviews forecast-vs-actual deviations after horizons complete. It is
 - severity: `moderate`
 - primary_hit: `False`
 - best_matching_scenario: `bounce_path`
-- likely_error_drivers: `model_underestimated_upside_or_repair, risk_off_news_overweighted_or_resolved, volatility_repair_underweighted, news_data_gap_limited_attribution`
-- underweighted_factors: `volatility_repair_underweighted`
+- likely_error_drivers: `model_underestimated_upside_or_repair, news_event_driver_underweighted, risk_off_news_overweighted_or_resolved, volatility_repair_underweighted, news_data_gap_limited_attribution`
+- underweighted_factors: `news_event_driver_underweighted, volatility_repair_underweighted`
 - overweighted_factors: `risk_off_news_or_macro_risk`
-- diagnostic_note: 实际走势强于预测，说明 risk-off 新闻可能未被价格确认、已被市场消化，或风险快速缓和。
+- diagnostic_note: 实际走势强于预测，优先检查是否低估了新闻/事件催化，例如地缘风险缓和、油价回落、政策或期货风险偏好改善。
 
 ### IWM 1d from 2026-12-17
 
@@ -340,10 +340,10 @@ This report reviews forecast-vs-actual deviations after horizons complete. It is
 - severity: `moderate`
 - primary_hit: `False`
 - best_matching_scenario: `bounce_path`
-- likely_error_drivers: `model_underestimated_upside_or_repair, risk_off_news_overweighted_or_resolved, volatility_repair_underweighted, risk_on_flow_underweighted, news_data_gap_limited_attribution`
-- underweighted_factors: `volatility_repair_underweighted, risk_on_flow_underweighted`
+- likely_error_drivers: `model_underestimated_upside_or_repair, news_event_driver_underweighted, risk_off_news_overweighted_or_resolved, volatility_repair_underweighted, risk_on_flow_underweighted, news_data_gap_limited_attribution`
+- underweighted_factors: `news_event_driver_underweighted, volatility_repair_underweighted, risk_on_flow_underweighted`
 - overweighted_factors: `risk_off_news_or_macro_risk`
-- diagnostic_note: 实际走势强于预测，说明 risk-off 新闻可能未被价格确认、已被市场消化，或风险快速缓和。
+- diagnostic_note: 实际走势强于预测，优先检查是否低估了新闻/事件催化，例如地缘风险缓和、油价回落、政策或期货风险偏好改善。
 
 
 ## Model Learning Summary
@@ -358,8 +358,9 @@ This report reviews forecast-vs-actual deviations after horizons complete. It is
 
 - `news_data_gap_limited_attribution` count `1652`: 新闻数据缺口会限制归因质量，需要标记而不是事后编故事。 Action: keep_observing_until_forward_sample_gate
 - `model_underestimated_upside_or_repair` count `909`: 模型低估了修复/反抽强度，需要检查事件催化、波动率修复和价格确认。 Action: keep_observing_until_forward_sample_gate
+- `news_event_driver_underweighted` count `909`: 重大新闻如果被价格确认，短周期影响可能大于历史相似样本。 Action: shadow-test event_reaction_overlay：新闻方向必须与 SPY/QQQ、VIX、HYG/LQD 价格反应一致。
 - `model_underestimated_downside_or_failed_bounce` count `743`: 模型低估了下跌延续或反抽失败风险，需要检查信用、宽度、波动率和新闻风险。 Action: keep_observing_until_forward_sample_gate
-- `news_event_risk_underweighted` count `743`: 风险新闻如果被价格确认，应提高风险路径权重。 Action: shadow-test risk_event_confirmation：risk-off 新闻得到价格确认才提高风险路径。
+- `news_event_risk_underweighted` count `717`: 风险新闻如果被价格确认，应提高风险路径权重。 Action: shadow-test risk_event_confirmation：risk-off 新闻得到价格确认才提高风险路径。
 - `risk_off_news_overweighted_or_resolved` count `695`: risk-off 新闻若快速缓和或未被价格确认，不应继续压低主路径。 Action: shadow-test news_decay：未被价格确认或快速缓和的 risk-off 新闻权重衰减。
 - `breadth_conflict_underweighted` count `277`: 指数上涨但内部参与不足时，失败反抽风险可能被低估。 Action: shadow-test breadth_conflict_penalty：宽度冲突提高 failed_bounce 风险。
 - `volatility_repair_underweighted` count `227`: 波动率结构修复会放大短线反抽，需要进入 1d/3d/5d 权重验证。 Action: shadow-test vol_repair_boost：VIX term 修复提高短周期 bounce 权重。
@@ -372,6 +373,7 @@ This report reviews forecast-vs-actual deviations after horizons complete. It is
 
 - 不改写旧预测；只允许回填 actual_return、best_matching_scenario、primary_hit、path_error。
 - baseline_v1 保持冻结；经验先进入 challenger_v2_error_learning 的 shadow 评估。
+- 在 challenger 中提高“重大新闻 + 价格反应确认”的短周期权重。
 - 在 challenger 中要求 risk-off 新闻必须得到价格确认，否则降低风险路径权重。
 - 在 challenger 中提高 VIX/VVIX/SKEW 修复对 1d/3d/5d 反抽路径的影响。
 - 在 challenger 中提高 breadth 冲突对失败反抽风险的惩罚。
