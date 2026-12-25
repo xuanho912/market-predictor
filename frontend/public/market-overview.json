@@ -1,20 +1,15 @@
 {
   "as_of": "2026-12-24",
-  "dashboard_status": "market_open_unconfirmed",
+  "dashboard_status": "forecast_validation",
   "data_freshness_status": {
-    "affected_symbols": [
-      "SPY",
-      "QQQ",
-      "IWM",
-      "DIA"
-    ],
-    "can_append_forecast_record": false,
+    "affected_symbols": [],
+    "can_append_forecast_record": true,
     "can_backfill_completed_outcomes": true,
     "current_date": "2026-12-24",
-    "current_time_us_eastern": "2026-12-24T13:47:16.162077-05:00",
-    "data_freshness_status": "market_open_unconfirmed",
-    "expected_latest_trading_date": "2026-12-23",
-    "generated_at": "2026-12-24T18:47:16.162077+00:00",
+    "current_time_us_eastern": "2026-12-24T19:28:53.256287-05:00",
+    "data_freshness_status": "fresh",
+    "expected_latest_trading_date": "2026-12-24",
+    "generated_at": "2026-12-25T00:28:53.256287+00:00",
     "guardrails": [
       "If status is stale or provider_failed, the dashboard must not present the snapshot as a current-day forecast.",
       "If status is market_open_unconfirmed, the snapshot is intraday only and must not append a baseline forecast record.",
@@ -26,13 +21,13 @@
     "is_today_us_market_trading_day": true,
     "last_successful_core_market_update": "2026-12-24",
     "last_successful_update": "2026-12-24",
-    "latest_confirmed_market_date": "2026-12-23",
+    "latest_confirmed_market_date": "2026-12-24",
     "latest_market_date": "2026-12-24",
-    "latest_market_session_status": "intraday_unconfirmed",
+    "latest_market_session_status": "completed_or_prior_session",
     "provider_status": {
       "BAA_SPREAD": {
         "fallback_used": false,
-        "latest_date": "2026-12-22",
+        "latest_date": "2026-12-23",
         "missing_data": false,
         "point_in_time_safe": true,
         "real_data": true,
@@ -416,7 +411,7 @@
       },
       "^SKEW": {
         "fallback_used": false,
-        "latest_date": "2026-12-23",
+        "latest_date": "2026-12-24",
         "missing_data": false,
         "point_in_time_safe": true,
         "real_data": true,
@@ -860,7 +855,7 @@
       },
       "options_SKEW": {
         "fallback_used": false,
-        "latest_date": "2026-12-23",
+        "latest_date": "2026-12-24",
         "missing_data": false,
         "point_in_time_safe": true,
         "real_data": true,
@@ -945,7 +940,7 @@
     },
     "stale_days": 0,
     "version": "data_freshness_gate_v3",
-    "warning_message": "当前仍处于美股盘中或收盘确认前，尚未形成完整收盘数据。 当前盘中快照日期为 2026-12-24，最近完整收盘交易日为 2026-12-23；正式 baseline_v1 预测记录应等美东 16:30 后重新生成。"
+    "warning_message": "核心行情已更新至最新应有交易日 2026-12-24。 部分辅助数据源使用缓存或存在 stale 标记，但核心 SPY/QQQ/IWM/DIA 行情已到最新应有交易日。"
   },
   "data_quality_summary": {
     "average_breadth_quality_score": 67.0,
@@ -966,12 +961,12 @@
       "IWM"
     ],
     "breadth_required": true,
-    "can_append_forecast_record": false,
+    "can_append_forecast_record": true,
     "data_completeness_score": 87.0,
     "data_completeness_score_before_news_event": 85.0,
-    "data_freshness_status": "market_open_unconfirmed",
+    "data_freshness_status": "fresh",
     "data_source_status": "real_core_with_proxies",
-    "expected_latest_trading_date": "2026-12-23",
+    "expected_latest_trading_date": "2026-12-24",
     "fallback_used": true,
     "finnhub_available": true,
     "finnhub_missing": false,
@@ -991,57 +986,57 @@
           "edge_status_changed": false,
           "edge_status_with_fred": "MODERATE_EDGE",
           "edge_status_without_fred": "MODERATE_EDGE",
-          "failed_bounce_delta": 0.0124,
-          "failed_bounce_with_fred": 0.368,
-          "failed_bounce_without_fred": 0.3556,
+          "failed_bounce_delta": 0.0125,
+          "failed_bounce_with_fred": 0.3664,
+          "failed_bounce_without_fred": 0.3539,
           "primary_scenario_changed": false,
           "primary_scenario_with_fred": "bounce_path",
           "primary_scenario_without_fred": "bounce_path",
           "risk_expansion_delta": 0.0439,
-          "risk_expansion_with_fred": 0.2725,
-          "risk_expansion_without_fred": 0.2286
+          "risk_expansion_with_fred": 0.2654,
+          "risk_expansion_without_fred": 0.2215
         },
         "IWM": {
           "edge_status_changed": false,
           "edge_status_with_fred": "WEAK_EDGE",
           "edge_status_without_fred": "WEAK_EDGE",
-          "failed_bounce_delta": 0.0147,
-          "failed_bounce_with_fred": 0.5626,
-          "failed_bounce_without_fred": 0.5479,
+          "failed_bounce_delta": 0.0146,
+          "failed_bounce_with_fred": 0.5614,
+          "failed_bounce_without_fred": 0.5468,
           "primary_scenario_changed": false,
           "primary_scenario_with_fred": "bearish_path",
           "primary_scenario_without_fred": "bearish_path",
-          "risk_expansion_delta": 0.0438,
-          "risk_expansion_with_fred": 0.3419,
-          "risk_expansion_without_fred": 0.2981
+          "risk_expansion_delta": 0.0439,
+          "risk_expansion_with_fred": 0.3354,
+          "risk_expansion_without_fred": 0.2915
         },
         "QQQ": {
           "edge_status_changed": false,
           "edge_status_with_fred": "MODERATE_EDGE",
           "edge_status_without_fred": "MODERATE_EDGE",
           "failed_bounce_delta": 0.0124,
-          "failed_bounce_with_fred": 0.4754,
-          "failed_bounce_without_fred": 0.463,
+          "failed_bounce_with_fred": 0.4741,
+          "failed_bounce_without_fred": 0.4617,
           "primary_scenario_changed": false,
           "primary_scenario_with_fred": "bounce_path",
           "primary_scenario_without_fred": "bounce_path",
           "risk_expansion_delta": 0.0439,
-          "risk_expansion_with_fred": 0.3801,
-          "risk_expansion_without_fred": 0.3362
+          "risk_expansion_with_fred": 0.3734,
+          "risk_expansion_without_fred": 0.3295
         },
         "SPY": {
           "edge_status_changed": false,
           "edge_status_with_fred": "MODERATE_EDGE",
           "edge_status_without_fred": "MODERATE_EDGE",
           "failed_bounce_delta": 0.0124,
-          "failed_bounce_with_fred": 0.3569,
-          "failed_bounce_without_fred": 0.3445,
+          "failed_bounce_with_fred": 0.3541,
+          "failed_bounce_without_fred": 0.3417,
           "primary_scenario_changed": false,
           "primary_scenario_with_fred": "bounce_path",
           "primary_scenario_without_fred": "bounce_path",
           "risk_expansion_delta": 0.0439,
-          "risk_expansion_with_fred": 0.273,
-          "risk_expansion_without_fred": 0.2291
+          "risk_expansion_with_fred": 0.2647,
+          "risk_expansion_without_fred": 0.2208
         }
       },
       "target_85_met_with_fred": true
@@ -1053,20 +1048,20 @@
     "fred_rate_limited": false,
     "fred_required": true,
     "fred_successful_series": [
-      "DGS3MO",
+      "HY_OAS",
       "IG_OAS",
-      "DGS10",
+      "DGS3MO",
       "DGS2",
       "BAA_SPREAD",
-      "HY_OAS",
+      "DGS10",
       "RECESSION",
       "FINANCIAL_STRESS",
       "DFII10"
     ],
-    "freshness_warning_message": "当前仍处于美股盘中或收盘确认前，尚未形成完整收盘数据。 当前盘中快照日期为 2026-12-24，最近完整收盘交易日为 2026-12-23；正式 baseline_v1 预测记录应等美东 16:30 后重新生成。",
+    "freshness_warning_message": "核心行情已更新至最新应有交易日 2026-12-24。 部分辅助数据源使用缓存或存在 stale 标记，但核心 SPY/QQQ/IWM/DIA 行情已到最新应有交易日。",
     "gamma_available": false,
     "gamma_exposure_available": false,
-    "latest_confirmed_market_date": "2026-12-23",
+    "latest_confirmed_market_date": "2026-12-24",
     "latest_date": "2026-12-24",
     "latest_market_date": "2026-12-24",
     "missing_data": true,
@@ -1093,11 +1088,11 @@
     ],
     "news_event": {
       "available": true,
-      "event_detection_confidence": 70,
+      "event_detection_confidence": 69,
       "event_risk_level": "high",
       "headline_count": 40,
-      "last_update": "2026-12-24T18:47:06.053416+00:00",
-      "major_event_count": 10,
+      "last_update": "2026-12-25T00:28:44.294387+00:00",
+      "major_event_count": 8,
       "missing_reason": null,
       "news_direction": "risk_off",
       "news_event_partial": false,
@@ -1108,7 +1103,7 @@
     },
     "news_event_available": true,
     "news_event_event_risk_level": "high",
-    "news_event_major_count": 10,
+    "news_event_major_count": 8,
     "news_event_missing_reason": null,
     "news_event_narrative": "geopolitics_escalation_risk_off",
     "news_event_partial": false,
@@ -1123,7 +1118,7 @@
     "options_source": "market_data_cache/yahoo/stooq",
     "options_stale": false,
     "options_structure_status": "available",
-    "overall_flow_confirmation_score": 74.53,
+    "overall_flow_confirmation_score": 74.55,
     "overall_flow_conflict_score": 23.75,
     "put_call_available": false,
     "quality_note": "V4 score rewards real FRED/Finnhub/market data, gives partial credit to explicitly labeled proxies, and keeps missing options/flow/breadth details visible.",
@@ -1234,9 +1229,9 @@
         "data_completeness": 0.85,
         "flow_conflict": 0.2375,
         "flow_quality": 1.0,
-        "internal_resonance": 0.7071999999999999,
+        "internal_resonance": 0.7071,
         "options_quality": 0.92,
-        "predictor_consistency": 0.5490999999999999,
+        "predictor_consistency": 0.5412000000000001,
         "prior_confidence": 0.7,
         "signal_confirmation": 0.7
       },
@@ -1254,9 +1249,9 @@
         "data_completeness": 0.85,
         "flow_conflict": 0.2375,
         "flow_quality": 1.0,
-        "internal_resonance": 0.3045,
+        "internal_resonance": 0.3044,
         "options_quality": 0.92,
-        "predictor_consistency": 0.6922,
+        "predictor_consistency": 0.6935,
         "prior_confidence": 0.63,
         "signal_confirmation": 0.47
       },
@@ -1276,9 +1271,9 @@
         "data_completeness": 0.85,
         "flow_conflict": 0.2375,
         "flow_quality": 1.0,
-        "internal_resonance": 0.10620000000000002,
+        "internal_resonance": 0.1061,
         "options_quality": 0.92,
-        "predictor_consistency": 0.893,
+        "predictor_consistency": 0.8862,
         "prior_confidence": 0.76,
         "signal_confirmation": 0.7
       },
@@ -1299,7 +1294,7 @@
         "flow_quality": 1.0,
         "internal_resonance": 0.6893,
         "options_quality": 0.92,
-        "predictor_consistency": 0.5431,
+        "predictor_consistency": 0.534,
         "prior_confidence": 0.7,
         "signal_confirmation": 0.7
       },
@@ -1324,7 +1319,7 @@
       "status": "failed"
     },
     "event_risk_level": "high",
-    "major_event_count": 10,
+    "major_event_count": 8,
     "market_narrative": {
       "affected_scenarios": [
         "bearish_path"
@@ -1344,8 +1339,20 @@
           "event_type": "geopolitical_risk_easing",
           "expected_market_direction": "risk_on",
           "headline": "Stocks get Christmas boost from US-China trade truce, dollar firm - Reuters",
-          "importance_score": 99,
+          "importance_score": 98,
           "published_at": "2026-12-24T15:31:26+00:00",
+          "source": "Reuters"
+        },
+        {
+          "confidence": "medium",
+          "detected_event_conditions": [
+            "geopolitical_risk_easing"
+          ],
+          "event_type": "geopolitical_risk_easing",
+          "expected_market_direction": "risk_on",
+          "headline": "Ukraine ready to extend ceasefire past holidays, Zelenskiy tells Axios - Reuters",
+          "importance_score": 94,
+          "published_at": "2026-12-23T23:48:04+00:00",
           "source": "Reuters"
         }
       ],
@@ -1416,18 +1423,6 @@
           "importance_score": 100,
           "published_at": "2026-12-23T18:49:10+00:00",
           "source": "Reuters"
-        },
-        {
-          "confidence": "medium",
-          "detected_event_conditions": [
-            "geopolitical_risk_escalation"
-          ],
-          "event_type": "geopolitical_risk_escalation",
-          "expected_market_direction": "risk_off",
-          "headline": "We're scooping up more of this consumer staples stock",
-          "importance_score": 100,
-          "published_at": "2026-12-23T17:40:38+00:00",
-          "source": "CNBC"
         }
       ]
     },
@@ -1437,14 +1432,14 @@
       "direction": "supports_risk_expansion",
       "event_risk_level": "high",
       "macro_event_risk_flag": false,
-      "major_event_count": 10,
+      "major_event_count": 8,
       "not_a_trading_signal": true,
       "price_reaction_confirmed": false,
       "symbols": {
         "DIA": {
-          "after_primary_probability": 0.3715,
+          "after_primary_probability": 0.3722,
           "after_primary_scenario": "bounce_path",
-          "before_primary_probability": 0.3979,
+          "before_primary_probability": 0.3987,
           "before_primary_scenario": "bounce_path",
           "confirmation_delta": -5.0,
           "impact": "potential_conflict_unconfirmed",
@@ -1468,15 +1463,15 @@
             "risk_expansion_predictor": 0.025,
             "trend_reversal_predictor": 0.0
           },
-          "primary_probability_delta": -0.0264,
+          "primary_probability_delta": -0.0265,
           "primary_scenario_changed": false,
           "reason": "risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay",
           "validation_type": "daily"
         },
         "IWM": {
-          "after_primary_probability": 0.3382,
+          "after_primary_probability": 0.3369,
           "after_primary_scenario": "bearish_path",
-          "before_primary_probability": 0.3115,
+          "before_primary_probability": 0.3102,
           "before_primary_scenario": "bearish_path",
           "confirmation_delta": -5.0,
           "impact": "text_support_unconfirmed",
@@ -1506,9 +1501,9 @@
           "validation_type": "daily"
         },
         "QQQ": {
-          "after_primary_probability": 0.301,
+          "after_primary_probability": 0.2997,
           "after_primary_scenario": "bearish_path",
-          "before_primary_probability": 0.2978,
+          "before_primary_probability": 0.2983,
           "before_primary_scenario": "bounce_path",
           "confirmation_delta": -5.0,
           "impact": "potential_conflict_unconfirmed",
@@ -1532,15 +1527,15 @@
             "risk_expansion_predictor": 0.025,
             "trend_reversal_predictor": 0.0
           },
-          "primary_probability_delta": 0.0032,
+          "primary_probability_delta": 0.0014,
           "primary_scenario_changed": true,
           "reason": "risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay",
           "validation_type": "daily"
         },
         "SPY": {
-          "after_primary_probability": 0.3749,
+          "after_primary_probability": 0.376,
           "after_primary_scenario": "bounce_path",
-          "before_primary_probability": 0.4015,
+          "before_primary_probability": 0.4026,
           "before_primary_scenario": "bounce_path",
           "confirmation_delta": -5.0,
           "impact": "potential_conflict_unconfirmed",
@@ -1590,7 +1585,7 @@
           "HYG/LQD 走弱",
           "美元走强"
         ],
-        "hyg_lqd_1d_relative_return": 0.002,
+        "hyg_lqd_1d_relative_return": 0.0021,
         "oil_proxy_1d_return": -0.0075,
         "oil_proxy_symbols_used": [
           "USO",
@@ -1626,7 +1621,7 @@
         "alert_status_by_type": {
           "Bottoming Setup Alert": {
             "alert_level": "WARNING",
-            "alert_score": 61,
+            "alert_score": 62,
             "confidence": "medium"
           },
           "Bounce Setup Alert": {
@@ -1646,7 +1641,7 @@
           },
           "Trend Repair Alert": {
             "alert_level": "HIGH_CONVICTION",
-            "alert_score": 80,
+            "alert_score": 81,
             "confidence": "high"
           }
         },
@@ -1769,7 +1764,7 @@
           },
           "Trend Repair Alert": {
             "alert_level": "WARNING",
-            "alert_score": 64,
+            "alert_score": 65,
             "confidence": "medium"
           }
         },
@@ -1887,7 +1882,7 @@
           },
           "Risk Expansion Alert": {
             "alert_level": "NO_ALERT",
-            "alert_score": 33,
+            "alert_score": 32,
             "confidence": "low"
           },
           "Trend Repair Alert": {
@@ -1995,7 +1990,7 @@
         "alert_status_by_type": {
           "Bottoming Setup Alert": {
             "alert_level": "WARNING",
-            "alert_score": 61,
+            "alert_score": 62,
             "confidence": "medium"
           },
           "Bounce Setup Alert": {
@@ -2734,15 +2729,15 @@
       ]
     }
   },
-  "status_note": "当前仍处于美股盘中或收盘确认前，尚未形成完整收盘数据。 当前盘中快照日期为 2026-12-24，最近完整收盘交易日为 2026-12-23；正式 baseline_v1 预测记录应等美东 16:30 后重新生成。",
+  "status_note": "Alpha v1 is still a research candidate and only a bounce scenario input. The dashboard is for probability-path forecasting, not execution recommendations.",
   "strongest_symbol": "SPY",
   "symbols": {
     "DIA": {
-      "analog_path_weight": 0.2125,
+      "analog_path_weight": 0.2131,
       "as_of": "2026-12-24",
-      "base_path_weight": 0.1826,
-      "bearish_path_weight": 0.2334,
-      "bounce_path_weight": 0.3715,
+      "base_path_weight": 0.1829,
+      "bearish_path_weight": 0.2318,
+      "bounce_path_weight": 0.3722,
       "bounce_probability": 0.57070947,
       "confluence": {
         "conflicting_evidence": [
@@ -2802,9 +2797,9 @@
         ],
         "not_trading_advice": "This is forecast confirmation only, not a buy/sell/entry/exit or position-sizing recommendation.",
         "primary_label": "反抽情景",
-        "primary_probability": 0.3715,
+        "primary_probability": 0.3722,
         "primary_scenario": "bounce_path",
-        "probability_gap": 0.1381,
+        "probability_gap": 0.1404,
         "related_price_levels": {
           "primary_confirmation_level": {
             "confidence": "medium_high",
@@ -2839,7 +2834,7 @@
             "source_type": "price_structure"
           }
         },
-        "secondary_probability": 0.2334,
+        "secondary_probability": 0.2318,
         "secondary_scenario": "bearish_path",
         "strong_conclusion_allowed": false,
         "supporting_evidence": [
@@ -2858,7 +2853,7 @@
           {
             "detail": "Credit stress is contained or improving.",
             "name": "信用稳定",
-            "score": 97,
+            "score": 98,
             "source": "credit"
           },
           {
@@ -2880,9 +2875,9 @@
             "source": "price"
           },
           {
-            "detail": "primary-secondary gap 13.8%",
+            "detail": "primary-secondary gap 14.0%",
             "name": "主次路径差距可观察",
-            "score": 13.81,
+            "score": 14.04,
             "source": "scenario_gap"
           },
           {
@@ -2936,7 +2931,7 @@
           "credit_deterioration_score": 0.0,
           "hy_oas": "not_available",
           "hyg_drawdown_60d": -0.01585046071810503,
-          "hyg_lqd_relative_strength_20d": 0.00992970959733297,
+          "hyg_lqd_relative_strength_20d": 0.010025616550470073,
           "ig_oas": "not_available"
         },
         "flow": {
@@ -3008,9 +3003,9 @@
             "confirmation_score": 94.93,
             "conflict_score": 48.15,
             "constituent_participation_score": 57.64,
-            "equal_weight_score": 29.34,
-            "equal_weight_vs_cap_weight_20d": -0.022958,
-            "participation_score": 59.29,
+            "equal_weight_score": 29.25,
+            "equal_weight_vs_cap_weight_20d": -0.023051,
+            "participation_score": 59.27,
             "quality_score": 100.0,
             "sector_participation_above_20d": 0.8,
             "sector_participation_score": 88.0,
@@ -3022,13 +3017,13 @@
           "internal_resonance_quality_score": 1.0,
           "internal_resonance_quality_score_raw": 100.0,
           "internal_resonance_reason": "DIA 内部信号分歧：成分股/行业有部分支持，但等权、小盘或新高新低没有完全确认。",
-          "internal_resonance_score_raw": 70.72,
+          "internal_resonance_score_raw": 70.71,
           "internal_resonance_state": "mixed",
           "is_proxy": false,
           "is_true_breadth": true,
           "iwm_spy_relative_strength_20d": null,
           "latest_date": "2026-12-23",
-          "market_internal_resonance_score": 0.7071999999999999,
+          "market_internal_resonance_score": 0.7071,
           "new_highs_20d": 4,
           "new_highs_52w": 2,
           "new_lows_20d": 1,
@@ -3053,48 +3048,48 @@
           "up_volume_down_volume_ratio": 41.0121
         },
         "credit": {
-          "baa_spread_20d_change": -0.010000000000000009,
+          "baa_spread_20d_change": -0.030000000000000027,
           "baa_spread_proxy": 1.58,
           "credit_deterioration_score": 0.16500092143621004,
-          "credit_stabilization_score": 0.974788207355789,
+          "credit_stabilization_score": 0.9750759282152003,
           "credit_stress_score": 0.16500092143621004,
           "financial_stress_20d_change": 0.26659999999999995,
           "financial_stress_proxy": -0.2358,
           "hy_oas": 3.55,
           "hy_oas_20d_change": -0.2200000000000002,
           "hyg_drawdown_60d": -0.01585046071810503,
-          "hyg_lqd_relative_strength_20d": 0.00992970959733297,
+          "hyg_lqd_relative_strength_20d": 0.010025616550470073,
           "ig_oas": 0.96,
           "ig_oas_20d_change": -0.030000000000000027
         },
         "daily_market_brief": {
-          "brief": "Finnhub quote 504.57; news risk 30%; no major macro event flag; rates pressure 8%.",
+          "brief": "Finnhub quote 504.53; news risk 20%; no major macro event flag; rates pressure 8%.",
           "finnhub_quote_available": true,
           "macro_event_risk_flag": false,
-          "news_risk_score": 0.3,
+          "news_risk_score": 0.2,
           "rates_pressure_score": 0.07812076646619458,
           "symbol": "DIA"
         },
         "finnhub": {
           "candle_status": "failed",
           "news_sentiment_status": "failed",
-          "quote_change_percent": 0.8797,
+          "quote_change_percent": 0.8717,
           "quote_previous_close": 500.17,
-          "quote_price": 504.57,
+          "quote_price": 504.53,
           "quote_source": "finnhub",
           "quote_status": "available",
           "sentiment_score": null
         },
         "flow_positioning_proxy": {
-          "credit_risk_appetite_20d": 0.00993,
-          "crowding_proxy_score": 0.2097,
-          "crowding_proxy_score_raw": 20.97,
+          "credit_risk_appetite_20d": 0.010026,
+          "crowding_proxy_score": 0.1962,
+          "crowding_proxy_score_raw": 19.62,
           "data_note": "Proxy only: ETF volume, factor rotation, sector rotation, HYG/LQD, TLT and UUP. No true fund-flow or positioning feed.",
           "defensive_vs_cyclical_20d": -0.031822,
-          "equal_weight_vs_cap_weight_20d": -0.022958,
-          "etf_relative_volume_20d": 0.4451,
-          "flow_confirmation_score": 0.7453,
-          "flow_confirmation_score_raw": 74.53,
+          "equal_weight_vs_cap_weight_20d": -0.023051,
+          "etf_relative_volume_20d": 0.4818,
+          "flow_confirmation_score": 0.7454999999999999,
+          "flow_confirmation_score_raw": 74.55,
           "flow_conflict_score": 0.2375,
           "flow_conflict_score_raw": 23.75,
           "flow_quality_score": 1.0,
@@ -3112,7 +3107,7 @@
           "status": "proxy",
           "true_flow_available": false,
           "volume_confirmation_score": 0.4,
-          "volume_zscore_20d": -1.3979
+          "volume_zscore_20d": -1.3079
         },
         "macro_event_calendar": {
           "cpi_date": "2027-01-12",
@@ -3130,7 +3125,7 @@
         },
         "market_structure": {
           "defensive_vs_cyclical_20d": -0.03182160488661975,
-          "equal_weight_vs_cap_weight_20d": -0.0229580393458495,
+          "equal_weight_vs_cap_weight_20d": -0.023050692600521394,
           "growth_vs_large_cap_20d": 0.04116777498214619,
           "sector_participation_20d": 0.8181818181818182,
           "small_cap_vs_large_cap_20d": -0.03580635655289666
@@ -3138,13 +3133,13 @@
         "news": {
           "market_news_status": "available",
           "news_item_count": 40,
-          "news_risk_score": 0.3,
+          "news_risk_score": 0.2,
           "top_headlines": [
-            "House Democrats hire new top lawyer to take on Trump's 'abuse of power' - Reuters",
-            "Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback",
-            "Oil slips as Trump eases Iran fears, but set for big annual gain - Reuters",
-            "Stocks get Christmas boost from US-China trade truce, dollar firm - Reuters",
-            "Our top 10 things to watch in the stock market Thursday"
+            "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
+            "EXCLUSIVE: Turkey to begin transfer of Russian S-400s to Indonesia in coming hours, sources say - Reuters",
+            "Oil steady as Iran fears ease; crude set for 40% annual gain - Reuters",
+            "Libyan authorities reopen Tripoli International Airport after 12 years of closure - Reuters",
+            "US Senators press EPA to reallocate biofuel volumes lost to refinery waivers - Reuters"
           ]
         },
         "price": {
@@ -3154,7 +3149,7 @@
           "return_20d": 0.006503500782162552,
           "return_60d": -0.007904806037097756,
           "rsi_14": 47.627252553128535,
-          "volume_zscore_20d": -1.3978661401754944
+          "volume_zscore_20d": -1.3079100703760806
         },
         "rates_liquidity": {
           "liquidity_stress_proxy": 0.12018579456337627,
@@ -3174,12 +3169,12 @@
           "yield_curve_inversion_stress": 0.0
         },
         "volatility_options": {
-          "failed_bounce_options_risk": 0.1787,
+          "failed_bounce_options_risk": 0.1718,
           "gamma_available": false,
           "gamma_status": "missing",
           "implied_vol_term_structure_proxy": -0.20791018599657396,
           "implied_vs_realized_proxy": -0.034034992732353886,
-          "option_stress_score": 0.1013,
+          "option_stress_score": 0.0956,
           "options_available": true,
           "options_conflicts_bounce": false,
           "options_data_note": "VIX term proxies if available; put/call and gamma are not connected.",
@@ -3197,9 +3192,9 @@
           "put_call_ratio": "missing",
           "put_call_status": "missing",
           "realized_volatility_20d": 0.18223498968059607,
-          "skew": 154.8000030517578,
+          "skew": 152.3699951171875,
           "skew_available": true,
-          "tail_risk_score": 0.365,
+          "tail_risk_score": 0.346,
           "term_structure_state": "contango",
           "vix3m": 18.709999084472656,
           "vix3m_minus_vix": 3.8899993896484375,
@@ -3299,9 +3294,9 @@
           "confirmation_score": 94.93,
           "conflict_score": 48.15,
           "constituent_participation_score": 57.64,
-          "equal_weight_score": 29.34,
-          "equal_weight_vs_cap_weight_20d": -0.022958,
-          "participation_score": 59.29,
+          "equal_weight_score": 29.25,
+          "equal_weight_vs_cap_weight_20d": -0.023051,
+          "participation_score": 59.27,
           "quality_score": 100.0,
           "sector_participation_above_20d": 0.8,
           "sector_participation_score": 88.0,
@@ -3313,7 +3308,7 @@
         "reason": "DIA 内部信号分歧：成分股/行业有部分支持，但等权、小盘或新高新低没有完全确认。",
         "resonance_label": "部分共振",
         "resonance_quality_score": 100.0,
-        "resonance_score": 70.72,
+        "resonance_score": 70.71,
         "resonance_state": "mixed",
         "supports_bounce_or_repair": true,
         "supports_downside_or_failed_bounce": true,
@@ -3396,7 +3391,7 @@
               {
                 "detail": "信用压力未继续恶化",
                 "name": "信用压力未继续恶化",
-                "score": 97,
+                "score": 98,
                 "source": "credit"
               },
               {
@@ -3425,7 +3420,7 @@
               "DIA"
             ],
             "alert_level": "HIGH_CONVICTION",
-            "alert_score": 80,
+            "alert_score": 81,
             "alert_type": "Trend Repair Alert",
             "confidence": "high",
             "conflicting_evidence": [],
@@ -3499,7 +3494,7 @@
               {
                 "detail": "信用稳定支持修复",
                 "name": "信用稳定支持修复",
-                "score": 97,
+                "score": 98,
                 "source": "credit"
               },
               {
@@ -3511,7 +3506,7 @@
               {
                 "detail": "主次路径差距扩大",
                 "name": "主次路径差距扩大",
-                "score": 41,
+                "score": 42,
                 "source": "scenario_ranking"
               }
             ],
@@ -3522,7 +3517,7 @@
               "DIA"
             ],
             "alert_level": "WARNING",
-            "alert_score": 61,
+            "alert_score": 62,
             "alert_type": "Bottoming Setup Alert",
             "confidence": "medium",
             "conflicting_evidence": [
@@ -3597,7 +3592,7 @@
               {
                 "detail": "信用压力停止恶化",
                 "name": "信用压力停止恶化",
-                "score": 97,
+                "score": 98,
                 "source": "credit"
               },
               {
@@ -3719,7 +3714,7 @@
               {
                 "detail": "信用仍稳定",
                 "name": "信用仍稳定",
-                "score": 97,
+                "score": 98,
                 "source": "credit"
               },
               {
@@ -3879,7 +3874,7 @@
             {
               "detail": "信用压力未继续恶化",
               "name": "信用压力未继续恶化",
-              "score": 97,
+              "score": 98,
               "source": "credit"
             },
             {
@@ -4069,9 +4064,9 @@
           "data_completeness": 0.85,
           "flow_conflict": 0.2375,
           "flow_quality": 1.0,
-          "internal_resonance": 0.7071999999999999,
+          "internal_resonance": 0.7071,
           "options_quality": 0.92,
-          "predictor_consistency": 0.5490999999999999,
+          "predictor_consistency": 0.5412000000000001,
           "prior_confidence": 0.7,
           "signal_confirmation": 0.7
         },
@@ -4113,16 +4108,16 @@
               "NQ=F"
             ],
             "confidence": "high",
-            "confidence_score": 80,
+            "confidence_score": 76,
             "detected_event_conditions": [
               "geopolitical_risk_easing"
             ],
             "event_type": "geopolitical_risk_easing",
             "expected_horizon": "1d-5d",
             "expected_market_direction": "risk_on",
-            "freshness_score": 92,
+            "freshness_score": 79,
             "headline": "Stocks get Christmas boost from US-China trade truce, dollar firm - Reuters",
-            "importance_score": 99,
+            "importance_score": 98,
             "narrative": "geopolitics_easing_risk_on",
             "provider": "finnhub",
             "published_at": "2026-12-24T15:31:26+00:00",
@@ -4140,14 +4135,14 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 93,
+            "confidence_score": 89,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 72,
+            "freshness_score": 59,
             "headline": "Saudi-led coalition intercepts Houthi missile as group claims attacks on kingdom - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -4167,14 +4162,14 @@
               "TLT"
             ],
             "confidence": "medium",
-            "confidence_score": 69,
+            "confidence_score": 65,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 48,
+            "freshness_score": 34,
             "headline": "Iranian consul says Iraq drone attack victims targeted for their nationality - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -4194,14 +4189,14 @@
               "TLT"
             ],
             "confidence": "medium",
-            "confidence_score": 68,
+            "confidence_score": 65,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 46,
+            "freshness_score": 32,
             "headline": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -4221,14 +4216,14 @@
               "TLT"
             ],
             "confidence": "medium",
-            "confidence_score": 68,
+            "confidence_score": 64,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 45,
+            "freshness_score": 31,
             "headline": "US-Iran war triggers profound shift in energy markets, IEA chief tells FT - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -4248,14 +4243,14 @@
               "TLT"
             ],
             "confidence": "medium",
-            "confidence_score": 67,
+            "confidence_score": 64,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 42,
+            "freshness_score": 29,
             "headline": "Three oil tankers attacked off Iraq's Basra port - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -4283,8 +4278,20 @@
               "event_type": "geopolitical_risk_easing",
               "expected_market_direction": "risk_on",
               "headline": "Stocks get Christmas boost from US-China trade truce, dollar firm - Reuters",
-              "importance_score": 99,
+              "importance_score": 98,
               "published_at": "2026-12-24T15:31:26+00:00",
+              "source": "Reuters"
+            },
+            {
+              "confidence": "medium",
+              "detected_event_conditions": [
+                "geopolitical_risk_easing"
+              ],
+              "event_type": "geopolitical_risk_easing",
+              "expected_market_direction": "risk_on",
+              "headline": "Ukraine ready to extend ceasefire past holidays, Zelenskiy tells Axios - Reuters",
+              "importance_score": 94,
+              "published_at": "2026-12-23T23:48:04+00:00",
               "source": "Reuters"
             }
           ],
@@ -4355,26 +4362,14 @@
               "importance_score": 100,
               "published_at": "2026-12-23T18:49:10+00:00",
               "source": "Reuters"
-            },
-            {
-              "confidence": "medium",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "We're scooping up more of this consumer staples stock",
-              "importance_score": 100,
-              "published_at": "2026-12-23T17:40:38+00:00",
-              "source": "CNBC"
             }
           ]
         },
         "news_direction": "risk_off",
         "prediction_logic_effect": {
-          "after_primary_probability": 0.3715,
+          "after_primary_probability": 0.3722,
           "after_primary_scenario": "bounce_path",
-          "before_primary_probability": 0.3979,
+          "before_primary_probability": 0.3987,
           "before_primary_scenario": "bounce_path",
           "confirmation_delta": -5.0,
           "impact": "potential_conflict_unconfirmed",
@@ -4398,7 +4393,7 @@
             "risk_expansion_predictor": 0.025,
             "trend_reversal_predictor": 0.0
           },
-          "primary_probability_delta": -0.0264,
+          "primary_probability_delta": -0.0265,
           "primary_scenario_changed": false,
           "reason": "risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay",
           "validation_type": "daily"
@@ -4420,7 +4415,7 @@
               "HYG/LQD 走弱",
               "美元走强"
             ],
-            "hyg_lqd_1d_relative_return": 0.002,
+            "hyg_lqd_1d_relative_return": 0.0021,
             "oil_proxy_1d_return": -0.0075,
             "oil_proxy_symbols_used": [
               "USO",
@@ -4455,10 +4450,10 @@
         "validation_type": "daily"
       },
       "path_weight_model": {
-        "analog_path_weight": 0.2125,
-        "base_path_weight": 0.1826,
-        "bearish_path_weight": 0.2334,
-        "bounce_path_weight": 0.3715,
+        "analog_path_weight": 0.2131,
+        "base_path_weight": 0.1829,
+        "bearish_path_weight": 0.2318,
+        "bounce_path_weight": 0.3722,
         "low_confidence_simulation": false,
         "news_event_overlay_applied": true,
         "news_event_overlay_note": "risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay",
@@ -4469,30 +4464,30 @@
           "breadth_conflict": 0.4815,
           "breadth_quality": 1.0,
           "breadth_support": 0.9493,
-          "credit_stability": 0.9748,
-          "crowding_proxy": 0.2097,
+          "credit_stability": 0.9751,
+          "crowding_proxy": 0.1962,
           "data_completeness": 0.84,
-          "failed_bounce_options_risk": 0.1787,
-          "failed_bounce_risk": 0.4473,
-          "flow_confirmation": 0.7453,
+          "failed_bounce_options_risk": 0.1718,
+          "failed_bounce_risk": 0.4468,
+          "flow_confirmation": 0.7455,
           "flow_conflict": 0.2375,
           "flow_quality": 1.0,
           "historical_analog_support": 0.15,
-          "internal_resonance": 0.7072,
+          "internal_resonance": 0.7071,
           "internal_resonance_state": "mixed",
           "macro_event_risk": 0.0,
           "news_event_direction": "supports_risk_expansion",
           "news_event_macro_risk": 0.0,
           "news_event_price_confirmed": 0.0,
-          "news_risk": 0.3,
+          "news_risk": 0.2,
           "options_quality": 0.92,
-          "options_stress": 0.1013,
+          "options_stress": 0.0956,
           "panic_release": 0.78,
           "rates_pressure": 0.0781,
-          "risk_expansion": 0.2725,
+          "risk_expansion": 0.2654,
           "signal_agreement": 0.75,
           "signal_confirmation": 0.7,
-          "tail_risk": 0.365,
+          "tail_risk": 0.346,
           "volatility_reversal": 1.0
         },
         "weight_source_notes": [
@@ -4507,7 +4502,7 @@
           "analog_best_path": 0.059044064972622934,
           "analog_hit_rate": 0.25,
           "analog_worst_path": -0.06171013690621985,
-          "bounce_probability": 0.6077592615,
+          "bounce_probability": 0.6078142615000001,
           "confidence": 0.441,
           "down_probability": 0.5356384247504633,
           "expected_direction": "偏下行/反抽失败风险",
@@ -4516,7 +4511,7 @@
             -0.06171013690621985,
             0.059044064972622934
           ],
-          "failed_bounce_risk": 0.5552833091309964,
+          "failed_bounce_risk": 0.5550083091309964,
           "historical_support": "weak",
           "market_edge_status": "MODERATE_EDGE",
           "up_probability": 0.4643615752495366
@@ -4538,8 +4533,8 @@
           "failed_bounce_risk": 0.687262909179992,
           "historical_support": "weak",
           "market_edge_status": "MODERATE_EDGE",
-          "risk_expansion_probability": 0.3026,
-          "trend_reversal_probability": 0.347,
+          "risk_expansion_probability": 0.2939,
+          "trend_reversal_probability": 0.3471,
           "up_probability": 0.4670635049016042
         },
         "3d": {
@@ -4547,7 +4542,7 @@
           "analog_best_path": 0.03241426235389211,
           "analog_hit_rate": 0.5,
           "analog_worst_path": -0.029603216317034775,
-          "bounce_probability": 0.6077592615,
+          "bounce_probability": 0.6078142615000001,
           "confidence": 0.441,
           "down_probability": 0.5288064709615221,
           "expected_direction": "偏下行/反抽失败风险",
@@ -4556,7 +4551,7 @@
             -0.029603216317034775,
             0.03241426235389211
           ],
-          "failed_bounce_risk": 0.5552833091309964,
+          "failed_bounce_risk": 0.5550083091309964,
           "historical_support": "weak",
           "market_edge_status": "MODERATE_EDGE",
           "up_probability": 0.47119352903847783
@@ -4566,7 +4561,7 @@
           "analog_best_path": 0.0329070339367743,
           "analog_hit_rate": 0.6,
           "analog_worst_path": -0.03458719060100979,
-          "bounce_probability": 0.6077592615,
+          "bounce_probability": 0.6078142615000001,
           "confidence": 0.441,
           "down_probability": 0.5287355040036483,
           "expected_direction": "偏下行/反抽失败风险",
@@ -4575,7 +4570,7 @@
             -0.03458719060100979,
             0.0329070339367743
           ],
-          "failed_bounce_risk": 0.5552833091309964,
+          "failed_bounce_risk": 0.5550083091309964,
           "historical_support": "weak",
           "market_edge_status": "MODERATE_EDGE",
           "up_probability": 0.47126449599635173
@@ -4597,25 +4592,25 @@
           "failed_bounce_risk": 0.687262909179992,
           "historical_support": "weak",
           "market_edge_status": "MODERATE_EDGE",
-          "risk_expansion_probability": 0.3026,
-          "trend_reversal_probability": 0.347,
+          "risk_expansion_probability": 0.2939,
+          "trend_reversal_probability": 0.3471,
           "up_probability": 0.45224390623363786
         }
       },
       "predictors": {
         "bounce_predictor": {
           "best_horizon": "3d-10d",
-          "bounce_probability": 0.7119,
+          "bounce_probability": 0.7127,
           "breadth_confirmation": 0.9493,
           "breadth_quality": 1.0,
           "confidence": 0.7305,
           "conflicting_evidence": [],
-          "crowding_proxy_score": 0.2097,
-          "flow_confirmation_score": 0.7453,
+          "crowding_proxy_score": 0.1962,
+          "flow_confirmation_score": 0.7455,
           "flow_conflict_score": 0.2375,
           "flow_quality_score": 1.0,
           "historical_analog_support": "weak",
-          "internal_resonance_score": 0.7072,
+          "internal_resonance_score": 0.7071,
           "internal_resonance_state": "mixed",
           "invalidation_conditions": [
             "VIX turns higher again",
@@ -4625,21 +4620,21 @@
           ],
           "key_drivers": [
             "VIX rollover: 1.00",
-            "credit stabilization: 0.97",
+            "credit stabilization: 0.98",
             "breadth confirmation: 0.95",
             "flow confirmation: 0.75"
           ],
           "main_drivers": [
             "VIX rollover: 1.00",
-            "credit stabilization: 0.97",
+            "credit stabilization: 0.98",
             "breadth confirmation: 0.95",
             "flow confirmation: 0.75",
             "news_event_overlay:-0.012"
           ],
           "options_quality": 0.92,
           "panic_release_score": 0.78,
-          "probability": 0.7119,
-          "tail_risk_score": 0.365,
+          "probability": 0.7127,
+          "tail_risk_score": 0.346,
           "term_structure_state": "contango",
           "volatility_reversal_score": 1.0
         },
@@ -4649,14 +4644,14 @@
           "breadth_quality": 1.0,
           "break_level": 477.56,
           "confidence": 0.5755,
-          "crowding_proxy_score": 0.2097,
-          "downside_continuation_probability": 0.3892,
-          "failed_bounce_options_risk": 0.1787,
-          "flow_confirmation_score": 0.7453,
+          "crowding_proxy_score": 0.1962,
+          "downside_continuation_probability": 0.3876,
+          "failed_bounce_options_risk": 0.1718,
+          "flow_confirmation_score": 0.7455,
           "flow_conflict_score": 0.2375,
           "flow_quality_score": 1.0,
           "historical_analog_support": "weak",
-          "internal_resonance_score": 0.7072,
+          "internal_resonance_score": 0.7071,
           "internal_resonance_state": "mixed",
           "invalidation_conditions": [
             "VIX falls and stays lower",
@@ -4672,7 +4667,7 @@
             "news_event_overlay:+0.021"
           ],
           "options_quality": 0.92,
-          "probability": 0.3892,
+          "probability": 0.3876,
           "risk_triggers": [
             "VIX rising",
             "HYG/LQD weakens",
@@ -4680,22 +4675,22 @@
             "DIA breaks recent low",
             "macro event surprise"
           ],
-          "tail_risk_score": 0.365,
+          "tail_risk_score": 0.346,
           "term_structure_state": "contango"
         },
         "risk_expansion_predictor": {
           "best_horizon": "20d-60d",
           "breadth_quality": 1.0,
           "breadth_risk": 0.4815,
-          "confidence": 0.5939,
+          "confidence": 0.5909,
           "credit_risk": 0.165,
-          "crowding_proxy_score": 0.2097,
-          "failed_bounce_options_risk": 0.1787,
-          "flow_confirmation_score": 0.7453,
+          "crowding_proxy_score": 0.1962,
+          "failed_bounce_options_risk": 0.1718,
+          "flow_confirmation_score": 0.7455,
           "flow_conflict_score": 0.2375,
           "flow_quality_score": 1.0,
           "historical_analog_support": "high",
-          "internal_resonance_score": 0.7072,
+          "internal_resonance_score": 0.7071,
           "internal_resonance_state": "mixed",
           "invalidation_conditions": [
             "credit proxy stabilizes",
@@ -4708,16 +4703,16 @@
           "main_drivers": [
             "breadth deterioration: 0.63",
             "risk-off rotation: 0.41",
-            "news risk: 0.30",
             "flow conflict: 0.24",
+            "news risk: 0.20",
             "news_event_overlay:+0.025"
           ],
           "options_quality": 0.92,
-          "probability": 0.2975,
-          "risk_expansion_probability": 0.2975,
-          "tail_risk_score": 0.365,
+          "probability": 0.2904,
+          "risk_expansion_probability": 0.2904,
+          "tail_risk_score": 0.346,
           "term_structure_state": "contango",
-          "volatility_risk": 0.1013
+          "volatility_risk": 0.0956
         },
         "trend_reversal_predictor": {
           "best_horizon": "20d-60d",
@@ -4730,12 +4725,12 @@
             "credit proxy stays stable",
             "price holds above recent low"
           ],
-          "crowding_proxy_score": 0.2097,
-          "flow_confirmation_score": 0.7453,
+          "crowding_proxy_score": 0.1962,
+          "flow_confirmation_score": 0.7455,
           "flow_conflict_score": 0.2375,
           "flow_quality_score": 1.0,
           "historical_analog_support": "weak",
-          "internal_resonance_score": 0.7072,
+          "internal_resonance_score": 0.7071,
           "internal_resonance_state": "mixed",
           "invalidation_conditions": [
             "20d/60d analogs turn weak",
@@ -4744,7 +4739,7 @@
             "recovery fails near moving-average resistance"
           ],
           "main_drivers": [
-            "credit stabilization: 0.97",
+            "credit stabilization: 0.98",
             "breadth confirmation: 0.95",
             "flow confirmation: 0.75",
             "medium-term analog support: 0.00"
@@ -4760,17 +4755,17 @@
       "predictors_v4": {
         "bounce_predictor": {
           "best_horizon": "3d-10d",
-          "bounce_probability": 0.7119,
+          "bounce_probability": 0.7127,
           "breadth_confirmation": 0.9493,
           "breadth_quality": 1.0,
           "confidence": 0.7305,
           "conflicting_evidence": [],
-          "crowding_proxy_score": 0.2097,
-          "flow_confirmation_score": 0.7453,
+          "crowding_proxy_score": 0.1962,
+          "flow_confirmation_score": 0.7455,
           "flow_conflict_score": 0.2375,
           "flow_quality_score": 1.0,
           "historical_analog_support": "weak",
-          "internal_resonance_score": 0.7072,
+          "internal_resonance_score": 0.7071,
           "internal_resonance_state": "mixed",
           "invalidation_conditions": [
             "VIX turns higher again",
@@ -4780,21 +4775,21 @@
           ],
           "key_drivers": [
             "VIX rollover: 1.00",
-            "credit stabilization: 0.97",
+            "credit stabilization: 0.98",
             "breadth confirmation: 0.95",
             "flow confirmation: 0.75"
           ],
           "main_drivers": [
             "VIX rollover: 1.00",
-            "credit stabilization: 0.97",
+            "credit stabilization: 0.98",
             "breadth confirmation: 0.95",
             "flow confirmation: 0.75",
             "news_event_overlay:-0.012"
           ],
           "options_quality": 0.92,
           "panic_release_score": 0.78,
-          "probability": 0.7119,
-          "tail_risk_score": 0.365,
+          "probability": 0.7127,
+          "tail_risk_score": 0.346,
           "term_structure_state": "contango",
           "volatility_reversal_score": 1.0
         },
@@ -4804,14 +4799,14 @@
           "breadth_quality": 1.0,
           "break_level": 477.56,
           "confidence": 0.5755,
-          "crowding_proxy_score": 0.2097,
-          "downside_continuation_probability": 0.3892,
-          "failed_bounce_options_risk": 0.1787,
-          "flow_confirmation_score": 0.7453,
+          "crowding_proxy_score": 0.1962,
+          "downside_continuation_probability": 0.3876,
+          "failed_bounce_options_risk": 0.1718,
+          "flow_confirmation_score": 0.7455,
           "flow_conflict_score": 0.2375,
           "flow_quality_score": 1.0,
           "historical_analog_support": "weak",
-          "internal_resonance_score": 0.7072,
+          "internal_resonance_score": 0.7071,
           "internal_resonance_state": "mixed",
           "invalidation_conditions": [
             "VIX falls and stays lower",
@@ -4827,7 +4822,7 @@
             "news_event_overlay:+0.021"
           ],
           "options_quality": 0.92,
-          "probability": 0.3892,
+          "probability": 0.3876,
           "risk_triggers": [
             "VIX rising",
             "HYG/LQD weakens",
@@ -4835,22 +4830,22 @@
             "DIA breaks recent low",
             "macro event surprise"
           ],
-          "tail_risk_score": 0.365,
+          "tail_risk_score": 0.346,
           "term_structure_state": "contango"
         },
         "risk_expansion_predictor": {
           "best_horizon": "20d-60d",
           "breadth_quality": 1.0,
           "breadth_risk": 0.4815,
-          "confidence": 0.5939,
+          "confidence": 0.5909,
           "credit_risk": 0.165,
-          "crowding_proxy_score": 0.2097,
-          "failed_bounce_options_risk": 0.1787,
-          "flow_confirmation_score": 0.7453,
+          "crowding_proxy_score": 0.1962,
+          "failed_bounce_options_risk": 0.1718,
+          "flow_confirmation_score": 0.7455,
           "flow_conflict_score": 0.2375,
           "flow_quality_score": 1.0,
           "historical_analog_support": "high",
-          "internal_resonance_score": 0.7072,
+          "internal_resonance_score": 0.7071,
           "internal_resonance_state": "mixed",
           "invalidation_conditions": [
             "credit proxy stabilizes",
@@ -4863,16 +4858,16 @@
           "main_drivers": [
             "breadth deterioration: 0.63",
             "risk-off rotation: 0.41",
-            "news risk: 0.30",
             "flow conflict: 0.24",
+            "news risk: 0.20",
             "news_event_overlay:+0.025"
           ],
           "options_quality": 0.92,
-          "probability": 0.2975,
-          "risk_expansion_probability": 0.2975,
-          "tail_risk_score": 0.365,
+          "probability": 0.2904,
+          "risk_expansion_probability": 0.2904,
+          "tail_risk_score": 0.346,
           "term_structure_state": "contango",
-          "volatility_risk": 0.1013
+          "volatility_risk": 0.0956
         },
         "trend_reversal_predictor": {
           "best_horizon": "20d-60d",
@@ -4885,12 +4880,12 @@
             "credit proxy stays stable",
             "price holds above recent low"
           ],
-          "crowding_proxy_score": 0.2097,
-          "flow_confirmation_score": 0.7453,
+          "crowding_proxy_score": 0.1962,
+          "flow_confirmation_score": 0.7455,
           "flow_conflict_score": 0.2375,
           "flow_quality_score": 1.0,
           "historical_analog_support": "weak",
-          "internal_resonance_score": 0.7072,
+          "internal_resonance_score": 0.7071,
           "internal_resonance_state": "mixed",
           "invalidation_conditions": [
             "20d/60d analogs turn weak",
@@ -4899,7 +4894,7 @@
             "recovery fails near moving-average resistance"
           ],
           "main_drivers": [
-            "credit stabilization: 0.97",
+            "credit stabilization: 0.98",
             "breadth confirmation: 0.95",
             "flow confirmation: 0.75",
             "medium-term analog support: 0.00"
@@ -4918,7 +4913,7 @@
             "confidence": "medium",
             "expected_horizon": "10d-20d",
             "label": "反抽情景",
-            "probability": 0.3715,
+            "probability": 0.3722,
             "reason": "Bounce Predictor 72%，多源确认 70/100，20d/60d historical support 为 weak。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay.",
             "scenario": "bounce_path"
           },
@@ -4926,7 +4921,7 @@
             "confidence": "medium",
             "expected_horizon": "3d-10d",
             "label": "失败反抽情景",
-            "probability": 0.2334,
+            "probability": 0.2318,
             "reason": "Downside/Risk predictors 为 37%/27%，若波动率、信用或价格低点恶化，反抽会失败。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay.",
             "scenario": "bearish_path"
           },
@@ -4934,7 +4929,7 @@
             "confidence": "medium",
             "expected_horizon": "20d-60d",
             "label": "历史均值情景",
-            "probability": 0.2125,
+            "probability": 0.2131,
             "reason": "历史相似样本质量 high，样本数 20，中期支持 weak。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay.",
             "scenario": "analog_average_path"
           },
@@ -4942,7 +4937,7 @@
             "confidence": "medium",
             "expected_horizon": "3d-20d",
             "label": "综合期望情景",
-            "probability": 0.1826,
+            "probability": 0.1829,
             "reason": "综合期望用于平衡反抽、失败反抽、历史均值和数据不完整带来的不确定性。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay.",
             "scenario": "expected_path"
           }
@@ -4954,12 +4949,12 @@
           "confidence": "medium",
           "expected_horizon": "10d-20d",
           "label": "反抽情景",
-          "probability": 0.3715,
+          "probability": 0.3722,
           "reason": "Bounce Predictor 72%，多源确认 70/100，20d/60d historical support 为 weak。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay.",
           "scenario": "bounce_path"
         },
         "primary_scenario": "bounce_path",
-        "primary_secondary_gap": 0.1381,
+        "primary_secondary_gap": 0.1404,
         "primary_to_secondary_switch_conditions": [
           "VIX 与新闻方向背离",
           "HYG/LQD 转弱",
@@ -4968,15 +4963,15 @@
           "油价或美元重新走强",
           "第二路径 bearish_path 获得多源确认"
         ],
-        "probability_gap": 0.1381,
+        "probability_gap": 0.1404,
         "ranking_note": "Scenario ranking includes a bounded News/Event overlay when a major event or macro calendar risk is detected. It is probabilistic, not deterministic.",
         "risk_scenario": "bearish_path",
-        "scenario_probability": 0.3715,
+        "scenario_probability": 0.3722,
         "secondary": {
           "confidence": "medium",
           "expected_horizon": "3d-10d",
           "label": "失败反抽情景",
-          "probability": 0.2334,
+          "probability": 0.2318,
           "reason": "Downside/Risk predictors 为 37%/27%，若波动率、信用或价格低点恶化，反抽会失败。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay.",
           "scenario": "bearish_path"
         },
@@ -4993,22 +4988,22 @@
           "confidence": "medium",
           "expected_horizon": "20d-60d",
           "label": "历史均值情景",
-          "probability": 0.2125,
+          "probability": 0.2131,
           "reason": "历史相似样本质量 high，样本数 20，中期支持 weak。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay.",
           "scenario": "analog_average_path"
         }
       },
       "scenario_weights": {
-        "base_scenario": 0.179,
-        "bearish_scenario": 0.2031,
-        "bounce_scenario": 0.3979,
-        "historical_analog_average": 0.2199
+        "base_scenario": 0.1793,
+        "bearish_scenario": 0.2014,
+        "bounce_scenario": 0.3987,
+        "historical_analog_average": 0.2206
       },
       "shadow_evidence_v1": {
         "alert_status_by_type": {
           "Bottoming Setup Alert": {
             "alert_level": "WARNING",
-            "alert_score": 61,
+            "alert_score": 62,
             "confidence": "medium"
           },
           "Bounce Setup Alert": {
@@ -5028,7 +5023,7 @@
           },
           "Trend Repair Alert": {
             "alert_level": "HIGH_CONVICTION",
-            "alert_score": 80,
+            "alert_score": 81,
             "confidence": "high"
           }
         },
@@ -5281,11 +5276,11 @@
       "trend_reversal_probability": 0.2721462698801149
     },
     "IWM": {
-      "analog_path_weight": 0.1994,
+      "analog_path_weight": 0.1999,
       "as_of": "2026-12-24",
-      "base_path_weight": 0.2049,
-      "bearish_path_weight": 0.3382,
-      "bounce_path_weight": 0.2575,
+      "base_path_weight": 0.2052,
+      "bearish_path_weight": 0.3369,
+      "bounce_path_weight": 0.258,
       "bounce_probability": 0.40434541,
       "confluence": {
         "conflicting_evidence": [
@@ -5338,6 +5333,12 @@
             "source": "signal_confirmation"
           },
           {
+            "detail": "路径分歧较大，不宜给强结论。",
+            "name": "主次路径差距小",
+            "score": 7.89,
+            "source": "scenario_gap"
+          },
+          {
             "detail": "20d price trend is negative.",
             "name": "price trend",
             "score": 7,
@@ -5369,9 +5370,9 @@
         ],
         "not_trading_advice": "This is forecast confirmation only, not a buy/sell/entry/exit or position-sizing recommendation.",
         "primary_label": "失败反抽情景",
-        "primary_probability": 0.3382,
+        "primary_probability": 0.3369,
         "primary_scenario": "bearish_path",
-        "probability_gap": 0.0807,
+        "probability_gap": 0.0789,
         "related_price_levels": {
           "primary_confirmation_level": {
             "confidence": "medium",
@@ -5406,7 +5407,7 @@
             "source_type": "price_structure"
           }
         },
-        "secondary_probability": 0.2575,
+        "secondary_probability": 0.258,
         "secondary_scenario": "bounce_path",
         "strong_conclusion_allowed": false,
         "supporting_evidence": [
@@ -5447,12 +5448,6 @@
             "source": "signal_confirmation"
           },
           {
-            "detail": "primary-secondary gap 8.1%",
-            "name": "主次路径差距可观察",
-            "score": 8.07,
-            "source": "scenario_gap"
-          },
-          {
             "detail": "No major macro event flag.",
             "name": "macro event risk",
             "score": 5,
@@ -5485,7 +5480,7 @@
           "credit_deterioration_score": 0.0,
           "hy_oas": "not_available",
           "hyg_drawdown_60d": -0.01585046071810503,
-          "hyg_lqd_relative_strength_20d": 0.00992970959733297,
+          "hyg_lqd_relative_strength_20d": 0.010025616550470073,
           "ig_oas": "not_available"
         },
         "flow": {
@@ -5535,14 +5530,14 @@
         "breadth": {
           "advance_decline_ratio": null,
           "advancers": null,
-          "breadth_confirmation_score": 0.43229999999999996,
-          "breadth_confirmation_score_raw": 43.23,
+          "breadth_confirmation_score": 0.4322,
+          "breadth_confirmation_score_raw": 43.22,
           "breadth_conflict_score": 0.578,
           "breadth_conflict_score_raw": 57.8,
           "breadth_deterioration_score": 0.6507,
           "breadth_deterioration_score_raw": 65.07,
-          "breadth_improvement_score": 0.36310000000000003,
-          "breadth_improvement_score_raw": 36.31,
+          "breadth_improvement_score": 0.3629,
+          "breadth_improvement_score_raw": 36.29,
           "breadth_quality_score": 0.64,
           "breadth_quality_score_raw": 64,
           "broad_participation": false,
@@ -5551,15 +5546,15 @@
           "coverage_ratio": null,
           "data_note": "Proxy only: IWM/SPY, RSP/SPY and IWM trend. Not full Russell 2000 constituent breadth.",
           "decliners": null,
-          "equal_weight_vs_cap_weight_20d": -0.022958,
+          "equal_weight_vs_cap_weight_20d": -0.023051,
           "improvement_acceleration": null,
           "internal_resonance_components": {
-            "confirmation_score": 43.23,
+            "confirmation_score": 43.22,
             "conflict_score": 57.8,
             "constituent_participation_score": 48.0,
-            "equal_weight_score": 29.34,
-            "equal_weight_vs_cap_weight_20d": -0.022958,
-            "participation_score": 59.29,
+            "equal_weight_score": 29.25,
+            "equal_weight_vs_cap_weight_20d": -0.023051,
+            "participation_score": 59.27,
             "quality_score": 64.0,
             "sector_participation_above_20d": 0.8,
             "sector_participation_score": 88.0,
@@ -5570,14 +5565,14 @@
           "internal_resonance_label": "指数表面强",
           "internal_resonance_quality_score": 0.64,
           "internal_resonance_quality_score_raw": 64.0,
-          "internal_resonance_reason": "IWM 指数表面强但内部没充分跟上：confirmation 43，conflict 58，RSP/SPY -2.30%，IWM/SPY -3.58%。",
-          "internal_resonance_score_raw": 30.45,
+          "internal_resonance_reason": "IWM 指数表面强但内部没充分跟上：confirmation 43，conflict 58，RSP/SPY -2.31%，IWM/SPY -3.58%。",
+          "internal_resonance_score_raw": 30.44,
           "internal_resonance_state": "surface_only",
           "is_proxy": true,
           "is_true_breadth": false,
           "iwm_spy_relative_strength_20d": -0.035806,
           "latest_date": "2026-12-24",
-          "market_internal_resonance_score": 0.3045,
+          "market_internal_resonance_score": 0.3044,
           "new_highs_20d": null,
           "new_highs_52w": null,
           "new_lows_20d": null,
@@ -5602,48 +5597,48 @@
           "up_volume_down_volume_ratio": null
         },
         "credit": {
-          "baa_spread_20d_change": -0.010000000000000009,
+          "baa_spread_20d_change": -0.030000000000000027,
           "baa_spread_proxy": 1.58,
           "credit_deterioration_score": 0.16500092143621004,
-          "credit_stabilization_score": 0.974788207355789,
+          "credit_stabilization_score": 0.9750759282152003,
           "credit_stress_score": 0.16500092143621004,
           "financial_stress_20d_change": 0.26659999999999995,
           "financial_stress_proxy": -0.2358,
           "hy_oas": 3.55,
           "hy_oas_20d_change": -0.2200000000000002,
           "hyg_drawdown_60d": -0.01585046071810503,
-          "hyg_lqd_relative_strength_20d": 0.00992970959733297,
+          "hyg_lqd_relative_strength_20d": 0.010025616550470073,
           "ig_oas": 0.96,
           "ig_oas_20d_change": -0.030000000000000027
         },
         "daily_market_brief": {
-          "brief": "Finnhub quote 268.11; news risk 30%; no major macro event flag; rates pressure 8%.",
+          "brief": "Finnhub quote 268.07; news risk 20%; no major macro event flag; rates pressure 8%.",
           "finnhub_quote_available": true,
           "macro_event_risk_flag": false,
-          "news_risk_score": 0.3,
+          "news_risk_score": 0.2,
           "rates_pressure_score": 0.07812076646619458,
           "symbol": "IWM"
         },
         "finnhub": {
           "candle_status": "failed",
           "news_sentiment_status": "failed",
-          "quote_change_percent": 0.5023,
+          "quote_change_percent": 0.4873,
           "quote_previous_close": 266.77,
-          "quote_price": 268.11,
+          "quote_price": 268.07,
           "quote_source": "finnhub",
           "quote_status": "available",
           "sentiment_score": null
         },
         "flow_positioning_proxy": {
-          "credit_risk_appetite_20d": 0.00993,
-          "crowding_proxy_score": 0.32789999999999997,
-          "crowding_proxy_score_raw": 32.79,
+          "credit_risk_appetite_20d": 0.010026,
+          "crowding_proxy_score": 0.3235,
+          "crowding_proxy_score_raw": 32.35,
           "data_note": "Proxy only: ETF volume, factor rotation, sector rotation, HYG/LQD, TLT and UUP. No true fund-flow or positioning feed.",
           "defensive_vs_cyclical_20d": -0.031822,
-          "equal_weight_vs_cap_weight_20d": -0.022958,
-          "etf_relative_volume_20d": 0.3356,
-          "flow_confirmation_score": 0.7453,
-          "flow_confirmation_score_raw": 74.53,
+          "equal_weight_vs_cap_weight_20d": -0.023051,
+          "etf_relative_volume_20d": 0.347,
+          "flow_confirmation_score": 0.7454999999999999,
+          "flow_confirmation_score_raw": 74.55,
           "flow_conflict_score": 0.2375,
           "flow_conflict_score_raw": 23.75,
           "flow_quality_score": 1.0,
@@ -5661,7 +5656,7 @@
           "status": "proxy",
           "true_flow_available": false,
           "volume_confirmation_score": 0.4,
-          "volume_zscore_20d": -2.1857
+          "volume_zscore_20d": -2.1568
         },
         "macro_event_calendar": {
           "cpi_date": "2027-01-12",
@@ -5679,7 +5674,7 @@
         },
         "market_structure": {
           "defensive_vs_cyclical_20d": -0.03182160488661975,
-          "equal_weight_vs_cap_weight_20d": -0.0229580393458495,
+          "equal_weight_vs_cap_weight_20d": -0.023050692600521394,
           "growth_vs_large_cap_20d": 0.04116777498214619,
           "sector_participation_20d": 0.8181818181818182,
           "small_cap_vs_large_cap_20d": -0.03580635655289666
@@ -5687,13 +5682,13 @@
         "news": {
           "market_news_status": "available",
           "news_item_count": 40,
-          "news_risk_score": 0.3,
+          "news_risk_score": 0.2,
           "top_headlines": [
-            "House Democrats hire new top lawyer to take on Trump's 'abuse of power' - Reuters",
-            "Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback",
-            "Oil slips as Trump eases Iran fears, but set for big annual gain - Reuters",
-            "Stocks get Christmas boost from US-China trade truce, dollar firm - Reuters",
-            "Our top 10 things to watch in the stock market Thursday"
+            "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
+            "EXCLUSIVE: Turkey to begin transfer of Russian S-400s to Indonesia in coming hours, sources say - Reuters",
+            "Oil steady as Iran fears ease; crude set for 40% annual gain - Reuters",
+            "Libyan authorities reopen Tripoli International Airport after 12 years of closure - Reuters",
+            "US Senators press EPA to reallocate biofuel volumes lost to refinery waivers - Reuters"
           ]
         },
         "price": {
@@ -5703,7 +5698,7 @@
           "return_20d": -0.002975370281165346,
           "return_60d": -0.035337748053459794,
           "rsi_14": 40.00003158350204,
-          "volume_zscore_20d": -2.1857014429499553
+          "volume_zscore_20d": -2.1568165718264294
         },
         "rates_liquidity": {
           "liquidity_stress_proxy": 0.12018579456337627,
@@ -5723,12 +5718,12 @@
           "yield_curve_inversion_stress": 0.0
         },
         "volatility_options": {
-          "failed_bounce_options_risk": 0.1787,
+          "failed_bounce_options_risk": 0.1718,
           "gamma_available": false,
           "gamma_status": "missing",
           "implied_vol_term_structure_proxy": -0.20791018599657396,
           "implied_vs_realized_proxy": -0.04722769797917922,
-          "option_stress_score": 0.1013,
+          "option_stress_score": 0.0956,
           "options_available": true,
           "options_conflicts_bounce": false,
           "options_data_note": "VIX term proxies if available; put/call and gamma are not connected.",
@@ -5746,9 +5741,9 @@
           "put_call_ratio": "missing",
           "put_call_status": "missing",
           "realized_volatility_20d": 0.1954276949274214,
-          "skew": 154.8000030517578,
+          "skew": 152.3699951171875,
           "skew_available": true,
-          "tail_risk_score": 0.365,
+          "tail_risk_score": 0.346,
           "term_structure_state": "contango",
           "vix3m": 18.709999084472656,
           "vix3m_minus_vix": 3.8899993896484375,
@@ -5845,12 +5840,12 @@
       "internal_resonance": {
         "broad_participation": false,
         "components": {
-          "confirmation_score": 43.23,
+          "confirmation_score": 43.22,
           "conflict_score": 57.8,
           "constituent_participation_score": 48.0,
-          "equal_weight_score": 29.34,
-          "equal_weight_vs_cap_weight_20d": -0.022958,
-          "participation_score": 59.29,
+          "equal_weight_score": 29.25,
+          "equal_weight_vs_cap_weight_20d": -0.023051,
+          "participation_score": 59.27,
           "quality_score": 64.0,
           "sector_participation_above_20d": 0.8,
           "sector_participation_score": 88.0,
@@ -5859,10 +5854,10 @@
           "small_cap_vs_large_cap_20d": -0.035806
         },
         "data_note": "Internal resonance checks whether constituent breadth, sector participation, equal-weight and small-cap proxies agree. It is not a standalone alpha.",
-        "reason": "IWM 指数表面强但内部没充分跟上：confirmation 43，conflict 58，RSP/SPY -2.30%，IWM/SPY -3.58%。",
+        "reason": "IWM 指数表面强但内部没充分跟上：confirmation 43，conflict 58，RSP/SPY -2.31%，IWM/SPY -3.58%。",
         "resonance_label": "指数表面强",
         "resonance_quality_score": 64.0,
-        "resonance_score": 30.45,
+        "resonance_score": 30.44,
         "resonance_state": "surface_only",
         "supports_bounce_or_repair": false,
         "supports_downside_or_failed_bounce": true,
@@ -5939,7 +5934,7 @@
               {
                 "detail": "信用压力停止恶化",
                 "name": "信用压力停止恶化",
-                "score": 97,
+                "score": 98,
                 "source": "credit"
               },
               {
@@ -5968,7 +5963,7 @@
               "IWM"
             ],
             "alert_level": "WARNING",
-            "alert_score": 64,
+            "alert_score": 65,
             "alert_type": "Trend Repair Alert",
             "confidence": "medium",
             "conflicting_evidence": [
@@ -6049,7 +6044,7 @@
               {
                 "detail": "信用稳定支持修复",
                 "name": "信用稳定支持修复",
-                "score": 97,
+                "score": 98,
                 "source": "credit"
               }
             ],
@@ -6135,7 +6130,7 @@
               {
                 "detail": "信用压力未继续恶化",
                 "name": "信用压力未继续恶化",
-                "score": 97,
+                "score": 98,
                 "source": "credit"
               },
               {
@@ -6263,7 +6258,7 @@
               {
                 "detail": "信用仍稳定",
                 "name": "信用仍稳定",
-                "score": 97,
+                "score": 98,
                 "source": "credit"
               }
             ],
@@ -6405,7 +6400,7 @@
             {
               "detail": "信用压力停止恶化",
               "name": "信用压力停止恶化",
-              "score": 97,
+              "score": 98,
               "source": "credit"
             },
             {
@@ -6595,9 +6590,9 @@
           "data_completeness": 0.85,
           "flow_conflict": 0.2375,
           "flow_quality": 1.0,
-          "internal_resonance": 0.3045,
+          "internal_resonance": 0.3044,
           "options_quality": 0.92,
-          "predictor_consistency": 0.6922,
+          "predictor_consistency": 0.6935,
           "prior_confidence": 0.63,
           "signal_confirmation": 0.47
         },
@@ -6641,16 +6636,16 @@
               "NQ=F"
             ],
             "confidence": "high",
-            "confidence_score": 80,
+            "confidence_score": 76,
             "detected_event_conditions": [
               "geopolitical_risk_easing"
             ],
             "event_type": "geopolitical_risk_easing",
             "expected_horizon": "1d-5d",
             "expected_market_direction": "risk_on",
-            "freshness_score": 92,
+            "freshness_score": 79,
             "headline": "Stocks get Christmas boost from US-China trade truce, dollar firm - Reuters",
-            "importance_score": 99,
+            "importance_score": 98,
             "narrative": "geopolitics_easing_risk_on",
             "provider": "finnhub",
             "published_at": "2026-12-24T15:31:26+00:00",
@@ -6668,14 +6663,14 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 93,
+            "confidence_score": 89,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 72,
+            "freshness_score": 59,
             "headline": "Saudi-led coalition intercepts Houthi missile as group claims attacks on kingdom - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -6695,14 +6690,14 @@
               "TLT"
             ],
             "confidence": "medium",
-            "confidence_score": 69,
+            "confidence_score": 65,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 48,
+            "freshness_score": 34,
             "headline": "Iranian consul says Iraq drone attack victims targeted for their nationality - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -6722,14 +6717,14 @@
               "TLT"
             ],
             "confidence": "medium",
-            "confidence_score": 68,
+            "confidence_score": 65,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 46,
+            "freshness_score": 32,
             "headline": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -6749,14 +6744,14 @@
               "TLT"
             ],
             "confidence": "medium",
-            "confidence_score": 68,
+            "confidence_score": 64,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 45,
+            "freshness_score": 31,
             "headline": "US-Iran war triggers profound shift in energy markets, IEA chief tells FT - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -6776,14 +6771,14 @@
               "TLT"
             ],
             "confidence": "medium",
-            "confidence_score": 67,
+            "confidence_score": 64,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 42,
+            "freshness_score": 29,
             "headline": "Three oil tankers attacked off Iraq's Basra port - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -6811,8 +6806,20 @@
               "event_type": "geopolitical_risk_easing",
               "expected_market_direction": "risk_on",
               "headline": "Stocks get Christmas boost from US-China trade truce, dollar firm - Reuters",
-              "importance_score": 99,
+              "importance_score": 98,
               "published_at": "2026-12-24T15:31:26+00:00",
+              "source": "Reuters"
+            },
+            {
+              "confidence": "medium",
+              "detected_event_conditions": [
+                "geopolitical_risk_easing"
+              ],
+              "event_type": "geopolitical_risk_easing",
+              "expected_market_direction": "risk_on",
+              "headline": "Ukraine ready to extend ceasefire past holidays, Zelenskiy tells Axios - Reuters",
+              "importance_score": 94,
+              "published_at": "2026-12-23T23:48:04+00:00",
               "source": "Reuters"
             }
           ],
@@ -6883,26 +6890,14 @@
               "importance_score": 100,
               "published_at": "2026-12-23T18:49:10+00:00",
               "source": "Reuters"
-            },
-            {
-              "confidence": "medium",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "We're scooping up more of this consumer staples stock",
-              "importance_score": 100,
-              "published_at": "2026-12-23T17:40:38+00:00",
-              "source": "CNBC"
             }
           ]
         },
         "news_direction": "risk_off",
         "prediction_logic_effect": {
-          "after_primary_probability": 0.3382,
+          "after_primary_probability": 0.3369,
           "after_primary_scenario": "bearish_path",
-          "before_primary_probability": 0.3115,
+          "before_primary_probability": 0.3102,
           "before_primary_scenario": "bearish_path",
           "confirmation_delta": -5.0,
           "impact": "text_support_unconfirmed",
@@ -6948,7 +6943,7 @@
               "HYG/LQD 走弱",
               "美元走强"
             ],
-            "hyg_lqd_1d_relative_return": 0.002,
+            "hyg_lqd_1d_relative_return": 0.0021,
             "oil_proxy_1d_return": -0.0075,
             "oil_proxy_symbols_used": [
               "USO",
@@ -6983,44 +6978,44 @@
         "validation_type": "daily"
       },
       "path_weight_model": {
-        "analog_path_weight": 0.1994,
-        "base_path_weight": 0.2049,
-        "bearish_path_weight": 0.3382,
-        "bounce_path_weight": 0.2575,
+        "analog_path_weight": 0.1999,
+        "base_path_weight": 0.2052,
+        "bearish_path_weight": 0.3369,
+        "bounce_path_weight": 0.258,
         "low_confidence_simulation": true,
         "news_event_overlay_applied": true,
         "news_event_overlay_note": "risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay",
         "simulation_confidence_level": "low",
         "weight_factors": {
           "bounce_probability": 0.4043,
-          "breadth_confirmation": 0.4323,
+          "breadth_confirmation": 0.4322,
           "breadth_conflict": 0.578,
           "breadth_quality": 0.64,
-          "breadth_support": 0.4323,
-          "credit_stability": 0.9748,
-          "crowding_proxy": 0.3279,
+          "breadth_support": 0.4322,
+          "credit_stability": 0.9751,
+          "crowding_proxy": 0.3235,
           "data_completeness": 0.84,
-          "failed_bounce_options_risk": 0.1787,
-          "failed_bounce_risk": 0.6206,
-          "flow_confirmation": 0.7453,
+          "failed_bounce_options_risk": 0.1718,
+          "failed_bounce_risk": 0.6204,
+          "flow_confirmation": 0.7455,
           "flow_conflict": 0.2375,
           "flow_quality": 1.0,
           "historical_analog_support": 0.15,
-          "internal_resonance": 0.3045,
+          "internal_resonance": 0.3044,
           "internal_resonance_state": "surface_only",
           "macro_event_risk": 0.0,
           "news_event_direction": "supports_risk_expansion",
           "news_event_macro_risk": 0.0,
           "news_event_price_confirmed": 0.0,
-          "news_risk": 0.3,
+          "news_risk": 0.2,
           "options_quality": 0.92,
-          "options_stress": 0.1013,
+          "options_stress": 0.0956,
           "panic_release": 0.78,
           "rates_pressure": 0.0781,
-          "risk_expansion": 0.3419,
+          "risk_expansion": 0.3354,
           "signal_agreement": 0.53,
           "signal_confirmation": 0.47,
-          "tail_risk": 0.365,
+          "tail_risk": 0.346,
           "volatility_reversal": 1.0
         },
         "weight_source_notes": [
@@ -7044,7 +7039,7 @@
             -0.11329228482045473,
             0.023904774048826738
           ],
-          "failed_bounce_risk": 0.7913300000000001,
+          "failed_bounce_risk": 0.79122,
           "historical_support": "weak",
           "market_edge_status": "WEAK_EDGE",
           "up_probability": 0.3714439530219738
@@ -7066,8 +7061,8 @@
           "failed_bounce_risk": 1.0,
           "historical_support": "weak",
           "market_edge_status": "WEAK_EDGE",
-          "risk_expansion_probability": 0.3431,
-          "trend_reversal_probability": 0.185,
+          "risk_expansion_probability": 0.3349,
+          "trend_reversal_probability": 0.1851,
           "up_probability": 0.34974643227943775
         },
         "3d": {
@@ -7084,7 +7079,7 @@
             -0.040531127211632545,
             0.013120049429262703
           ],
-          "failed_bounce_risk": 0.7913300000000001,
+          "failed_bounce_risk": 0.79122,
           "historical_support": "weak",
           "market_edge_status": "WEAK_EDGE",
           "up_probability": 0.39531893515365685
@@ -7103,7 +7098,7 @@
             -0.07055884580569816,
             0.022754489098810504
           ],
-          "failed_bounce_risk": 0.7913300000000001,
+          "failed_bounce_risk": 0.79122,
           "historical_support": "weak",
           "market_edge_status": "WEAK_EDGE",
           "up_probability": 0.3861763549647309
@@ -7125,16 +7120,16 @@
           "failed_bounce_risk": 1.0,
           "historical_support": "weak",
           "market_edge_status": "WEAK_EDGE",
-          "risk_expansion_probability": 0.3431,
-          "trend_reversal_probability": 0.185,
+          "risk_expansion_probability": 0.3349,
+          "trend_reversal_probability": 0.1851,
           "up_probability": 0.34010792075087737
         }
       },
       "predictors": {
         "bounce_predictor": {
           "best_horizon": "3d-10d",
-          "bounce_probability": 0.4538,
-          "breadth_confirmation": 0.4323,
+          "bounce_probability": 0.4546,
+          "breadth_confirmation": 0.4322,
           "breadth_quality": 0.64,
           "confidence": 0.6535,
           "conflicting_evidence": [
@@ -7149,12 +7144,12 @@
               "score": 0.13
             }
           ],
-          "crowding_proxy_score": 0.3279,
-          "flow_confirmation_score": 0.7453,
+          "crowding_proxy_score": 0.3235,
+          "flow_confirmation_score": 0.7455,
           "flow_conflict_score": 0.2375,
           "flow_quality_score": 1.0,
           "historical_analog_support": "weak",
-          "internal_resonance_score": 0.3045,
+          "internal_resonance_score": 0.3044,
           "internal_resonance_state": "surface_only",
           "invalidation_conditions": [
             "VIX turns higher again",
@@ -7164,21 +7159,21 @@
           ],
           "key_drivers": [
             "VIX rollover: 1.00",
-            "credit stabilization: 0.97",
+            "credit stabilization: 0.98",
             "flow confirmation: 0.75",
             "breadth confirmation: 0.43"
           ],
           "main_drivers": [
             "VIX rollover: 1.00",
-            "credit stabilization: 0.97",
+            "credit stabilization: 0.98",
             "flow confirmation: 0.75",
             "breadth confirmation: 0.43",
             "news_event_overlay:-0.012"
           ],
           "options_quality": 0.92,
           "panic_release_score": 0.78,
-          "probability": 0.4538,
-          "tail_risk_score": 0.365,
+          "probability": 0.4546,
+          "tail_risk_score": 0.346,
           "term_structure_state": "contango",
           "volatility_reversal_score": 1.0
         },
@@ -7188,14 +7183,14 @@
           "breadth_quality": 0.64,
           "break_level": 256.57,
           "confidence": 0.6825,
-          "crowding_proxy_score": 0.3279,
-          "downside_continuation_probability": 0.5838,
-          "failed_bounce_options_risk": 0.1787,
-          "flow_confirmation_score": 0.7453,
+          "crowding_proxy_score": 0.3235,
+          "downside_continuation_probability": 0.5826,
+          "failed_bounce_options_risk": 0.1718,
+          "flow_confirmation_score": 0.7455,
           "flow_conflict_score": 0.2375,
           "flow_quality_score": 1.0,
           "historical_analog_support": "weak",
-          "internal_resonance_score": 0.3045,
+          "internal_resonance_score": 0.3044,
           "internal_resonance_state": "surface_only",
           "invalidation_conditions": [
             "VIX falls and stays lower",
@@ -7211,7 +7206,7 @@
             "news_event_overlay:+0.021"
           ],
           "options_quality": 0.92,
-          "probability": 0.5838,
+          "probability": 0.5826,
           "risk_triggers": [
             "VIX rising",
             "HYG/LQD weakens",
@@ -7219,7 +7214,7 @@
             "IWM breaks recent low",
             "macro event surprise"
           ],
-          "tail_risk_score": 0.365,
+          "tail_risk_score": 0.346,
           "term_structure_state": "contango"
         },
         "risk_expansion_predictor": {
@@ -7228,13 +7223,13 @@
           "breadth_risk": 0.578,
           "confidence": 0.6525,
           "credit_risk": 0.165,
-          "crowding_proxy_score": 0.3279,
-          "failed_bounce_options_risk": 0.1787,
-          "flow_confirmation_score": 0.7453,
+          "crowding_proxy_score": 0.3235,
+          "failed_bounce_options_risk": 0.1718,
+          "flow_confirmation_score": 0.7455,
           "flow_conflict_score": 0.2375,
           "flow_quality_score": 1.0,
           "historical_analog_support": "high",
-          "internal_resonance_score": 0.3045,
+          "internal_resonance_score": 0.3044,
           "internal_resonance_state": "surface_only",
           "invalidation_conditions": [
             "credit proxy stabilizes",
@@ -7247,20 +7242,20 @@
           "main_drivers": [
             "breadth deterioration: 0.65",
             "risk-off rotation: 0.41",
-            "news risk: 0.30",
             "flow conflict: 0.24",
+            "news risk: 0.20",
             "news_event_overlay:+0.025"
           ],
           "options_quality": 0.92,
-          "probability": 0.3669,
-          "risk_expansion_probability": 0.3669,
-          "tail_risk_score": 0.365,
+          "probability": 0.3604,
+          "risk_expansion_probability": 0.3604,
+          "tail_risk_score": 0.346,
           "term_structure_state": "contango",
-          "volatility_risk": 0.1013
+          "volatility_risk": 0.0956
         },
         "trend_reversal_predictor": {
           "best_horizon": "20d-60d",
-          "breadth_confirmation": 0.4323,
+          "breadth_confirmation": 0.4322,
           "breadth_quality": 0.64,
           "confidence": 0.6535,
           "confirmation_requirements": [
@@ -7269,12 +7264,12 @@
             "credit proxy stays stable",
             "price holds above recent low"
           ],
-          "crowding_proxy_score": 0.3279,
-          "flow_confirmation_score": 0.7453,
+          "crowding_proxy_score": 0.3235,
+          "flow_confirmation_score": 0.7455,
           "flow_conflict_score": 0.2375,
           "flow_quality_score": 1.0,
           "historical_analog_support": "weak",
-          "internal_resonance_score": 0.3045,
+          "internal_resonance_score": 0.3044,
           "internal_resonance_state": "surface_only",
           "invalidation_conditions": [
             "20d/60d analogs turn weak",
@@ -7283,24 +7278,24 @@
             "recovery fails near moving-average resistance"
           ],
           "main_drivers": [
-            "credit stabilization: 0.97",
+            "credit stabilization: 0.98",
             "flow confirmation: 0.75",
             "breadth confirmation: 0.43",
             "medium-term analog support: 0.00"
           ],
           "options_quality": 0.92,
-          "probability": 0.2548,
+          "probability": 0.2549,
           "regime_support": "weak",
           "term_structure_state": "contango",
-          "trend_reversal_probability": 0.2548,
+          "trend_reversal_probability": 0.2549,
           "volatility_reversal_score": 1.0
         }
       },
       "predictors_v4": {
         "bounce_predictor": {
           "best_horizon": "3d-10d",
-          "bounce_probability": 0.4538,
-          "breadth_confirmation": 0.4323,
+          "bounce_probability": 0.4546,
+          "breadth_confirmation": 0.4322,
           "breadth_quality": 0.64,
           "confidence": 0.6535,
           "conflicting_evidence": [
@@ -7315,12 +7310,12 @@
               "score": 0.13
             }
           ],
-          "crowding_proxy_score": 0.3279,
-          "flow_confirmation_score": 0.7453,
+          "crowding_proxy_score": 0.3235,
+          "flow_confirmation_score": 0.7455,
           "flow_conflict_score": 0.2375,
           "flow_quality_score": 1.0,
           "historical_analog_support": "weak",
-          "internal_resonance_score": 0.3045,
+          "internal_resonance_score": 0.3044,
           "internal_resonance_state": "surface_only",
           "invalidation_conditions": [
             "VIX turns higher again",
@@ -7330,21 +7325,21 @@
           ],
           "key_drivers": [
             "VIX rollover: 1.00",
-            "credit stabilization: 0.97",
+            "credit stabilization: 0.98",
             "flow confirmation: 0.75",
             "breadth confirmation: 0.43"
           ],
           "main_drivers": [
             "VIX rollover: 1.00",
-            "credit stabilization: 0.97",
+            "credit stabilization: 0.98",
             "flow confirmation: 0.75",
             "breadth confirmation: 0.43",
             "news_event_overlay:-0.012"
           ],
           "options_quality": 0.92,
           "panic_release_score": 0.78,
-          "probability": 0.4538,
-          "tail_risk_score": 0.365,
+          "probability": 0.4546,
+          "tail_risk_score": 0.346,
           "term_structure_state": "contango",
           "volatility_reversal_score": 1.0
         },
@@ -7354,14 +7349,14 @@
           "breadth_quality": 0.64,
           "break_level": 256.57,
           "confidence": 0.6825,
-          "crowding_proxy_score": 0.3279,
-          "downside_continuation_probability": 0.5838,
-          "failed_bounce_options_risk": 0.1787,
-          "flow_confirmation_score": 0.7453,
+          "crowding_proxy_score": 0.3235,
+          "downside_continuation_probability": 0.5826,
+          "failed_bounce_options_risk": 0.1718,
+          "flow_confirmation_score": 0.7455,
           "flow_conflict_score": 0.2375,
           "flow_quality_score": 1.0,
           "historical_analog_support": "weak",
-          "internal_resonance_score": 0.3045,
+          "internal_resonance_score": 0.3044,
           "internal_resonance_state": "surface_only",
           "invalidation_conditions": [
             "VIX falls and stays lower",
@@ -7377,7 +7372,7 @@
             "news_event_overlay:+0.021"
           ],
           "options_quality": 0.92,
-          "probability": 0.5838,
+          "probability": 0.5826,
           "risk_triggers": [
             "VIX rising",
             "HYG/LQD weakens",
@@ -7385,7 +7380,7 @@
             "IWM breaks recent low",
             "macro event surprise"
           ],
-          "tail_risk_score": 0.365,
+          "tail_risk_score": 0.346,
           "term_structure_state": "contango"
         },
         "risk_expansion_predictor": {
@@ -7394,13 +7389,13 @@
           "breadth_risk": 0.578,
           "confidence": 0.6525,
           "credit_risk": 0.165,
-          "crowding_proxy_score": 0.3279,
-          "failed_bounce_options_risk": 0.1787,
-          "flow_confirmation_score": 0.7453,
+          "crowding_proxy_score": 0.3235,
+          "failed_bounce_options_risk": 0.1718,
+          "flow_confirmation_score": 0.7455,
           "flow_conflict_score": 0.2375,
           "flow_quality_score": 1.0,
           "historical_analog_support": "high",
-          "internal_resonance_score": 0.3045,
+          "internal_resonance_score": 0.3044,
           "internal_resonance_state": "surface_only",
           "invalidation_conditions": [
             "credit proxy stabilizes",
@@ -7413,20 +7408,20 @@
           "main_drivers": [
             "breadth deterioration: 0.65",
             "risk-off rotation: 0.41",
-            "news risk: 0.30",
             "flow conflict: 0.24",
+            "news risk: 0.20",
             "news_event_overlay:+0.025"
           ],
           "options_quality": 0.92,
-          "probability": 0.3669,
-          "risk_expansion_probability": 0.3669,
-          "tail_risk_score": 0.365,
+          "probability": 0.3604,
+          "risk_expansion_probability": 0.3604,
+          "tail_risk_score": 0.346,
           "term_structure_state": "contango",
-          "volatility_risk": 0.1013
+          "volatility_risk": 0.0956
         },
         "trend_reversal_predictor": {
           "best_horizon": "20d-60d",
-          "breadth_confirmation": 0.4323,
+          "breadth_confirmation": 0.4322,
           "breadth_quality": 0.64,
           "confidence": 0.6535,
           "confirmation_requirements": [
@@ -7435,12 +7430,12 @@
             "credit proxy stays stable",
             "price holds above recent low"
           ],
-          "crowding_proxy_score": 0.3279,
-          "flow_confirmation_score": 0.7453,
+          "crowding_proxy_score": 0.3235,
+          "flow_confirmation_score": 0.7455,
           "flow_conflict_score": 0.2375,
           "flow_quality_score": 1.0,
           "historical_analog_support": "weak",
-          "internal_resonance_score": 0.3045,
+          "internal_resonance_score": 0.3044,
           "internal_resonance_state": "surface_only",
           "invalidation_conditions": [
             "20d/60d analogs turn weak",
@@ -7449,16 +7444,16 @@
             "recovery fails near moving-average resistance"
           ],
           "main_drivers": [
-            "credit stabilization: 0.97",
+            "credit stabilization: 0.98",
             "flow confirmation: 0.75",
             "breadth confirmation: 0.43",
             "medium-term analog support: 0.00"
           ],
           "options_quality": 0.92,
-          "probability": 0.2548,
+          "probability": 0.2549,
           "regime_support": "weak",
           "term_structure_state": "contango",
-          "trend_reversal_probability": 0.2548,
+          "trend_reversal_probability": 0.2549,
           "volatility_reversal_score": 1.0
         }
       },
@@ -7468,7 +7463,7 @@
             "confidence": "low",
             "expected_horizon": "3d-10d",
             "label": "失败反抽情景",
-            "probability": 0.3382,
+            "probability": 0.3369,
             "reason": "Downside/Risk predictors 为 56%/34%，若波动率、信用或价格低点恶化，反抽会失败。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay.",
             "scenario": "bearish_path"
           },
@@ -7476,7 +7471,7 @@
             "confidence": "low",
             "expected_horizon": "10d-20d",
             "label": "反抽情景",
-            "probability": 0.2575,
+            "probability": 0.258,
             "reason": "Bounce Predictor 47%，多源确认 47/100，20d/60d historical support 为 weak。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay.",
             "scenario": "bounce_path"
           },
@@ -7484,7 +7479,7 @@
             "confidence": "low",
             "expected_horizon": "3d-20d",
             "label": "综合期望情景",
-            "probability": 0.2049,
+            "probability": 0.2052,
             "reason": "综合期望用于平衡反抽、失败反抽、历史均值和数据不完整带来的不确定性。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay.",
             "scenario": "expected_path"
           },
@@ -7492,24 +7487,24 @@
             "confidence": "low",
             "expected_horizon": "20d-60d",
             "label": "历史均值情景",
-            "probability": 0.1994,
+            "probability": 0.1999,
             "reason": "历史相似样本质量 high，样本数 20，中期支持 weak。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay.",
             "scenario": "analog_average_path"
           }
         ],
-        "close_call": false,
-        "close_call_note": "",
+        "close_call": true,
+        "close_call_note": "路径分歧较大，不宜过度押注单一路径。",
         "path_reliability": "low",
         "primary": {
           "confidence": "low",
           "expected_horizon": "3d-10d",
           "label": "失败反抽情景",
-          "probability": 0.3382,
+          "probability": 0.3369,
           "reason": "Downside/Risk predictors 为 56%/34%，若波动率、信用或价格低点恶化，反抽会失败。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay.",
           "scenario": "bearish_path"
         },
         "primary_scenario": "bearish_path",
-        "primary_secondary_gap": 0.0807,
+        "primary_secondary_gap": 0.0789,
         "primary_to_secondary_switch_conditions": [
           "VIX 与新闻方向背离",
           "HYG/LQD 转弱",
@@ -7518,15 +7513,15 @@
           "IWM 重新站上主路径确认价",
           "第二路径 bounce_path 获得多源确认"
         ],
-        "probability_gap": 0.0807,
+        "probability_gap": 0.0789,
         "ranking_note": "Scenario ranking includes a bounded News/Event overlay when a major event or macro calendar risk is detected. It is probabilistic, not deterministic.",
         "risk_scenario": "bearish_path",
-        "scenario_probability": 0.3382,
+        "scenario_probability": 0.3369,
         "secondary": {
           "confidence": "low",
           "expected_horizon": "10d-20d",
           "label": "反抽情景",
-          "probability": 0.2575,
+          "probability": 0.258,
           "reason": "Bounce Predictor 47%，多源确认 47/100，20d/60d historical support 为 weak。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay.",
           "scenario": "bounce_path"
         },
@@ -7543,16 +7538,16 @@
           "confidence": "low",
           "expected_horizon": "3d-20d",
           "label": "综合期望情景",
-          "probability": 0.2049,
+          "probability": 0.2052,
           "reason": "综合期望用于平衡反抽、失败反抽、历史均值和数据不完整带来的不确定性。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay.",
           "scenario": "expected_path"
         }
       },
       "scenario_weights": {
-        "base_scenario": 0.2021,
-        "bearish_scenario": 0.3115,
-        "bounce_scenario": 0.28,
-        "historical_analog_average": 0.2064
+        "base_scenario": 0.2024,
+        "bearish_scenario": 0.3102,
+        "bounce_scenario": 0.2805,
+        "historical_analog_average": 0.2069
       },
       "shadow_evidence_v1": {
         "alert_status_by_type": {
@@ -7578,7 +7573,7 @@
           },
           "Trend Repair Alert": {
             "alert_level": "WARNING",
-            "alert_score": 64,
+            "alert_score": 65,
             "confidence": "medium"
           }
         },
@@ -7832,11 +7827,11 @@
       "trend_reversal_probability": 0.05
     },
     "QQQ": {
-      "analog_path_weight": 0.2456,
+      "analog_path_weight": 0.2461,
       "as_of": "2026-12-24",
-      "base_path_weight": 0.1787,
-      "bearish_path_weight": 0.301,
-      "bounce_path_weight": 0.2747,
+      "base_path_weight": 0.179,
+      "bearish_path_weight": 0.2997,
+      "bounce_path_weight": 0.2752,
       "bounce_probability": 0.38471703,
       "confluence": {
         "conflicting_evidence": [
@@ -7885,7 +7880,7 @@
           {
             "detail": "路径分歧较大，不宜给强结论。",
             "name": "主次路径差距小",
-            "score": 2.63,
+            "score": 2.45,
             "source": "scenario_gap"
           },
           {
@@ -7920,9 +7915,9 @@
         ],
         "not_trading_advice": "This is forecast confirmation only, not a buy/sell/entry/exit or position-sizing recommendation.",
         "primary_label": "失败反抽情景",
-        "primary_probability": 0.301,
+        "primary_probability": 0.2997,
         "primary_scenario": "bearish_path",
-        "probability_gap": 0.0263,
+        "probability_gap": 0.0245,
         "related_price_levels": {
           "primary_confirmation_level": {
             "confidence": "medium",
@@ -7957,7 +7952,7 @@
             "source_type": "price_structure"
           }
         },
-        "secondary_probability": 0.2747,
+        "secondary_probability": 0.2752,
         "secondary_scenario": "bounce_path",
         "strong_conclusion_allowed": false,
         "supporting_evidence": [
@@ -8019,7 +8014,7 @@
         "symbol": "QQQ",
         "version": "confluence_engine_v1"
       },
-      "current_integrated_judgment": "QQQ 当前 edge 状态：MODERATE_EDGE。最大概率路径是“反抽情景”(30%)，第二路径是“失败反抽情景”(27%)，差距 2%。多源确认分数 70/100，模型可信度 64/100。路径分歧较大，不能重押单一路径。",
+      "current_integrated_judgment": "QQQ 当前 edge 状态：MODERATE_EDGE。最大概率路径是“反抽情景”(30%)，第二路径是“失败反抽情景”(27%)，差距 3%。多源确认分数 70/100，模型可信度 64/100。路径分歧较大，不能重押单一路径。",
       "current_price": 680.8400268554688,
       "data_source_status": "real_market_data",
       "distance_to_threshold": -0.05937392,
@@ -8036,7 +8031,7 @@
           "credit_deterioration_score": 0.0,
           "hy_oas": "not_available",
           "hyg_drawdown_60d": -0.01585046071810503,
-          "hyg_lqd_relative_strength_20d": 0.00992970959733297,
+          "hyg_lqd_relative_strength_20d": 0.010025616550470073,
           "ig_oas": "not_available"
         },
         "flow": {
@@ -8108,9 +8103,9 @@
             "confirmation_score": 9.39,
             "conflict_score": 69.07,
             "constituent_participation_score": 44.0,
-            "equal_weight_score": 29.34,
-            "equal_weight_vs_cap_weight_20d": -0.022958,
-            "participation_score": 59.29,
+            "equal_weight_score": 29.25,
+            "equal_weight_vs_cap_weight_20d": -0.023051,
+            "participation_score": 59.27,
             "quality_score": 4.0,
             "sector_participation_above_20d": 0.8,
             "sector_participation_score": 88.0,
@@ -8121,14 +8116,14 @@
           "internal_resonance_label": "指数表面强",
           "internal_resonance_quality_score": 0.04,
           "internal_resonance_quality_score_raw": 4.0,
-          "internal_resonance_reason": "QQQ 指数表面强但内部没充分跟上：confirmation 9，conflict 69，RSP/SPY -2.30%，IWM/SPY -3.58%。",
-          "internal_resonance_score_raw": 10.62,
+          "internal_resonance_reason": "QQQ 指数表面强但内部没充分跟上：confirmation 9，conflict 69，RSP/SPY -2.31%，IWM/SPY -3.58%。",
+          "internal_resonance_score_raw": 10.61,
           "internal_resonance_state": "surface_only",
           "is_proxy": false,
           "is_true_breadth": false,
           "iwm_spy_relative_strength_20d": null,
           "latest_date": null,
-          "market_internal_resonance_score": 0.10619999999999999,
+          "market_internal_resonance_score": 0.1061,
           "new_highs_20d": 0,
           "new_highs_52w": 0,
           "new_lows_20d": 0,
@@ -8153,48 +8148,48 @@
           "up_volume_down_volume_ratio": null
         },
         "credit": {
-          "baa_spread_20d_change": -0.010000000000000009,
+          "baa_spread_20d_change": -0.030000000000000027,
           "baa_spread_proxy": 1.58,
           "credit_deterioration_score": 0.16500092143621004,
-          "credit_stabilization_score": 0.974788207355789,
+          "credit_stabilization_score": 0.9750759282152003,
           "credit_stress_score": 0.16500092143621004,
           "financial_stress_20d_change": 0.26659999999999995,
           "financial_stress_proxy": -0.2358,
           "hy_oas": 3.55,
           "hy_oas_20d_change": -0.2200000000000002,
           "hyg_drawdown_60d": -0.01585046071810503,
-          "hyg_lqd_relative_strength_20d": 0.00992970959733297,
+          "hyg_lqd_relative_strength_20d": 0.010025616550470073,
           "ig_oas": 0.96,
           "ig_oas_20d_change": -0.030000000000000027
         },
         "daily_market_brief": {
-          "brief": "Finnhub quote 680.88; news risk 30%; no major macro event flag; rates pressure 8%.",
+          "brief": "Finnhub quote 680.84; news risk 20%; no major macro event flag; rates pressure 8%.",
           "finnhub_quote_available": true,
           "macro_event_risk_flag": false,
-          "news_risk_score": 0.3,
+          "news_risk_score": 0.2,
           "rates_pressure_score": 0.07812076646619458,
           "symbol": "QQQ"
         },
         "finnhub": {
           "candle_status": "failed",
           "news_sentiment_status": "failed",
-          "quote_change_percent": 0.5345,
+          "quote_change_percent": 0.5286,
           "quote_previous_close": 677.26,
-          "quote_price": 680.88,
+          "quote_price": 680.84,
           "quote_source": "finnhub",
           "quote_status": "available",
           "sentiment_score": null
         },
         "flow_positioning_proxy": {
-          "credit_risk_appetite_20d": 0.00993,
-          "crowding_proxy_score": 0.3625,
-          "crowding_proxy_score_raw": 36.25,
+          "credit_risk_appetite_20d": 0.010026,
+          "crowding_proxy_score": 0.35509999999999997,
+          "crowding_proxy_score_raw": 35.51,
           "data_note": "Proxy only: ETF volume, factor rotation, sector rotation, HYG/LQD, TLT and UUP. No true fund-flow or positioning feed.",
           "defensive_vs_cyclical_20d": -0.031822,
-          "equal_weight_vs_cap_weight_20d": -0.022958,
-          "etf_relative_volume_20d": 0.3698,
-          "flow_confirmation_score": 0.7453,
-          "flow_confirmation_score_raw": 74.53,
+          "equal_weight_vs_cap_weight_20d": -0.023051,
+          "etf_relative_volume_20d": 0.3889,
+          "flow_confirmation_score": 0.7454999999999999,
+          "flow_confirmation_score_raw": 74.55,
           "flow_conflict_score": 0.2375,
           "flow_conflict_score_raw": 23.75,
           "flow_quality_score": 1.0,
@@ -8212,7 +8207,7 @@
           "status": "proxy",
           "true_flow_available": false,
           "volume_confirmation_score": 0.4,
-          "volume_zscore_20d": -2.4167
+          "volume_zscore_20d": -2.3674
         },
         "macro_event_calendar": {
           "cpi_date": "2027-01-12",
@@ -8230,7 +8225,7 @@
         },
         "market_structure": {
           "defensive_vs_cyclical_20d": -0.03182160488661975,
-          "equal_weight_vs_cap_weight_20d": -0.0229580393458495,
+          "equal_weight_vs_cap_weight_20d": -0.023050692600521394,
           "growth_vs_large_cap_20d": 0.04116777498214619,
           "sector_participation_20d": 0.8181818181818182,
           "small_cap_vs_large_cap_20d": -0.03580635655289666
@@ -8238,13 +8233,13 @@
         "news": {
           "market_news_status": "available",
           "news_item_count": 40,
-          "news_risk_score": 0.3,
+          "news_risk_score": 0.2,
           "top_headlines": [
-            "House Democrats hire new top lawyer to take on Trump's 'abuse of power' - Reuters",
-            "Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback",
-            "Oil slips as Trump eases Iran fears, but set for big annual gain - Reuters",
-            "Stocks get Christmas boost from US-China trade truce, dollar firm - Reuters",
-            "Our top 10 things to watch in the stock market Thursday"
+            "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
+            "EXCLUSIVE: Turkey to begin transfer of Russian S-400s to Indonesia in coming hours, sources say - Reuters",
+            "Oil steady as Iran fears ease; crude set for 40% annual gain - Reuters",
+            "Libyan authorities reopen Tripoli International Airport after 12 years of closure - Reuters",
+            "US Senators press EPA to reallocate biofuel volumes lost to refinery waivers - Reuters"
           ]
         },
         "price": {
@@ -8254,7 +8249,7 @@
           "return_20d": 0.0739987612538775,
           "return_60d": -0.07965988228763554,
           "rsi_14": 59.80415685564209,
-          "volume_zscore_20d": -2.416714392570818
+          "volume_zscore_20d": -2.3674468020275174
         },
         "rates_liquidity": {
           "liquidity_stress_proxy": 0.12018579456337627,
@@ -8274,12 +8269,12 @@
           "yield_curve_inversion_stress": 0.0
         },
         "volatility_options": {
-          "failed_bounce_options_risk": 0.1787,
+          "failed_bounce_options_risk": 0.1718,
           "gamma_available": false,
           "gamma_status": "missing",
           "implied_vol_term_structure_proxy": -0.20791018599657396,
           "implied_vs_realized_proxy": -0.14396888484199952,
-          "option_stress_score": 0.1013,
+          "option_stress_score": 0.0956,
           "options_available": true,
           "options_conflicts_bounce": false,
           "options_data_note": "VIX term proxies if available; put/call and gamma are not connected.",
@@ -8297,9 +8292,9 @@
           "put_call_ratio": "missing",
           "put_call_status": "missing",
           "realized_volatility_20d": 0.2921688817902417,
-          "skew": 154.8000030517578,
+          "skew": 152.3699951171875,
           "skew_available": true,
-          "tail_risk_score": 0.365,
+          "tail_risk_score": 0.346,
           "term_structure_state": "contango",
           "vix3m": 18.709999084472656,
           "vix3m_minus_vix": 3.8899993896484375,
@@ -8399,9 +8394,9 @@
           "confirmation_score": 9.39,
           "conflict_score": 69.07,
           "constituent_participation_score": 44.0,
-          "equal_weight_score": 29.34,
-          "equal_weight_vs_cap_weight_20d": -0.022958,
-          "participation_score": 59.29,
+          "equal_weight_score": 29.25,
+          "equal_weight_vs_cap_weight_20d": -0.023051,
+          "participation_score": 59.27,
           "quality_score": 4.0,
           "sector_participation_above_20d": 0.8,
           "sector_participation_score": 88.0,
@@ -8410,10 +8405,10 @@
           "small_cap_vs_large_cap_20d": -0.035806
         },
         "data_note": "Internal resonance checks whether constituent breadth, sector participation, equal-weight and small-cap proxies agree. It is not a standalone alpha.",
-        "reason": "QQQ 指数表面强但内部没充分跟上：confirmation 9，conflict 69，RSP/SPY -2.30%，IWM/SPY -3.58%。",
+        "reason": "QQQ 指数表面强但内部没充分跟上：confirmation 9，conflict 69，RSP/SPY -2.31%，IWM/SPY -3.58%。",
         "resonance_label": "指数表面强",
         "resonance_quality_score": 4.0,
-        "resonance_score": 10.62,
+        "resonance_score": 10.61,
         "resonance_state": "surface_only",
         "supports_bounce_or_repair": false,
         "supports_downside_or_failed_bounce": true,
@@ -8503,7 +8498,7 @@
               {
                 "detail": "信用压力未继续恶化",
                 "name": "信用压力未继续恶化",
-                "score": 97,
+                "score": 98,
                 "source": "credit"
               },
               {
@@ -8601,7 +8596,7 @@
               {
                 "detail": "信用稳定支持修复",
                 "name": "信用稳定支持修复",
-                "score": 97,
+                "score": 98,
                 "source": "credit"
               }
             ],
@@ -8681,7 +8676,7 @@
               {
                 "detail": "信用压力停止恶化",
                 "name": "信用压力停止恶化",
-                "score": 97,
+                "score": 98,
                 "source": "credit"
               },
               {
@@ -8796,14 +8791,14 @@
               "QQQ"
             ],
             "alert_level": "NO_ALERT",
-            "alert_score": 33,
+            "alert_score": 32,
             "alert_type": "Risk Expansion Alert",
             "confidence": "low",
             "conflicting_evidence": [
               {
                 "detail": "信用仍稳定",
                 "name": "信用仍稳定",
-                "score": 97,
+                "score": 98,
                 "source": "credit"
               }
             ],
@@ -8964,7 +8959,7 @@
             {
               "detail": "信用压力未继续恶化",
               "name": "信用压力未继续恶化",
-              "score": 97,
+              "score": 98,
               "source": "credit"
             },
             {
@@ -9148,9 +9143,9 @@
           "data_completeness": 0.85,
           "flow_conflict": 0.2375,
           "flow_quality": 1.0,
-          "internal_resonance": 0.10620000000000002,
+          "internal_resonance": 0.1061,
           "options_quality": 0.92,
-          "predictor_consistency": 0.893,
+          "predictor_consistency": 0.8862,
           "prior_confidence": 0.76,
           "signal_confirmation": 0.7
         },
@@ -9193,16 +9188,16 @@
               "NQ=F"
             ],
             "confidence": "high",
-            "confidence_score": 80,
+            "confidence_score": 76,
             "detected_event_conditions": [
               "geopolitical_risk_easing"
             ],
             "event_type": "geopolitical_risk_easing",
             "expected_horizon": "1d-5d",
             "expected_market_direction": "risk_on",
-            "freshness_score": 92,
+            "freshness_score": 79,
             "headline": "Stocks get Christmas boost from US-China trade truce, dollar firm - Reuters",
-            "importance_score": 99,
+            "importance_score": 98,
             "narrative": "geopolitics_easing_risk_on",
             "provider": "finnhub",
             "published_at": "2026-12-24T15:31:26+00:00",
@@ -9220,14 +9215,14 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 93,
+            "confidence_score": 89,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 72,
+            "freshness_score": 59,
             "headline": "Saudi-led coalition intercepts Houthi missile as group claims attacks on kingdom - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -9247,14 +9242,14 @@
               "TLT"
             ],
             "confidence": "medium",
-            "confidence_score": 69,
+            "confidence_score": 65,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 48,
+            "freshness_score": 34,
             "headline": "Iranian consul says Iraq drone attack victims targeted for their nationality - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -9274,14 +9269,14 @@
               "TLT"
             ],
             "confidence": "medium",
-            "confidence_score": 68,
+            "confidence_score": 65,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 46,
+            "freshness_score": 32,
             "headline": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -9301,14 +9296,14 @@
               "TLT"
             ],
             "confidence": "medium",
-            "confidence_score": 68,
+            "confidence_score": 64,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 45,
+            "freshness_score": 31,
             "headline": "US-Iran war triggers profound shift in energy markets, IEA chief tells FT - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -9328,14 +9323,14 @@
               "TLT"
             ],
             "confidence": "medium",
-            "confidence_score": 67,
+            "confidence_score": 64,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 42,
+            "freshness_score": 29,
             "headline": "Three oil tankers attacked off Iraq's Basra port - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -9363,8 +9358,20 @@
               "event_type": "geopolitical_risk_easing",
               "expected_market_direction": "risk_on",
               "headline": "Stocks get Christmas boost from US-China trade truce, dollar firm - Reuters",
-              "importance_score": 99,
+              "importance_score": 98,
               "published_at": "2026-12-24T15:31:26+00:00",
+              "source": "Reuters"
+            },
+            {
+              "confidence": "medium",
+              "detected_event_conditions": [
+                "geopolitical_risk_easing"
+              ],
+              "event_type": "geopolitical_risk_easing",
+              "expected_market_direction": "risk_on",
+              "headline": "Ukraine ready to extend ceasefire past holidays, Zelenskiy tells Axios - Reuters",
+              "importance_score": 94,
+              "published_at": "2026-12-23T23:48:04+00:00",
               "source": "Reuters"
             }
           ],
@@ -9435,26 +9442,14 @@
               "importance_score": 100,
               "published_at": "2026-12-23T18:49:10+00:00",
               "source": "Reuters"
-            },
-            {
-              "confidence": "medium",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "We're scooping up more of this consumer staples stock",
-              "importance_score": 100,
-              "published_at": "2026-12-23T17:40:38+00:00",
-              "source": "CNBC"
             }
           ]
         },
         "news_direction": "risk_off",
         "prediction_logic_effect": {
-          "after_primary_probability": 0.301,
+          "after_primary_probability": 0.2997,
           "after_primary_scenario": "bearish_path",
-          "before_primary_probability": 0.2978,
+          "before_primary_probability": 0.2983,
           "before_primary_scenario": "bounce_path",
           "confirmation_delta": -5.0,
           "impact": "potential_conflict_unconfirmed",
@@ -9478,7 +9473,7 @@
             "risk_expansion_predictor": 0.025,
             "trend_reversal_predictor": 0.0
           },
-          "primary_probability_delta": 0.0032,
+          "primary_probability_delta": 0.0014,
           "primary_scenario_changed": true,
           "reason": "risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay",
           "validation_type": "daily"
@@ -9500,7 +9495,7 @@
               "HYG/LQD 走弱",
               "美元走强"
             ],
-            "hyg_lqd_1d_relative_return": 0.002,
+            "hyg_lqd_1d_relative_return": 0.0021,
             "oil_proxy_1d_return": -0.0075,
             "oil_proxy_symbols_used": [
               "USO",
@@ -9535,10 +9530,10 @@
         "validation_type": "daily"
       },
       "path_weight_model": {
-        "analog_path_weight": 0.2456,
-        "base_path_weight": 0.1787,
-        "bearish_path_weight": 0.301,
-        "bounce_path_weight": 0.2747,
+        "analog_path_weight": 0.2461,
+        "base_path_weight": 0.179,
+        "bearish_path_weight": 0.2997,
+        "bounce_path_weight": 0.2752,
         "low_confidence_simulation": false,
         "news_event_overlay_applied": true,
         "news_event_overlay_note": "risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay",
@@ -9549,30 +9544,30 @@
           "breadth_conflict": 0.6907,
           "breadth_quality": 0.04,
           "breadth_support": 0.0939,
-          "credit_stability": 0.9748,
-          "crowding_proxy": 0.3625,
+          "credit_stability": 0.9751,
+          "crowding_proxy": 0.3551,
           "data_completeness": 0.84,
-          "failed_bounce_options_risk": 0.1787,
-          "failed_bounce_risk": 0.4902,
-          "flow_confirmation": 0.7453,
+          "failed_bounce_options_risk": 0.1718,
+          "failed_bounce_risk": 0.4899,
+          "flow_confirmation": 0.7455,
           "flow_conflict": 0.2375,
           "flow_quality": 1.0,
           "historical_analog_support": 0.575,
-          "internal_resonance": 0.1062,
+          "internal_resonance": 0.1061,
           "internal_resonance_state": "surface_only",
           "macro_event_risk": 0.0,
           "news_event_direction": "supports_risk_expansion",
           "news_event_macro_risk": 0.0,
           "news_event_price_confirmed": 0.0,
-          "news_risk": 0.3,
+          "news_risk": 0.2,
           "options_quality": 0.92,
-          "options_stress": 0.1013,
+          "options_stress": 0.0956,
           "panic_release": 0.78,
           "rates_pressure": 0.0781,
-          "risk_expansion": 0.3801,
+          "risk_expansion": 0.3734,
           "signal_agreement": 0.74,
           "signal_confirmation": 0.7,
-          "tail_risk": 0.365,
+          "tail_risk": 0.346,
           "volatility_reversal": 1.0
         },
         "weight_source_notes": [
@@ -9587,7 +9582,7 @@
           "analog_best_path": 0.08642217246079631,
           "analog_hit_rate": 0.55,
           "analog_worst_path": -0.0866272158289556,
-          "bounce_probability": 0.46413266350000004,
+          "bounce_probability": 0.46418766350000007,
           "confidence": 0.531,
           "down_probability": 0.44338930082043654,
           "expected_direction": "偏上行/反抽",
@@ -9596,7 +9591,7 @@
             -0.0866272158289556,
             0.08642217246079631
           ],
-          "failed_bounce_risk": 0.55086,
+          "failed_bounce_risk": 0.550695,
           "historical_support": "supportive",
           "market_edge_status": "STRONG_EDGE",
           "up_probability": 0.5566106991795634
@@ -9618,8 +9613,8 @@
           "failed_bounce_risk": 0.625,
           "historical_support": "supportive",
           "market_edge_status": "STRONG_EDGE",
-          "risk_expansion_probability": 0.4037,
-          "trend_reversal_probability": 0.4548,
+          "risk_expansion_probability": 0.3953,
+          "trend_reversal_probability": 0.4549,
           "up_probability": 0.56576236347923
         },
         "3d": {
@@ -9627,7 +9622,7 @@
           "analog_best_path": 0.04308838066711673,
           "analog_hit_rate": 0.5,
           "analog_worst_path": -0.05268253732506778,
-          "bounce_probability": 0.4416326635000001,
+          "bounce_probability": 0.4416876635000001,
           "confidence": 0.531,
           "down_probability": 0.49222712635006943,
           "expected_direction": "偏上行/反抽",
@@ -9636,7 +9631,7 @@
             -0.05268253732506778,
             0.04308838066711673
           ],
-          "failed_bounce_risk": 0.55086,
+          "failed_bounce_risk": 0.550695,
           "historical_support": "neutral",
           "market_edge_status": "STRONG_EDGE",
           "up_probability": 0.5077728736499305
@@ -9646,7 +9641,7 @@
           "analog_best_path": 0.06182592470403092,
           "analog_hit_rate": 0.55,
           "analog_worst_path": -0.059118377802503286,
-          "bounce_probability": 0.42363266350000006,
+          "bounce_probability": 0.4236876635000001,
           "confidence": 0.531,
           "down_probability": 0.560835491063058,
           "expected_direction": "偏下行/反抽失败风险",
@@ -9655,7 +9650,7 @@
             -0.059118377802503286,
             0.06182592470403092
           ],
-          "failed_bounce_risk": 0.5958600000000001,
+          "failed_bounce_risk": 0.5956950000000001,
           "historical_support": "weak",
           "market_edge_status": "STRONG_EDGE",
           "up_probability": 0.43916450893694203
@@ -9677,15 +9672,15 @@
           "failed_bounce_risk": 0.625,
           "historical_support": "supportive",
           "market_edge_status": "STRONG_EDGE",
-          "risk_expansion_probability": 0.4037,
-          "trend_reversal_probability": 0.4548,
+          "risk_expansion_probability": 0.3953,
+          "trend_reversal_probability": 0.4549,
           "up_probability": 0.5761559908716165
         }
       },
       "predictors": {
         "bounce_predictor": {
           "best_horizon": "3d-10d",
-          "bounce_probability": 0.454,
+          "bounce_probability": 0.4547,
           "breadth_confirmation": 0.0939,
           "breadth_quality": 0.04,
           "confidence": 0.727,
@@ -9696,12 +9691,12 @@
               "score": 0.12
             }
           ],
-          "crowding_proxy_score": 0.3625,
-          "flow_confirmation_score": 0.7453,
+          "crowding_proxy_score": 0.3551,
+          "flow_confirmation_score": 0.7455,
           "flow_conflict_score": 0.2375,
           "flow_quality_score": 1.0,
           "historical_analog_support": "weak",
-          "internal_resonance_score": 0.1062,
+          "internal_resonance_score": 0.1061,
           "internal_resonance_state": "surface_only",
           "invalidation_conditions": [
             "VIX turns higher again",
@@ -9711,21 +9706,21 @@
           ],
           "key_drivers": [
             "VIX rollover: 1.00",
-            "credit stabilization: 0.97",
+            "credit stabilization: 0.98",
             "flow confirmation: 0.75",
             "Alpha v1 bounce probability: 0.38"
           ],
           "main_drivers": [
             "VIX rollover: 1.00",
-            "credit stabilization: 0.97",
+            "credit stabilization: 0.98",
             "flow confirmation: 0.75",
             "Alpha v1 bounce probability: 0.38",
             "news_event_overlay:-0.012"
           ],
           "options_quality": 0.92,
           "panic_release_score": 0.78,
-          "probability": 0.454,
-          "tail_risk_score": 0.365,
+          "probability": 0.4547,
+          "tail_risk_score": 0.346,
           "term_structure_state": "contango",
           "volatility_reversal_score": 1.0
         },
@@ -9735,14 +9730,14 @@
           "breadth_quality": 0.04,
           "break_level": 626.53,
           "confidence": 0.579,
-          "crowding_proxy_score": 0.3625,
-          "downside_continuation_probability": 0.4966,
-          "failed_bounce_options_risk": 0.1787,
-          "flow_confirmation_score": 0.7453,
+          "crowding_proxy_score": 0.3551,
+          "downside_continuation_probability": 0.4953,
+          "failed_bounce_options_risk": 0.1718,
+          "flow_confirmation_score": 0.7455,
           "flow_conflict_score": 0.2375,
           "flow_quality_score": 1.0,
           "historical_analog_support": "weak",
-          "internal_resonance_score": 0.1062,
+          "internal_resonance_score": 0.1061,
           "internal_resonance_state": "surface_only",
           "invalidation_conditions": [
             "VIX falls and stays lower",
@@ -9758,7 +9753,7 @@
             "news_event_overlay:+0.021"
           ],
           "options_quality": 0.92,
-          "probability": 0.4966,
+          "probability": 0.4953,
           "risk_triggers": [
             "VIX rising",
             "HYG/LQD weakens",
@@ -9766,22 +9761,22 @@
             "QQQ breaks recent low",
             "macro event surprise"
           ],
-          "tail_risk_score": 0.365,
+          "tail_risk_score": 0.346,
           "term_structure_state": "contango"
         },
         "risk_expansion_predictor": {
           "best_horizon": "20d-60d",
           "breadth_quality": 0.04,
           "breadth_risk": 0.6907,
-          "confidence": 0.6293,
+          "confidence": 0.6264,
           "credit_risk": 0.165,
-          "crowding_proxy_score": 0.3625,
-          "failed_bounce_options_risk": 0.1787,
-          "flow_confirmation_score": 0.7453,
+          "crowding_proxy_score": 0.3551,
+          "failed_bounce_options_risk": 0.1718,
+          "flow_confirmation_score": 0.7455,
           "flow_conflict_score": 0.2375,
           "flow_quality_score": 1.0,
           "historical_analog_support": "high",
-          "internal_resonance_score": 0.1062,
+          "internal_resonance_score": 0.1061,
           "internal_resonance_state": "surface_only",
           "invalidation_conditions": [
             "credit proxy stabilizes",
@@ -9795,15 +9790,15 @@
             "breadth deterioration: 0.71",
             "risk-off rotation: 0.41",
             "negative 60d trend: 0.32",
-            "news risk: 0.30",
+            "flow conflict: 0.24",
             "news_event_overlay:+0.025"
           ],
           "options_quality": 0.92,
-          "probability": 0.4051,
-          "risk_expansion_probability": 0.4051,
-          "tail_risk_score": 0.365,
+          "probability": 0.3984,
+          "risk_expansion_probability": 0.3984,
+          "tail_risk_score": 0.346,
           "term_structure_state": "contango",
-          "volatility_risk": 0.1013
+          "volatility_risk": 0.0956
         },
         "trend_reversal_predictor": {
           "best_horizon": "20d-60d",
@@ -9816,12 +9811,12 @@
             "credit proxy stays stable",
             "price holds above recent low"
           ],
-          "crowding_proxy_score": 0.3625,
-          "flow_confirmation_score": 0.7453,
+          "crowding_proxy_score": 0.3551,
+          "flow_confirmation_score": 0.7455,
           "flow_conflict_score": 0.2375,
           "flow_quality_score": 1.0,
           "historical_analog_support": "supportive",
-          "internal_resonance_score": 0.1062,
+          "internal_resonance_score": 0.1061,
           "internal_resonance_state": "surface_only",
           "invalidation_conditions": [
             "20d/60d analogs turn weak",
@@ -9831,22 +9826,22 @@
           ],
           "main_drivers": [
             "medium-term analog support: 1.00",
-            "credit stabilization: 0.97",
+            "credit stabilization: 0.98",
             "flow confirmation: 0.75",
             "breadth confirmation: 0.09"
           ],
           "options_quality": 0.92,
-          "probability": 0.4871,
+          "probability": 0.4872,
           "regime_support": "supportive",
           "term_structure_state": "contango",
-          "trend_reversal_probability": 0.4871,
+          "trend_reversal_probability": 0.4872,
           "volatility_reversal_score": 1.0
         }
       },
       "predictors_v4": {
         "bounce_predictor": {
           "best_horizon": "3d-10d",
-          "bounce_probability": 0.454,
+          "bounce_probability": 0.4547,
           "breadth_confirmation": 0.0939,
           "breadth_quality": 0.04,
           "confidence": 0.727,
@@ -9857,12 +9852,12 @@
               "score": 0.12
             }
           ],
-          "crowding_proxy_score": 0.3625,
-          "flow_confirmation_score": 0.7453,
+          "crowding_proxy_score": 0.3551,
+          "flow_confirmation_score": 0.7455,
           "flow_conflict_score": 0.2375,
           "flow_quality_score": 1.0,
           "historical_analog_support": "weak",
-          "internal_resonance_score": 0.1062,
+          "internal_resonance_score": 0.1061,
           "internal_resonance_state": "surface_only",
           "invalidation_conditions": [
             "VIX turns higher again",
@@ -9872,21 +9867,21 @@
           ],
           "key_drivers": [
             "VIX rollover: 1.00",
-            "credit stabilization: 0.97",
+            "credit stabilization: 0.98",
             "flow confirmation: 0.75",
             "Alpha v1 bounce probability: 0.38"
           ],
           "main_drivers": [
             "VIX rollover: 1.00",
-            "credit stabilization: 0.97",
+            "credit stabilization: 0.98",
             "flow confirmation: 0.75",
             "Alpha v1 bounce probability: 0.38",
             "news_event_overlay:-0.012"
           ],
           "options_quality": 0.92,
           "panic_release_score": 0.78,
-          "probability": 0.454,
-          "tail_risk_score": 0.365,
+          "probability": 0.4547,
+          "tail_risk_score": 0.346,
           "term_structure_state": "contango",
           "volatility_reversal_score": 1.0
         },
@@ -9896,14 +9891,14 @@
           "breadth_quality": 0.04,
           "break_level": 626.53,
           "confidence": 0.579,
-          "crowding_proxy_score": 0.3625,
-          "downside_continuation_probability": 0.4966,
-          "failed_bounce_options_risk": 0.1787,
-          "flow_confirmation_score": 0.7453,
+          "crowding_proxy_score": 0.3551,
+          "downside_continuation_probability": 0.4953,
+          "failed_bounce_options_risk": 0.1718,
+          "flow_confirmation_score": 0.7455,
           "flow_conflict_score": 0.2375,
           "flow_quality_score": 1.0,
           "historical_analog_support": "weak",
-          "internal_resonance_score": 0.1062,
+          "internal_resonance_score": 0.1061,
           "internal_resonance_state": "surface_only",
           "invalidation_conditions": [
             "VIX falls and stays lower",
@@ -9919,7 +9914,7 @@
             "news_event_overlay:+0.021"
           ],
           "options_quality": 0.92,
-          "probability": 0.4966,
+          "probability": 0.4953,
           "risk_triggers": [
             "VIX rising",
             "HYG/LQD weakens",
@@ -9927,22 +9922,22 @@
             "QQQ breaks recent low",
             "macro event surprise"
           ],
-          "tail_risk_score": 0.365,
+          "tail_risk_score": 0.346,
           "term_structure_state": "contango"
         },
         "risk_expansion_predictor": {
           "best_horizon": "20d-60d",
           "breadth_quality": 0.04,
           "breadth_risk": 0.6907,
-          "confidence": 0.6293,
+          "confidence": 0.6264,
           "credit_risk": 0.165,
-          "crowding_proxy_score": 0.3625,
-          "failed_bounce_options_risk": 0.1787,
-          "flow_confirmation_score": 0.7453,
+          "crowding_proxy_score": 0.3551,
+          "failed_bounce_options_risk": 0.1718,
+          "flow_confirmation_score": 0.7455,
           "flow_conflict_score": 0.2375,
           "flow_quality_score": 1.0,
           "historical_analog_support": "high",
-          "internal_resonance_score": 0.1062,
+          "internal_resonance_score": 0.1061,
           "internal_resonance_state": "surface_only",
           "invalidation_conditions": [
             "credit proxy stabilizes",
@@ -9956,15 +9951,15 @@
             "breadth deterioration: 0.71",
             "risk-off rotation: 0.41",
             "negative 60d trend: 0.32",
-            "news risk: 0.30",
+            "flow conflict: 0.24",
             "news_event_overlay:+0.025"
           ],
           "options_quality": 0.92,
-          "probability": 0.4051,
-          "risk_expansion_probability": 0.4051,
-          "tail_risk_score": 0.365,
+          "probability": 0.3984,
+          "risk_expansion_probability": 0.3984,
+          "tail_risk_score": 0.346,
           "term_structure_state": "contango",
-          "volatility_risk": 0.1013
+          "volatility_risk": 0.0956
         },
         "trend_reversal_predictor": {
           "best_horizon": "20d-60d",
@@ -9977,12 +9972,12 @@
             "credit proxy stays stable",
             "price holds above recent low"
           ],
-          "crowding_proxy_score": 0.3625,
-          "flow_confirmation_score": 0.7453,
+          "crowding_proxy_score": 0.3551,
+          "flow_confirmation_score": 0.7455,
           "flow_conflict_score": 0.2375,
           "flow_quality_score": 1.0,
           "historical_analog_support": "supportive",
-          "internal_resonance_score": 0.1062,
+          "internal_resonance_score": 0.1061,
           "internal_resonance_state": "surface_only",
           "invalidation_conditions": [
             "20d/60d analogs turn weak",
@@ -9992,15 +9987,15 @@
           ],
           "main_drivers": [
             "medium-term analog support: 1.00",
-            "credit stabilization: 0.97",
+            "credit stabilization: 0.98",
             "flow confirmation: 0.75",
             "breadth confirmation: 0.09"
           ],
           "options_quality": 0.92,
-          "probability": 0.4871,
+          "probability": 0.4872,
           "regime_support": "supportive",
           "term_structure_state": "contango",
-          "trend_reversal_probability": 0.4871,
+          "trend_reversal_probability": 0.4872,
           "volatility_reversal_score": 1.0
         }
       },
@@ -10010,15 +10005,15 @@
             "confidence": "medium",
             "expected_horizon": "3d-10d",
             "label": "失败反抽情景",
-            "probability": 0.301,
-            "reason": "Downside/Risk predictors 为 48%/38%，若波动率、信用或价格低点恶化，反抽会失败。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay.",
+            "probability": 0.2997,
+            "reason": "Downside/Risk predictors 为 47%/37%，若波动率、信用或价格低点恶化，反抽会失败。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay.",
             "scenario": "bearish_path"
           },
           {
             "confidence": "medium",
             "expected_horizon": "10d-20d",
             "label": "反抽情景",
-            "probability": 0.2747,
+            "probability": 0.2752,
             "reason": "Bounce Predictor 47%，多源确认 70/100，20d/60d historical support 为 supportive。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay.",
             "scenario": "bounce_path"
           },
@@ -10026,7 +10021,7 @@
             "confidence": "medium",
             "expected_horizon": "20d-60d",
             "label": "历史均值情景",
-            "probability": 0.2456,
+            "probability": 0.2461,
             "reason": "历史相似样本质量 high，样本数 20，中期支持 supportive。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay.",
             "scenario": "analog_average_path"
           },
@@ -10034,7 +10029,7 @@
             "confidence": "medium",
             "expected_horizon": "3d-20d",
             "label": "综合期望情景",
-            "probability": 0.1787,
+            "probability": 0.179,
             "reason": "综合期望用于平衡反抽、失败反抽、历史均值和数据不完整带来的不确定性。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay.",
             "scenario": "expected_path"
           }
@@ -10046,12 +10041,12 @@
           "confidence": "medium",
           "expected_horizon": "3d-10d",
           "label": "失败反抽情景",
-          "probability": 0.301,
-          "reason": "Downside/Risk predictors 为 48%/38%，若波动率、信用或价格低点恶化，反抽会失败。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay.",
+          "probability": 0.2997,
+          "reason": "Downside/Risk predictors 为 47%/37%，若波动率、信用或价格低点恶化，反抽会失败。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay.",
           "scenario": "bearish_path"
         },
         "primary_scenario": "bearish_path",
-        "primary_secondary_gap": 0.0263,
+        "primary_secondary_gap": 0.0245,
         "primary_to_secondary_switch_conditions": [
           "VIX 与新闻方向背离",
           "HYG/LQD 转弱",
@@ -10060,15 +10055,15 @@
           "QQQ 重新站上主路径确认价",
           "第二路径 bounce_path 获得多源确认"
         ],
-        "probability_gap": 0.0263,
+        "probability_gap": 0.0245,
         "ranking_note": "Scenario ranking includes a bounded News/Event overlay when a major event or macro calendar risk is detected. It is probabilistic, not deterministic.",
         "risk_scenario": "bearish_path",
-        "scenario_probability": 0.301,
+        "scenario_probability": 0.2997,
         "secondary": {
           "confidence": "medium",
           "expected_horizon": "10d-20d",
           "label": "反抽情景",
-          "probability": 0.2747,
+          "probability": 0.2752,
           "reason": "Bounce Predictor 47%，多源确认 70/100，20d/60d historical support 为 supportive。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay.",
           "scenario": "bounce_path"
         },
@@ -10085,16 +10080,16 @@
           "confidence": "medium",
           "expected_horizon": "20d-60d",
           "label": "历史均值情景",
-          "probability": 0.2456,
+          "probability": 0.2461,
           "reason": "历史相似样本质量 high，样本数 20，中期支持 supportive。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay.",
           "scenario": "analog_average_path"
         }
       },
       "scenario_weights": {
-        "base_scenario": 0.175,
-        "bearish_scenario": 0.273,
-        "bounce_scenario": 0.2978,
-        "historical_analog_average": 0.2542
+        "base_scenario": 0.1752,
+        "bearish_scenario": 0.2717,
+        "bounce_scenario": 0.2983,
+        "historical_analog_average": 0.2547
       },
       "shadow_evidence_v1": {
         "alert_status_by_type": {
@@ -10115,7 +10110,7 @@
           },
           "Risk Expansion Alert": {
             "alert_level": "NO_ALERT",
-            "alert_score": 33,
+            "alert_score": 32,
             "confidence": "low"
           },
           "Trend Repair Alert": {
@@ -10389,11 +10384,11 @@
       "trend_reversal_probability": 0.36720411618705007
     },
     "SPY": {
-      "analog_path_weight": 0.2133,
+      "analog_path_weight": 0.214,
       "as_of": "2026-12-24",
-      "base_path_weight": 0.1835,
-      "bearish_path_weight": 0.2283,
-      "bounce_path_weight": 0.3749,
+      "base_path_weight": 0.1839,
+      "bearish_path_weight": 0.2261,
+      "bounce_path_weight": 0.376,
       "bounce_probability": 0.59293002,
       "confluence": {
         "conflicting_evidence": [
@@ -10447,9 +10442,9 @@
         ],
         "not_trading_advice": "This is forecast confirmation only, not a buy/sell/entry/exit or position-sizing recommendation.",
         "primary_label": "反抽情景",
-        "primary_probability": 0.3749,
+        "primary_probability": 0.376,
         "primary_scenario": "bounce_path",
-        "probability_gap": 0.1466,
+        "probability_gap": 0.1499,
         "related_price_levels": {
           "primary_confirmation_level": {
             "confidence": "medium_high",
@@ -10484,7 +10479,7 @@
             "source_type": "price_structure"
           }
         },
-        "secondary_probability": 0.2283,
+        "secondary_probability": 0.2261,
         "secondary_scenario": "bearish_path",
         "strong_conclusion_allowed": false,
         "supporting_evidence": [
@@ -10503,7 +10498,7 @@
           {
             "detail": "Credit stress is contained or improving.",
             "name": "信用稳定",
-            "score": 97,
+            "score": 98,
             "source": "credit"
           },
           {
@@ -10525,9 +10520,9 @@
             "source": "options"
           },
           {
-            "detail": "primary-secondary gap 14.7%",
+            "detail": "primary-secondary gap 15.0%",
             "name": "主次路径差距可观察",
-            "score": 14.66,
+            "score": 14.99,
             "source": "scenario_gap"
           },
           {
@@ -10581,7 +10576,7 @@
           "credit_deterioration_score": 0.0,
           "hy_oas": "not_available",
           "hyg_drawdown_60d": -0.01585046071810503,
-          "hyg_lqd_relative_strength_20d": 0.00992970959733297,
+          "hyg_lqd_relative_strength_20d": 0.010025616550470073,
           "ig_oas": "not_available"
         },
         "flow": {
@@ -10653,9 +10648,9 @@
             "confirmation_score": 96.21,
             "conflict_score": 35.96,
             "constituent_participation_score": 60.51,
-            "equal_weight_score": 29.34,
-            "equal_weight_vs_cap_weight_20d": -0.022958,
-            "participation_score": 59.29,
+            "equal_weight_score": 29.25,
+            "equal_weight_vs_cap_weight_20d": -0.023051,
+            "participation_score": 59.27,
             "quality_score": 100.0,
             "sector_participation_above_20d": 0.8,
             "sector_participation_score": 88.0,
@@ -10698,48 +10693,48 @@
           "up_volume_down_volume_ratio": 5.8838
         },
         "credit": {
-          "baa_spread_20d_change": -0.010000000000000009,
+          "baa_spread_20d_change": -0.030000000000000027,
           "baa_spread_proxy": 1.58,
           "credit_deterioration_score": 0.16500092143621004,
-          "credit_stabilization_score": 0.974788207355789,
+          "credit_stabilization_score": 0.9750759282152003,
           "credit_stress_score": 0.16500092143621004,
           "financial_stress_20d_change": 0.26659999999999995,
           "financial_stress_proxy": -0.2358,
           "hy_oas": 3.55,
           "hy_oas_20d_change": -0.2200000000000002,
           "hyg_drawdown_60d": -0.01585046071810503,
-          "hyg_lqd_relative_strength_20d": 0.00992970959733297,
+          "hyg_lqd_relative_strength_20d": 0.010025616550470073,
           "ig_oas": 0.96,
           "ig_oas_20d_change": -0.030000000000000027
         },
         "daily_market_brief": {
-          "brief": "Finnhub quote 740.27; news risk 30%; no major macro event flag; rates pressure 8%.",
+          "brief": "Finnhub quote 740.23; news risk 20%; no major macro event flag; rates pressure 8%.",
           "finnhub_quote_available": true,
           "macro_event_risk_flag": false,
-          "news_risk_score": 0.3,
+          "news_risk_score": 0.2,
           "rates_pressure_score": 0.07812076646619458,
           "symbol": "SPY"
         },
         "finnhub": {
           "candle_status": "failed",
           "news_sentiment_status": "failed",
-          "quote_change_percent": 0.7938,
+          "quote_change_percent": 0.7884,
           "quote_previous_close": 734.44,
-          "quote_price": 740.27,
+          "quote_price": 740.23,
           "quote_source": "finnhub",
           "quote_status": "available",
           "sentiment_score": null
         },
         "flow_positioning_proxy": {
-          "credit_risk_appetite_20d": 0.00993,
-          "crowding_proxy_score": 0.2368,
-          "crowding_proxy_score_raw": 23.68,
+          "credit_risk_appetite_20d": 0.010026,
+          "crowding_proxy_score": 0.20120000000000002,
+          "crowding_proxy_score_raw": 20.12,
           "data_note": "Proxy only: ETF volume, factor rotation, sector rotation, HYG/LQD, TLT and UUP. No true fund-flow or positioning feed.",
           "defensive_vs_cyclical_20d": -0.031822,
-          "equal_weight_vs_cap_weight_20d": -0.022958,
-          "etf_relative_volume_20d": 0.4194,
-          "flow_confirmation_score": 0.7453,
-          "flow_confirmation_score_raw": 74.53,
+          "equal_weight_vs_cap_weight_20d": -0.023051,
+          "etf_relative_volume_20d": 0.5138,
+          "flow_confirmation_score": 0.7454999999999999,
+          "flow_confirmation_score_raw": 74.55,
           "flow_conflict_score": 0.2375,
           "flow_conflict_score_raw": 23.75,
           "flow_quality_score": 1.0,
@@ -10757,7 +10752,7 @@
           "status": "proxy",
           "true_flow_available": false,
           "volume_confirmation_score": 0.4,
-          "volume_zscore_20d": -1.5785
+          "volume_zscore_20d": -1.3415
         },
         "macro_event_calendar": {
           "cpi_date": "2027-01-12",
@@ -10775,7 +10770,7 @@
         },
         "market_structure": {
           "defensive_vs_cyclical_20d": -0.03182160488661975,
-          "equal_weight_vs_cap_weight_20d": -0.0229580393458495,
+          "equal_weight_vs_cap_weight_20d": -0.023050692600521394,
           "growth_vs_large_cap_20d": 0.04116777498214619,
           "sector_participation_20d": 0.8181818181818182,
           "small_cap_vs_large_cap_20d": -0.03580635655289666
@@ -10783,13 +10778,13 @@
         "news": {
           "market_news_status": "available",
           "news_item_count": 40,
-          "news_risk_score": 0.3,
+          "news_risk_score": 0.2,
           "top_headlines": [
-            "House Democrats hire new top lawyer to take on Trump's 'abuse of power' - Reuters",
-            "Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback",
-            "Oil slips as Trump eases Iran fears, but set for big annual gain - Reuters",
-            "Stocks get Christmas boost from US-China trade truce, dollar firm - Reuters",
-            "Our top 10 things to watch in the stock market Thursday"
+            "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
+            "EXCLUSIVE: Turkey to begin transfer of Russian S-400s to Indonesia in coming hours, sources say - Reuters",
+            "Oil steady as Iran fears ease; crude set for 40% annual gain - Reuters",
+            "Libyan authorities reopen Tripoli International Airport after 12 years of closure - Reuters",
+            "US Senators press EPA to reallocate biofuel volumes lost to refinery waivers - Reuters"
           ]
         },
         "price": {
@@ -10799,7 +10794,7 @@
           "return_20d": 0.03283098627173131,
           "return_60d": -0.029372073312935676,
           "rsi_14": 55.649577214719976,
-          "volume_zscore_20d": -1.5785014661733399
+          "volume_zscore_20d": -1.3414805570399515
         },
         "rates_liquidity": {
           "liquidity_stress_proxy": 0.12018579456337627,
@@ -10819,12 +10814,12 @@
           "yield_curve_inversion_stress": 0.0
         },
         "volatility_options": {
-          "failed_bounce_options_risk": 0.1787,
+          "failed_bounce_options_risk": 0.1718,
           "gamma_available": false,
           "gamma_status": "missing",
           "implied_vol_term_structure_proxy": -0.20791018599657396,
           "implied_vs_realized_proxy": -0.06140365518320151,
-          "option_stress_score": 0.1013,
+          "option_stress_score": 0.0956,
           "options_available": true,
           "options_conflicts_bounce": false,
           "options_data_note": "VIX term proxies if available; put/call and gamma are not connected.",
@@ -10842,9 +10837,9 @@
           "put_call_ratio": "missing",
           "put_call_status": "missing",
           "realized_volatility_20d": 0.2096036521314437,
-          "skew": 154.8000030517578,
+          "skew": 152.3699951171875,
           "skew_available": true,
-          "tail_risk_score": 0.365,
+          "tail_risk_score": 0.346,
           "term_structure_state": "contango",
           "vix3m": 18.709999084472656,
           "vix3m_minus_vix": 3.8899993896484375,
@@ -10944,9 +10939,9 @@
           "confirmation_score": 96.21,
           "conflict_score": 35.96,
           "constituent_participation_score": 60.51,
-          "equal_weight_score": 29.34,
-          "equal_weight_vs_cap_weight_20d": -0.022958,
-          "participation_score": 59.29,
+          "equal_weight_score": 29.25,
+          "equal_weight_vs_cap_weight_20d": -0.023051,
+          "participation_score": 59.27,
           "quality_score": 100.0,
           "sector_participation_above_20d": 0.8,
           "sector_participation_score": 88.0,
@@ -11041,7 +11036,7 @@
               {
                 "detail": "信用压力未继续恶化",
                 "name": "信用压力未继续恶化",
-                "score": 97,
+                "score": 98,
                 "source": "credit"
               },
               {
@@ -11150,7 +11145,7 @@
               {
                 "detail": "信用稳定支持修复",
                 "name": "信用稳定支持修复",
-                "score": 97,
+                "score": 98,
                 "source": "credit"
               },
               {
@@ -11168,7 +11163,7 @@
               {
                 "detail": "主次路径差距扩大",
                 "name": "主次路径差距扩大",
-                "score": 43,
+                "score": 44,
                 "source": "scenario_ranking"
               }
             ],
@@ -11179,7 +11174,7 @@
               "SPY"
             ],
             "alert_level": "WARNING",
-            "alert_score": 61,
+            "alert_score": 62,
             "alert_type": "Bottoming Setup Alert",
             "confidence": "medium",
             "conflicting_evidence": [
@@ -11254,7 +11249,7 @@
               {
                 "detail": "信用压力停止恶化",
                 "name": "信用压力停止恶化",
-                "score": 97,
+                "score": 98,
                 "source": "credit"
               },
               {
@@ -11370,7 +11365,7 @@
               {
                 "detail": "信用仍稳定",
                 "name": "信用仍稳定",
-                "score": 97,
+                "score": 98,
                 "source": "credit"
               },
               {
@@ -11524,7 +11519,7 @@
             {
               "detail": "信用压力未继续恶化",
               "name": "信用压力未继续恶化",
-              "score": 97,
+              "score": 98,
               "source": "credit"
             },
             {
@@ -11722,7 +11717,7 @@
           "flow_quality": 1.0,
           "internal_resonance": 0.6893,
           "options_quality": 0.92,
-          "predictor_consistency": 0.5431,
+          "predictor_consistency": 0.534,
           "prior_confidence": 0.7,
           "signal_confirmation": 0.7
         },
@@ -11764,16 +11759,16 @@
               "NQ=F"
             ],
             "confidence": "high",
-            "confidence_score": 80,
+            "confidence_score": 76,
             "detected_event_conditions": [
               "geopolitical_risk_easing"
             ],
             "event_type": "geopolitical_risk_easing",
             "expected_horizon": "1d-5d",
             "expected_market_direction": "risk_on",
-            "freshness_score": 92,
+            "freshness_score": 79,
             "headline": "Stocks get Christmas boost from US-China trade truce, dollar firm - Reuters",
-            "importance_score": 99,
+            "importance_score": 98,
             "narrative": "geopolitics_easing_risk_on",
             "provider": "finnhub",
             "published_at": "2026-12-24T15:31:26+00:00",
@@ -11791,14 +11786,14 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 93,
+            "confidence_score": 89,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 72,
+            "freshness_score": 59,
             "headline": "Saudi-led coalition intercepts Houthi missile as group claims attacks on kingdom - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -11818,14 +11813,14 @@
               "TLT"
             ],
             "confidence": "medium",
-            "confidence_score": 69,
+            "confidence_score": 65,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 48,
+            "freshness_score": 34,
             "headline": "Iranian consul says Iraq drone attack victims targeted for their nationality - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -11845,14 +11840,14 @@
               "TLT"
             ],
             "confidence": "medium",
-            "confidence_score": 68,
+            "confidence_score": 65,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 46,
+            "freshness_score": 32,
             "headline": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -11872,14 +11867,14 @@
               "TLT"
             ],
             "confidence": "medium",
-            "confidence_score": 68,
+            "confidence_score": 64,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 45,
+            "freshness_score": 31,
             "headline": "US-Iran war triggers profound shift in energy markets, IEA chief tells FT - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -11899,14 +11894,14 @@
               "TLT"
             ],
             "confidence": "medium",
-            "confidence_score": 67,
+            "confidence_score": 64,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 42,
+            "freshness_score": 29,
             "headline": "Three oil tankers attacked off Iraq's Basra port - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -11934,8 +11929,20 @@
               "event_type": "geopolitical_risk_easing",
               "expected_market_direction": "risk_on",
               "headline": "Stocks get Christmas boost from US-China trade truce, dollar firm - Reuters",
-              "importance_score": 99,
+              "importance_score": 98,
               "published_at": "2026-12-24T15:31:26+00:00",
+              "source": "Reuters"
+            },
+            {
+              "confidence": "medium",
+              "detected_event_conditions": [
+                "geopolitical_risk_easing"
+              ],
+              "event_type": "geopolitical_risk_easing",
+              "expected_market_direction": "risk_on",
+              "headline": "Ukraine ready to extend ceasefire past holidays, Zelenskiy tells Axios - Reuters",
+              "importance_score": 94,
+              "published_at": "2026-12-23T23:48:04+00:00",
               "source": "Reuters"
             }
           ],
@@ -12006,26 +12013,14 @@
               "importance_score": 100,
               "published_at": "2026-12-23T18:49:10+00:00",
               "source": "Reuters"
-            },
-            {
-              "confidence": "medium",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "We're scooping up more of this consumer staples stock",
-              "importance_score": 100,
-              "published_at": "2026-12-23T17:40:38+00:00",
-              "source": "CNBC"
             }
           ]
         },
         "news_direction": "risk_off",
         "prediction_logic_effect": {
-          "after_primary_probability": 0.3749,
+          "after_primary_probability": 0.376,
           "after_primary_scenario": "bounce_path",
-          "before_primary_probability": 0.4015,
+          "before_primary_probability": 0.4026,
           "before_primary_scenario": "bounce_path",
           "confirmation_delta": -5.0,
           "impact": "potential_conflict_unconfirmed",
@@ -12071,7 +12066,7 @@
               "HYG/LQD 走弱",
               "美元走强"
             ],
-            "hyg_lqd_1d_relative_return": 0.002,
+            "hyg_lqd_1d_relative_return": 0.0021,
             "oil_proxy_1d_return": -0.0075,
             "oil_proxy_symbols_used": [
               "USO",
@@ -12106,10 +12101,10 @@
         "validation_type": "daily"
       },
       "path_weight_model": {
-        "analog_path_weight": 0.2133,
-        "base_path_weight": 0.1835,
-        "bearish_path_weight": 0.2283,
-        "bounce_path_weight": 0.3749,
+        "analog_path_weight": 0.214,
+        "base_path_weight": 0.1839,
+        "bearish_path_weight": 0.2261,
+        "bounce_path_weight": 0.376,
         "low_confidence_simulation": false,
         "news_event_overlay_applied": true,
         "news_event_overlay_note": "risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay",
@@ -12120,12 +12115,12 @@
           "breadth_conflict": 0.3596,
           "breadth_quality": 1.0,
           "breadth_support": 0.9621,
-          "credit_stability": 0.9748,
-          "crowding_proxy": 0.2368,
+          "credit_stability": 0.9751,
+          "crowding_proxy": 0.2012,
           "data_completeness": 0.84,
-          "failed_bounce_options_risk": 0.1787,
-          "failed_bounce_risk": 0.4457,
-          "flow_confirmation": 0.7453,
+          "failed_bounce_options_risk": 0.1718,
+          "failed_bounce_risk": 0.4443,
+          "flow_confirmation": 0.7455,
           "flow_conflict": 0.2375,
           "flow_quality": 1.0,
           "historical_analog_support": 0.15,
@@ -12135,15 +12130,15 @@
           "news_event_direction": "supports_risk_expansion",
           "news_event_macro_risk": 0.0,
           "news_event_price_confirmed": 0.0,
-          "news_risk": 0.3,
+          "news_risk": 0.2,
           "options_quality": 0.92,
-          "options_stress": 0.1013,
+          "options_stress": 0.0956,
           "panic_release": 0.78,
           "rates_pressure": 0.0781,
-          "risk_expansion": 0.273,
+          "risk_expansion": 0.2647,
           "signal_agreement": 0.75,
           "signal_confirmation": 0.7,
-          "tail_risk": 0.365,
+          "tail_risk": 0.346,
           "volatility_reversal": 1.0
         },
         "weight_source_notes": [
@@ -12167,7 +12162,7 @@
             -0.05937144584878207,
             0.07556186329469794
           ],
-          "failed_bounce_risk": 0.5195775483021794,
+          "failed_bounce_risk": 0.5188075483021795,
           "historical_support": "neutral",
           "market_edge_status": "MODERATE_EDGE",
           "up_probability": 0.5389973472517758
@@ -12189,8 +12184,8 @@
           "failed_bounce_risk": 0.7098723295603986,
           "historical_support": "weak",
           "market_edge_status": "MODERATE_EDGE",
-          "risk_expansion_probability": 0.3137,
-          "trend_reversal_probability": 0.3572,
+          "risk_expansion_probability": 0.3039,
+          "trend_reversal_probability": 0.3573,
           "up_probability": 0.47217928731418657
         },
         "3d": {
@@ -12207,7 +12202,7 @@
             -0.03866844804075664,
             0.03183946807999205
           ],
-          "failed_bounce_risk": 0.5645775483021794,
+          "failed_bounce_risk": 0.5638075483021794,
           "historical_support": "weak",
           "market_edge_status": "MODERATE_EDGE",
           "up_probability": 0.4731900293598287
@@ -12226,7 +12221,7 @@
             -0.06170313905388847,
             0.0412334894634625
           ],
-          "failed_bounce_risk": 0.5645775483021794,
+          "failed_bounce_risk": 0.5638075483021794,
           "historical_support": "weak",
           "market_edge_status": "MODERATE_EDGE",
           "up_probability": 0.47173072307863345
@@ -12248,21 +12243,21 @@
           "failed_bounce_risk": 0.7098723295603986,
           "historical_support": "weak",
           "market_edge_status": "MODERATE_EDGE",
-          "risk_expansion_probability": 0.3137,
-          "trend_reversal_probability": 0.3572,
+          "risk_expansion_probability": 0.3039,
+          "trend_reversal_probability": 0.3573,
           "up_probability": 0.4589041032739173
         }
       },
       "predictors": {
         "bounce_predictor": {
           "best_horizon": "3d-10d",
-          "bounce_probability": 0.7184,
+          "bounce_probability": 0.7192,
           "breadth_confirmation": 0.9621,
           "breadth_quality": 1.0,
           "confidence": 0.7305,
           "conflicting_evidence": [],
-          "crowding_proxy_score": 0.2368,
-          "flow_confirmation_score": 0.7453,
+          "crowding_proxy_score": 0.2012,
+          "flow_confirmation_score": 0.7455,
           "flow_conflict_score": 0.2375,
           "flow_quality_score": 1.0,
           "historical_analog_support": "weak",
@@ -12276,21 +12271,21 @@
           ],
           "key_drivers": [
             "VIX rollover: 1.00",
-            "credit stabilization: 0.97",
+            "credit stabilization: 0.98",
             "breadth confirmation: 0.96",
             "flow confirmation: 0.75"
           ],
           "main_drivers": [
             "VIX rollover: 1.00",
-            "credit stabilization: 0.97",
+            "credit stabilization: 0.98",
             "breadth confirmation: 0.96",
             "flow confirmation: 0.75",
             "news_event_overlay:-0.012"
           ],
           "options_quality": 0.92,
           "panic_release_score": 0.78,
-          "probability": 0.7184,
-          "tail_risk_score": 0.365,
+          "probability": 0.7192,
+          "tail_risk_score": 0.346,
           "term_structure_state": "contango",
           "volatility_reversal_score": 1.0
         },
@@ -12300,10 +12295,10 @@
           "breadth_quality": 1.0,
           "break_level": 688.57,
           "confidence": 0.5755,
-          "crowding_proxy_score": 0.2368,
-          "downside_continuation_probability": 0.3781,
-          "failed_bounce_options_risk": 0.1787,
-          "flow_confirmation_score": 0.7453,
+          "crowding_proxy_score": 0.2012,
+          "downside_continuation_probability": 0.3753,
+          "failed_bounce_options_risk": 0.1718,
+          "flow_confirmation_score": 0.7455,
           "flow_conflict_score": 0.2375,
           "flow_quality_score": 1.0,
           "historical_analog_support": "weak",
@@ -12323,7 +12318,7 @@
             "news_event_overlay:+0.021"
           ],
           "options_quality": 0.92,
-          "probability": 0.3781,
+          "probability": 0.3753,
           "risk_triggers": [
             "VIX rising",
             "HYG/LQD weakens",
@@ -12331,18 +12326,18 @@
             "SPY breaks recent low",
             "macro event surprise"
           ],
-          "tail_risk_score": 0.365,
+          "tail_risk_score": 0.346,
           "term_structure_state": "contango"
         },
         "risk_expansion_predictor": {
           "best_horizon": "20d-60d",
           "breadth_quality": 1.0,
           "breadth_risk": 0.3596,
-          "confidence": 0.5978,
+          "confidence": 0.5944,
           "credit_risk": 0.165,
-          "crowding_proxy_score": 0.2368,
-          "failed_bounce_options_risk": 0.1787,
-          "flow_confirmation_score": 0.7453,
+          "crowding_proxy_score": 0.2012,
+          "failed_bounce_options_risk": 0.1718,
+          "flow_confirmation_score": 0.7455,
           "flow_conflict_score": 0.2375,
           "flow_quality_score": 1.0,
           "historical_analog_support": "high",
@@ -12359,16 +12354,16 @@
           "main_drivers": [
             "breadth deterioration: 0.47",
             "risk-off rotation: 0.41",
-            "news risk: 0.30",
             "flow conflict: 0.24",
+            "news risk: 0.20",
             "news_event_overlay:+0.025"
           ],
           "options_quality": 0.92,
-          "probability": 0.298,
-          "risk_expansion_probability": 0.298,
-          "tail_risk_score": 0.365,
+          "probability": 0.2897,
+          "risk_expansion_probability": 0.2897,
+          "tail_risk_score": 0.346,
           "term_structure_state": "contango",
-          "volatility_risk": 0.1013
+          "volatility_risk": 0.0956
         },
         "trend_reversal_predictor": {
           "best_horizon": "20d-60d",
@@ -12381,8 +12376,8 @@
             "credit proxy stays stable",
             "price holds above recent low"
           ],
-          "crowding_proxy_score": 0.2368,
-          "flow_confirmation_score": 0.7453,
+          "crowding_proxy_score": 0.2012,
+          "flow_confirmation_score": 0.7455,
           "flow_conflict_score": 0.2375,
           "flow_quality_score": 1.0,
           "historical_analog_support": "weak",
@@ -12395,7 +12390,7 @@
             "recovery fails near moving-average resistance"
           ],
           "main_drivers": [
-            "credit stabilization: 0.97",
+            "credit stabilization: 0.98",
             "breadth confirmation: 0.96",
             "flow confirmation: 0.75",
             "medium-term analog support: 0.00"
@@ -12411,13 +12406,13 @@
       "predictors_v4": {
         "bounce_predictor": {
           "best_horizon": "3d-10d",
-          "bounce_probability": 0.7184,
+          "bounce_probability": 0.7192,
           "breadth_confirmation": 0.9621,
           "breadth_quality": 1.0,
           "confidence": 0.7305,
           "conflicting_evidence": [],
-          "crowding_proxy_score": 0.2368,
-          "flow_confirmation_score": 0.7453,
+          "crowding_proxy_score": 0.2012,
+          "flow_confirmation_score": 0.7455,
           "flow_conflict_score": 0.2375,
           "flow_quality_score": 1.0,
           "historical_analog_support": "weak",
@@ -12431,21 +12426,21 @@
           ],
           "key_drivers": [
             "VIX rollover: 1.00",
-            "credit stabilization: 0.97",
+            "credit stabilization: 0.98",
             "breadth confirmation: 0.96",
             "flow confirmation: 0.75"
           ],
           "main_drivers": [
             "VIX rollover: 1.00",
-            "credit stabilization: 0.97",
+            "credit stabilization: 0.98",
             "breadth confirmation: 0.96",
             "flow confirmation: 0.75",
             "news_event_overlay:-0.012"
           ],
           "options_quality": 0.92,
           "panic_release_score": 0.78,
-          "probability": 0.7184,
-          "tail_risk_score": 0.365,
+          "probability": 0.7192,
+          "tail_risk_score": 0.346,
           "term_structure_state": "contango",
           "volatility_reversal_score": 1.0
         },
@@ -12455,10 +12450,10 @@
           "breadth_quality": 1.0,
           "break_level": 688.57,
           "confidence": 0.5755,
-          "crowding_proxy_score": 0.2368,
-          "downside_continuation_probability": 0.3781,
-          "failed_bounce_options_risk": 0.1787,
-          "flow_confirmation_score": 0.7453,
+          "crowding_proxy_score": 0.2012,
+          "downside_continuation_probability": 0.3753,
+          "failed_bounce_options_risk": 0.1718,
+          "flow_confirmation_score": 0.7455,
           "flow_conflict_score": 0.2375,
           "flow_quality_score": 1.0,
           "historical_analog_support": "weak",
@@ -12478,7 +12473,7 @@
             "news_event_overlay:+0.021"
           ],
           "options_quality": 0.92,
-          "probability": 0.3781,
+          "probability": 0.3753,
           "risk_triggers": [
             "VIX rising",
             "HYG/LQD weakens",
@@ -12486,18 +12481,18 @@
             "SPY breaks recent low",
             "macro event surprise"
           ],
-          "tail_risk_score": 0.365,
+          "tail_risk_score": 0.346,
           "term_structure_state": "contango"
         },
         "risk_expansion_predictor": {
           "best_horizon": "20d-60d",
           "breadth_quality": 1.0,
           "breadth_risk": 0.3596,
-          "confidence": 0.5978,
+          "confidence": 0.5944,
           "credit_risk": 0.165,
-          "crowding_proxy_score": 0.2368,
-          "failed_bounce_options_risk": 0.1787,
-          "flow_confirmation_score": 0.7453,
+          "crowding_proxy_score": 0.2012,
+          "failed_bounce_options_risk": 0.1718,
+          "flow_confirmation_score": 0.7455,
           "flow_conflict_score": 0.2375,
           "flow_quality_score": 1.0,
           "historical_analog_support": "high",
@@ -12514,16 +12509,16 @@
           "main_drivers": [
             "breadth deterioration: 0.47",
             "risk-off rotation: 0.41",
-            "news risk: 0.30",
             "flow conflict: 0.24",
+            "news risk: 0.20",
             "news_event_overlay:+0.025"
           ],
           "options_quality": 0.92,
-          "probability": 0.298,
-          "risk_expansion_probability": 0.298,
-          "tail_risk_score": 0.365,
+          "probability": 0.2897,
+          "risk_expansion_probability": 0.2897,
+          "tail_risk_score": 0.346,
           "term_structure_state": "contango",
-          "volatility_risk": 0.1013
+          "volatility_risk": 0.0956
         },
         "trend_reversal_predictor": {
           "best_horizon": "20d-60d",
@@ -12536,8 +12531,8 @@
             "credit proxy stays stable",
             "price holds above recent low"
           ],
-          "crowding_proxy_score": 0.2368,
-          "flow_confirmation_score": 0.7453,
+          "crowding_proxy_score": 0.2012,
+          "flow_confirmation_score": 0.7455,
           "flow_conflict_score": 0.2375,
           "flow_quality_score": 1.0,
           "historical_analog_support": "weak",
@@ -12550,7 +12545,7 @@
             "recovery fails near moving-average resistance"
           ],
           "main_drivers": [
-            "credit stabilization: 0.97",
+            "credit stabilization: 0.98",
             "breadth confirmation: 0.96",
             "flow confirmation: 0.75",
             "medium-term analog support: 0.00"
@@ -12569,7 +12564,7 @@
             "confidence": "medium",
             "expected_horizon": "10d-20d",
             "label": "反抽情景",
-            "probability": 0.3749,
+            "probability": 0.376,
             "reason": "Bounce Predictor 73%，多源确认 70/100，20d/60d historical support 为 weak。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay.",
             "scenario": "bounce_path"
           },
@@ -12577,15 +12572,15 @@
             "confidence": "medium",
             "expected_horizon": "3d-10d",
             "label": "失败反抽情景",
-            "probability": 0.2283,
-            "reason": "Downside/Risk predictors 为 36%/27%，若波动率、信用或价格低点恶化，反抽会失败。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay.",
+            "probability": 0.2261,
+            "reason": "Downside/Risk predictors 为 35%/26%，若波动率、信用或价格低点恶化，反抽会失败。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay.",
             "scenario": "bearish_path"
           },
           {
             "confidence": "medium",
             "expected_horizon": "20d-60d",
             "label": "历史均值情景",
-            "probability": 0.2133,
+            "probability": 0.214,
             "reason": "历史相似样本质量 high，样本数 20，中期支持 weak。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay.",
             "scenario": "analog_average_path"
           },
@@ -12593,7 +12588,7 @@
             "confidence": "medium",
             "expected_horizon": "3d-20d",
             "label": "综合期望情景",
-            "probability": 0.1835,
+            "probability": 0.1839,
             "reason": "综合期望用于平衡反抽、失败反抽、历史均值和数据不完整带来的不确定性。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay.",
             "scenario": "expected_path"
           }
@@ -12605,12 +12600,12 @@
           "confidence": "medium",
           "expected_horizon": "10d-20d",
           "label": "反抽情景",
-          "probability": 0.3749,
+          "probability": 0.376,
           "reason": "Bounce Predictor 73%，多源确认 70/100，20d/60d historical support 为 weak。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay.",
           "scenario": "bounce_path"
         },
         "primary_scenario": "bounce_path",
-        "primary_secondary_gap": 0.1466,
+        "primary_secondary_gap": 0.1499,
         "primary_to_secondary_switch_conditions": [
           "VIX 与新闻方向背离",
           "HYG/LQD 转弱",
@@ -12619,16 +12614,16 @@
           "油价或美元重新走强",
           "第二路径 bearish_path 获得多源确认"
         ],
-        "probability_gap": 0.1466,
+        "probability_gap": 0.1499,
         "ranking_note": "Scenario ranking includes a bounded News/Event overlay when a major event or macro calendar risk is detected. It is probabilistic, not deterministic.",
         "risk_scenario": "bearish_path",
-        "scenario_probability": 0.3749,
+        "scenario_probability": 0.376,
         "secondary": {
           "confidence": "medium",
           "expected_horizon": "3d-10d",
           "label": "失败反抽情景",
-          "probability": 0.2283,
-          "reason": "Downside/Risk predictors 为 36%/27%，若波动率、信用或价格低点恶化，反抽会失败。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay.",
+          "probability": 0.2261,
+          "reason": "Downside/Risk predictors 为 35%/26%，若波动率、信用或价格低点恶化，反抽会失败。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay.",
           "scenario": "bearish_path"
         },
         "secondary_scenario": "bearish_path",
@@ -12644,22 +12639,22 @@
           "confidence": "medium",
           "expected_horizon": "20d-60d",
           "label": "历史均值情景",
-          "probability": 0.2133,
+          "probability": 0.214,
           "reason": "历史相似样本质量 high，样本数 20，中期支持 weak。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -5.00 points; independent predictors adjusted by news/event overlay.",
           "scenario": "analog_average_path"
         }
       },
       "scenario_weights": {
-        "base_scenario": 0.1799,
-        "bearish_scenario": 0.1978,
-        "bounce_scenario": 0.4015,
-        "historical_analog_average": 0.2207
+        "base_scenario": 0.1803,
+        "bearish_scenario": 0.1955,
+        "bounce_scenario": 0.4026,
+        "historical_analog_average": 0.2215
       },
       "shadow_evidence_v1": {
         "alert_status_by_type": {
           "Bottoming Setup Alert": {
             "alert_level": "WARNING",
-            "alert_score": 61,
+            "alert_score": 62,
             "confidence": "medium"
           },
           "Bounce Setup Alert": {

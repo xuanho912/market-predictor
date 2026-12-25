@@ -1,10 +1,10 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-24T18:47:06.053416+00:00`
+- generated_at: `2026-12-25T00:28:44.294387+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `10`
-- event_detection_confidence: `70`
+- major_event_count: `8`
+- event_detection_confidence: `69`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
 - narrative_direction: `supports_risk_expansion`
@@ -30,7 +30,7 @@
 - headline: Stocks get Christmas boost from US-China trade truce, dollar firm - Reuters
 - source: Reuters
 - published_at: `2026-12-24T15:31:26+00:00`
-- importance_score: `99`
+- importance_score: `98`
 - confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
@@ -73,28 +73,12 @@
 - importance_score: `100`
 - confidence: `medium`
 
-### geopolitical_risk_escalation / risk_off
+### geopolitical_risk_easing / risk_on
 
-- headline: We're scooping up more of this consumer staples stock
-- source: CNBC
-- published_at: `2026-12-23T17:40:38+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: 2027: The year of unfinished wars? - Reuters
+- headline: Ukraine ready to extend ceasefire past holidays, Zelenskiy tells Axios - Reuters
 - source: Reuters
-- published_at: `2026-12-23T14:47:44+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Israeli strikes kill five people in Gaza, health ministry says - Reuters
-- source: Reuters
-- published_at: `2026-12-23T14:39:51+00:00`
-- importance_score: `100`
+- published_at: `2026-12-23T23:48:04+00:00`
+- importance_score: `94`
 - confidence: `medium`
 
 ### fed_hawkish / risk_off
@@ -102,5 +86,5 @@
 - headline: Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand
 - source: CNBC
 - published_at: `2026-12-23T17:48:13+00:00`
-- importance_score: `83`
+- importance_score: `82`
 - confidence: `medium`

@@ -1,6 +1,6 @@
 # Historical Replay Benchmark
 
-Generated at: `2026-12-24T18:47:17.487606+00:00`
+Generated at: `2026-12-25T00:28:54.710607+00:00`
 Validation type: `historical_replay`
 Status: `research_evaluation_only_not_forward_validation`
 Sample size: `80`
@@ -28,8 +28,8 @@ Overfit warning: `{'level': 'low', 'reasons': [], 'rule': 'If historical replay 
 - primary_mean_absolute_error: `0.014902`
 - secondary_mean_absolute_error: `0.018151`
 - primary_error_advantage: `0.003249`
-- close_call_sample_size: `20`
-- close_call_primary_closer_rate: `0.5`
+- close_call_sample_size: `40`
+- close_call_primary_closer_rate: `0.525`
 
 ### 5d
 - sample_size: `80`
@@ -40,7 +40,7 @@ Overfit warning: `{'level': 'low', 'reasons': [], 'rule': 'If historical replay 
 - primary_mean_absolute_error: `0.021943`
 - secondary_mean_absolute_error: `0.029106`
 - primary_error_advantage: `0.007163`
-- close_call_sample_size: `20`
+- close_call_sample_size: `40`
 - close_call_primary_closer_rate: `0.55`
 
 ### 10d
@@ -52,8 +52,8 @@ Overfit warning: `{'level': 'low', 'reasons': [], 'rule': 'If historical replay 
 - primary_mean_absolute_error: `0.039036`
 - secondary_mean_absolute_error: `0.040188`
 - primary_error_advantage: `0.001152`
-- close_call_sample_size: `20`
-- close_call_primary_closer_rate: `0.4`
+- close_call_sample_size: `40`
+- close_call_primary_closer_rate: `0.55`
 
 ### 20d
 - sample_size: `80`
@@ -64,7 +64,7 @@ Overfit warning: `{'level': 'low', 'reasons': [], 'rule': 'If historical replay 
 - primary_mean_absolute_error: `0.067993`
 - secondary_mean_absolute_error: `0.080538`
 - primary_error_advantage: `0.012545`
-- close_call_sample_size: `20`
+- close_call_sample_size: `40`
 - close_call_primary_closer_rate: `0.5`
 
 ### 60d
@@ -76,8 +76,8 @@ Overfit warning: `{'level': 'low', 'reasons': [], 'rule': 'If historical replay 
 - primary_mean_absolute_error: `0.108918`
 - secondary_mean_absolute_error: `0.098321`
 - primary_error_advantage: `-0.010597`
-- close_call_sample_size: `20`
-- close_call_primary_closer_rate: `0.25`
+- close_call_sample_size: `40`
+- close_call_primary_closer_rate: `0.45`
 
 ## Scenario Type Performance
 

@@ -1,6 +1,6 @@
 # FRED Data Status
 
-Generated at: `2026-12-24T18:47:18.424153Z`
+Generated at: `2026-12-25T00:28:55.889173Z`
 
 ## Provider
 
@@ -8,14 +8,14 @@ Generated at: `2026-12-24T18:47:18.424153Z`
 - provider available: `True`
 - fallback used: `False`
 - rate limited: `False`
-- successful series: `DGS3MO, IG_OAS, DGS10, DGS2, BAA_SPREAD, HY_OAS, RECESSION, FINANCIAL_STRESS, DFII10`
+- successful series: `HY_OAS, IG_OAS, DGS3MO, DGS2, BAA_SPREAD, DGS10, RECESSION, FINANCIAL_STRESS, DFII10`
 - failed series: `none`
 
 ## Series
 
 | name | series_id | success | latest_date | latest_value | source | stale | error |
 |---|---|---:|---|---:|---|---:|---|
-| BAA_SPREAD | BAA10Y | True | 2026-12-22 | 1.58 | fred-api | False |  |
+| BAA_SPREAD | BAA10Y | True | 2026-12-23 | 1.58 | fred-api | False |  |
 | DFII10 | DFII10 | True | 2026-12-22 | 2.86 | fred-api | False |  |
 | DGS10 | DGS10 | True | 2026-12-22 | 5.02 | fred-api | False |  |
 | DGS2 | DGS2 | True | 2026-12-22 | 4.85 | fred-api | False |  |
@@ -39,8 +39,8 @@ Generated at: `2026-12-24T18:47:18.424153Z`
 |---|---|---|---|---|---:|---:|
 | SPY | MODERATE_EDGE | MODERATE_EDGE | bounce_path | bounce_path | 0.0439 | 0.0124 |
 | QQQ | MODERATE_EDGE | MODERATE_EDGE | bounce_path | bounce_path | 0.0439 | 0.0124 |
-| IWM | WEAK_EDGE | WEAK_EDGE | bearish_path | bearish_path | 0.0438 | 0.0147 |
-| DIA | MODERATE_EDGE | MODERATE_EDGE | bounce_path | bounce_path | 0.0439 | 0.0124 |
+| IWM | WEAK_EDGE | WEAK_EDGE | bearish_path | bearish_path | 0.0439 | 0.0146 |
+| DIA | MODERATE_EDGE | MODERATE_EDGE | bounce_path | bounce_path | 0.0439 | 0.0125 |
 
 ## Warning
 
