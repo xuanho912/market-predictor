@@ -1,6 +1,6 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-26T02:42:55.728481+00:00`
+- generated_at: `2026-12-26T02:56:11.445197+00:00`
 - status: `available`
 - validation_type: `daily`
 - major_event_count: `7`
@@ -38,7 +38,7 @@
 - headline: Ukraine truce lets Davyd, 6, marvel at his first big Christmas tree - Reuters
 - source: Reuters
 - published_at: `2026-12-25T20:49:29+00:00`
-- importance_score: `99`
+- importance_score: `98`
 - confidence: `high`
 
 ### geopolitical_risk_easing / risk_on
