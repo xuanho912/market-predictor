@@ -1,14 +1,14 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-25T18:45:42.397002+00:00`
+- generated_at: `2026-12-26T00:21:17.651462+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `5`
-- event_detection_confidence: `75`
+- major_event_count: `7`
+- event_detection_confidence: `76`
 - event_risk_level: `medium`
 - narrative: `geopolitics_easing_risk_on`
 - narrative_direction: `supports_bounce`
-- narrative_strength: `97`
+- narrative_strength: `100`
 - price_reaction_confirmed: `True`
 - confirmation_score: `100`
 
@@ -25,6 +25,38 @@
 
 ## Major Events
 
+### geopolitical_risk_escalation / risk_off
+
+- headline: Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters
+- source: Reuters
+- published_at: `2026-12-25T20:32:24+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_easing / risk_on
+
+- headline: Ukraine truce lets Davyd, 6, marvel at his first big Christmas tree - Reuters
+- source: Reuters
+- published_at: `2026-12-25T20:49:29+00:00`
+- importance_score: `99`
+- confidence: `high`
+
+### geopolitical_risk_easing / risk_on
+
+- headline: US military says no major long-range attacks reported during Ukraine ceasefire - Reuters
+- source: Reuters
+- published_at: `2026-12-25T17:15:02+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: King Charles warns AI must not eclipse humanity in Christmas message - Reuters
+- source: Reuters
+- published_at: `2026-12-25T15:42:49+00:00`
+- importance_score: `100`
+- confidence: `high`
+
 ### geopolitical_risk_easing / risk_on
 
 - headline: PODCAST: Trade truce extension, rare earths and Russia-Ukraine Christmas ceasefire - Reuters
@@ -33,34 +65,18 @@
 - importance_score: `100`
 - confidence: `high`
 
-### geopolitical_risk_easing / risk_on
-
-- headline: Ukraine and Russia trade blame over violations as Christmas truce begins - Reuters
-- source: Reuters
-- published_at: `2026-12-25T08:39:43+00:00`
-- importance_score: `98`
-- confidence: `high`
-
 ### geopolitical_risk_escalation / risk_off
 
-- headline: US-Iran war triggers profound shift in energy markets, IEA chief tells FT - Reuters
+- headline: Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation - Reuters
 - source: Reuters
-- published_at: `2026-12-24T11:50:32+00:00`
+- published_at: `2026-12-24T17:56:00+00:00`
 - importance_score: `100`
 - confidence: `medium`
 
 ### geopolitical_risk_easing / risk_on
 
-- headline: Stocks get Christmas boost from US-China trade truce, dollar firm - Reuters
+- headline: US, China agree to extend trade truce for six months despite chip tensions - Reuters
 - source: Reuters
-- published_at: `2026-12-24T15:31:26+00:00`
-- importance_score: `94`
+- published_at: `2026-12-24T16:18:21+00:00`
+- importance_score: `92`
 - confidence: `medium`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Saudi-led coalition intercepts Houthi missile as group claims attacks on kingdom - Reuters
-- source: Reuters
-- published_at: `2026-12-24T07:14:38+00:00`
-- importance_score: `100`
-- confidence: `high`
