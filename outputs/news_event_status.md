@@ -1,10 +1,10 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-26T00:21:17.651462+00:00`
+- generated_at: `2026-12-26T01:39:45.548980+00:00`
 - status: `available`
 - validation_type: `daily`
 - major_event_count: `7`
-- event_detection_confidence: `76`
+- event_detection_confidence: `77`
 - event_risk_level: `medium`
 - narrative: `geopolitics_easing_risk_on`
 - narrative_direction: `supports_bounce`
@@ -29,7 +29,7 @@
 
 - headline: Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters
 - source: Reuters
-- published_at: `2026-12-25T20:32:24+00:00`
+- published_at: `2026-12-26T00:34:22+00:00`
 - importance_score: `100`
 - confidence: `high`
 
@@ -65,18 +65,18 @@
 - importance_score: `100`
 - confidence: `high`
 
+### geopolitical_risk_easing / risk_on
+
+- headline: Ukraine and Russia trade blame over violations as Christmas truce begins - Reuters
+- source: Reuters
+- published_at: `2026-12-25T08:39:43+00:00`
+- importance_score: `96`
+- confidence: `medium`
+
 ### geopolitical_risk_escalation / risk_off
 
 - headline: Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation - Reuters
 - source: Reuters
 - published_at: `2026-12-24T17:56:00+00:00`
 - importance_score: `100`
-- confidence: `medium`
-
-### geopolitical_risk_easing / risk_on
-
-- headline: US, China agree to extend trade truce for six months despite chip tensions - Reuters
-- source: Reuters
-- published_at: `2026-12-24T16:18:21+00:00`
-- importance_score: `92`
 - confidence: `medium`

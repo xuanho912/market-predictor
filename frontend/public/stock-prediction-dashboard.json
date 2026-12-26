@@ -18,7 +18,7 @@
     },
     "version": "stock_data_provider_v1"
   },
-  "generated_at": "2026-12-26T00:21:31.344226+00:00",
+  "generated_at": "2026-12-26T01:39:58.906250+00:00",
   "guardrails": [
     "This is a probabilistic stock forecast module, not a trading system.",
     "Missing fundamentals, earnings, company news and single-stock options are labeled missing, not inferred.",
@@ -107,7 +107,7 @@
       },
       "question": "high final_radar_score 是否真的对应更大次日 range？"
     },
-    "generated_at": "2026-12-26T00:21:31.420320+00:00",
+    "generated_at": "2026-12-26T01:39:58.948907+00:00",
     "not_validated_warning": "not_enough_forward_samples",
     "pending_records": 541,
     "risk_score_effectiveness": {
@@ -2441,6 +2441,12 @@
           "event_risk_flag": "high",
           "headlines": [
             {
+              "datetime": 1798244402,
+              "headline": "Could Investing $300 a Month in SpaceX Help You Retire a Millionaire?",
+              "source": "Yahoo",
+              "url": "https://finnhub.io/api/news?id=839b45edaef736d995ddfa667a4db87dcbf06b5704cd353afdb500331a486522"
+            },
+            {
               "datetime": 1798239001,
               "headline": "Here's What $10,000 in NextEra Energy Would Pay You in Dividends in 2027",
               "source": "Yahoo",
@@ -2481,19 +2487,13 @@
               "headline": "Should You Buy Amazon Stock After U.S. Retailers' Fastest Holiday Sales Growth Since 2022?",
               "source": "Yahoo",
               "url": "https://finnhub.io/api/news?id=e1386d1eeb9c71448e57d195d39a98779007bf9752e021c228cdba0cbcc4f552"
-            },
-            {
-              "datetime": 1798229385,
-              "headline": "3 AI Chip Stocks to Watch After the $250 Billion Nvidia Demand Report",
-              "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=2bc7668e020799fa730db7f172efcf84d0f53117a16a4d8e2d85fc57f3eb8560"
             }
           ],
-          "major_company_headline": "Here's What $10,000 in NextEra Energy Would Pay You in Dividends in 2027",
+          "major_company_headline": "Could Investing $300 a Month in SpaceX Help You Retire a Millionaire?",
           "news_count_24h": 20,
           "news_count_72h": 20,
           "news_risk_score": 100.0,
-          "news_sentiment": "positive"
+          "news_sentiment": "neutral"
         },
         "price_trend": {
           "close": 141.8300018310547,
@@ -3023,7 +3023,6 @@
         },
         "supporting_signals": [
           "价格站在 20d 均线上方。",
-          "近期公司新闻偏正面。",
           "基础财务指标已接入且收入增长为正。"
         ]
       },
@@ -4351,16 +4350,15 @@
         "components": {
           "catalyst": {
             "evidence": [
-              "公司新闻已接入: Here's What $10,000 in NextEra Energy Would Pay You in Dividends in 2027",
-              "新闻情绪偏正",
+              "公司新闻已接入: Could Investing $300 a Month in SpaceX Help You Retire a Millionaire?",
               "增长数据具备 EPS 上修叙事基础"
             ],
             "max_points": 10,
             "missing_fields": [],
             "name": "catalyst",
-            "points": 8.0,
-            "score_pct": 80.0,
-            "status": "supportive"
+            "points": 6.0,
+            "score_pct": 60.0,
+            "status": "neutral"
           },
           "flow": {
             "evidence": [
@@ -4442,7 +4440,7 @@
           "expected_return_60d": -0.0226,
           "max_drawdown_risk_20d": 0.1096,
           "max_drawdown_risk_60d": 0.4072,
-          "outperformance_probability_20d": 0.4028,
+          "outperformance_probability_20d": 0.3948,
           "risk_reward_ratio": 0.21,
           "upside_potential_60d": 0.0843
         },
@@ -4465,7 +4463,7 @@
         },
         "thesis": {
           "capital_confirmation": "资金确认不足或仍需观察",
-          "catalyst": "Here's What $10,000 in NextEra Energy Would Pay You in Dividends in 2027",
+          "catalyst": "Could Investing $300 a Month in SpaceX Help You Retire a Millionaire?",
           "expectation_gap": [
             "收入增长较强，具备正向预期差基础",
             "EPS 增长较强，可能支持盈利上修叙事"
@@ -4483,7 +4481,7 @@
           "primary_path": "stock_downside_continuation",
           "valuation_repricing": "估值扩张证据不足或存在压力"
         },
-        "total_score": 30.5,
+        "total_score": 28.5,
         "validation_status": "not_yet_validated",
         "version": "stock_alpha_score_v1"
       },
@@ -4511,8 +4509,8 @@
         "module_scores": {
           "alpha_quality": {
             "evidence": "个股 Alpha 评分已接入",
-            "reason": "score=30.5; grade=weak_or_no_alpha_edge; benchmark=QQQ",
-            "score": 30.5,
+            "reason": "score=28.5; grade=weak_or_no_alpha_edge; benchmark=QQQ",
+            "score": 28.5,
             "status": "conflicting"
           },
           "fundamentals_earnings": {
@@ -4571,7 +4569,7 @@
           }
         },
         "requires_multi_source_confirmation": true,
-        "stock_confluence_score": 32.73,
+        "stock_confluence_score": 32.55,
         "summary": "个股强判断必须先通过大盘风险背景，再通过板块/行业过滤，最后才看个股价格、成交量、相对强弱、波动率、新闻/事件和历史相似共振。",
         "supporting_evidence": [
           "基础财务指标偏支持",
@@ -4581,7 +4579,6 @@
       },
       "supporting_signals": [
         "价格站在 20d 均线上方。",
-        "近期公司新闻偏正面。",
         "基础财务指标已接入且收入增长为正。"
       ],
       "symbol": "NVDA",
@@ -4653,6 +4650,24 @@
           "event_risk_flag": "low",
           "headlines": [
             {
+              "datetime": 1798215602,
+              "headline": "The 1 Nuclear Energy Stock I'd Add to a Long-Term Portfolio Right Now",
+              "source": "Yahoo",
+              "url": "https://finnhub.io/api/news?id=0c4fbace2abcd16cf19bcbf4a7c8dca3f21003bc47bbd1f5dc3e5949114f966b"
+            },
+            {
+              "datetime": 1798213801,
+              "headline": "Should NuScale Investors Worry About a Reverse Split in 2027?",
+              "source": "Yahoo",
+              "url": "https://finnhub.io/api/news?id=5ece20a0423d290170561cda8f0b29a21070c66622476115f563c10ba09ceb0b"
+            },
+            {
+              "datetime": 1798197060,
+              "headline": "NuScale Just Gained 13% in a Week and Still Trades Below Its Cash. Take Profits, or Buy More?",
+              "source": "Yahoo",
+              "url": "https://finnhub.io/api/news?id=dc15cda766aea14f966378123a0023bb1b9ff294ca5632cfcca64310fdc6a566"
+            },
+            {
               "datetime": 1798137542,
               "headline": "NuScale Lost Romania. Here's the 1 Thing I'm Watching in 2027 Before Deciding on the Stock.",
               "source": "Yahoo",
@@ -4681,30 +4696,12 @@
               "headline": "NuScale Power (SMR) Dropped, What Is Behind The Latest Attention?",
               "source": "Yahoo",
               "url": "https://finnhub.io/api/news?id=0e3e02175666e24375e9caf4db328b6804fe5bca49631498c09c712dba1c2cfe"
-            },
-            {
-              "datetime": 1797961677,
-              "headline": "Oklo Sinks 6%, NuScale Down 7% as AI Selloff Hits “The Longest of the Long Term”",
-              "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=f5eaaad7f256cfa736d7495a099a7b6eb96bb215a1d8ce81c982cf3d811ff3d1"
-            },
-            {
-              "datetime": 1797943207,
-              "headline": "Vistra Stock Rose 6.5% On Amazon's Nuclear Power Deal",
-              "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=18dcc790ef7616b08f785eaa947439c38488db6c7ab0cb38fdf084872f6f91cb"
-            },
-            {
-              "datetime": 1797939301,
-              "headline": "Could NuScale Stock Go to $0? The Honest Answer.",
-              "source": "Yahoo",
-              "url": "https://finnhub.io/api/news?id=5e2c00880a6e8406b8b4456abcfe165ce81322b72a17ed37b51ba4835cf6f7c0"
             }
           ],
-          "major_company_headline": "NuScale Lost Romania. Here's the 1 Thing I'm Watching in 2027 Before Deciding on the Stock.",
-          "news_count_24h": 0,
-          "news_count_72h": 5,
-          "news_risk_score": 20.0,
+          "major_company_headline": "The 1 Nuclear Energy Stock I'd Add to a Long-Term Portfolio Right Now",
+          "news_count_24h": 3,
+          "news_count_72h": 8,
+          "news_risk_score": 44.0,
           "news_sentiment": "neutral"
         },
         "price_trend": {
@@ -6557,7 +6554,7 @@
         "components": {
           "catalyst": {
             "evidence": [
-              "公司新闻已接入: NuScale Lost Romania. Here's the 1 Thing I'm Watching in 2027 Before Deciding on the Stock."
+              "公司新闻已接入: The 1 Nuclear Energy Stock I'd Add to a Long-Term Portfolio Right Now"
             ],
             "max_points": 10,
             "missing_fields": [],
@@ -6671,7 +6668,7 @@
         },
         "thesis": {
           "capital_confirmation": "资金确认不足或仍需观察",
-          "catalyst": "NuScale Lost Romania. Here's the 1 Thing I'm Watching in 2027 Before Deciding on the Stock.",
+          "catalyst": "The 1 Nuclear Energy Stock I'd Add to a Long-Term Portfolio Right Now",
           "expectation_gap": [
             "暂未看到明确正向预期差证据"
           ],
@@ -6739,8 +6736,8 @@
           },
           "news_event": {
             "evidence": "公司新闻源已接入",
-            "reason": "NuScale Lost Romania. Here's the 1 Thing I'm Watching in 2027 Before Deciding on the Stock.",
-            "score": 51.4,
+            "reason": "The 1 Nuclear Energy Stock I'd Add to a Long-Term Portfolio Right Now",
+            "score": 59.08,
             "status": "neutral"
           },
           "options_volatility": {
@@ -6775,7 +6772,7 @@
           }
         },
         "requires_multi_source_confirmation": true,
-        "stock_confluence_score": 38.51,
+        "stock_confluence_score": 39.07,
         "summary": "个股强判断必须先通过大盘风险背景，再通过板块/行业过滤，最后才看个股价格、成交量、相对强弱、波动率、新闻/事件和历史相似共振。",
         "supporting_evidence": [
           "历史相似结构支持主路径"
@@ -6903,9 +6900,9 @@
             }
           ],
           "major_company_headline": "Tesla's new $29,990 car comes with an expensive catch",
-          "news_count_24h": 12,
+          "news_count_24h": 11,
           "news_count_72h": 20,
-          "news_risk_score": 100.0,
+          "news_risk_score": 98.0,
           "news_sentiment": "positive"
         },
         "price_trend": {
@@ -8945,8 +8942,8 @@
           },
           "news_event": {
             "evidence": "公司新闻或财报事件风险上升",
-            "reason": "risk_score=100.0; earnings_date=2027-01-26",
-            "score": 85.0,
+            "reason": "risk_score=98.0; earnings_date=2027-01-26",
+            "score": 81.36,
             "status": "conflicting"
           },
           "options_volatility": {
@@ -8981,7 +8978,7 @@
           }
         },
         "requires_multi_source_confirmation": true,
-        "stock_confluence_score": 40.81,
+        "stock_confluence_score": 40.54,
         "summary": "个股强判断必须先通过大盘风险背景，再通过板块/行业过滤，最后才看个股价格、成交量、相对强弱、波动率、新闻/事件和历史相似共振。",
         "supporting_evidence": [
           "个股跑赢所属板块",
@@ -9015,7 +9012,7 @@
       "top_candidate": "CEG",
       "validation_status": "not_yet_validated"
     },
-    "generated_at": "2026-12-26T00:21:31.397158+00:00",
+    "generated_at": "2026-12-26T01:39:58.936565+00:00",
     "model_version": "stock_baseline_v1",
     "notes": [
       "This radar ranks next-day high-elasticity forecast candidates, not trade recommendations.",
@@ -9125,7 +9122,7 @@
         "candidate_type": "downside_continuation",
         "catalyst_score": 63.38,
         "company_name": "Nuscale Power Corp",
-        "confluence_score": 38.51,
+        "confluence_score": 39.07,
         "data_missing": [
           "single_stock_options"
         ],
@@ -9142,7 +9139,7 @@
           "mid": 3.02,
           "range_pct": 0.1023
         },
-        "final_radar_score": 53.48,
+        "final_radar_score": 53.55,
         "forecast_date": "2026-12-24",
         "invalidation_level": 2.56,
         "last_close": 3.0299999713897705,
@@ -9210,7 +9207,7 @@
         "candidate_type": "failed_bounce_risk",
         "catalyst_score": 64.34,
         "company_name": "Tesla Inc",
-        "confluence_score": 40.81,
+        "confluence_score": 40.54,
         "data_missing": [
           "single_stock_options"
         ],
@@ -9227,7 +9224,7 @@
           "mid": 392.93,
           "range_pct": 0.043
         },
-        "final_radar_score": 51.45,
+        "final_radar_score": 51.42,
         "forecast_date": "2026-12-24",
         "invalidation_level": 343.6,
         "last_close": 393.5199890136719,
@@ -9284,19 +9281,19 @@
       },
       {
         "alpha_fields": {
-          "alpha_score": 30.5,
+          "alpha_score": 28.5,
           "expected_return_60d": -0.0226,
           "forecast_grade": "weak_or_no_alpha_edge",
           "main_logic": "半导体/AI 逻辑：订单、毛利率、资本开支周期、估值重估和资金确认。",
-          "outperformance_probability_20d": 0.4028,
+          "outperformance_probability_20d": 0.3948,
           "risk_reward_ratio": 0.21
         },
-        "alpha_quality_score": 30.5,
+        "alpha_quality_score": 28.5,
         "as_of": "2026-12-24",
         "candidate_type": "downside_continuation",
         "catalyst_score": 63.45,
         "company_name": "Nvidia Corp",
-        "confluence_score": 32.73,
+        "confluence_score": 32.55,
         "data_missing": [
           "single_stock_options"
         ],
@@ -9313,7 +9310,7 @@
           "mid": 141.42,
           "range_pct": 0.049
         },
-        "final_radar_score": 43.45,
+        "final_radar_score": 43.07,
         "forecast_date": "2026-12-24",
         "invalidation_level": 118.25,
         "last_close": 141.8300018310547,
@@ -9336,8 +9333,8 @@
           "earnings": "available"
         },
         "next_day_move_probability": 0.7231,
-        "one_line_reason": "downside_continuation: Alpha 30 / 弹性 100 / 成交量 18 / 相对强弱 0 / 催化 63 / 大盘 risk_off_pressure / 板块 conflicting",
-        "outperformance_probability_20d": 0.4028,
+        "one_line_reason": "downside_continuation: Alpha 28 / 弹性 100 / 成交量 18 / 相对强弱 0 / 催化 63 / 大盘 risk_off_pressure / 板块 conflicting",
+        "outperformance_probability_20d": 0.3948,
         "primary_probability": 0.2759,
         "primary_scenario": "stock_downside_continuation",
         "radar_level": "WATCH",

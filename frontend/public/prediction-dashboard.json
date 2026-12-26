@@ -11440,7 +11440,7 @@
       "evidence_note": "Forward-only sample gate has opened; compare breadth-supported buckets against conflicted buckets before raising confidence.",
       "status": "forward_ready"
     },
-    "generated_at": "2026-12-26T00:21:29.219134Z",
+    "generated_at": "2026-12-26T01:39:57.727188Z",
     "notes": [
       "This audit compares the same run with true breadth provider disabled vs enabled.",
       "The audit does not change Alpha v1 and does not prove tradable alpha.",
@@ -11598,7 +11598,7 @@
   },
   "breadth_status": {
     "cache_root": "data/breadth_cache",
-    "generated_at": "2026-12-26T00:21:05.499428+00:00",
+    "generated_at": "2026-12-26T01:39:31.577299+00:00",
     "provider": "true_breadth_provider",
     "sector_participation_proxy": {
       "data_note": "Sector ETF proxy, not constituent-level sector breadth.",
@@ -12128,7 +12128,7 @@
   },
   "confluence_score": {
     "disclaimer": "Confluence is a forecast-confirmation layer, not a trading signal or execution recommendation.",
-    "generated_at": "2026-12-26T00:21:29.229183+00:00",
+    "generated_at": "2026-12-26T01:39:57.732959+00:00",
     "summary": {
       "average_confluence_score": 61.5,
       "mixed_or_no_edge_symbols": [
@@ -12825,10 +12825,10 @@
     "can_append_forecast_record": true,
     "can_backfill_completed_outcomes": true,
     "current_date": "2026-12-25",
-    "current_time_us_eastern": "2026-12-25T19:21:29.229901-05:00",
+    "current_time_us_eastern": "2026-12-25T20:39:57.733375-05:00",
     "data_freshness_status": "market_closed",
     "expected_latest_trading_date": "2026-12-24",
-    "generated_at": "2026-12-26T00:21:29.229901+00:00",
+    "generated_at": "2026-12-26T01:39:57.733375+00:00",
     "guardrails": [
       "If status is stale or provider_failed, the dashboard must not present the snapshot as a current-day forecast.",
       "If status is market_open_unconfirmed, the snapshot is intraday only and must not append a baseline forecast record.",
@@ -13555,25 +13555,25 @@
       "finnhub_quote_QQQ": {
         "fallback_used": false,
         "latest_date": null,
-        "missing_data": true,
-        "point_in_time_safe": false,
-        "real_data": false,
-        "rows": 0,
+        "missing_data": false,
+        "point_in_time_safe": true,
+        "real_data": true,
+        "rows": 1,
         "source": "finnhub",
-        "stale_data": false,
-        "status": "rate_limited",
+        "stale_data": true,
+        "status": "stale",
         "symbol": "finnhub_quote_QQQ"
       },
       "finnhub_quote_SPY": {
         "fallback_used": false,
         "latest_date": null,
-        "missing_data": true,
-        "point_in_time_safe": false,
-        "real_data": false,
-        "rows": 0,
+        "missing_data": false,
+        "point_in_time_safe": true,
+        "real_data": true,
+        "rows": 1,
         "source": "finnhub",
-        "stale_data": false,
-        "status": "rate_limited",
+        "stale_data": true,
+        "status": "stale",
         "symbol": "finnhub_quote_SPY"
       },
       "finnhub_rates_data": {
@@ -13759,7 +13759,7 @@
     },
     "stale_days": 0,
     "version": "data_freshness_gate_v3",
-    "warning_message": "美股当前没有新的完整交易日，使用最近完成交易日 2026-12-24 的数据。 当前美东时间 2026-12-25 19:21。"
+    "warning_message": "美股当前没有新的完整交易日，使用最近完成交易日 2026-12-24 的数据。 当前美东时间 2026-12-25 20:39。"
   },
   "data_quality_report": {
     "as_of": "2026-12-24",
@@ -13875,7 +13875,7 @@
         "status": "available"
       }
     },
-    "generated_at": "2026-12-26T00:21:17.641328+00:00",
+    "generated_at": "2026-12-26T01:39:45.543275+00:00",
     "notes": [
       "Flow / positioning is proxy-only unless a true fund-flow, CFTC, dealer-positioning or prime-brokerage feed is explicitly connected.",
       "Macro event risk uses rule-based calendar fallback until a real economic calendar is connected.",
@@ -14647,27 +14647,27 @@
       "finnhub_quote_QQQ": {
         "fallback_used": false,
         "latest_date": null,
-        "missing_data": true,
-        "point_in_time_safe": false,
-        "rate_limited": true,
-        "real_data": false,
-        "rows": 0,
+        "missing_data": false,
+        "point_in_time_safe": true,
+        "rate_limited": false,
+        "real_data": true,
+        "rows": 1,
         "source": "finnhub",
-        "stale_data": false,
-        "status": "rate_limited",
+        "stale_data": true,
+        "status": "stale",
         "symbol": "finnhub_quote_QQQ"
       },
       "finnhub_quote_SPY": {
         "fallback_used": false,
         "latest_date": null,
-        "missing_data": true,
-        "point_in_time_safe": false,
-        "rate_limited": true,
-        "real_data": false,
-        "rows": 0,
+        "missing_data": false,
+        "point_in_time_safe": true,
+        "rate_limited": false,
+        "real_data": true,
+        "rows": 1,
         "source": "finnhub",
-        "stale_data": false,
-        "status": "rate_limited",
+        "stale_data": true,
+        "status": "stale",
         "symbol": "finnhub_quote_SPY"
       },
       "finnhub_rates_data": {
@@ -14787,7 +14787,7 @@
         "symbol": "macro_event_calendar"
       },
       "news_event_provider": {
-        "event_detection_confidence": 76,
+        "event_detection_confidence": 77,
         "fallback_used": false,
         "latest_date": "2026-12-24",
         "major_event_count": 7,
@@ -14924,7 +14924,7 @@
       "fallback_used": true,
       "finnhub_available": true,
       "finnhub_missing": false,
-      "finnhub_rate_limited": true,
+      "finnhub_rate_limited": false,
       "flow_available": true,
       "flow_provider_status": "proxy",
       "flow_proxy_only": true,
@@ -15005,14 +15005,14 @@
         "HY_OAS",
         "IG_OAS",
         "DGS10",
-        "DGS2",
         "BAA_SPREAD",
+        "DGS2",
         "DGS3MO",
-        "DFII10",
         "FINANCIAL_STRESS",
-        "RECESSION"
+        "RECESSION",
+        "DFII10"
       ],
-      "freshness_warning_message": "美股当前没有新的完整交易日，使用最近完成交易日 2026-12-24 的数据。 当前美东时间 2026-12-25 19:21。",
+      "freshness_warning_message": "美股当前没有新的完整交易日，使用最近完成交易日 2026-12-24 的数据。 当前美东时间 2026-12-25 20:39。",
       "gamma_available": false,
       "gamma_exposure_available": false,
       "latest_confirmed_market_date": "2026-12-24",
@@ -15020,8 +15020,6 @@
       "latest_market_date": "2026-12-24",
       "missing_data": true,
       "missing_key_sources": [
-        "finnhub_quote_SPY",
-        "finnhub_quote_QQQ",
         "finnhub_candle_SPY",
         "finnhub_candle_QQQ",
         "finnhub_candle_IWM",
@@ -15043,10 +15041,10 @@
       ],
       "news_event": {
         "available": true,
-        "event_detection_confidence": 76,
+        "event_detection_confidence": 77,
         "event_risk_level": "medium",
         "headline_count": 40,
-        "last_update": "2026-12-26T00:21:17.651462+00:00",
+        "last_update": "2026-12-26T01:39:45.548980+00:00",
         "major_event_count": 7,
         "missing_reason": null,
         "news_direction": "risk_on",
@@ -15098,7 +15096,7 @@
   },
   "event_refresh": false,
   "feature_snapshot_v2": {
-    "generated_at": "2026-12-26T00:21:17.628036+00:00",
+    "generated_at": "2026-12-26T01:39:45.535517+00:00",
     "symbols": {
       "DIA": {
         "breadth": {
@@ -15336,7 +15334,7 @@
     "version": "market_intelligence_engine_v2_features"
   },
   "feature_snapshot_v3": {
-    "generated_at": "2026-12-26T00:21:17.633551+00:00",
+    "generated_at": "2026-12-26T01:39:45.538777+00:00",
     "symbols": {
       "DIA": {
         "breadth": {
@@ -15496,10 +15494,10 @@
           "news_item_count": 40,
           "news_risk_score": 0.15,
           "top_headlines": [
+            "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
             "Crowd crush kills 19 in Nigeria after false report of Christmas food handout - Reuters",
             "Sudan's military and rival RSF battle near Ethiopian border - Reuters",
             "Ukraine truce lets Davyd, 6, marvel at his first big Christmas tree - Reuters",
-            "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
             "Vessel was struck at Yemen's Ras Isa port, Yemeni government military sources say - Reuters"
           ]
         },
@@ -15732,10 +15730,10 @@
           "news_item_count": 40,
           "news_risk_score": 0.15,
           "top_headlines": [
+            "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
             "Crowd crush kills 19 in Nigeria after false report of Christmas food handout - Reuters",
             "Sudan's military and rival RSF battle near Ethiopian border - Reuters",
             "Ukraine truce lets Davyd, 6, marvel at his first big Christmas tree - Reuters",
-            "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
             "Vessel was struck at Yemen's Ras Isa port, Yemeni government military sources say - Reuters"
           ]
         },
@@ -15896,8 +15894,8 @@
           "ig_oas_20d_change": -0.030000000000000027
         },
         "daily_market_brief": {
-          "brief": "Finnhub quote unavailable; news risk 15%; no major macro event flag; rates pressure 8%.",
-          "finnhub_quote_available": false,
+          "brief": "Finnhub quote 680.84; news risk 15%; no major macro event flag; rates pressure 8%.",
+          "finnhub_quote_available": true,
           "macro_event_risk_flag": false,
           "news_risk_score": 0.15,
           "rates_pressure_score": 0.07812076646619458,
@@ -15906,11 +15904,11 @@
         "finnhub": {
           "candle_status": "failed",
           "news_sentiment_status": "failed",
-          "quote_change_percent": null,
-          "quote_previous_close": null,
-          "quote_price": null,
+          "quote_change_percent": 0.5286,
+          "quote_previous_close": 677.26,
+          "quote_price": 680.84,
           "quote_source": "finnhub",
-          "quote_status": "rate_limited",
+          "quote_status": "available",
           "sentiment_score": null
         },
         "flow_positioning_proxy": {
@@ -15968,10 +15966,10 @@
           "news_item_count": 40,
           "news_risk_score": 0.15,
           "top_headlines": [
+            "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
             "Crowd crush kills 19 in Nigeria after false report of Christmas food handout - Reuters",
             "Sudan's military and rival RSF battle near Ethiopian border - Reuters",
             "Ukraine truce lets Davyd, 6, marvel at his first big Christmas tree - Reuters",
-            "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
             "Vessel was struck at Yemen's Ras Isa port, Yemeni government military sources say - Reuters"
           ]
         },
@@ -16132,8 +16130,8 @@
           "ig_oas_20d_change": -0.030000000000000027
         },
         "daily_market_brief": {
-          "brief": "Finnhub quote unavailable; news risk 15%; no major macro event flag; rates pressure 8%.",
-          "finnhub_quote_available": false,
+          "brief": "Finnhub quote 740.23; news risk 15%; no major macro event flag; rates pressure 8%.",
+          "finnhub_quote_available": true,
           "macro_event_risk_flag": false,
           "news_risk_score": 0.15,
           "rates_pressure_score": 0.07812076646619458,
@@ -16142,11 +16140,11 @@
         "finnhub": {
           "candle_status": "failed",
           "news_sentiment_status": "failed",
-          "quote_change_percent": null,
-          "quote_previous_close": null,
-          "quote_price": null,
+          "quote_change_percent": 0.7884,
+          "quote_previous_close": 734.44,
+          "quote_price": 740.23,
           "quote_source": "finnhub",
-          "quote_status": "rate_limited",
+          "quote_status": "available",
           "sentiment_score": null
         },
         "flow_positioning_proxy": {
@@ -16204,10 +16202,10 @@
           "news_item_count": 40,
           "news_risk_score": 0.15,
           "top_headlines": [
+            "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
             "Crowd crush kills 19 in Nigeria after false report of Christmas food handout - Reuters",
             "Sudan's military and rival RSF battle near Ethiopian border - Reuters",
             "Ukraine truce lets Davyd, 6, marvel at his first big Christmas tree - Reuters",
-            "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
             "Vessel was struck at Yemen's Ras Isa port, Yemeni government military sources say - Reuters"
           ]
         },
@@ -16286,7 +16284,7 @@
     "version": "market_intelligence_engine_v3_features"
   },
   "flow_positioning_status": {
-    "generated_at": "2026-12-26T00:21:11.258465+00:00",
+    "generated_at": "2026-12-26T01:39:37.893703+00:00",
     "latest_date": "2026-12-24",
     "provider": "flow_positioning_proxy",
     "sources": {
@@ -16737,7 +16735,7 @@
     ]
   },
   "flow_status": {
-    "generated_at": "2026-12-26T00:21:11.258465+00:00",
+    "generated_at": "2026-12-26T01:39:37.893703+00:00",
     "latest_date": "2026-12-24",
     "provider": "flow_positioning_proxy",
     "sources": {
@@ -18478,7 +18476,7 @@
       "primary_beats_secondary": "primary_path_not_better_than_secondary"
     },
     "current_evidence_level": "stronger_evidence",
-    "generated_at": "2026-12-26T00:21:30.098877+00:00",
+    "generated_at": "2026-12-26T01:39:58.184737+00:00",
     "guardrails": [
       "This scorecard validates probabilistic forecast paths, not trades.",
       "Forecast records are immutable except for future-outcome backfill fields.",
@@ -18595,7 +18593,7 @@
       "volatility_or_tail_risk_underweighted": 104,
       "volatility_repair_underweighted": 227
     },
-    "generated_at": "2026-12-26T00:21:30.679079+00:00",
+    "generated_at": "2026-12-26T01:39:58.527569+00:00",
     "guardrails": [
       "This is forecast error attribution, not a trading or PnL report.",
       "Attribution is diagnostic and probabilistic; it is not proof of causality.",
@@ -22656,7 +22654,7 @@
     },
     "dominant_error_theme": "news_data_gap_limited_attribution",
     "evidence_level": "stronger_evidence",
-    "generated_at": "2026-12-26T00:21:30.720238+00:00",
+    "generated_at": "2026-12-26T01:39:58.551131+00:00",
     "global_learning_status": "shadow_challenger_queue_ready",
     "guardrails": [
       "This queue does not change baseline_v1 or Alpha v1.",
@@ -22686,7 +22684,7 @@
       "5d": 520,
       "60d": 308
     },
-    "generated_at": "2026-12-26T00:21:29.949443+00:00",
+    "generated_at": "2026-12-26T01:39:58.105033+00:00",
     "immutability_note": "Forecast fields are write-once by forecast_id. Backfill may update only actual_return, best_matching_scenario, primary_hit, path_error and status fields.",
     "max_confirmed_market_date": "2026-12-24",
     "new_records_considered": 4,
@@ -22700,7 +22698,7 @@
   "forecast_price_levels": {
     "as_of": "2026-12-24",
     "disclaimer": "Forecast price levels are probabilistic scenario points derived from simulated paths, recent price structure and volatility bands. They are not execution instructions, risk-control rules, or guaranteed target prices.",
-    "generated_at": "2026-12-26T00:21:29.224391Z",
+    "generated_at": "2026-12-26T01:39:57.730257Z",
     "symbols": {
       "DIA": {
         "current_price": 504.5299987792969,
@@ -24443,7 +24441,7 @@
     "version": "forecast_price_levels_v1"
   },
   "forecast_records": {
-    "generated_at": "2026-12-26T00:21:30.029131+00:00",
+    "generated_at": "2026-12-26T01:39:58.147134+00:00",
     "records": [
       {
         "actual_return_10d": 0.01680114442,
@@ -101053,7 +101051,7 @@
       "5d": 520,
       "60d": 308
     },
-    "generated_at": "2026-12-26T00:21:30.720158+00:00",
+    "generated_at": "2026-12-26T01:39:58.551079+00:00",
     "guardrails": [
       "This gate does not modify Alpha v1 threshold, baseline_v1 or historical forecast records.",
       "This is forecast reliability assessment, not trading advice.",
@@ -103020,7 +103018,7 @@
     },
     "forward_completed_sample_size": 304,
     "forward_validation_notice": "Forward samples have started to mature, but alpha status remains research-only until stability is proven.",
-    "generated_at": "2026-12-26T00:21:17.647163+00:00",
+    "generated_at": "2026-12-26T01:39:45.546553+00:00",
     "internal_resonance_forward_validation": {
       "aligned_internal_resonance": {
         "by_horizon": {
@@ -103981,7 +103979,7 @@
       }
     },
     "conclusion": "confidence_not_yet_validated",
-    "generated_at": "2026-12-26T00:21:17.640598+00:00",
+    "generated_at": "2026-12-26T01:39:45.542866+00:00",
     "high_confidence_better_than_low_confidence": false,
     "high_vs_low_comparison_by_horizon": {
       "10d": false,
@@ -106499,7 +106497,7 @@
       "note": "Historical replay cannot upgrade alpha or confidence until forward validation samples mature.",
       "sample_gate": "stronger_evidence"
     },
-    "generated_at": "2026-12-26T00:21:30.717484+00:00",
+    "generated_at": "2026-12-26T01:39:58.549730+00:00",
     "guardrails": [
       "Historical replay is research evaluation only and cannot replace daily forward validation.",
       "Historical replay results must not be described as confirmed alpha.",
@@ -108029,7 +108027,7 @@
   },
   "market_alerts": {
     "disclaimer": "Market alerts are forecast warnings and scenario-confirmation notes only. They are not trading signals or buy/sell/entry/exit guidance.",
-    "generated_at": "2026-12-26T00:21:29.229800+00:00",
+    "generated_at": "2026-12-26T01:39:57.733315+00:00",
     "summary": {
       "alert_count_by_level": {
         "EXTREME": 2,
@@ -111296,7 +111294,7 @@
           "status": "available"
         }
       },
-      "generated_at": "2026-12-26T00:21:17.627174+00:00",
+      "generated_at": "2026-12-26T01:39:45.535019+00:00",
       "notes": [
         "price/volatility/credit/rates/liquidity currently use public market proxies.",
         "options breadth macro flow are not treated as available unless real feeds are connected.",
@@ -111432,7 +111430,7 @@
       }
     },
     "feature_snapshot_v2": {
-      "generated_at": "2026-12-26T00:21:17.628036+00:00",
+      "generated_at": "2026-12-26T01:39:45.535517+00:00",
       "symbols": {
         "DIA": {
           "breadth": {
@@ -111669,7 +111667,7 @@
       },
       "version": "market_intelligence_engine_v2_features"
     },
-    "generated_at": "2026-12-26T00:21:17.628599+00:00",
+    "generated_at": "2026-12-26T01:39:45.535874+00:00",
     "model_confidence_by_symbol": {
       "DIA": {
         "components": {
@@ -111866,7 +111864,7 @@
           "status": "available"
         }
       },
-      "generated_at": "2026-12-26T00:21:17.636749+00:00",
+      "generated_at": "2026-12-26T01:39:45.540862+00:00",
       "notes": [
         "Flow / positioning is proxy-only unless a true fund-flow, CFTC, dealer-positioning or prime-brokerage feed is explicitly connected.",
         "Macro event risk uses rule-based calendar fallback until a real economic calendar is connected.",
@@ -112637,27 +112635,27 @@
         "finnhub_quote_QQQ": {
           "fallback_used": false,
           "latest_date": null,
-          "missing_data": true,
-          "point_in_time_safe": false,
-          "rate_limited": true,
-          "real_data": false,
-          "rows": 0,
+          "missing_data": false,
+          "point_in_time_safe": true,
+          "rate_limited": false,
+          "real_data": true,
+          "rows": 1,
           "source": "finnhub",
-          "stale_data": false,
-          "status": "rate_limited",
+          "stale_data": true,
+          "status": "stale",
           "symbol": "finnhub_quote_QQQ"
         },
         "finnhub_quote_SPY": {
           "fallback_used": false,
           "latest_date": null,
-          "missing_data": true,
-          "point_in_time_safe": false,
-          "rate_limited": true,
-          "real_data": false,
-          "rows": 0,
+          "missing_data": false,
+          "point_in_time_safe": true,
+          "rate_limited": false,
+          "real_data": true,
+          "rows": 1,
           "source": "finnhub",
-          "stale_data": false,
-          "status": "rate_limited",
+          "stale_data": true,
+          "status": "stale",
           "symbol": "finnhub_quote_SPY"
         },
         "finnhub_rates_data": {
@@ -112882,7 +112880,7 @@
         "fallback_used": true,
         "finnhub_available": true,
         "finnhub_missing": false,
-        "finnhub_rate_limited": true,
+        "finnhub_rate_limited": false,
         "flow_available": true,
         "flow_proxy_only": true,
         "flow_required": true,
@@ -112891,8 +112889,6 @@
         "latest_date": "2026-12-24",
         "missing_data": true,
         "missing_key_sources": [
-          "finnhub_quote_SPY",
-          "finnhub_quote_QQQ",
           "finnhub_candle_SPY",
           "finnhub_candle_QQQ",
           "finnhub_candle_IWM",
@@ -112997,7 +112993,7 @@
       }
     },
     "feature_snapshot_v3": {
-      "generated_at": "2026-12-26T00:21:17.633551+00:00",
+      "generated_at": "2026-12-26T01:39:45.538777+00:00",
       "symbols": {
         "DIA": {
           "breadth": {
@@ -113157,10 +113153,10 @@
             "news_item_count": 40,
             "news_risk_score": 0.15,
             "top_headlines": [
+              "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
               "Crowd crush kills 19 in Nigeria after false report of Christmas food handout - Reuters",
               "Sudan's military and rival RSF battle near Ethiopian border - Reuters",
               "Ukraine truce lets Davyd, 6, marvel at his first big Christmas tree - Reuters",
-              "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
               "Vessel was struck at Yemen's Ras Isa port, Yemeni government military sources say - Reuters"
             ]
           },
@@ -113393,10 +113389,10 @@
             "news_item_count": 40,
             "news_risk_score": 0.15,
             "top_headlines": [
+              "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
               "Crowd crush kills 19 in Nigeria after false report of Christmas food handout - Reuters",
               "Sudan's military and rival RSF battle near Ethiopian border - Reuters",
               "Ukraine truce lets Davyd, 6, marvel at his first big Christmas tree - Reuters",
-              "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
               "Vessel was struck at Yemen's Ras Isa port, Yemeni government military sources say - Reuters"
             ]
           },
@@ -113557,8 +113553,8 @@
             "ig_oas_20d_change": -0.030000000000000027
           },
           "daily_market_brief": {
-            "brief": "Finnhub quote unavailable; news risk 15%; no major macro event flag; rates pressure 8%.",
-            "finnhub_quote_available": false,
+            "brief": "Finnhub quote 680.84; news risk 15%; no major macro event flag; rates pressure 8%.",
+            "finnhub_quote_available": true,
             "macro_event_risk_flag": false,
             "news_risk_score": 0.15,
             "rates_pressure_score": 0.07812076646619458,
@@ -113567,11 +113563,11 @@
           "finnhub": {
             "candle_status": "failed",
             "news_sentiment_status": "failed",
-            "quote_change_percent": null,
-            "quote_previous_close": null,
-            "quote_price": null,
+            "quote_change_percent": 0.5286,
+            "quote_previous_close": 677.26,
+            "quote_price": 680.84,
             "quote_source": "finnhub",
-            "quote_status": "rate_limited",
+            "quote_status": "available",
             "sentiment_score": null
           },
           "flow_positioning_proxy": {
@@ -113629,10 +113625,10 @@
             "news_item_count": 40,
             "news_risk_score": 0.15,
             "top_headlines": [
+              "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
               "Crowd crush kills 19 in Nigeria after false report of Christmas food handout - Reuters",
               "Sudan's military and rival RSF battle near Ethiopian border - Reuters",
               "Ukraine truce lets Davyd, 6, marvel at his first big Christmas tree - Reuters",
-              "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
               "Vessel was struck at Yemen's Ras Isa port, Yemeni government military sources say - Reuters"
             ]
           },
@@ -113793,8 +113789,8 @@
             "ig_oas_20d_change": -0.030000000000000027
           },
           "daily_market_brief": {
-            "brief": "Finnhub quote unavailable; news risk 15%; no major macro event flag; rates pressure 8%.",
-            "finnhub_quote_available": false,
+            "brief": "Finnhub quote 740.23; news risk 15%; no major macro event flag; rates pressure 8%.",
+            "finnhub_quote_available": true,
             "macro_event_risk_flag": false,
             "news_risk_score": 0.15,
             "rates_pressure_score": 0.07812076646619458,
@@ -113803,11 +113799,11 @@
           "finnhub": {
             "candle_status": "failed",
             "news_sentiment_status": "failed",
-            "quote_change_percent": null,
-            "quote_previous_close": null,
-            "quote_price": null,
+            "quote_change_percent": 0.7884,
+            "quote_previous_close": 734.44,
+            "quote_price": 740.23,
             "quote_source": "finnhub",
-            "quote_status": "rate_limited",
+            "quote_status": "available",
             "sentiment_score": null
           },
           "flow_positioning_proxy": {
@@ -113865,10 +113861,10 @@
             "news_item_count": 40,
             "news_risk_score": 0.15,
             "top_headlines": [
+              "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
               "Crowd crush kills 19 in Nigeria after false report of Christmas food handout - Reuters",
               "Sudan's military and rival RSF battle near Ethiopian border - Reuters",
               "Ukraine truce lets Davyd, 6, marvel at his first big Christmas tree - Reuters",
-              "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
               "Vessel was struck at Yemen's Ras Isa port, Yemeni government military sources say - Reuters"
             ]
           },
@@ -113951,8 +113947,8 @@
       "finnhub_cache_used": false,
       "finnhub_failed_requests": 9,
       "finnhub_missing": false,
-      "finnhub_rate_limited": true,
-      "finnhub_successful_requests": 5
+      "finnhub_rate_limited": false,
+      "finnhub_successful_requests": 7
     },
     "flow_status": {
       "average_flow_quality_score": 100.0,
@@ -113985,15 +113981,15 @@
         "HY_OAS",
         "IG_OAS",
         "DGS10",
-        "DGS2",
         "BAA_SPREAD",
+        "DGS2",
         "DGS3MO",
-        "DFII10",
         "FINANCIAL_STRESS",
-        "RECESSION"
+        "RECESSION",
+        "DFII10"
       ]
     },
-    "generated_at": "2026-12-26T00:21:17.640616+00:00",
+    "generated_at": "2026-12-26T01:39:45.542875+00:00",
     "high_confidence_signal_report": {
       "by_bucket": {
         "low_confidence_reference": {
@@ -114607,7 +114603,7 @@
         }
       },
       "conclusion": "confidence_not_yet_validated",
-      "generated_at": "2026-12-26T00:21:17.640598+00:00",
+      "generated_at": "2026-12-26T01:39:45.542866+00:00",
       "high_confidence_better_than_low_confidence": false,
       "high_vs_low_comparison_by_horizon": {
         "10d": false,
@@ -115464,7 +115460,7 @@
         "evidence_note": "Forward-only sample gate has opened; compare breadth-supported buckets against conflicted buckets before raising confidence.",
         "status": "forward_ready"
       },
-      "generated_at": "2026-12-26T00:21:29.219134Z",
+      "generated_at": "2026-12-26T01:39:57.727188Z",
       "notes": [
         "This audit compares the same run with true breadth provider disabled vs enabled.",
         "The audit does not change Alpha v1 and does not prove tradable alpha.",
@@ -115734,7 +115730,7 @@
           "status": "available"
         }
       },
-      "generated_at": "2026-12-26T00:21:17.641328+00:00",
+      "generated_at": "2026-12-26T01:39:45.543275+00:00",
       "notes": [
         "Flow / positioning is proxy-only unless a true fund-flow, CFTC, dealer-positioning or prime-brokerage feed is explicitly connected.",
         "Macro event risk uses rule-based calendar fallback until a real economic calendar is connected.",
@@ -116506,27 +116502,27 @@
         "finnhub_quote_QQQ": {
           "fallback_used": false,
           "latest_date": null,
-          "missing_data": true,
-          "point_in_time_safe": false,
-          "rate_limited": true,
-          "real_data": false,
-          "rows": 0,
+          "missing_data": false,
+          "point_in_time_safe": true,
+          "rate_limited": false,
+          "real_data": true,
+          "rows": 1,
           "source": "finnhub",
-          "stale_data": false,
-          "status": "rate_limited",
+          "stale_data": true,
+          "status": "stale",
           "symbol": "finnhub_quote_QQQ"
         },
         "finnhub_quote_SPY": {
           "fallback_used": false,
           "latest_date": null,
-          "missing_data": true,
-          "point_in_time_safe": false,
-          "rate_limited": true,
-          "real_data": false,
-          "rows": 0,
+          "missing_data": false,
+          "point_in_time_safe": true,
+          "rate_limited": false,
+          "real_data": true,
+          "rows": 1,
           "source": "finnhub",
-          "stale_data": false,
-          "status": "rate_limited",
+          "stale_data": true,
+          "status": "stale",
           "symbol": "finnhub_quote_SPY"
         },
         "finnhub_rates_data": {
@@ -116646,7 +116642,7 @@
           "symbol": "macro_event_calendar"
         },
         "news_event_provider": {
-          "event_detection_confidence": 76,
+          "event_detection_confidence": 77,
           "fallback_used": false,
           "latest_date": "2026-12-24",
           "major_event_count": 7,
@@ -116783,7 +116779,7 @@
         "fallback_used": true,
         "finnhub_available": true,
         "finnhub_missing": false,
-        "finnhub_rate_limited": true,
+        "finnhub_rate_limited": false,
         "flow_available": true,
         "flow_provider_status": "proxy",
         "flow_proxy_only": true,
@@ -116864,14 +116860,14 @@
           "HY_OAS",
           "IG_OAS",
           "DGS10",
-          "DGS2",
           "BAA_SPREAD",
+          "DGS2",
           "DGS3MO",
-          "DFII10",
           "FINANCIAL_STRESS",
-          "RECESSION"
+          "RECESSION",
+          "DFII10"
         ],
-        "freshness_warning_message": "美股当前没有新的完整交易日，使用最近完成交易日 2026-12-24 的数据。 当前美东时间 2026-12-25 19:21。",
+        "freshness_warning_message": "美股当前没有新的完整交易日，使用最近完成交易日 2026-12-24 的数据。 当前美东时间 2026-12-25 20:39。",
         "gamma_available": false,
         "gamma_exposure_available": false,
         "latest_confirmed_market_date": "2026-12-24",
@@ -116879,8 +116875,6 @@
         "latest_market_date": "2026-12-24",
         "missing_data": true,
         "missing_key_sources": [
-          "finnhub_quote_SPY",
-          "finnhub_quote_QQQ",
           "finnhub_candle_SPY",
           "finnhub_candle_QQQ",
           "finnhub_candle_IWM",
@@ -116902,10 +116896,10 @@
         ],
         "news_event": {
           "available": true,
-          "event_detection_confidence": 76,
+          "event_detection_confidence": 77,
           "event_risk_level": "medium",
           "headline_count": 40,
-          "last_update": "2026-12-26T00:21:17.651462+00:00",
+          "last_update": "2026-12-26T01:39:45.548980+00:00",
           "major_event_count": 7,
           "missing_reason": null,
           "news_direction": "risk_on",
@@ -117041,7 +117035,7 @@
       "available": true,
       "cache_used": false,
       "configured": true,
-      "rate_limited": true
+      "rate_limited": false
     },
     "fred_effect_summary": {
       "data_completeness_delta": 6,
@@ -117119,15 +117113,15 @@
         "HY_OAS",
         "IG_OAS",
         "DGS10",
-        "DGS2",
         "BAA_SPREAD",
+        "DGS2",
         "DGS3MO",
-        "DFII10",
         "FINANCIAL_STRESS",
-        "RECESSION"
+        "RECESSION",
+        "DFII10"
       ]
     },
-    "generated_at": "2026-12-26T00:21:17.651448+00:00",
+    "generated_at": "2026-12-26T01:39:45.548970+00:00",
     "high_confidence_edge_report": {
       "breadth_forward_validation": {
         "bounce_with_breadth_support": {
@@ -118668,7 +118662,7 @@
       },
       "forward_completed_sample_size": 304,
       "forward_validation_notice": "Forward samples have started to mature, but alpha status remains research-only until stability is proven.",
-      "generated_at": "2026-12-26T00:21:17.647163+00:00",
+      "generated_at": "2026-12-26T01:39:45.546553+00:00",
       "internal_resonance_forward_validation": {
         "aligned_internal_resonance": {
           "by_horizon": {
@@ -119113,9 +119107,9 @@
         "source": "finnhub",
         "status": "failed"
       },
-      "event_detection_confidence": 76,
+      "event_detection_confidence": 77,
       "event_risk_level": "medium",
-      "generated_at": "2026-12-26T00:21:17.651462+00:00",
+      "generated_at": "2026-12-26T01:39:45.548980+00:00",
       "limits": [
         "News/event intelligence is an explanatory forecast input, not a standalone forecast model.",
         "Headline classification is rules-based and must be forward validated before it can raise model confidence materially.",
@@ -119136,19 +119130,19 @@
             "TLT"
           ],
           "confidence": "high",
-          "confidence_score": 79,
+          "confidence_score": 81,
           "detected_event_conditions": [
             "geopolitical_risk_escalation"
           ],
           "event_type": "geopolitical_risk_escalation",
           "expected_horizon": "intraday-5d",
           "expected_market_direction": "risk_off",
-          "freshness_score": 91,
+          "freshness_score": 97,
           "headline": "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
           "importance_score": 100,
           "narrative": "geopolitics_escalation_risk_off",
           "provider": "finnhub",
-          "published_at": "2026-12-25T20:32:24+00:00",
+          "published_at": "2026-12-26T00:34:22+00:00",
           "source": "Reuters"
         },
         {
@@ -119167,14 +119161,14 @@
             "NQ=F"
           ],
           "confidence": "high",
-          "confidence_score": 80,
+          "confidence_score": 79,
           "detected_event_conditions": [
             "geopolitical_risk_easing"
           ],
           "event_type": "geopolitical_risk_easing",
           "expected_horizon": "1d-5d",
           "expected_market_direction": "risk_on",
-          "freshness_score": 92,
+          "freshness_score": 88,
           "headline": "Ukraine truce lets Davyd, 6, marvel at his first big Christmas tree - Reuters",
           "importance_score": 99,
           "narrative": "geopolitics_easing_risk_on",
@@ -119206,7 +119200,7 @@
           "event_type": "geopolitical_risk_easing",
           "expected_horizon": "1d-5d",
           "expected_market_direction": "risk_on",
-          "freshness_score": 83,
+          "freshness_score": 80,
           "headline": "US military says no major long-range attacks reported during Ukraine ceasefire - Reuters",
           "importance_score": 100,
           "narrative": "geopolitics_easing_risk_on",
@@ -119233,7 +119227,7 @@
           "event_type": "geopolitical_risk_escalation",
           "expected_horizon": "intraday-5d",
           "expected_market_direction": "risk_off",
-          "freshness_score": 79,
+          "freshness_score": 76,
           "headline": "King Charles warns AI must not eclipse humanity in Christmas message - Reuters",
           "importance_score": 100,
           "narrative": "geopolitics_escalation_risk_off",
@@ -119257,19 +119251,50 @@
             "NQ=F"
           ],
           "confidence": "high",
-          "confidence_score": 90,
+          "confidence_score": 89,
           "detected_event_conditions": [
             "geopolitical_risk_easing"
           ],
           "event_type": "geopolitical_risk_easing",
           "expected_horizon": "1d-5d",
           "expected_market_direction": "risk_on",
-          "freshness_score": 60,
+          "freshness_score": 57,
           "headline": "PODCAST: Trade truce extension, rare earths and Russia-Ukraine Christmas ceasefire - Reuters",
           "importance_score": 100,
           "narrative": "geopolitics_easing_risk_on",
           "provider": "finnhub",
           "published_at": "2026-12-25T07:35:36+00:00",
+          "source": "Reuters"
+        },
+        {
+          "affected_assets": [
+            "SPY",
+            "QQQ",
+            "IWM",
+            "DIA",
+            "^VIX",
+            "HYG",
+            "LQD",
+            "USO",
+            "CL=F",
+            "UUP",
+            "ES=F",
+            "NQ=F"
+          ],
+          "confidence": "medium",
+          "confidence_score": 71,
+          "detected_event_conditions": [
+            "geopolitical_risk_easing"
+          ],
+          "event_type": "geopolitical_risk_easing",
+          "expected_horizon": "1d-5d",
+          "expected_market_direction": "risk_on",
+          "freshness_score": 59,
+          "headline": "Ukraine and Russia trade blame over violations as Christmas truce begins - Reuters",
+          "importance_score": 96,
+          "narrative": "geopolitics_easing_risk_on",
+          "provider": "finnhub",
+          "published_at": "2026-12-25T08:39:43+00:00",
           "source": "Reuters"
         },
         {
@@ -119291,43 +119316,12 @@
           "event_type": "geopolitical_risk_escalation",
           "expected_horizon": "intraday-5d",
           "expected_market_direction": "risk_off",
-          "freshness_score": 27,
+          "freshness_score": 24,
           "headline": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation - Reuters",
           "importance_score": 100,
           "narrative": "geopolitics_escalation_risk_off",
           "provider": "finnhub",
           "published_at": "2026-12-24T17:56:00+00:00",
-          "source": "Reuters"
-        },
-        {
-          "affected_assets": [
-            "SPY",
-            "QQQ",
-            "IWM",
-            "DIA",
-            "^VIX",
-            "HYG",
-            "LQD",
-            "USO",
-            "CL=F",
-            "UUP",
-            "ES=F",
-            "NQ=F"
-          ],
-          "confidence": "medium",
-          "confidence_score": 62,
-          "detected_event_conditions": [
-            "geopolitical_risk_easing"
-          ],
-          "event_type": "geopolitical_risk_easing",
-          "expected_horizon": "1d-5d",
-          "expected_market_direction": "risk_on",
-          "freshness_score": 23,
-          "headline": "US, China agree to extend trade truce for six months despite chip tensions - Reuters",
-          "importance_score": 92,
-          "narrative": "geopolitics_easing_risk_on",
-          "provider": "finnhub",
-          "published_at": "2026-12-24T16:18:21+00:00",
           "source": "Reuters"
         }
       ],
@@ -119353,7 +119347,7 @@
             "expected_market_direction": "risk_off",
             "headline": "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
             "importance_score": 100,
-            "published_at": "2026-12-25T20:32:24+00:00",
+            "published_at": "2026-12-26T00:34:22+00:00",
             "source": "Reuters"
           },
           {
@@ -119434,9 +119428,9 @@
             ],
             "event_type": "geopolitical_risk_easing",
             "expected_market_direction": "risk_on",
-            "headline": "US, China agree to extend trade truce for six months despite chip tensions - Reuters",
-            "importance_score": 92,
-            "published_at": "2026-12-24T16:18:21+00:00",
+            "headline": "Ukraine and Russia trade blame over violations as Christmas truce begins - Reuters",
+            "importance_score": 96,
+            "published_at": "2026-12-25T08:39:43+00:00",
             "source": "Reuters"
           }
         ]
@@ -121562,7 +121556,7 @@
         "primary_mean_absolute_error": 0.041192
       }
     },
-    "generated_at": "2026-12-26T00:21:30.959750+00:00",
+    "generated_at": "2026-12-26T01:39:58.683708+00:00",
     "guardrails": [
       "Alpha v1 threshold remains frozen at 0.32534311.",
       "Baseline v1 records are immutable except realized-outcome backfills.",
@@ -122386,7 +122380,7 @@
   },
   "model_promotion_status": {
     "active_model_version": "baseline_v1",
-    "generated_at": "2026-12-26T00:21:30.959856+00:00",
+    "generated_at": "2026-12-26T01:39:58.683779+00:00",
     "guardrails": [
       "Alpha v1 threshold remains frozen at 0.32534311.",
       "Baseline v1 records are immutable except realized-outcome backfills.",
@@ -122558,9 +122552,9 @@
       "source": "finnhub",
       "status": "failed"
     },
-    "event_detection_confidence": 76,
+    "event_detection_confidence": 77,
     "event_risk_level": "medium",
-    "generated_at": "2026-12-26T00:21:17.651462+00:00",
+    "generated_at": "2026-12-26T01:39:45.548980+00:00",
     "limits": [
       "News/event intelligence is an explanatory forecast input, not a standalone forecast model.",
       "Headline classification is rules-based and must be forward validated before it can raise model confidence materially.",
@@ -122581,19 +122575,19 @@
           "TLT"
         ],
         "confidence": "high",
-        "confidence_score": 79,
+        "confidence_score": 81,
         "detected_event_conditions": [
           "geopolitical_risk_escalation"
         ],
         "event_type": "geopolitical_risk_escalation",
         "expected_horizon": "intraday-5d",
         "expected_market_direction": "risk_off",
-        "freshness_score": 91,
+        "freshness_score": 97,
         "headline": "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
         "importance_score": 100,
         "narrative": "geopolitics_escalation_risk_off",
         "provider": "finnhub",
-        "published_at": "2026-12-25T20:32:24+00:00",
+        "published_at": "2026-12-26T00:34:22+00:00",
         "source": "Reuters"
       },
       {
@@ -122612,14 +122606,14 @@
           "NQ=F"
         ],
         "confidence": "high",
-        "confidence_score": 80,
+        "confidence_score": 79,
         "detected_event_conditions": [
           "geopolitical_risk_easing"
         ],
         "event_type": "geopolitical_risk_easing",
         "expected_horizon": "1d-5d",
         "expected_market_direction": "risk_on",
-        "freshness_score": 92,
+        "freshness_score": 88,
         "headline": "Ukraine truce lets Davyd, 6, marvel at his first big Christmas tree - Reuters",
         "importance_score": 99,
         "narrative": "geopolitics_easing_risk_on",
@@ -122651,7 +122645,7 @@
         "event_type": "geopolitical_risk_easing",
         "expected_horizon": "1d-5d",
         "expected_market_direction": "risk_on",
-        "freshness_score": 83,
+        "freshness_score": 80,
         "headline": "US military says no major long-range attacks reported during Ukraine ceasefire - Reuters",
         "importance_score": 100,
         "narrative": "geopolitics_easing_risk_on",
@@ -122678,7 +122672,7 @@
         "event_type": "geopolitical_risk_escalation",
         "expected_horizon": "intraday-5d",
         "expected_market_direction": "risk_off",
-        "freshness_score": 79,
+        "freshness_score": 76,
         "headline": "King Charles warns AI must not eclipse humanity in Christmas message - Reuters",
         "importance_score": 100,
         "narrative": "geopolitics_escalation_risk_off",
@@ -122702,19 +122696,50 @@
           "NQ=F"
         ],
         "confidence": "high",
-        "confidence_score": 90,
+        "confidence_score": 89,
         "detected_event_conditions": [
           "geopolitical_risk_easing"
         ],
         "event_type": "geopolitical_risk_easing",
         "expected_horizon": "1d-5d",
         "expected_market_direction": "risk_on",
-        "freshness_score": 60,
+        "freshness_score": 57,
         "headline": "PODCAST: Trade truce extension, rare earths and Russia-Ukraine Christmas ceasefire - Reuters",
         "importance_score": 100,
         "narrative": "geopolitics_easing_risk_on",
         "provider": "finnhub",
         "published_at": "2026-12-25T07:35:36+00:00",
+        "source": "Reuters"
+      },
+      {
+        "affected_assets": [
+          "SPY",
+          "QQQ",
+          "IWM",
+          "DIA",
+          "^VIX",
+          "HYG",
+          "LQD",
+          "USO",
+          "CL=F",
+          "UUP",
+          "ES=F",
+          "NQ=F"
+        ],
+        "confidence": "medium",
+        "confidence_score": 71,
+        "detected_event_conditions": [
+          "geopolitical_risk_easing"
+        ],
+        "event_type": "geopolitical_risk_easing",
+        "expected_horizon": "1d-5d",
+        "expected_market_direction": "risk_on",
+        "freshness_score": 59,
+        "headline": "Ukraine and Russia trade blame over violations as Christmas truce begins - Reuters",
+        "importance_score": 96,
+        "narrative": "geopolitics_easing_risk_on",
+        "provider": "finnhub",
+        "published_at": "2026-12-25T08:39:43+00:00",
         "source": "Reuters"
       },
       {
@@ -122736,43 +122761,12 @@
         "event_type": "geopolitical_risk_escalation",
         "expected_horizon": "intraday-5d",
         "expected_market_direction": "risk_off",
-        "freshness_score": 27,
+        "freshness_score": 24,
         "headline": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation - Reuters",
         "importance_score": 100,
         "narrative": "geopolitics_escalation_risk_off",
         "provider": "finnhub",
         "published_at": "2026-12-24T17:56:00+00:00",
-        "source": "Reuters"
-      },
-      {
-        "affected_assets": [
-          "SPY",
-          "QQQ",
-          "IWM",
-          "DIA",
-          "^VIX",
-          "HYG",
-          "LQD",
-          "USO",
-          "CL=F",
-          "UUP",
-          "ES=F",
-          "NQ=F"
-        ],
-        "confidence": "medium",
-        "confidence_score": 62,
-        "detected_event_conditions": [
-          "geopolitical_risk_easing"
-        ],
-        "event_type": "geopolitical_risk_easing",
-        "expected_horizon": "1d-5d",
-        "expected_market_direction": "risk_on",
-        "freshness_score": 23,
-        "headline": "US, China agree to extend trade truce for six months despite chip tensions - Reuters",
-        "importance_score": 92,
-        "narrative": "geopolitics_easing_risk_on",
-        "provider": "finnhub",
-        "published_at": "2026-12-24T16:18:21+00:00",
         "source": "Reuters"
       }
     ],
@@ -122798,7 +122792,7 @@
           "expected_market_direction": "risk_off",
           "headline": "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
           "importance_score": 100,
-          "published_at": "2026-12-25T20:32:24+00:00",
+          "published_at": "2026-12-26T00:34:22+00:00",
           "source": "Reuters"
         },
         {
@@ -122879,9 +122873,9 @@
           ],
           "event_type": "geopolitical_risk_easing",
           "expected_market_direction": "risk_on",
-          "headline": "US, China agree to extend trade truce for six months despite chip tensions - Reuters",
-          "importance_score": 92,
-          "published_at": "2026-12-24T16:18:21+00:00",
+          "headline": "Ukraine and Russia trade blame over violations as Christmas truce begins - Reuters",
+          "importance_score": 96,
+          "published_at": "2026-12-25T08:39:43+00:00",
           "source": "Reuters"
         }
       ]
@@ -123179,7 +123173,7 @@
     "version": "news_event_intelligence_v1"
   },
   "options_status": {
-    "generated_at": "2026-12-26T00:21:11.252631+00:00",
+    "generated_at": "2026-12-26T01:39:37.889580+00:00",
     "market": {
       "failed_bounce_options_risk": 0.1718,
       "gamma_exposure": null,
@@ -123470,10 +123464,10 @@
       "can_append_forecast_record": true,
       "can_backfill_completed_outcomes": true,
       "current_date": "2026-12-25",
-      "current_time_us_eastern": "2026-12-25T19:21:29.229901-05:00",
+      "current_time_us_eastern": "2026-12-25T20:39:57.733375-05:00",
       "data_freshness_status": "market_closed",
       "expected_latest_trading_date": "2026-12-24",
-      "generated_at": "2026-12-26T00:21:29.229901+00:00",
+      "generated_at": "2026-12-26T01:39:57.733375+00:00",
       "guardrails": [
         "If status is stale or provider_failed, the dashboard must not present the snapshot as a current-day forecast.",
         "If status is market_open_unconfirmed, the snapshot is intraday only and must not append a baseline forecast record.",
@@ -124200,25 +124194,25 @@
         "finnhub_quote_QQQ": {
           "fallback_used": false,
           "latest_date": null,
-          "missing_data": true,
-          "point_in_time_safe": false,
-          "real_data": false,
-          "rows": 0,
+          "missing_data": false,
+          "point_in_time_safe": true,
+          "real_data": true,
+          "rows": 1,
           "source": "finnhub",
-          "stale_data": false,
-          "status": "rate_limited",
+          "stale_data": true,
+          "status": "stale",
           "symbol": "finnhub_quote_QQQ"
         },
         "finnhub_quote_SPY": {
           "fallback_used": false,
           "latest_date": null,
-          "missing_data": true,
-          "point_in_time_safe": false,
-          "real_data": false,
-          "rows": 0,
+          "missing_data": false,
+          "point_in_time_safe": true,
+          "real_data": true,
+          "rows": 1,
           "source": "finnhub",
-          "stale_data": false,
-          "status": "rate_limited",
+          "stale_data": true,
+          "status": "stale",
           "symbol": "finnhub_quote_SPY"
         },
         "finnhub_rates_data": {
@@ -124404,7 +124398,7 @@
       },
       "stale_days": 0,
       "version": "data_freshness_gate_v3",
-      "warning_message": "美股当前没有新的完整交易日，使用最近完成交易日 2026-12-24 的数据。 当前美东时间 2026-12-25 19:21。"
+      "warning_message": "美股当前没有新的完整交易日，使用最近完成交易日 2026-12-24 的数据。 当前美东时间 2026-12-25 20:39。"
     },
     "data_quality_summary": {
       "average_breadth_quality_score": 67.0,
@@ -124434,7 +124428,7 @@
       "fallback_used": true,
       "finnhub_available": true,
       "finnhub_missing": false,
-      "finnhub_rate_limited": true,
+      "finnhub_rate_limited": false,
       "flow_available": true,
       "flow_provider_status": "proxy",
       "flow_proxy_only": true,
@@ -124515,14 +124509,14 @@
         "HY_OAS",
         "IG_OAS",
         "DGS10",
-        "DGS2",
         "BAA_SPREAD",
+        "DGS2",
         "DGS3MO",
-        "DFII10",
         "FINANCIAL_STRESS",
-        "RECESSION"
+        "RECESSION",
+        "DFII10"
       ],
-      "freshness_warning_message": "美股当前没有新的完整交易日，使用最近完成交易日 2026-12-24 的数据。 当前美东时间 2026-12-25 19:21。",
+      "freshness_warning_message": "美股当前没有新的完整交易日，使用最近完成交易日 2026-12-24 的数据。 当前美东时间 2026-12-25 20:39。",
       "gamma_available": false,
       "gamma_exposure_available": false,
       "latest_confirmed_market_date": "2026-12-24",
@@ -124530,8 +124524,6 @@
       "latest_market_date": "2026-12-24",
       "missing_data": true,
       "missing_key_sources": [
-        "finnhub_quote_SPY",
-        "finnhub_quote_QQQ",
         "finnhub_candle_SPY",
         "finnhub_candle_QQQ",
         "finnhub_candle_IWM",
@@ -124553,10 +124545,10 @@
       ],
       "news_event": {
         "available": true,
-        "event_detection_confidence": 76,
+        "event_detection_confidence": 77,
         "event_risk_level": "medium",
         "headline_count": 40,
-        "last_update": "2026-12-26T00:21:17.651462+00:00",
+        "last_update": "2026-12-26T01:39:45.548980+00:00",
         "major_event_count": 7,
         "missing_reason": null,
         "news_direction": "risk_on",
@@ -124807,7 +124799,7 @@
             "expected_market_direction": "risk_off",
             "headline": "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
             "importance_score": 100,
-            "published_at": "2026-12-25T20:32:24+00:00",
+            "published_at": "2026-12-26T00:34:22+00:00",
             "source": "Reuters"
           },
           {
@@ -124888,9 +124880,9 @@
             ],
             "event_type": "geopolitical_risk_easing",
             "expected_market_direction": "risk_on",
-            "headline": "US, China agree to extend trade truce for six months despite chip tensions - Reuters",
-            "importance_score": 92,
-            "published_at": "2026-12-24T16:18:21+00:00",
+            "headline": "Ukraine and Russia trade blame over violations as Christmas truce begins - Reuters",
+            "importance_score": 96,
+            "published_at": "2026-12-25T08:39:43+00:00",
             "source": "Reuters"
           }
         ]
@@ -126602,10 +126594,10 @@
             "news_item_count": 40,
             "news_risk_score": 0.15,
             "top_headlines": [
+              "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
               "Crowd crush kills 19 in Nigeria after false report of Christmas food handout - Reuters",
               "Sudan's military and rival RSF battle near Ethiopian border - Reuters",
               "Ukraine truce lets Davyd, 6, marvel at his first big Christmas tree - Reuters",
-              "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
               "Vessel was struck at Yemen's Ras Isa port, Yemeni government military sources say - Reuters"
             ]
           },
@@ -127564,19 +127556,19 @@
                 "TLT"
               ],
               "confidence": "high",
-              "confidence_score": 79,
+              "confidence_score": 81,
               "detected_event_conditions": [
                 "geopolitical_risk_escalation"
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 91,
+              "freshness_score": 97,
               "headline": "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
               "provider": "finnhub",
-              "published_at": "2026-12-25T20:32:24+00:00",
+              "published_at": "2026-12-26T00:34:22+00:00",
               "source": "Reuters"
             },
             {
@@ -127595,14 +127587,14 @@
                 "NQ=F"
               ],
               "confidence": "high",
-              "confidence_score": 80,
+              "confidence_score": 79,
               "detected_event_conditions": [
                 "geopolitical_risk_easing"
               ],
               "event_type": "geopolitical_risk_easing",
               "expected_horizon": "1d-5d",
               "expected_market_direction": "risk_on",
-              "freshness_score": 92,
+              "freshness_score": 88,
               "headline": "Ukraine truce lets Davyd, 6, marvel at his first big Christmas tree - Reuters",
               "importance_score": 99,
               "narrative": "geopolitics_easing_risk_on",
@@ -127634,7 +127626,7 @@
               "event_type": "geopolitical_risk_easing",
               "expected_horizon": "1d-5d",
               "expected_market_direction": "risk_on",
-              "freshness_score": 83,
+              "freshness_score": 80,
               "headline": "US military says no major long-range attacks reported during Ukraine ceasefire - Reuters",
               "importance_score": 100,
               "narrative": "geopolitics_easing_risk_on",
@@ -127661,7 +127653,7 @@
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 79,
+              "freshness_score": 76,
               "headline": "King Charles warns AI must not eclipse humanity in Christmas message - Reuters",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
@@ -127685,14 +127677,14 @@
                 "NQ=F"
               ],
               "confidence": "high",
-              "confidence_score": 90,
+              "confidence_score": 89,
               "detected_event_conditions": [
                 "geopolitical_risk_easing"
               ],
               "event_type": "geopolitical_risk_easing",
               "expected_horizon": "1d-5d",
               "expected_market_direction": "risk_on",
-              "freshness_score": 60,
+              "freshness_score": 57,
               "headline": "PODCAST: Trade truce extension, rare earths and Russia-Ukraine Christmas ceasefire - Reuters",
               "importance_score": 100,
               "narrative": "geopolitics_easing_risk_on",
@@ -127707,24 +127699,28 @@
                 "IWM",
                 "DIA",
                 "^VIX",
+                "HYG",
+                "LQD",
                 "USO",
+                "CL=F",
                 "UUP",
-                "TLT"
+                "ES=F",
+                "NQ=F"
               ],
               "confidence": "medium",
-              "confidence_score": 63,
+              "confidence_score": 71,
               "detected_event_conditions": [
-                "geopolitical_risk_escalation"
+                "geopolitical_risk_easing"
               ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_horizon": "intraday-5d",
-              "expected_market_direction": "risk_off",
-              "freshness_score": 27,
-              "headline": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation - Reuters",
-              "importance_score": 100,
-              "narrative": "geopolitics_escalation_risk_off",
+              "event_type": "geopolitical_risk_easing",
+              "expected_horizon": "1d-5d",
+              "expected_market_direction": "risk_on",
+              "freshness_score": 59,
+              "headline": "Ukraine and Russia trade blame over violations as Christmas truce begins - Reuters",
+              "importance_score": 96,
+              "narrative": "geopolitics_easing_risk_on",
               "provider": "finnhub",
-              "published_at": "2026-12-24T17:56:00+00:00",
+              "published_at": "2026-12-25T08:39:43+00:00",
               "source": "Reuters"
             }
           ],
@@ -127750,7 +127746,7 @@
                 "expected_market_direction": "risk_off",
                 "headline": "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
                 "importance_score": 100,
-                "published_at": "2026-12-25T20:32:24+00:00",
+                "published_at": "2026-12-26T00:34:22+00:00",
                 "source": "Reuters"
               },
               {
@@ -127831,9 +127827,9 @@
                 ],
                 "event_type": "geopolitical_risk_easing",
                 "expected_market_direction": "risk_on",
-                "headline": "US, China agree to extend trade truce for six months despite chip tensions - Reuters",
-                "importance_score": 92,
-                "published_at": "2026-12-24T16:18:21+00:00",
+                "headline": "Ukraine and Russia trade blame over violations as Christmas truce begins - Reuters",
+                "importance_score": 96,
+                "published_at": "2026-12-25T08:39:43+00:00",
                 "source": "Reuters"
               }
             ]
@@ -129175,10 +129171,10 @@
             "news_item_count": 40,
             "news_risk_score": 0.15,
             "top_headlines": [
+              "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
               "Crowd crush kills 19 in Nigeria after false report of Christmas food handout - Reuters",
               "Sudan's military and rival RSF battle near Ethiopian border - Reuters",
               "Ukraine truce lets Davyd, 6, marvel at his first big Christmas tree - Reuters",
-              "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
               "Vessel was struck at Yemen's Ras Isa port, Yemeni government military sources say - Reuters"
             ]
           },
@@ -130137,19 +130133,19 @@
                 "TLT"
               ],
               "confidence": "high",
-              "confidence_score": 79,
+              "confidence_score": 81,
               "detected_event_conditions": [
                 "geopolitical_risk_escalation"
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 91,
+              "freshness_score": 97,
               "headline": "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
               "provider": "finnhub",
-              "published_at": "2026-12-25T20:32:24+00:00",
+              "published_at": "2026-12-26T00:34:22+00:00",
               "source": "Reuters"
             },
             {
@@ -130168,14 +130164,14 @@
                 "NQ=F"
               ],
               "confidence": "high",
-              "confidence_score": 80,
+              "confidence_score": 79,
               "detected_event_conditions": [
                 "geopolitical_risk_easing"
               ],
               "event_type": "geopolitical_risk_easing",
               "expected_horizon": "1d-5d",
               "expected_market_direction": "risk_on",
-              "freshness_score": 92,
+              "freshness_score": 88,
               "headline": "Ukraine truce lets Davyd, 6, marvel at his first big Christmas tree - Reuters",
               "importance_score": 99,
               "narrative": "geopolitics_easing_risk_on",
@@ -130207,7 +130203,7 @@
               "event_type": "geopolitical_risk_easing",
               "expected_horizon": "1d-5d",
               "expected_market_direction": "risk_on",
-              "freshness_score": 83,
+              "freshness_score": 80,
               "headline": "US military says no major long-range attacks reported during Ukraine ceasefire - Reuters",
               "importance_score": 100,
               "narrative": "geopolitics_easing_risk_on",
@@ -130234,7 +130230,7 @@
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 79,
+              "freshness_score": 76,
               "headline": "King Charles warns AI must not eclipse humanity in Christmas message - Reuters",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
@@ -130258,14 +130254,14 @@
                 "NQ=F"
               ],
               "confidence": "high",
-              "confidence_score": 90,
+              "confidence_score": 89,
               "detected_event_conditions": [
                 "geopolitical_risk_easing"
               ],
               "event_type": "geopolitical_risk_easing",
               "expected_horizon": "1d-5d",
               "expected_market_direction": "risk_on",
-              "freshness_score": 60,
+              "freshness_score": 57,
               "headline": "PODCAST: Trade truce extension, rare earths and Russia-Ukraine Christmas ceasefire - Reuters",
               "importance_score": 100,
               "narrative": "geopolitics_easing_risk_on",
@@ -130280,24 +130276,28 @@
                 "IWM",
                 "DIA",
                 "^VIX",
+                "HYG",
+                "LQD",
                 "USO",
+                "CL=F",
                 "UUP",
-                "TLT"
+                "ES=F",
+                "NQ=F"
               ],
               "confidence": "medium",
-              "confidence_score": 63,
+              "confidence_score": 71,
               "detected_event_conditions": [
-                "geopolitical_risk_escalation"
+                "geopolitical_risk_easing"
               ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_horizon": "intraday-5d",
-              "expected_market_direction": "risk_off",
-              "freshness_score": 27,
-              "headline": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation - Reuters",
-              "importance_score": 100,
-              "narrative": "geopolitics_escalation_risk_off",
+              "event_type": "geopolitical_risk_easing",
+              "expected_horizon": "1d-5d",
+              "expected_market_direction": "risk_on",
+              "freshness_score": 59,
+              "headline": "Ukraine and Russia trade blame over violations as Christmas truce begins - Reuters",
+              "importance_score": 96,
+              "narrative": "geopolitics_easing_risk_on",
               "provider": "finnhub",
-              "published_at": "2026-12-24T17:56:00+00:00",
+              "published_at": "2026-12-25T08:39:43+00:00",
               "source": "Reuters"
             }
           ],
@@ -130323,7 +130323,7 @@
                 "expected_market_direction": "risk_off",
                 "headline": "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
                 "importance_score": 100,
-                "published_at": "2026-12-25T20:32:24+00:00",
+                "published_at": "2026-12-26T00:34:22+00:00",
                 "source": "Reuters"
               },
               {
@@ -130404,9 +130404,9 @@
                 ],
                 "event_type": "geopolitical_risk_easing",
                 "expected_market_direction": "risk_on",
-                "headline": "US, China agree to extend trade truce for six months despite chip tensions - Reuters",
-                "importance_score": 92,
-                "published_at": "2026-12-24T16:18:21+00:00",
+                "headline": "Ukraine and Russia trade blame over violations as Christmas truce begins - Reuters",
+                "importance_score": 96,
+                "published_at": "2026-12-25T08:39:43+00:00",
                 "source": "Reuters"
               }
             ]
@@ -131681,8 +131681,8 @@
             "ig_oas_20d_change": -0.030000000000000027
           },
           "daily_market_brief": {
-            "brief": "Finnhub quote unavailable; news risk 15%; no major macro event flag; rates pressure 8%.",
-            "finnhub_quote_available": false,
+            "brief": "Finnhub quote 680.84; news risk 15%; no major macro event flag; rates pressure 8%.",
+            "finnhub_quote_available": true,
             "macro_event_risk_flag": false,
             "news_risk_score": 0.15,
             "rates_pressure_score": 0.07812076646619458,
@@ -131691,11 +131691,11 @@
           "finnhub": {
             "candle_status": "failed",
             "news_sentiment_status": "failed",
-            "quote_change_percent": null,
-            "quote_previous_close": null,
-            "quote_price": null,
+            "quote_change_percent": 0.5286,
+            "quote_previous_close": 677.26,
+            "quote_price": 680.84,
             "quote_source": "finnhub",
-            "quote_status": "rate_limited",
+            "quote_status": "available",
             "sentiment_score": null
           },
           "flow_positioning_proxy": {
@@ -131753,10 +131753,10 @@
             "news_item_count": 40,
             "news_risk_score": 0.15,
             "top_headlines": [
+              "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
               "Crowd crush kills 19 in Nigeria after false report of Christmas food handout - Reuters",
               "Sudan's military and rival RSF battle near Ethiopian border - Reuters",
               "Ukraine truce lets Davyd, 6, marvel at his first big Christmas tree - Reuters",
-              "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
               "Vessel was struck at Yemen's Ras Isa port, Yemeni government military sources say - Reuters"
             ]
           },
@@ -132682,19 +132682,19 @@
                 "TLT"
               ],
               "confidence": "high",
-              "confidence_score": 79,
+              "confidence_score": 81,
               "detected_event_conditions": [
                 "geopolitical_risk_escalation"
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 91,
+              "freshness_score": 97,
               "headline": "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
               "provider": "finnhub",
-              "published_at": "2026-12-25T20:32:24+00:00",
+              "published_at": "2026-12-26T00:34:22+00:00",
               "source": "Reuters"
             },
             {
@@ -132713,14 +132713,14 @@
                 "NQ=F"
               ],
               "confidence": "high",
-              "confidence_score": 80,
+              "confidence_score": 79,
               "detected_event_conditions": [
                 "geopolitical_risk_easing"
               ],
               "event_type": "geopolitical_risk_easing",
               "expected_horizon": "1d-5d",
               "expected_market_direction": "risk_on",
-              "freshness_score": 92,
+              "freshness_score": 88,
               "headline": "Ukraine truce lets Davyd, 6, marvel at his first big Christmas tree - Reuters",
               "importance_score": 99,
               "narrative": "geopolitics_easing_risk_on",
@@ -132752,7 +132752,7 @@
               "event_type": "geopolitical_risk_easing",
               "expected_horizon": "1d-5d",
               "expected_market_direction": "risk_on",
-              "freshness_score": 83,
+              "freshness_score": 80,
               "headline": "US military says no major long-range attacks reported during Ukraine ceasefire - Reuters",
               "importance_score": 100,
               "narrative": "geopolitics_easing_risk_on",
@@ -132779,7 +132779,7 @@
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 79,
+              "freshness_score": 76,
               "headline": "King Charles warns AI must not eclipse humanity in Christmas message - Reuters",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
@@ -132803,14 +132803,14 @@
                 "NQ=F"
               ],
               "confidence": "high",
-              "confidence_score": 90,
+              "confidence_score": 89,
               "detected_event_conditions": [
                 "geopolitical_risk_easing"
               ],
               "event_type": "geopolitical_risk_easing",
               "expected_horizon": "1d-5d",
               "expected_market_direction": "risk_on",
-              "freshness_score": 60,
+              "freshness_score": 57,
               "headline": "PODCAST: Trade truce extension, rare earths and Russia-Ukraine Christmas ceasefire - Reuters",
               "importance_score": 100,
               "narrative": "geopolitics_easing_risk_on",
@@ -132825,24 +132825,28 @@
                 "IWM",
                 "DIA",
                 "^VIX",
+                "HYG",
+                "LQD",
                 "USO",
+                "CL=F",
                 "UUP",
-                "TLT"
+                "ES=F",
+                "NQ=F"
               ],
               "confidence": "medium",
-              "confidence_score": 63,
+              "confidence_score": 71,
               "detected_event_conditions": [
-                "geopolitical_risk_escalation"
+                "geopolitical_risk_easing"
               ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_horizon": "intraday-5d",
-              "expected_market_direction": "risk_off",
-              "freshness_score": 27,
-              "headline": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation - Reuters",
-              "importance_score": 100,
-              "narrative": "geopolitics_escalation_risk_off",
+              "event_type": "geopolitical_risk_easing",
+              "expected_horizon": "1d-5d",
+              "expected_market_direction": "risk_on",
+              "freshness_score": 59,
+              "headline": "Ukraine and Russia trade blame over violations as Christmas truce begins - Reuters",
+              "importance_score": 96,
+              "narrative": "geopolitics_easing_risk_on",
               "provider": "finnhub",
-              "published_at": "2026-12-24T17:56:00+00:00",
+              "published_at": "2026-12-25T08:39:43+00:00",
               "source": "Reuters"
             }
           ],
@@ -132868,7 +132872,7 @@
                 "expected_market_direction": "risk_off",
                 "headline": "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
                 "importance_score": 100,
-                "published_at": "2026-12-25T20:32:24+00:00",
+                "published_at": "2026-12-26T00:34:22+00:00",
                 "source": "Reuters"
               },
               {
@@ -132949,9 +132953,9 @@
                 ],
                 "event_type": "geopolitical_risk_easing",
                 "expected_market_direction": "risk_on",
-                "headline": "US, China agree to extend trade truce for six months despite chip tensions - Reuters",
-                "importance_score": 92,
-                "published_at": "2026-12-24T16:18:21+00:00",
+                "headline": "Ukraine and Russia trade blame over violations as Christmas truce begins - Reuters",
+                "importance_score": 96,
+                "published_at": "2026-12-25T08:39:43+00:00",
                 "source": "Reuters"
               }
             ]
@@ -134207,8 +134211,8 @@
             "ig_oas_20d_change": -0.030000000000000027
           },
           "daily_market_brief": {
-            "brief": "Finnhub quote unavailable; news risk 15%; no major macro event flag; rates pressure 8%.",
-            "finnhub_quote_available": false,
+            "brief": "Finnhub quote 740.23; news risk 15%; no major macro event flag; rates pressure 8%.",
+            "finnhub_quote_available": true,
             "macro_event_risk_flag": false,
             "news_risk_score": 0.15,
             "rates_pressure_score": 0.07812076646619458,
@@ -134217,11 +134221,11 @@
           "finnhub": {
             "candle_status": "failed",
             "news_sentiment_status": "failed",
-            "quote_change_percent": null,
-            "quote_previous_close": null,
-            "quote_price": null,
+            "quote_change_percent": 0.7884,
+            "quote_previous_close": 734.44,
+            "quote_price": 740.23,
             "quote_source": "finnhub",
-            "quote_status": "rate_limited",
+            "quote_status": "available",
             "sentiment_score": null
           },
           "flow_positioning_proxy": {
@@ -134279,10 +134283,10 @@
             "news_item_count": 40,
             "news_risk_score": 0.15,
             "top_headlines": [
+              "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
               "Crowd crush kills 19 in Nigeria after false report of Christmas food handout - Reuters",
               "Sudan's military and rival RSF battle near Ethiopian border - Reuters",
               "Ukraine truce lets Davyd, 6, marvel at his first big Christmas tree - Reuters",
-              "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
               "Vessel was struck at Yemen's Ras Isa port, Yemeni government military sources say - Reuters"
             ]
           },
@@ -135247,19 +135251,19 @@
                 "TLT"
               ],
               "confidence": "high",
-              "confidence_score": 79,
+              "confidence_score": 81,
               "detected_event_conditions": [
                 "geopolitical_risk_escalation"
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 91,
+              "freshness_score": 97,
               "headline": "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
               "provider": "finnhub",
-              "published_at": "2026-12-25T20:32:24+00:00",
+              "published_at": "2026-12-26T00:34:22+00:00",
               "source": "Reuters"
             },
             {
@@ -135278,14 +135282,14 @@
                 "NQ=F"
               ],
               "confidence": "high",
-              "confidence_score": 80,
+              "confidence_score": 79,
               "detected_event_conditions": [
                 "geopolitical_risk_easing"
               ],
               "event_type": "geopolitical_risk_easing",
               "expected_horizon": "1d-5d",
               "expected_market_direction": "risk_on",
-              "freshness_score": 92,
+              "freshness_score": 88,
               "headline": "Ukraine truce lets Davyd, 6, marvel at his first big Christmas tree - Reuters",
               "importance_score": 99,
               "narrative": "geopolitics_easing_risk_on",
@@ -135317,7 +135321,7 @@
               "event_type": "geopolitical_risk_easing",
               "expected_horizon": "1d-5d",
               "expected_market_direction": "risk_on",
-              "freshness_score": 83,
+              "freshness_score": 80,
               "headline": "US military says no major long-range attacks reported during Ukraine ceasefire - Reuters",
               "importance_score": 100,
               "narrative": "geopolitics_easing_risk_on",
@@ -135344,7 +135348,7 @@
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 79,
+              "freshness_score": 76,
               "headline": "King Charles warns AI must not eclipse humanity in Christmas message - Reuters",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
@@ -135368,14 +135372,14 @@
                 "NQ=F"
               ],
               "confidence": "high",
-              "confidence_score": 90,
+              "confidence_score": 89,
               "detected_event_conditions": [
                 "geopolitical_risk_easing"
               ],
               "event_type": "geopolitical_risk_easing",
               "expected_horizon": "1d-5d",
               "expected_market_direction": "risk_on",
-              "freshness_score": 60,
+              "freshness_score": 57,
               "headline": "PODCAST: Trade truce extension, rare earths and Russia-Ukraine Christmas ceasefire - Reuters",
               "importance_score": 100,
               "narrative": "geopolitics_easing_risk_on",
@@ -135390,24 +135394,28 @@
                 "IWM",
                 "DIA",
                 "^VIX",
+                "HYG",
+                "LQD",
                 "USO",
+                "CL=F",
                 "UUP",
-                "TLT"
+                "ES=F",
+                "NQ=F"
               ],
               "confidence": "medium",
-              "confidence_score": 63,
+              "confidence_score": 71,
               "detected_event_conditions": [
-                "geopolitical_risk_escalation"
+                "geopolitical_risk_easing"
               ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_horizon": "intraday-5d",
-              "expected_market_direction": "risk_off",
-              "freshness_score": 27,
-              "headline": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation - Reuters",
-              "importance_score": 100,
-              "narrative": "geopolitics_escalation_risk_off",
+              "event_type": "geopolitical_risk_easing",
+              "expected_horizon": "1d-5d",
+              "expected_market_direction": "risk_on",
+              "freshness_score": 59,
+              "headline": "Ukraine and Russia trade blame over violations as Christmas truce begins - Reuters",
+              "importance_score": 96,
+              "narrative": "geopolitics_easing_risk_on",
               "provider": "finnhub",
-              "published_at": "2026-12-24T17:56:00+00:00",
+              "published_at": "2026-12-25T08:39:43+00:00",
               "source": "Reuters"
             }
           ],
@@ -135433,7 +135441,7 @@
                 "expected_market_direction": "risk_off",
                 "headline": "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
                 "importance_score": 100,
-                "published_at": "2026-12-25T20:32:24+00:00",
+                "published_at": "2026-12-26T00:34:22+00:00",
                 "source": "Reuters"
               },
               {
@@ -135514,9 +135522,9 @@
                 ],
                 "event_type": "geopolitical_risk_easing",
                 "expected_market_direction": "risk_on",
-                "headline": "US, China agree to extend trade truce for six months despite chip tensions - Reuters",
-                "importance_score": 92,
-                "published_at": "2026-12-24T16:18:21+00:00",
+                "headline": "Ukraine and Russia trade blame over violations as Christmas truce begins - Reuters",
+                "importance_score": 96,
+                "published_at": "2026-12-25T08:39:43+00:00",
                 "source": "Reuters"
               }
             ]
@@ -136441,7 +136449,7 @@
   },
   "price_volume_structure": {
     "disclaimer": "K线和成交量结构只用于预测确认，不是交易信号、买卖建议或仓位建议。",
-    "generated_at": "2026-12-26T00:21:29.224403+00:00",
+    "generated_at": "2026-12-26T01:39:57.730266+00:00",
     "summary": {
       "average_price_structure_score": 57.5,
       "average_volume_confirmation_score": 47.0,
@@ -137223,10 +137231,10 @@
       "can_append_forecast_record": true,
       "can_backfill_completed_outcomes": true,
       "current_date": "2026-12-25",
-      "current_time_us_eastern": "2026-12-25T19:21:29.229901-05:00",
+      "current_time_us_eastern": "2026-12-25T20:39:57.733375-05:00",
       "data_freshness_status": "market_closed",
       "expected_latest_trading_date": "2026-12-24",
-      "generated_at": "2026-12-26T00:21:29.229901+00:00",
+      "generated_at": "2026-12-26T01:39:57.733375+00:00",
       "guardrails": [
         "If status is stale or provider_failed, the dashboard must not present the snapshot as a current-day forecast.",
         "If status is market_open_unconfirmed, the snapshot is intraday only and must not append a baseline forecast record.",
@@ -137953,25 +137961,25 @@
         "finnhub_quote_QQQ": {
           "fallback_used": false,
           "latest_date": null,
-          "missing_data": true,
-          "point_in_time_safe": false,
-          "real_data": false,
-          "rows": 0,
+          "missing_data": false,
+          "point_in_time_safe": true,
+          "real_data": true,
+          "rows": 1,
           "source": "finnhub",
-          "stale_data": false,
-          "status": "rate_limited",
+          "stale_data": true,
+          "status": "stale",
           "symbol": "finnhub_quote_QQQ"
         },
         "finnhub_quote_SPY": {
           "fallback_used": false,
           "latest_date": null,
-          "missing_data": true,
-          "point_in_time_safe": false,
-          "real_data": false,
-          "rows": 0,
+          "missing_data": false,
+          "point_in_time_safe": true,
+          "real_data": true,
+          "rows": 1,
           "source": "finnhub",
-          "stale_data": false,
-          "status": "rate_limited",
+          "stale_data": true,
+          "status": "stale",
           "symbol": "finnhub_quote_SPY"
         },
         "finnhub_rates_data": {
@@ -138157,7 +138165,7 @@
       },
       "stale_days": 0,
       "version": "data_freshness_gate_v3",
-      "warning_message": "美股当前没有新的完整交易日，使用最近完成交易日 2026-12-24 的数据。 当前美东时间 2026-12-25 19:21。"
+      "warning_message": "美股当前没有新的完整交易日，使用最近完成交易日 2026-12-24 的数据。 当前美东时间 2026-12-25 20:39。"
     },
     "data_quality_summary": {
       "average_breadth_quality_score": 67.0,
@@ -138187,7 +138195,7 @@
       "fallback_used": true,
       "finnhub_available": true,
       "finnhub_missing": false,
-      "finnhub_rate_limited": true,
+      "finnhub_rate_limited": false,
       "flow_available": true,
       "flow_provider_status": "proxy",
       "flow_proxy_only": true,
@@ -138268,14 +138276,14 @@
         "HY_OAS",
         "IG_OAS",
         "DGS10",
-        "DGS2",
         "BAA_SPREAD",
+        "DGS2",
         "DGS3MO",
-        "DFII10",
         "FINANCIAL_STRESS",
-        "RECESSION"
+        "RECESSION",
+        "DFII10"
       ],
-      "freshness_warning_message": "美股当前没有新的完整交易日，使用最近完成交易日 2026-12-24 的数据。 当前美东时间 2026-12-25 19:21。",
+      "freshness_warning_message": "美股当前没有新的完整交易日，使用最近完成交易日 2026-12-24 的数据。 当前美东时间 2026-12-25 20:39。",
       "gamma_available": false,
       "gamma_exposure_available": false,
       "latest_confirmed_market_date": "2026-12-24",
@@ -138283,8 +138291,6 @@
       "latest_market_date": "2026-12-24",
       "missing_data": true,
       "missing_key_sources": [
-        "finnhub_quote_SPY",
-        "finnhub_quote_QQQ",
         "finnhub_candle_SPY",
         "finnhub_candle_QQQ",
         "finnhub_candle_IWM",
@@ -138306,10 +138312,10 @@
       ],
       "news_event": {
         "available": true,
-        "event_detection_confidence": 76,
+        "event_detection_confidence": 77,
         "event_risk_level": "medium",
         "headline_count": 40,
-        "last_update": "2026-12-26T00:21:17.651462+00:00",
+        "last_update": "2026-12-26T01:39:45.548980+00:00",
         "major_event_count": 7,
         "missing_reason": null,
         "news_direction": "risk_on",
@@ -138394,7 +138400,7 @@
             "expected_market_direction": "risk_off",
             "headline": "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
             "importance_score": 100,
-            "published_at": "2026-12-25T20:32:24+00:00",
+            "published_at": "2026-12-26T00:34:22+00:00",
             "source": "Reuters"
           },
           {
@@ -138475,9 +138481,9 @@
             ],
             "event_type": "geopolitical_risk_easing",
             "expected_market_direction": "risk_on",
-            "headline": "US, China agree to extend trade truce for six months despite chip tensions - Reuters",
-            "importance_score": 92,
-            "published_at": "2026-12-24T16:18:21+00:00",
+            "headline": "Ukraine and Russia trade blame over violations as Christmas truce begins - Reuters",
+            "importance_score": 96,
+            "published_at": "2026-12-25T08:39:43+00:00",
             "source": "Reuters"
           }
         ]
@@ -139526,10 +139532,10 @@
             "news_item_count": 40,
             "news_risk_score": 0.15,
             "top_headlines": [
+              "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
               "Crowd crush kills 19 in Nigeria after false report of Christmas food handout - Reuters",
               "Sudan's military and rival RSF battle near Ethiopian border - Reuters",
               "Ukraine truce lets Davyd, 6, marvel at his first big Christmas tree - Reuters",
-              "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
               "Vessel was struck at Yemen's Ras Isa port, Yemeni government military sources say - Reuters"
             ]
           },
@@ -140936,19 +140942,19 @@
                 "TLT"
               ],
               "confidence": "high",
-              "confidence_score": 79,
+              "confidence_score": 81,
               "detected_event_conditions": [
                 "geopolitical_risk_escalation"
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 91,
+              "freshness_score": 97,
               "headline": "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
               "provider": "finnhub",
-              "published_at": "2026-12-25T20:32:24+00:00",
+              "published_at": "2026-12-26T00:34:22+00:00",
               "source": "Reuters"
             },
             {
@@ -140967,14 +140973,14 @@
                 "NQ=F"
               ],
               "confidence": "high",
-              "confidence_score": 80,
+              "confidence_score": 79,
               "detected_event_conditions": [
                 "geopolitical_risk_easing"
               ],
               "event_type": "geopolitical_risk_easing",
               "expected_horizon": "1d-5d",
               "expected_market_direction": "risk_on",
-              "freshness_score": 92,
+              "freshness_score": 88,
               "headline": "Ukraine truce lets Davyd, 6, marvel at his first big Christmas tree - Reuters",
               "importance_score": 99,
               "narrative": "geopolitics_easing_risk_on",
@@ -141006,7 +141012,7 @@
               "event_type": "geopolitical_risk_easing",
               "expected_horizon": "1d-5d",
               "expected_market_direction": "risk_on",
-              "freshness_score": 83,
+              "freshness_score": 80,
               "headline": "US military says no major long-range attacks reported during Ukraine ceasefire - Reuters",
               "importance_score": 100,
               "narrative": "geopolitics_easing_risk_on",
@@ -141033,7 +141039,7 @@
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 79,
+              "freshness_score": 76,
               "headline": "King Charles warns AI must not eclipse humanity in Christmas message - Reuters",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
@@ -141057,14 +141063,14 @@
                 "NQ=F"
               ],
               "confidence": "high",
-              "confidence_score": 90,
+              "confidence_score": 89,
               "detected_event_conditions": [
                 "geopolitical_risk_easing"
               ],
               "event_type": "geopolitical_risk_easing",
               "expected_horizon": "1d-5d",
               "expected_market_direction": "risk_on",
-              "freshness_score": 60,
+              "freshness_score": 57,
               "headline": "PODCAST: Trade truce extension, rare earths and Russia-Ukraine Christmas ceasefire - Reuters",
               "importance_score": 100,
               "narrative": "geopolitics_easing_risk_on",
@@ -141079,24 +141085,28 @@
                 "IWM",
                 "DIA",
                 "^VIX",
+                "HYG",
+                "LQD",
                 "USO",
+                "CL=F",
                 "UUP",
-                "TLT"
+                "ES=F",
+                "NQ=F"
               ],
               "confidence": "medium",
-              "confidence_score": 63,
+              "confidence_score": 71,
               "detected_event_conditions": [
-                "geopolitical_risk_escalation"
+                "geopolitical_risk_easing"
               ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_horizon": "intraday-5d",
-              "expected_market_direction": "risk_off",
-              "freshness_score": 27,
-              "headline": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation - Reuters",
-              "importance_score": 100,
-              "narrative": "geopolitics_escalation_risk_off",
+              "event_type": "geopolitical_risk_easing",
+              "expected_horizon": "1d-5d",
+              "expected_market_direction": "risk_on",
+              "freshness_score": 59,
+              "headline": "Ukraine and Russia trade blame over violations as Christmas truce begins - Reuters",
+              "importance_score": 96,
+              "narrative": "geopolitics_easing_risk_on",
               "provider": "finnhub",
-              "published_at": "2026-12-24T17:56:00+00:00",
+              "published_at": "2026-12-25T08:39:43+00:00",
               "source": "Reuters"
             }
           ],
@@ -141122,7 +141132,7 @@
                 "expected_market_direction": "risk_off",
                 "headline": "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
                 "importance_score": 100,
-                "published_at": "2026-12-25T20:32:24+00:00",
+                "published_at": "2026-12-26T00:34:22+00:00",
                 "source": "Reuters"
               },
               {
@@ -141203,9 +141213,9 @@
                 ],
                 "event_type": "geopolitical_risk_easing",
                 "expected_market_direction": "risk_on",
-                "headline": "US, China agree to extend trade truce for six months despite chip tensions - Reuters",
-                "importance_score": 92,
-                "published_at": "2026-12-24T16:18:21+00:00",
+                "headline": "Ukraine and Russia trade blame over violations as Christmas truce begins - Reuters",
+                "importance_score": 96,
+                "published_at": "2026-12-25T08:39:43+00:00",
                 "source": "Reuters"
               }
             ]
@@ -143775,10 +143785,10 @@
             "news_item_count": 40,
             "news_risk_score": 0.15,
             "top_headlines": [
+              "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
               "Crowd crush kills 19 in Nigeria after false report of Christmas food handout - Reuters",
               "Sudan's military and rival RSF battle near Ethiopian border - Reuters",
               "Ukraine truce lets Davyd, 6, marvel at his first big Christmas tree - Reuters",
-              "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
               "Vessel was struck at Yemen's Ras Isa port, Yemeni government military sources say - Reuters"
             ]
           },
@@ -145185,19 +145195,19 @@
                 "TLT"
               ],
               "confidence": "high",
-              "confidence_score": 79,
+              "confidence_score": 81,
               "detected_event_conditions": [
                 "geopolitical_risk_escalation"
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 91,
+              "freshness_score": 97,
               "headline": "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
               "provider": "finnhub",
-              "published_at": "2026-12-25T20:32:24+00:00",
+              "published_at": "2026-12-26T00:34:22+00:00",
               "source": "Reuters"
             },
             {
@@ -145216,14 +145226,14 @@
                 "NQ=F"
               ],
               "confidence": "high",
-              "confidence_score": 80,
+              "confidence_score": 79,
               "detected_event_conditions": [
                 "geopolitical_risk_easing"
               ],
               "event_type": "geopolitical_risk_easing",
               "expected_horizon": "1d-5d",
               "expected_market_direction": "risk_on",
-              "freshness_score": 92,
+              "freshness_score": 88,
               "headline": "Ukraine truce lets Davyd, 6, marvel at his first big Christmas tree - Reuters",
               "importance_score": 99,
               "narrative": "geopolitics_easing_risk_on",
@@ -145255,7 +145265,7 @@
               "event_type": "geopolitical_risk_easing",
               "expected_horizon": "1d-5d",
               "expected_market_direction": "risk_on",
-              "freshness_score": 83,
+              "freshness_score": 80,
               "headline": "US military says no major long-range attacks reported during Ukraine ceasefire - Reuters",
               "importance_score": 100,
               "narrative": "geopolitics_easing_risk_on",
@@ -145282,7 +145292,7 @@
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 79,
+              "freshness_score": 76,
               "headline": "King Charles warns AI must not eclipse humanity in Christmas message - Reuters",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
@@ -145306,14 +145316,14 @@
                 "NQ=F"
               ],
               "confidence": "high",
-              "confidence_score": 90,
+              "confidence_score": 89,
               "detected_event_conditions": [
                 "geopolitical_risk_easing"
               ],
               "event_type": "geopolitical_risk_easing",
               "expected_horizon": "1d-5d",
               "expected_market_direction": "risk_on",
-              "freshness_score": 60,
+              "freshness_score": 57,
               "headline": "PODCAST: Trade truce extension, rare earths and Russia-Ukraine Christmas ceasefire - Reuters",
               "importance_score": 100,
               "narrative": "geopolitics_easing_risk_on",
@@ -145328,24 +145338,28 @@
                 "IWM",
                 "DIA",
                 "^VIX",
+                "HYG",
+                "LQD",
                 "USO",
+                "CL=F",
                 "UUP",
-                "TLT"
+                "ES=F",
+                "NQ=F"
               ],
               "confidence": "medium",
-              "confidence_score": 63,
+              "confidence_score": 71,
               "detected_event_conditions": [
-                "geopolitical_risk_escalation"
+                "geopolitical_risk_easing"
               ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_horizon": "intraday-5d",
-              "expected_market_direction": "risk_off",
-              "freshness_score": 27,
-              "headline": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation - Reuters",
-              "importance_score": 100,
-              "narrative": "geopolitics_escalation_risk_off",
+              "event_type": "geopolitical_risk_easing",
+              "expected_horizon": "1d-5d",
+              "expected_market_direction": "risk_on",
+              "freshness_score": 59,
+              "headline": "Ukraine and Russia trade blame over violations as Christmas truce begins - Reuters",
+              "importance_score": 96,
+              "narrative": "geopolitics_easing_risk_on",
               "provider": "finnhub",
-              "published_at": "2026-12-24T17:56:00+00:00",
+              "published_at": "2026-12-25T08:39:43+00:00",
               "source": "Reuters"
             }
           ],
@@ -145371,7 +145385,7 @@
                 "expected_market_direction": "risk_off",
                 "headline": "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
                 "importance_score": 100,
-                "published_at": "2026-12-25T20:32:24+00:00",
+                "published_at": "2026-12-26T00:34:22+00:00",
                 "source": "Reuters"
               },
               {
@@ -145452,9 +145466,9 @@
                 ],
                 "event_type": "geopolitical_risk_easing",
                 "expected_market_direction": "risk_on",
-                "headline": "US, China agree to extend trade truce for six months despite chip tensions - Reuters",
-                "importance_score": 92,
-                "published_at": "2026-12-24T16:18:21+00:00",
+                "headline": "Ukraine and Russia trade blame over violations as Christmas truce begins - Reuters",
+                "importance_score": 96,
+                "published_at": "2026-12-25T08:39:43+00:00",
                 "source": "Reuters"
               }
             ]
@@ -147958,8 +147972,8 @@
             "ig_oas_20d_change": -0.030000000000000027
           },
           "daily_market_brief": {
-            "brief": "Finnhub quote unavailable; news risk 15%; no major macro event flag; rates pressure 8%.",
-            "finnhub_quote_available": false,
+            "brief": "Finnhub quote 680.84; news risk 15%; no major macro event flag; rates pressure 8%.",
+            "finnhub_quote_available": true,
             "macro_event_risk_flag": false,
             "news_risk_score": 0.15,
             "rates_pressure_score": 0.07812076646619458,
@@ -147968,11 +147982,11 @@
           "finnhub": {
             "candle_status": "failed",
             "news_sentiment_status": "failed",
-            "quote_change_percent": null,
-            "quote_previous_close": null,
-            "quote_price": null,
+            "quote_change_percent": 0.5286,
+            "quote_previous_close": 677.26,
+            "quote_price": 680.84,
             "quote_source": "finnhub",
-            "quote_status": "rate_limited",
+            "quote_status": "available",
             "sentiment_score": null
           },
           "flow_positioning_proxy": {
@@ -148030,10 +148044,10 @@
             "news_item_count": 40,
             "news_risk_score": 0.15,
             "top_headlines": [
+              "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
               "Crowd crush kills 19 in Nigeria after false report of Christmas food handout - Reuters",
               "Sudan's military and rival RSF battle near Ethiopian border - Reuters",
               "Ukraine truce lets Davyd, 6, marvel at his first big Christmas tree - Reuters",
-              "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
               "Vessel was struck at Yemen's Ras Isa port, Yemeni government military sources say - Reuters"
             ]
           },
@@ -149407,19 +149421,19 @@
                 "TLT"
               ],
               "confidence": "high",
-              "confidence_score": 79,
+              "confidence_score": 81,
               "detected_event_conditions": [
                 "geopolitical_risk_escalation"
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 91,
+              "freshness_score": 97,
               "headline": "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
               "provider": "finnhub",
-              "published_at": "2026-12-25T20:32:24+00:00",
+              "published_at": "2026-12-26T00:34:22+00:00",
               "source": "Reuters"
             },
             {
@@ -149438,14 +149452,14 @@
                 "NQ=F"
               ],
               "confidence": "high",
-              "confidence_score": 80,
+              "confidence_score": 79,
               "detected_event_conditions": [
                 "geopolitical_risk_easing"
               ],
               "event_type": "geopolitical_risk_easing",
               "expected_horizon": "1d-5d",
               "expected_market_direction": "risk_on",
-              "freshness_score": 92,
+              "freshness_score": 88,
               "headline": "Ukraine truce lets Davyd, 6, marvel at his first big Christmas tree - Reuters",
               "importance_score": 99,
               "narrative": "geopolitics_easing_risk_on",
@@ -149477,7 +149491,7 @@
               "event_type": "geopolitical_risk_easing",
               "expected_horizon": "1d-5d",
               "expected_market_direction": "risk_on",
-              "freshness_score": 83,
+              "freshness_score": 80,
               "headline": "US military says no major long-range attacks reported during Ukraine ceasefire - Reuters",
               "importance_score": 100,
               "narrative": "geopolitics_easing_risk_on",
@@ -149504,7 +149518,7 @@
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 79,
+              "freshness_score": 76,
               "headline": "King Charles warns AI must not eclipse humanity in Christmas message - Reuters",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
@@ -149528,14 +149542,14 @@
                 "NQ=F"
               ],
               "confidence": "high",
-              "confidence_score": 90,
+              "confidence_score": 89,
               "detected_event_conditions": [
                 "geopolitical_risk_easing"
               ],
               "event_type": "geopolitical_risk_easing",
               "expected_horizon": "1d-5d",
               "expected_market_direction": "risk_on",
-              "freshness_score": 60,
+              "freshness_score": 57,
               "headline": "PODCAST: Trade truce extension, rare earths and Russia-Ukraine Christmas ceasefire - Reuters",
               "importance_score": 100,
               "narrative": "geopolitics_easing_risk_on",
@@ -149550,24 +149564,28 @@
                 "IWM",
                 "DIA",
                 "^VIX",
+                "HYG",
+                "LQD",
                 "USO",
+                "CL=F",
                 "UUP",
-                "TLT"
+                "ES=F",
+                "NQ=F"
               ],
               "confidence": "medium",
-              "confidence_score": 63,
+              "confidence_score": 71,
               "detected_event_conditions": [
-                "geopolitical_risk_escalation"
+                "geopolitical_risk_easing"
               ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_horizon": "intraday-5d",
-              "expected_market_direction": "risk_off",
-              "freshness_score": 27,
-              "headline": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation - Reuters",
-              "importance_score": 100,
-              "narrative": "geopolitics_escalation_risk_off",
+              "event_type": "geopolitical_risk_easing",
+              "expected_horizon": "1d-5d",
+              "expected_market_direction": "risk_on",
+              "freshness_score": 59,
+              "headline": "Ukraine and Russia trade blame over violations as Christmas truce begins - Reuters",
+              "importance_score": 96,
+              "narrative": "geopolitics_easing_risk_on",
               "provider": "finnhub",
-              "published_at": "2026-12-24T17:56:00+00:00",
+              "published_at": "2026-12-25T08:39:43+00:00",
               "source": "Reuters"
             }
           ],
@@ -149593,7 +149611,7 @@
                 "expected_market_direction": "risk_off",
                 "headline": "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
                 "importance_score": 100,
-                "published_at": "2026-12-25T20:32:24+00:00",
+                "published_at": "2026-12-26T00:34:22+00:00",
                 "source": "Reuters"
               },
               {
@@ -149674,9 +149692,9 @@
                 ],
                 "event_type": "geopolitical_risk_easing",
                 "expected_market_direction": "risk_on",
-                "headline": "US, China agree to extend trade truce for six months despite chip tensions - Reuters",
-                "importance_score": 92,
-                "published_at": "2026-12-24T16:18:21+00:00",
+                "headline": "Ukraine and Russia trade blame over violations as Christmas truce begins - Reuters",
+                "importance_score": 96,
+                "published_at": "2026-12-25T08:39:43+00:00",
                 "source": "Reuters"
               }
             ]
@@ -152160,8 +152178,8 @@
             "ig_oas_20d_change": -0.030000000000000027
           },
           "daily_market_brief": {
-            "brief": "Finnhub quote unavailable; news risk 15%; no major macro event flag; rates pressure 8%.",
-            "finnhub_quote_available": false,
+            "brief": "Finnhub quote 740.23; news risk 15%; no major macro event flag; rates pressure 8%.",
+            "finnhub_quote_available": true,
             "macro_event_risk_flag": false,
             "news_risk_score": 0.15,
             "rates_pressure_score": 0.07812076646619458,
@@ -152170,11 +152188,11 @@
           "finnhub": {
             "candle_status": "failed",
             "news_sentiment_status": "failed",
-            "quote_change_percent": null,
-            "quote_previous_close": null,
-            "quote_price": null,
+            "quote_change_percent": 0.7884,
+            "quote_previous_close": 734.44,
+            "quote_price": 740.23,
             "quote_source": "finnhub",
-            "quote_status": "rate_limited",
+            "quote_status": "available",
             "sentiment_score": null
           },
           "flow_positioning_proxy": {
@@ -152232,10 +152250,10 @@
             "news_item_count": 40,
             "news_risk_score": 0.15,
             "top_headlines": [
+              "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
               "Crowd crush kills 19 in Nigeria after false report of Christmas food handout - Reuters",
               "Sudan's military and rival RSF battle near Ethiopian border - Reuters",
               "Ukraine truce lets Davyd, 6, marvel at his first big Christmas tree - Reuters",
-              "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
               "Vessel was struck at Yemen's Ras Isa port, Yemeni government military sources say - Reuters"
             ]
           },
@@ -153648,19 +153666,19 @@
                 "TLT"
               ],
               "confidence": "high",
-              "confidence_score": 79,
+              "confidence_score": 81,
               "detected_event_conditions": [
                 "geopolitical_risk_escalation"
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 91,
+              "freshness_score": 97,
               "headline": "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
               "provider": "finnhub",
-              "published_at": "2026-12-25T20:32:24+00:00",
+              "published_at": "2026-12-26T00:34:22+00:00",
               "source": "Reuters"
             },
             {
@@ -153679,14 +153697,14 @@
                 "NQ=F"
               ],
               "confidence": "high",
-              "confidence_score": 80,
+              "confidence_score": 79,
               "detected_event_conditions": [
                 "geopolitical_risk_easing"
               ],
               "event_type": "geopolitical_risk_easing",
               "expected_horizon": "1d-5d",
               "expected_market_direction": "risk_on",
-              "freshness_score": 92,
+              "freshness_score": 88,
               "headline": "Ukraine truce lets Davyd, 6, marvel at his first big Christmas tree - Reuters",
               "importance_score": 99,
               "narrative": "geopolitics_easing_risk_on",
@@ -153718,7 +153736,7 @@
               "event_type": "geopolitical_risk_easing",
               "expected_horizon": "1d-5d",
               "expected_market_direction": "risk_on",
-              "freshness_score": 83,
+              "freshness_score": 80,
               "headline": "US military says no major long-range attacks reported during Ukraine ceasefire - Reuters",
               "importance_score": 100,
               "narrative": "geopolitics_easing_risk_on",
@@ -153745,7 +153763,7 @@
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 79,
+              "freshness_score": 76,
               "headline": "King Charles warns AI must not eclipse humanity in Christmas message - Reuters",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
@@ -153769,14 +153787,14 @@
                 "NQ=F"
               ],
               "confidence": "high",
-              "confidence_score": 90,
+              "confidence_score": 89,
               "detected_event_conditions": [
                 "geopolitical_risk_easing"
               ],
               "event_type": "geopolitical_risk_easing",
               "expected_horizon": "1d-5d",
               "expected_market_direction": "risk_on",
-              "freshness_score": 60,
+              "freshness_score": 57,
               "headline": "PODCAST: Trade truce extension, rare earths and Russia-Ukraine Christmas ceasefire - Reuters",
               "importance_score": 100,
               "narrative": "geopolitics_easing_risk_on",
@@ -153791,24 +153809,28 @@
                 "IWM",
                 "DIA",
                 "^VIX",
+                "HYG",
+                "LQD",
                 "USO",
+                "CL=F",
                 "UUP",
-                "TLT"
+                "ES=F",
+                "NQ=F"
               ],
               "confidence": "medium",
-              "confidence_score": 63,
+              "confidence_score": 71,
               "detected_event_conditions": [
-                "geopolitical_risk_escalation"
+                "geopolitical_risk_easing"
               ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_horizon": "intraday-5d",
-              "expected_market_direction": "risk_off",
-              "freshness_score": 27,
-              "headline": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation - Reuters",
-              "importance_score": 100,
-              "narrative": "geopolitics_escalation_risk_off",
+              "event_type": "geopolitical_risk_easing",
+              "expected_horizon": "1d-5d",
+              "expected_market_direction": "risk_on",
+              "freshness_score": 59,
+              "headline": "Ukraine and Russia trade blame over violations as Christmas truce begins - Reuters",
+              "importance_score": 96,
+              "narrative": "geopolitics_easing_risk_on",
               "provider": "finnhub",
-              "published_at": "2026-12-24T17:56:00+00:00",
+              "published_at": "2026-12-25T08:39:43+00:00",
               "source": "Reuters"
             }
           ],
@@ -153834,7 +153856,7 @@
                 "expected_market_direction": "risk_off",
                 "headline": "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
                 "importance_score": 100,
-                "published_at": "2026-12-25T20:32:24+00:00",
+                "published_at": "2026-12-26T00:34:22+00:00",
                 "source": "Reuters"
               },
               {
@@ -153915,9 +153937,9 @@
                 ],
                 "event_type": "geopolitical_risk_easing",
                 "expected_market_direction": "risk_on",
-                "headline": "US, China agree to extend trade truce for six months despite chip tensions - Reuters",
-                "importance_score": 92,
-                "published_at": "2026-12-24T16:18:21+00:00",
+                "headline": "Ukraine and Russia trade blame over violations as Christmas truce begins - Reuters",
+                "importance_score": 96,
+                "published_at": "2026-12-25T08:39:43+00:00",
                 "source": "Reuters"
               }
             ]
@@ -156134,7 +156156,7 @@
       },
       "version": "stock_data_provider_v1"
     },
-    "generated_at": "2026-12-26T00:21:31.344226+00:00",
+    "generated_at": "2026-12-26T01:39:58.906250+00:00",
     "guardrails": [
       "This is a probabilistic stock forecast module, not a trading system.",
       "Missing fundamentals, earnings, company news and single-stock options are labeled missing, not inferred.",
@@ -156223,7 +156245,7 @@
         },
         "question": "high final_radar_score 是否真的对应更大次日 range？"
       },
-      "generated_at": "2026-12-26T00:21:31.420320+00:00",
+      "generated_at": "2026-12-26T01:39:58.948907+00:00",
       "not_validated_warning": "not_enough_forward_samples",
       "pending_records": 541,
       "risk_score_effectiveness": {
@@ -158557,6 +158579,12 @@
             "event_risk_flag": "high",
             "headlines": [
               {
+                "datetime": 1798244402,
+                "headline": "Could Investing $300 a Month in SpaceX Help You Retire a Millionaire?",
+                "source": "Yahoo",
+                "url": "https://finnhub.io/api/news?id=839b45edaef736d995ddfa667a4db87dcbf06b5704cd353afdb500331a486522"
+              },
+              {
                 "datetime": 1798239001,
                 "headline": "Here's What $10,000 in NextEra Energy Would Pay You in Dividends in 2027",
                 "source": "Yahoo",
@@ -158597,19 +158625,13 @@
                 "headline": "Should You Buy Amazon Stock After U.S. Retailers' Fastest Holiday Sales Growth Since 2022?",
                 "source": "Yahoo",
                 "url": "https://finnhub.io/api/news?id=e1386d1eeb9c71448e57d195d39a98779007bf9752e021c228cdba0cbcc4f552"
-              },
-              {
-                "datetime": 1798229385,
-                "headline": "3 AI Chip Stocks to Watch After the $250 Billion Nvidia Demand Report",
-                "source": "Yahoo",
-                "url": "https://finnhub.io/api/news?id=2bc7668e020799fa730db7f172efcf84d0f53117a16a4d8e2d85fc57f3eb8560"
               }
             ],
-            "major_company_headline": "Here's What $10,000 in NextEra Energy Would Pay You in Dividends in 2027",
+            "major_company_headline": "Could Investing $300 a Month in SpaceX Help You Retire a Millionaire?",
             "news_count_24h": 20,
             "news_count_72h": 20,
             "news_risk_score": 100.0,
-            "news_sentiment": "positive"
+            "news_sentiment": "neutral"
           },
           "price_trend": {
             "close": 141.8300018310547,
@@ -159139,7 +159161,6 @@
           },
           "supporting_signals": [
             "价格站在 20d 均线上方。",
-            "近期公司新闻偏正面。",
             "基础财务指标已接入且收入增长为正。"
           ]
         },
@@ -160467,16 +160488,15 @@
           "components": {
             "catalyst": {
               "evidence": [
-                "公司新闻已接入: Here's What $10,000 in NextEra Energy Would Pay You in Dividends in 2027",
-                "新闻情绪偏正",
+                "公司新闻已接入: Could Investing $300 a Month in SpaceX Help You Retire a Millionaire?",
                 "增长数据具备 EPS 上修叙事基础"
               ],
               "max_points": 10,
               "missing_fields": [],
               "name": "catalyst",
-              "points": 8.0,
-              "score_pct": 80.0,
-              "status": "supportive"
+              "points": 6.0,
+              "score_pct": 60.0,
+              "status": "neutral"
             },
             "flow": {
               "evidence": [
@@ -160558,7 +160578,7 @@
             "expected_return_60d": -0.0226,
             "max_drawdown_risk_20d": 0.1096,
             "max_drawdown_risk_60d": 0.4072,
-            "outperformance_probability_20d": 0.4028,
+            "outperformance_probability_20d": 0.3948,
             "risk_reward_ratio": 0.21,
             "upside_potential_60d": 0.0843
           },
@@ -160581,7 +160601,7 @@
           },
           "thesis": {
             "capital_confirmation": "资金确认不足或仍需观察",
-            "catalyst": "Here's What $10,000 in NextEra Energy Would Pay You in Dividends in 2027",
+            "catalyst": "Could Investing $300 a Month in SpaceX Help You Retire a Millionaire?",
             "expectation_gap": [
               "收入增长较强，具备正向预期差基础",
               "EPS 增长较强，可能支持盈利上修叙事"
@@ -160599,7 +160619,7 @@
             "primary_path": "stock_downside_continuation",
             "valuation_repricing": "估值扩张证据不足或存在压力"
           },
-          "total_score": 30.5,
+          "total_score": 28.5,
           "validation_status": "not_yet_validated",
           "version": "stock_alpha_score_v1"
         },
@@ -160627,8 +160647,8 @@
           "module_scores": {
             "alpha_quality": {
               "evidence": "个股 Alpha 评分已接入",
-              "reason": "score=30.5; grade=weak_or_no_alpha_edge; benchmark=QQQ",
-              "score": 30.5,
+              "reason": "score=28.5; grade=weak_or_no_alpha_edge; benchmark=QQQ",
+              "score": 28.5,
               "status": "conflicting"
             },
             "fundamentals_earnings": {
@@ -160687,7 +160707,7 @@
             }
           },
           "requires_multi_source_confirmation": true,
-          "stock_confluence_score": 32.73,
+          "stock_confluence_score": 32.55,
           "summary": "个股强判断必须先通过大盘风险背景，再通过板块/行业过滤，最后才看个股价格、成交量、相对强弱、波动率、新闻/事件和历史相似共振。",
           "supporting_evidence": [
             "基础财务指标偏支持",
@@ -160697,7 +160717,6 @@
         },
         "supporting_signals": [
           "价格站在 20d 均线上方。",
-          "近期公司新闻偏正面。",
           "基础财务指标已接入且收入增长为正。"
         ],
         "symbol": "NVDA",
@@ -160769,6 +160788,24 @@
             "event_risk_flag": "low",
             "headlines": [
               {
+                "datetime": 1798215602,
+                "headline": "The 1 Nuclear Energy Stock I'd Add to a Long-Term Portfolio Right Now",
+                "source": "Yahoo",
+                "url": "https://finnhub.io/api/news?id=0c4fbace2abcd16cf19bcbf4a7c8dca3f21003bc47bbd1f5dc3e5949114f966b"
+              },
+              {
+                "datetime": 1798213801,
+                "headline": "Should NuScale Investors Worry About a Reverse Split in 2027?",
+                "source": "Yahoo",
+                "url": "https://finnhub.io/api/news?id=5ece20a0423d290170561cda8f0b29a21070c66622476115f563c10ba09ceb0b"
+              },
+              {
+                "datetime": 1798197060,
+                "headline": "NuScale Just Gained 13% in a Week and Still Trades Below Its Cash. Take Profits, or Buy More?",
+                "source": "Yahoo",
+                "url": "https://finnhub.io/api/news?id=dc15cda766aea14f966378123a0023bb1b9ff294ca5632cfcca64310fdc6a566"
+              },
+              {
                 "datetime": 1798137542,
                 "headline": "NuScale Lost Romania. Here's the 1 Thing I'm Watching in 2027 Before Deciding on the Stock.",
                 "source": "Yahoo",
@@ -160797,30 +160834,12 @@
                 "headline": "NuScale Power (SMR) Dropped, What Is Behind The Latest Attention?",
                 "source": "Yahoo",
                 "url": "https://finnhub.io/api/news?id=0e3e02175666e24375e9caf4db328b6804fe5bca49631498c09c712dba1c2cfe"
-              },
-              {
-                "datetime": 1797961677,
-                "headline": "Oklo Sinks 6%, NuScale Down 7% as AI Selloff Hits “The Longest of the Long Term”",
-                "source": "Yahoo",
-                "url": "https://finnhub.io/api/news?id=f5eaaad7f256cfa736d7495a099a7b6eb96bb215a1d8ce81c982cf3d811ff3d1"
-              },
-              {
-                "datetime": 1797943207,
-                "headline": "Vistra Stock Rose 6.5% On Amazon's Nuclear Power Deal",
-                "source": "Yahoo",
-                "url": "https://finnhub.io/api/news?id=18dcc790ef7616b08f785eaa947439c38488db6c7ab0cb38fdf084872f6f91cb"
-              },
-              {
-                "datetime": 1797939301,
-                "headline": "Could NuScale Stock Go to $0? The Honest Answer.",
-                "source": "Yahoo",
-                "url": "https://finnhub.io/api/news?id=5e2c00880a6e8406b8b4456abcfe165ce81322b72a17ed37b51ba4835cf6f7c0"
               }
             ],
-            "major_company_headline": "NuScale Lost Romania. Here's the 1 Thing I'm Watching in 2027 Before Deciding on the Stock.",
-            "news_count_24h": 0,
-            "news_count_72h": 5,
-            "news_risk_score": 20.0,
+            "major_company_headline": "The 1 Nuclear Energy Stock I'd Add to a Long-Term Portfolio Right Now",
+            "news_count_24h": 3,
+            "news_count_72h": 8,
+            "news_risk_score": 44.0,
             "news_sentiment": "neutral"
           },
           "price_trend": {
@@ -162673,7 +162692,7 @@
           "components": {
             "catalyst": {
               "evidence": [
-                "公司新闻已接入: NuScale Lost Romania. Here's the 1 Thing I'm Watching in 2027 Before Deciding on the Stock."
+                "公司新闻已接入: The 1 Nuclear Energy Stock I'd Add to a Long-Term Portfolio Right Now"
               ],
               "max_points": 10,
               "missing_fields": [],
@@ -162787,7 +162806,7 @@
           },
           "thesis": {
             "capital_confirmation": "资金确认不足或仍需观察",
-            "catalyst": "NuScale Lost Romania. Here's the 1 Thing I'm Watching in 2027 Before Deciding on the Stock.",
+            "catalyst": "The 1 Nuclear Energy Stock I'd Add to a Long-Term Portfolio Right Now",
             "expectation_gap": [
               "暂未看到明确正向预期差证据"
             ],
@@ -162855,8 +162874,8 @@
             },
             "news_event": {
               "evidence": "公司新闻源已接入",
-              "reason": "NuScale Lost Romania. Here's the 1 Thing I'm Watching in 2027 Before Deciding on the Stock.",
-              "score": 51.4,
+              "reason": "The 1 Nuclear Energy Stock I'd Add to a Long-Term Portfolio Right Now",
+              "score": 59.08,
               "status": "neutral"
             },
             "options_volatility": {
@@ -162891,7 +162910,7 @@
             }
           },
           "requires_multi_source_confirmation": true,
-          "stock_confluence_score": 38.51,
+          "stock_confluence_score": 39.07,
           "summary": "个股强判断必须先通过大盘风险背景，再通过板块/行业过滤，最后才看个股价格、成交量、相对强弱、波动率、新闻/事件和历史相似共振。",
           "supporting_evidence": [
             "历史相似结构支持主路径"
@@ -163019,9 +163038,9 @@
               }
             ],
             "major_company_headline": "Tesla's new $29,990 car comes with an expensive catch",
-            "news_count_24h": 12,
+            "news_count_24h": 11,
             "news_count_72h": 20,
-            "news_risk_score": 100.0,
+            "news_risk_score": 98.0,
             "news_sentiment": "positive"
           },
           "price_trend": {
@@ -165061,8 +165080,8 @@
             },
             "news_event": {
               "evidence": "公司新闻或财报事件风险上升",
-              "reason": "risk_score=100.0; earnings_date=2027-01-26",
-              "score": 85.0,
+              "reason": "risk_score=98.0; earnings_date=2027-01-26",
+              "score": 81.36,
               "status": "conflicting"
             },
             "options_volatility": {
@@ -165097,7 +165116,7 @@
             }
           },
           "requires_multi_source_confirmation": true,
-          "stock_confluence_score": 40.81,
+          "stock_confluence_score": 40.54,
           "summary": "个股强判断必须先通过大盘风险背景，再通过板块/行业过滤，最后才看个股价格、成交量、相对强弱、波动率、新闻/事件和历史相似共振。",
           "supporting_evidence": [
             "个股跑赢所属板块",
@@ -165131,7 +165150,7 @@
         "top_candidate": "CEG",
         "validation_status": "not_yet_validated"
       },
-      "generated_at": "2026-12-26T00:21:31.397158+00:00",
+      "generated_at": "2026-12-26T01:39:58.936565+00:00",
       "model_version": "stock_baseline_v1",
       "notes": [
         "This radar ranks next-day high-elasticity forecast candidates, not trade recommendations.",
@@ -165241,7 +165260,7 @@
           "candidate_type": "downside_continuation",
           "catalyst_score": 63.38,
           "company_name": "Nuscale Power Corp",
-          "confluence_score": 38.51,
+          "confluence_score": 39.07,
           "data_missing": [
             "single_stock_options"
           ],
@@ -165258,7 +165277,7 @@
             "mid": 3.02,
             "range_pct": 0.1023
           },
-          "final_radar_score": 53.48,
+          "final_radar_score": 53.55,
           "forecast_date": "2026-12-24",
           "invalidation_level": 2.56,
           "last_close": 3.0299999713897705,
@@ -165326,7 +165345,7 @@
           "candidate_type": "failed_bounce_risk",
           "catalyst_score": 64.34,
           "company_name": "Tesla Inc",
-          "confluence_score": 40.81,
+          "confluence_score": 40.54,
           "data_missing": [
             "single_stock_options"
           ],
@@ -165343,7 +165362,7 @@
             "mid": 392.93,
             "range_pct": 0.043
           },
-          "final_radar_score": 51.45,
+          "final_radar_score": 51.42,
           "forecast_date": "2026-12-24",
           "invalidation_level": 343.6,
           "last_close": 393.5199890136719,
@@ -165400,19 +165419,19 @@
         },
         {
           "alpha_fields": {
-            "alpha_score": 30.5,
+            "alpha_score": 28.5,
             "expected_return_60d": -0.0226,
             "forecast_grade": "weak_or_no_alpha_edge",
             "main_logic": "半导体/AI 逻辑：订单、毛利率、资本开支周期、估值重估和资金确认。",
-            "outperformance_probability_20d": 0.4028,
+            "outperformance_probability_20d": 0.3948,
             "risk_reward_ratio": 0.21
           },
-          "alpha_quality_score": 30.5,
+          "alpha_quality_score": 28.5,
           "as_of": "2026-12-24",
           "candidate_type": "downside_continuation",
           "catalyst_score": 63.45,
           "company_name": "Nvidia Corp",
-          "confluence_score": 32.73,
+          "confluence_score": 32.55,
           "data_missing": [
             "single_stock_options"
           ],
@@ -165429,7 +165448,7 @@
             "mid": 141.42,
             "range_pct": 0.049
           },
-          "final_radar_score": 43.45,
+          "final_radar_score": 43.07,
           "forecast_date": "2026-12-24",
           "invalidation_level": 118.25,
           "last_close": 141.8300018310547,
@@ -165452,8 +165471,8 @@
             "earnings": "available"
           },
           "next_day_move_probability": 0.7231,
-          "one_line_reason": "downside_continuation: Alpha 30 / 弹性 100 / 成交量 18 / 相对强弱 0 / 催化 63 / 大盘 risk_off_pressure / 板块 conflicting",
-          "outperformance_probability_20d": 0.4028,
+          "one_line_reason": "downside_continuation: Alpha 28 / 弹性 100 / 成交量 18 / 相对强弱 0 / 催化 63 / 大盘 risk_off_pressure / 板块 conflicting",
+          "outperformance_probability_20d": 0.3948,
           "primary_probability": 0.2759,
           "primary_scenario": "stock_downside_continuation",
           "radar_level": "WATCH",
@@ -165572,7 +165591,7 @@
       },
       "question": "high final_radar_score 是否真的对应更大次日 range？"
     },
-    "generated_at": "2026-12-26T00:21:31.420320+00:00",
+    "generated_at": "2026-12-26T01:39:58.948907+00:00",
     "not_validated_warning": "not_enough_forward_samples",
     "pending_records": 541,
     "risk_score_effectiveness": {
@@ -165644,7 +165663,7 @@
       "top_candidate": "CEG",
       "validation_status": "not_yet_validated"
     },
-    "generated_at": "2026-12-26T00:21:31.397158+00:00",
+    "generated_at": "2026-12-26T01:39:58.936565+00:00",
     "model_version": "stock_baseline_v1",
     "notes": [
       "This radar ranks next-day high-elasticity forecast candidates, not trade recommendations.",
@@ -165754,7 +165773,7 @@
         "candidate_type": "downside_continuation",
         "catalyst_score": 63.38,
         "company_name": "Nuscale Power Corp",
-        "confluence_score": 38.51,
+        "confluence_score": 39.07,
         "data_missing": [
           "single_stock_options"
         ],
@@ -165771,7 +165790,7 @@
           "mid": 3.02,
           "range_pct": 0.1023
         },
-        "final_radar_score": 53.48,
+        "final_radar_score": 53.55,
         "forecast_date": "2026-12-24",
         "invalidation_level": 2.56,
         "last_close": 3.0299999713897705,
@@ -165839,7 +165858,7 @@
         "candidate_type": "failed_bounce_risk",
         "catalyst_score": 64.34,
         "company_name": "Tesla Inc",
-        "confluence_score": 40.81,
+        "confluence_score": 40.54,
         "data_missing": [
           "single_stock_options"
         ],
@@ -165856,7 +165875,7 @@
           "mid": 392.93,
           "range_pct": 0.043
         },
-        "final_radar_score": 51.45,
+        "final_radar_score": 51.42,
         "forecast_date": "2026-12-24",
         "invalidation_level": 343.6,
         "last_close": 393.5199890136719,
@@ -165913,19 +165932,19 @@
       },
       {
         "alpha_fields": {
-          "alpha_score": 30.5,
+          "alpha_score": 28.5,
           "expected_return_60d": -0.0226,
           "forecast_grade": "weak_or_no_alpha_edge",
           "main_logic": "半导体/AI 逻辑：订单、毛利率、资本开支周期、估值重估和资金确认。",
-          "outperformance_probability_20d": 0.4028,
+          "outperformance_probability_20d": 0.3948,
           "risk_reward_ratio": 0.21
         },
-        "alpha_quality_score": 30.5,
+        "alpha_quality_score": 28.5,
         "as_of": "2026-12-24",
         "candidate_type": "downside_continuation",
         "catalyst_score": 63.45,
         "company_name": "Nvidia Corp",
-        "confluence_score": 32.73,
+        "confluence_score": 32.55,
         "data_missing": [
           "single_stock_options"
         ],
@@ -165942,7 +165961,7 @@
           "mid": 141.42,
           "range_pct": 0.049
         },
-        "final_radar_score": 43.45,
+        "final_radar_score": 43.07,
         "forecast_date": "2026-12-24",
         "invalidation_level": 118.25,
         "last_close": 141.8300018310547,
@@ -165965,8 +165984,8 @@
           "earnings": "available"
         },
         "next_day_move_probability": 0.7231,
-        "one_line_reason": "downside_continuation: Alpha 30 / 弹性 100 / 成交量 18 / 相对强弱 0 / 催化 63 / 大盘 risk_off_pressure / 板块 conflicting",
-        "outperformance_probability_20d": 0.4028,
+        "one_line_reason": "downside_continuation: Alpha 28 / 弹性 100 / 成交量 18 / 相对强弱 0 / 催化 63 / 大盘 risk_off_pressure / 板块 conflicting",
+        "outperformance_probability_20d": 0.3948,
         "primary_probability": 0.2759,
         "primary_scenario": "stock_downside_continuation",
         "radar_level": "WATCH",
