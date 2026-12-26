@@ -1,10 +1,10 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-26T02:56:11.445197+00:00`
+- generated_at: `2026-12-26T07:20:21.920609+00:00`
 - status: `available`
 - validation_type: `daily`
 - major_event_count: `7`
-- event_detection_confidence: `76`
+- event_detection_confidence: `73`
 - event_risk_level: `medium`
 - narrative: `geopolitics_easing_risk_on`
 - narrative_direction: `supports_bounce`
@@ -55,7 +55,7 @@
 - source: Reuters
 - published_at: `2026-12-25T15:42:49+00:00`
 - importance_score: `100`
-- confidence: `high`
+- confidence: `medium`
 
 ### geopolitical_risk_easing / risk_on
 
@@ -70,7 +70,7 @@
 - headline: Ukraine and Russia trade blame over violations as Christmas truce begins - Reuters
 - source: Reuters
 - published_at: `2026-12-25T08:39:43+00:00`
-- importance_score: `96`
+- importance_score: `95`
 - confidence: `medium`
 
 ### geopolitical_risk_escalation / risk_off
@@ -78,5 +78,5 @@
 - headline: Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation - Reuters
 - source: Reuters
 - published_at: `2026-12-24T17:56:00+00:00`
-- importance_score: `100`
+- importance_score: `99`
 - confidence: `medium`
