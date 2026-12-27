@@ -1,6 +1,6 @@
 # Breadth Data Status
 
-Generated at: 2026-12-26T17:42:58.919741+00:00
+Generated at: 2026-12-27T18:06:02.383370+00:00
 
 Provider available: True
 True breadth available: False
@@ -11,7 +11,7 @@ Stale data: True
 
 ## Market Internal Resonance
 
-- resonance_score: 56.69
+- resonance_score: 56.71
 - resonance_state: surface_only
 - label: index_surface_strength
 - aligned_symbols: none
@@ -26,19 +26,19 @@ Stale data: True
 
 - status: available
 - source: wikipedia-sp500
-- latest_date: 2026-12-23
+- latest_date: 2026-12-24
 - true_breadth: True
 - proxy: False
 - constituents used / expected: 503 / 503
 - coverage_ratio: 1.0
 - stale_constituents: False
 - stale_price_data: False
-- percent_above_20d / 50d / 200d: 0.503 / 0.4612 / 0.542
+- percent_above_20d / 50d / 200d: 0.501 / 0.4612 / 0.542
 - advancers / decliners / A-D ratio: 410 / 93 / 4.4086
 - new highs/lows 20d: 59 / 5
 - new highs/lows 52w: 8 / 0
-- improvement / deterioration / confirmation / conflict / quality: 100.0 / 47.32 / 96.21 / 35.96 / 100.0
-- internal_resonance: mixed / score 68.93 / SPY 内部信号分歧：成分股/行业有部分支持，但等权、小盘或新高新低没有完全确认。
+- improvement / deterioration / confirmation / conflict / quality: 100.0 / 47.37 / 96.21 / 36.0 / 100.0
+- internal_resonance: mixed / score 68.99 / SPY 内部信号分歧：成分股/行业有部分支持，但等权、小盘或新高新低没有完全确认。
 
 ### QQQ
 

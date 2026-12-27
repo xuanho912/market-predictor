@@ -1,6 +1,6 @@
 # Stock Prediction Report
 
-Generated at: `2026-12-26T17:43:33.188129+00:00`
+Generated at: `2026-12-27T18:06:26.860651+00:00`
 Model version: `stock_baseline_v1`
 
 This module extends the dashboard to watchlist stocks. It is not a trading system and does not produce execution instructions.
@@ -25,9 +25,9 @@ This module extends the dashboard to watchlist stocks. It is not a trading syste
 - primary: `stock_downside_continuation` / `27.6%`
 - secondary: `stock_failed_bounce` / `24.8%`
 - risk: `stock_event_risk` / `14.1%`
-- stock_confluence_score: `32.55` / `weak`
-- stock_alpha_score_v1: `28.5` / `weak_or_no_alpha_edge`
-- 20d_outperformance_probability: `39.5%`
+- stock_confluence_score: `32.73` / `weak`
+- stock_alpha_score_v1: `30.5` / `weak_or_no_alpha_edge`
+- 20d_outperformance_probability: `40.3%`
 - 60d_expected_return: `-2.3%`
 - risk_reward_ratio: `0.21`
 - strongest_alert: `Relative Weakness Alert` / `HIGH_CONVICTION` / `78.82`
@@ -54,9 +54,9 @@ This module extends the dashboard to watchlist stocks. It is not a trading syste
 - primary: `stock_failed_bounce` / `25.1%`
 - secondary: `stock_downside_continuation` / `18.1%`
 - risk: `stock_event_risk` / `15.6%`
-- stock_confluence_score: `41.1` / `weak`
-- stock_alpha_score_v1: `20.5` / `weak_or_no_alpha_edge`
-- 20d_outperformance_probability: `43.1%`
+- stock_confluence_score: `40.7` / `weak`
+- stock_alpha_score_v1: `22.5` / `weak_or_no_alpha_edge`
+- 20d_outperformance_probability: `43.9%`
 - 60d_expected_return: `-0.9%`
 - risk_reward_ratio: `0.56`
 - strongest_alert: `Stock Failed Bounce Risk` / `NO_ALERT` / `27.57`
@@ -112,7 +112,7 @@ This module extends the dashboard to watchlist stocks. It is not a trading syste
 - primary: `stock_trend_repair` / `24.9%`
 - secondary: `stock_failed_bounce` / `22.5%`
 - risk: `stock_downside_continuation` / `17.8%`
-- stock_confluence_score: `49.95` / `mixed`
+- stock_confluence_score: `50.1` / `mixed`
 - stock_alpha_score_v1: `59.5` / `wait_for_confirmation`
 - 20d_outperformance_probability: `74.6%`
 - 60d_expected_return: `0.1%`

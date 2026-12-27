@@ -1,11 +1,11 @@
 # Data Freshness Status
 
-Generated at: `2026-12-26T17:43:31.819415+00:00`
+Generated at: `2026-12-27T18:06:25.653204+00:00`
 
 ## Summary
 
-- current_date: `2026-12-26`
-- current_time_us_eastern: `2026-12-26T12:43:31.819415-05:00`
+- current_date: `2026-12-27`
+- current_time_us_eastern: `2026-12-27T13:06:25.653204-05:00`
 - latest_market_date: `2026-12-24`
 - latest_confirmed_market_date: `2026-12-24`
 - expected_latest_trading_date: `2026-12-24`
@@ -17,7 +17,7 @@ Generated at: `2026-12-26T17:43:31.819415+00:00`
 - data_freshness_status: `market_closed`
 - last_successful_core_market_update: `2026-12-24`
 - last_successful_update: `2026-12-24`
-- warning_message: 美股当前没有新的完整交易日，使用最近完成交易日 2026-12-24 的数据。 当前美东时间 2026-12-26 12:43。
+- warning_message: 美股当前没有新的完整交易日，使用最近完成交易日 2026-12-24 的数据。 当前美东时间 2026-12-27 13:06。
 
 ## Affected Symbols
 
@@ -67,7 +67,7 @@ Generated at: `2026-12-26T17:43:31.819415+00:00`
 - breadth_DIA: status=`available`, latest_date=`2026-12-23`, source=`static-dow30-list`, stale=`False`, fallback=`False`, real_data=`True`
 - breadth_IWM: status=`proxy`, latest_date=`2026-12-24`, source=`iwm-spy-relative-strength-proxy`, stale=`False`, fallback=`True`, real_data=`False`
 - breadth_QQQ: status=`missing`, latest_date=`None`, source=`wikipedia-nasdaq100`, stale=`False`, fallback=`True`, real_data=`False`
-- breadth_SPY: status=`available`, latest_date=`2026-12-23`, source=`wikipedia-sp500`, stale=`False`, fallback=`False`, real_data=`True`
+- breadth_SPY: status=`available`, latest_date=`2026-12-24`, source=`wikipedia-sp500`, stale=`False`, fallback=`False`, real_data=`True`
 - breadth_sector_participation_proxy: status=`proxy`, latest_date=`None`, source=`sector-etf-participation-proxy`, stale=`True`, fallback=`True`, real_data=`False`
 - finnhub_alternative_data: status=`missing`, latest_date=`None`, source=`finnhub`, stale=`False`, fallback=`False`, real_data=`False`
 - finnhub_candle_DIA: status=`missing`, latest_date=`None`, source=`finnhub`, stale=`False`, fallback=`False`, real_data=`False`

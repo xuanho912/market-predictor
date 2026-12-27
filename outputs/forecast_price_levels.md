@@ -1,6 +1,6 @@
 # Forecast Price Levels
 
-Generated at: `2026-12-26T17:43:31.815934Z`
+Generated at: `2026-12-27T18:06:25.649866Z`
 
 These are probability-path scenario levels, not execution instructions, risk-control rules, or guaranteed targets.
 

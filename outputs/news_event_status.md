@@ -1,6 +1,6 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-26T17:43:22.112918+00:00`
+- generated_at: `2026-12-27T18:06:15.538201+00:00`
 - status: `available`
 - validation_type: `daily`
 - major_event_count: `9`
@@ -27,11 +27,59 @@
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Two women killed in Riyadh by shrapnel from intercepted Houthi missile - Reuters
+- headline: Eleven killed in Saudi strike in Yemen, Houthi-run TV reports - Reuters
 - source: Reuters
-- published_at: `2026-12-26T15:40:59+00:00`
+- published_at: `2026-12-27T16:33:08+00:00`
 - importance_score: `100`
 - confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander - Reuters
+- source: Reuters
+- published_at: `2026-12-27T16:27:08+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Most Gulf markets fall as tanker attacks, Saudi-Houthi hostilities and Iran risks weigh - Reuters
+- source: Reuters
+- published_at: `2026-12-27T13:11:22+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Israeli military says it will strike Hezbollah in Bekaa after killing group's commander - Reuters
+- source: Reuters
+- published_at: `2026-12-27T12:59:24+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Iran prioritises military spending as war squeezes finances - Reuters
+- source: Reuters
+- published_at: `2026-12-27T11:50:09+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Israeli strikes in Gaza kill nine, including child, Hamas says official killed - Reuters
+- source: Reuters
+- published_at: `2026-12-26T19:23:37+00:00`
+- importance_score: `100`
+- confidence: `medium`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Two women killed in Riyadh by shrapnel from intercepted Houthi missile - Reuters
+- source: Reuters
+- published_at: `2026-12-26T17:11:21+00:00`
+- importance_score: `100`
+- confidence: `medium`
 
 ### geopolitical_risk_escalation / risk_off
 
@@ -39,7 +87,7 @@
 - source: Reuters
 - published_at: `2026-12-26T15:16:36+00:00`
 - importance_score: `100`
-- confidence: `high`
+- confidence: `medium`
 
 ### geopolitical_risk_escalation / risk_off
 
@@ -47,52 +95,4 @@
 - source: Reuters
 - published_at: `2026-12-26T09:04:52+00:00`
 - importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters
-- source: Reuters
-- published_at: `2026-12-26T00:34:22+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
-### geopolitical_risk_easing / risk_on
-
-- headline: Ukraine truce lets Davyd, 6, marvel at his first big Christmas tree - Reuters
-- source: Reuters
-- published_at: `2026-12-25T20:49:29+00:00`
-- importance_score: `95`
-- confidence: `medium`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: King Charles warns AI must not eclipse humanity in Christmas message - Reuters
-- source: Reuters
-- published_at: `2026-12-25T15:42:49+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
-### geopolitical_risk_easing / risk_on
-
-- headline: US military says no major long-range attacks reported during Ukraine ceasefire - Reuters
-- source: Reuters
-- published_at: `2026-12-25T17:15:02+00:00`
-- importance_score: `97`
-- confidence: `medium`
-
-### geopolitical_risk_easing / risk_on
-
-- headline: PODCAST: Trade truce extension, rare earths and Russia-Ukraine Christmas ceasefire - Reuters
-- source: Reuters
-- published_at: `2026-12-25T07:35:36+00:00`
-- importance_score: `99`
-- confidence: `high`
-
-### geopolitical_risk_easing / risk_on
-
-- headline: Ukraine and Russia trade blame over violations as Christmas truce begins - Reuters
-- source: Reuters
-- published_at: `2026-12-25T08:39:43+00:00`
-- importance_score: `92`
 - confidence: `medium`
