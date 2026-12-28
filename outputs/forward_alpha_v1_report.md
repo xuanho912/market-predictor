@@ -11,11 +11,11 @@ Alpha v1 remains a frozen research candidate until enough post-freeze observatio
 
 ## Summary
 
-- signal count: 544
+- signal count: 548
 - pending signals: 240
-- completed signals: 304
+- completed signals: 308
 - forecast signal: true
-- latest checked date: 2026-12-24
+- latest checked date: 2026-12-28
 - data source status: real_market_data
 - signal blocked reason: n/a
 
@@ -32,11 +32,11 @@ Alpha v1 remains a frozen research candidate until enough post-freeze observatio
 
 | Horizon | Count | Average | Median | Hit rate | t-stat |
 | --- | --- | --- | --- | --- | --- |
-| 3d | 304 | -0.026% | -0.129% | 43.421% | -0.305 |
-| 5d | 304 | 0.001% | -0.306% | 42.434% | 0.006 |
-| 10d | 304 | 0.030% | -0.460% | 44.737% | 0.217 |
-| 20d | 304 | -0.139% | 0.033% | 50.329% | -0.809 |
-| 60d | 304 | -3.200% | -3.898% | 26.974% | -12.145 |
+| 3d | 308 | -0.005% | -0.113% | 44.156% | -0.062 |
+| 5d | 308 | 0.007% | -0.301% | 42.857% | 0.067 |
+| 10d | 308 | 0.030% | -0.460% | 44.805% | 0.219 |
+| 20d | 308 | -0.132% | 0.083% | 50.649% | -0.776 |
+| 60d | 308 | -3.214% | -3.898% | 26.623% | -12.324 |
 
 ## Max Adverse / Favorable Excursion
 
@@ -47,17 +47,17 @@ Alpha v1 remains a frozen research candidate until enough post-freeze observatio
 
 | Group | 3d avg | 5d avg | 10d avg | 20d avg | 60d avg |
 | --- | --- | --- | --- | --- | --- |
-| DIA | -0.082% | -0.095% | -0.116% | -0.152% | -2.571% |
-| IWM | -0.213% | -0.329% | -0.805% | -1.743% | -6.244% |
-| QQQ | 0.089% | 0.201% | 0.453% | 0.410% | -3.013% |
-| SPY | 0.102% | 0.227% | 0.587% | 0.929% | -0.971% |
+| DIA | -0.065% | -0.086% | -0.082% | -0.114% | -2.549% |
+| IWM | -0.201% | -0.333% | -0.814% | -1.699% | -6.220% |
+| QQQ | 0.118% | 0.207% | 0.422% | 0.357% | -3.086% |
+| SPY | 0.127% | 0.241% | 0.593% | 0.927% | -1.002% |
 
 ## Performance By Regime
 
 | Group | 3d avg | 5d avg | 10d avg | 20d avg | 60d avg |
 | --- | --- | --- | --- | --- | --- |
-| liquidity_crunch | -0.062% | -0.064% | -0.176% | -0.667% | -4.629% |
-| sideways | 0.010% | 0.066% | 0.235% | 0.389% | -1.771% |
+| liquidity_crunch | -0.041% | -0.063% | -0.196% | -0.671% | -4.653% |
+| sideways | 0.031% | 0.078% | 0.255% | 0.407% | -1.775% |
 
 ## Performance By Year/Month
 
@@ -67,6 +67,7 @@ Alpha v1 remains a frozen research candidate until enough post-freeze observatio
 | 2026-07 | 88 | 2.181% |
 | 2026-08 | 84 | -1.666% |
 | 2026-09 | 84 | -0.495% |
+| 2026-10 | 4 | 0.394% |
 
 ## Historical Alpha Character Check
 

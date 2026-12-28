@@ -1,20 +1,20 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-27T18:06:15.538201+00:00`
+- generated_at: `2026-12-28T22:31:38.143457+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `9`
-- event_detection_confidence: `73`
+- major_event_count: `20`
+- event_detection_confidence: `79`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
 - narrative_direction: `supports_risk_expansion`
 - narrative_strength: `100`
-- price_reaction_confirmed: `False`
-- confirmation_score: `0`
+- price_reaction_confirmed: `True`
+- confirmation_score: `75`
 
 ## Dashboard Note
 
-当前新闻叙事为 geopolitics_escalation_risk_off，方向为 supports_risk_expansion，尚未被价格反应充分确认。地缘风险升级会提高尾部风险和风险扩散概率，尤其需要观察油价、VIX、美元和信用代理。
+当前新闻叙事为 geopolitics_escalation_risk_off，方向为 supports_risk_expansion，已被价格反应初步确认。地缘风险升级会提高尾部风险和风险扩散概率，尤其需要观察油价、VIX、美元和信用代理。
 
 ## Economic Calendar Risk
 
@@ -27,72 +27,80 @@
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Eleven killed in Saudi strike in Yemen, Houthi-run TV reports - Reuters
+- headline: Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana - Reuters
 - source: Reuters
-- published_at: `2026-12-27T16:33:08+00:00`
+- published_at: `2026-12-28T21:29:40+00:00`
 - importance_score: `100`
 - confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander - Reuters
+- headline: Oil prices settle lower, shaking off US strike on Cuba - Reuters
 - source: Reuters
-- published_at: `2026-12-27T16:27:08+00:00`
+- published_at: `2026-12-28T20:40:17+00:00`
 - importance_score: `100`
 - confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Most Gulf markets fall as tanker attacks, Saudi-Houthi hostilities and Iran risks weigh - Reuters
+- headline: US prepared for Cuba retaliation that never came - Reuters
 - source: Reuters
-- published_at: `2026-12-27T13:11:22+00:00`
+- published_at: `2026-12-28T19:39:02+00:00`
 - importance_score: `100`
 - confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Israeli military says it will strike Hezbollah in Bekaa after killing group's commander - Reuters
+- headline: Macron calls US strikes on Cuba a violation of international law - Reuters
 - source: Reuters
-- published_at: `2026-12-27T12:59:24+00:00`
+- published_at: `2026-12-28T19:23:52+00:00`
 - importance_score: `100`
 - confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Iran prioritises military spending as war squeezes finances - Reuters
+- headline: US attack on Cuba pressures world stocks, lifts dollar - Reuters
 - source: Reuters
-- published_at: `2026-12-27T11:50:09+00:00`
+- published_at: `2026-12-28T18:35:06+00:00`
 - importance_score: `100`
 - confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Israeli strikes in Gaza kill nine, including child, Hamas says official killed - Reuters
+- headline: Cuba strikes spur Democrats to seek limits on Trump's war powers - Reuters
 - source: Reuters
-- published_at: `2026-12-26T19:23:37+00:00`
+- published_at: `2026-12-28T18:30:05+00:00`
 - importance_score: `100`
-- confidence: `medium`
+- confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Two women killed in Riyadh by shrapnel from intercepted Houthi missile - Reuters
+- headline: Trump's Cuba strikes defy voters' midterm rebuke - Reuters
 - source: Reuters
-- published_at: `2026-12-26T17:11:21+00:00`
+- published_at: `2026-12-28T18:25:07+00:00`
 - importance_score: `100`
-- confidence: `medium`
+- confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Seven killed, 60 wounded in Houthi drone strike on school in Yemen's Taiz, government says - Reuters
-- source: Reuters
-- published_at: `2026-12-26T15:16:36+00:00`
+- headline: Cuba strike, chip stocks, and initiations — it's a busy Monday for investors
+- source: CNBC
+- published_at: `2026-12-28T16:54:21+00:00`
 - importance_score: `100`
-- confidence: `medium`
+- confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Boko Haram attack kills 56 Chadian soldiers, army statement says - Reuters
+- headline: Skies over Cuba empty after US strikes, airspace bans - Reuters
 - source: Reuters
-- published_at: `2026-12-26T09:04:52+00:00`
+- published_at: `2026-12-28T16:02:04+00:00`
 - importance_score: `100`
-- confidence: `medium`
+- confidence: `high`
+
+### geopolitical_risk_easing / risk_on
+
+- headline: UN chief Guterres condemns US strikes on Cuba, calls for de-escalation - Reuters
+- source: Reuters
+- published_at: `2026-12-28T15:46:05+00:00`
+- importance_score: `100`
+- confidence: `high`

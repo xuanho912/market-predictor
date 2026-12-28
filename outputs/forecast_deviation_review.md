@@ -1,25 +1,25 @@
 # Forecast Deviation Review
 
-Generated at: `2026-12-27T18:06:26.475292+00:00`
+Generated at: `2026-12-28T22:31:49.286591+00:00`
 
 This report reviews forecast-vs-actual deviations after horizons complete. It is not a trading, PnL or execution report.
 
 ## Summary
 
-- total_forecast_records: `540`
-- raw_forecast_rows: `540`
+- total_forecast_records: `544`
+- raw_forecast_rows: `544`
 - deduped_legacy_rows: `0`
-- completed_outcomes_reviewed: `2864`
-- material_deviation_count: `1652`
-- latest_forecast_date: `2026-12-24`
-- latest_reviewed_forecast_date: `2026-12-23`
-- latest_market_date: `2026-12-24`
-- data_freshness_status: `market_closed`
+- completed_outcomes_reviewed: `2888`
+- material_deviation_count: `1666`
+- latest_forecast_date: `2026-12-28`
+- latest_reviewed_forecast_date: `2026-12-24`
+- latest_market_date: `2026-12-28`
+- data_freshness_status: `fresh`
 - largest_absolute_error: `0.318363`
 - dominant_error_theme: `news_data_gap_limited_attribution`
 - evidence_level: `stronger_evidence`
 - validation_status: `early_evidence`
-- update_blockers: `[{'reason': 'no_future_market_close_yet', 'detail': 'Latest market date 2026-12-24 is not after latest forecast date 2026-12-24, so no completed 1d/3d/5d outcome can be scored yet.'}]`
+- update_blockers: `[{'reason': 'no_future_market_close_yet', 'detail': 'Latest market date 2026-12-28 is not after latest forecast date 2026-12-28, so no completed 1d/3d/5d outcome can be scored yet.'}]`
 - correction_policy: `past_forecasts_are_not_rewritten_only_actuals_and_error_fields_are_backfilled`
 - model_learning_status: `lessons_ready_for_shadow_challenger`
 
@@ -68,6 +68,70 @@ This report reviews forecast-vs-actual deviations after horizons complete. It is
 - severity: `moderate`
 - primary_hit: `False`
 - best_matching_scenario: `expected_path`
+- likely_error_drivers: `model_underestimated_upside_or_repair, risk_off_news_overweighted_or_resolved, volatility_repair_underweighted, risk_on_flow_underweighted, news_data_gap_limited_attribution`
+- underweighted_factors: `volatility_repair_underweighted, risk_on_flow_underweighted`
+- overweighted_factors: `risk_off_news_or_macro_risk`
+- diagnostic_note: 实际走势强于预测，说明 risk-off 新闻可能未被价格确认、已被市场消化，或风险快速缓和。
+
+### QQQ 3d from 2026-12-22
+
+- primary_scenario: `bearish_path`
+- secondary_scenario: `bounce_path`
+- risk_scenario: `bearish_path`
+- expected_return: `-0.013661`
+- actual_return: `0.014166`
+- forecast_error: `0.027827`
+- severity: `large`
+- primary_hit: `False`
+- best_matching_scenario: `expected_path`
+- likely_error_drivers: `model_underestimated_upside_or_repair, risk_off_news_overweighted_or_resolved, volatility_repair_underweighted, risk_on_flow_underweighted, news_data_gap_limited_attribution`
+- underweighted_factors: `volatility_repair_underweighted, risk_on_flow_underweighted`
+- overweighted_factors: `risk_off_news_or_macro_risk`
+- diagnostic_note: 实际走势强于预测，说明 risk-off 新闻可能未被价格确认、已被市场消化，或风险快速缓和。
+
+### SPY 3d from 2026-12-22
+
+- primary_scenario: `bounce_path`
+- secondary_scenario: `bearish_path`
+- risk_scenario: `bearish_path`
+- expected_return: `-0.005892`
+- actual_return: `0.013558`
+- forecast_error: `0.01945`
+- severity: `moderate`
+- primary_hit: `True`
+- best_matching_scenario: `bounce_path`
+- likely_error_drivers: `model_underestimated_upside_or_repair, risk_off_news_overweighted_or_resolved, volatility_repair_underweighted, breadth_follow_through_underweighted, risk_on_flow_underweighted, news_data_gap_limited_attribution`
+- underweighted_factors: `volatility_repair_underweighted, breadth_follow_through_underweighted, risk_on_flow_underweighted`
+- overweighted_factors: `risk_off_news_or_macro_risk`
+- diagnostic_note: 实际走势强于预测，说明 risk-off 新闻可能未被价格确认、已被市场消化，或风险快速缓和。
+
+### DIA 3d from 2026-12-22
+
+- primary_scenario: `bearish_path`
+- secondary_scenario: `bounce_path`
+- risk_scenario: `bearish_path`
+- expected_return: `-0.001097`
+- actual_return: `0.014001`
+- forecast_error: `0.015098`
+- severity: `moderate`
+- primary_hit: `True`
+- best_matching_scenario: `bearish_path`
+- likely_error_drivers: `model_underestimated_upside_or_repair, risk_off_news_overweighted_or_resolved, volatility_repair_underweighted, breadth_follow_through_underweighted, risk_on_flow_underweighted, news_data_gap_limited_attribution`
+- underweighted_factors: `volatility_repair_underweighted, breadth_follow_through_underweighted, risk_on_flow_underweighted`
+- overweighted_factors: `risk_off_news_or_macro_risk`
+- diagnostic_note: 实际走势强于预测，说明 risk-off 新闻可能未被价格确认、已被市场消化，或风险快速缓和。
+
+### IWM 3d from 2026-12-22
+
+- primary_scenario: `bounce_path`
+- secondary_scenario: `bearish_path`
+- risk_scenario: `bearish_path`
+- expected_return: `-0.006122`
+- actual_return: `0.006138`
+- forecast_error: `0.012259`
+- severity: `moderate`
+- primary_hit: `True`
+- best_matching_scenario: `bounce_path`
 - likely_error_drivers: `model_underestimated_upside_or_repair, risk_off_news_overweighted_or_resolved, volatility_repair_underweighted, risk_on_flow_underweighted, news_data_gap_limited_attribution`
 - underweighted_factors: `volatility_repair_underweighted, risk_on_flow_underweighted`
 - overweighted_factors: `risk_off_news_or_macro_risk`
@@ -153,6 +217,54 @@ This report reviews forecast-vs-actual deviations after horizons complete. It is
 - overweighted_factors: ``
 - diagnostic_note: 实际走势弱于预测，优先检查是否低估了新闻/事件风险，或利空是否得到了价格确认。
 
+### SPY 5d from 2026-12-18
+
+- primary_scenario: `bearish_path`
+- secondary_scenario: `bounce_path`
+- risk_scenario: `bearish_path`
+- expected_return: `-0.01378`
+- actual_return: `0.015384`
+- forecast_error: `0.029164`
+- severity: `large`
+- primary_hit: `False`
+- best_matching_scenario: `bounce_path`
+- likely_error_drivers: `model_underestimated_upside_or_repair, risk_off_news_overweighted_or_resolved, volatility_repair_underweighted, risk_on_flow_underweighted, news_data_gap_limited_attribution`
+- underweighted_factors: `volatility_repair_underweighted, risk_on_flow_underweighted`
+- overweighted_factors: `risk_off_news_or_macro_risk`
+- diagnostic_note: 实际走势强于预测，说明 risk-off 新闻可能未被价格确认、已被市场消化，或风险快速缓和。
+
+### DIA 5d from 2026-12-18
+
+- primary_scenario: `bearish_path`
+- secondary_scenario: `bounce_path`
+- risk_scenario: `bearish_path`
+- expected_return: `-0.007494`
+- actual_return: `0.017644`
+- forecast_error: `0.025139`
+- severity: `moderate`
+- primary_hit: `False`
+- best_matching_scenario: `bounce_path`
+- likely_error_drivers: `model_underestimated_upside_or_repair, risk_off_news_overweighted_or_resolved, volatility_repair_underweighted, risk_on_flow_underweighted, news_data_gap_limited_attribution`
+- underweighted_factors: `volatility_repair_underweighted, risk_on_flow_underweighted`
+- overweighted_factors: `risk_off_news_or_macro_risk`
+- diagnostic_note: 实际走势强于预测，说明 risk-off 新闻可能未被价格确认、已被市场消化，或风险快速缓和。
+
+### IWM 5d from 2026-12-18
+
+- primary_scenario: `bearish_path`
+- secondary_scenario: `bounce_path`
+- risk_scenario: `bearish_path`
+- expected_return: `-0.022913`
+- actual_return: `0.001499`
+- forecast_error: `0.024412`
+- severity: `moderate`
+- primary_hit: `False`
+- best_matching_scenario: `expected_path`
+- likely_error_drivers: `model_underestimated_upside_or_repair, risk_off_news_overweighted_or_resolved, volatility_repair_underweighted, risk_on_flow_underweighted, news_data_gap_limited_attribution`
+- underweighted_factors: `volatility_repair_underweighted, risk_on_flow_underweighted`
+- overweighted_factors: `risk_off_news_or_macro_risk`
+- diagnostic_note: 实际走势强于预测，说明 risk-off 新闻可能未被价格确认、已被市场消化，或风险快速缓和。
+
 ### SPY 3d from 2026-12-18
 
 - primary_scenario: `bearish_path`
@@ -233,140 +345,28 @@ This report reviews forecast-vs-actual deviations after horizons complete. It is
 - overweighted_factors: `risk_off_news_or_macro_risk`
 - diagnostic_note: 实际走势强于预测，说明 risk-off 新闻可能未被价格确认、已被市场消化，或风险快速缓和。
 
-### IWM 5d from 2026-12-17
-
-- primary_scenario: `bearish_path`
-- secondary_scenario: `bounce_path`
-- risk_scenario: `bearish_path`
-- expected_return: `-0.022473`
-- actual_return: `0.01189`
-- forecast_error: `0.034363`
-- severity: `large`
-- primary_hit: `False`
-- best_matching_scenario: `bounce_path`
-- likely_error_drivers: `model_underestimated_upside_or_repair, risk_off_news_overweighted_or_resolved, volatility_repair_underweighted, risk_on_flow_underweighted, news_data_gap_limited_attribution`
-- underweighted_factors: `volatility_repair_underweighted, risk_on_flow_underweighted`
-- overweighted_factors: `risk_off_news_or_macro_risk`
-- diagnostic_note: 实际走势强于预测，说明 risk-off 新闻可能未被价格确认、已被市场消化，或风险快速缓和。
-
-### SPY 3d from 2026-12-17
-
-- primary_scenario: `bearish_path`
-- secondary_scenario: `bounce_path`
-- risk_scenario: `bearish_path`
-- expected_return: `-0.016701`
-- actual_return: `0.013294`
-- forecast_error: `0.029994`
-- severity: `large`
-- primary_hit: `False`
-- best_matching_scenario: `bounce_path`
-- likely_error_drivers: `model_underestimated_upside_or_repair, risk_off_news_overweighted_or_resolved, volatility_repair_underweighted, risk_on_flow_underweighted, news_data_gap_limited_attribution`
-- underweighted_factors: `volatility_repair_underweighted, risk_on_flow_underweighted`
-- overweighted_factors: `risk_off_news_or_macro_risk`
-- diagnostic_note: 实际走势强于预测，说明 risk-off 新闻可能未被价格确认、已被市场消化，或风险快速缓和。
-
-### DIA 3d from 2026-12-17
-
-- primary_scenario: `bearish_path`
-- secondary_scenario: `bounce_path`
-- risk_scenario: `bearish_path`
-- expected_return: `-0.008536`
-- actual_return: `0.014055`
-- forecast_error: `0.022591`
-- severity: `large`
-- primary_hit: `False`
-- best_matching_scenario: `bounce_path`
-- likely_error_drivers: `model_underestimated_upside_or_repair, risk_off_news_overweighted_or_resolved, volatility_repair_underweighted, news_data_gap_limited_attribution`
-- underweighted_factors: `volatility_repair_underweighted`
-- overweighted_factors: `risk_off_news_or_macro_risk`
-- diagnostic_note: 实际走势强于预测，说明 risk-off 新闻可能未被价格确认、已被市场消化，或风险快速缓和。
-
-### QQQ 1d from 2026-12-17
-
-- primary_scenario: `bearish_path`
-- secondary_scenario: `expected_path`
-- risk_scenario: `bearish_path`
-- expected_return: `-0.00245`
-- actual_return: `0.015748`
-- forecast_error: `0.018198`
-- severity: `large`
-- primary_hit: `False`
-- best_matching_scenario: `bounce_path`
-- likely_error_drivers: `model_underestimated_upside_or_repair, risk_off_news_overweighted_or_resolved, volatility_repair_underweighted, risk_on_flow_underweighted, news_data_gap_limited_attribution`
-- underweighted_factors: `volatility_repair_underweighted, risk_on_flow_underweighted`
-- overweighted_factors: `risk_off_news_or_macro_risk`
-- diagnostic_note: 实际走势强于预测，说明 risk-off 新闻可能未被价格确认、已被市场消化，或风险快速缓和。
-
-### SPY 1d from 2026-12-17
-
-- primary_scenario: `bearish_path`
-- secondary_scenario: `bounce_path`
-- risk_scenario: `bearish_path`
-- expected_return: `-0.005567`
-- actual_return: `0.011472`
-- forecast_error: `0.017039`
-- severity: `large`
-- primary_hit: `False`
-- best_matching_scenario: `bounce_path`
-- likely_error_drivers: `model_underestimated_upside_or_repair, risk_off_news_overweighted_or_resolved, volatility_repair_underweighted, risk_on_flow_underweighted, news_data_gap_limited_attribution`
-- underweighted_factors: `volatility_repair_underweighted, risk_on_flow_underweighted`
-- overweighted_factors: `risk_off_news_or_macro_risk`
-- diagnostic_note: 实际走势强于预测，说明 risk-off 新闻可能未被价格确认、已被市场消化，或风险快速缓和。
-
-### DIA 1d from 2026-12-17
-
-- primary_scenario: `bearish_path`
-- secondary_scenario: `bounce_path`
-- risk_scenario: `bearish_path`
-- expected_return: `-0.002845`
-- actual_return: `0.010424`
-- forecast_error: `0.013269`
-- severity: `moderate`
-- primary_hit: `False`
-- best_matching_scenario: `bounce_path`
-- likely_error_drivers: `model_underestimated_upside_or_repair, risk_off_news_overweighted_or_resolved, volatility_repair_underweighted, news_data_gap_limited_attribution`
-- underweighted_factors: `volatility_repair_underweighted`
-- overweighted_factors: `risk_off_news_or_macro_risk`
-- diagnostic_note: 实际走势强于预测，说明 risk-off 新闻可能未被价格确认、已被市场消化，或风险快速缓和。
-
-### IWM 1d from 2026-12-17
-
-- primary_scenario: `bearish_path`
-- secondary_scenario: `bounce_path`
-- risk_scenario: `bearish_path`
-- expected_return: `-0.001754`
-- actual_return: `0.007134`
-- forecast_error: `0.008888`
-- severity: `moderate`
-- primary_hit: `False`
-- best_matching_scenario: `bounce_path`
-- likely_error_drivers: `model_underestimated_upside_or_repair, risk_off_news_overweighted_or_resolved, volatility_repair_underweighted, risk_on_flow_underweighted, news_data_gap_limited_attribution`
-- underweighted_factors: `volatility_repair_underweighted, risk_on_flow_underweighted`
-- overweighted_factors: `risk_off_news_or_macro_risk`
-- diagnostic_note: 实际走势强于预测，说明 risk-off 新闻可能未被价格确认、已被市场消化，或风险快速缓和。
-
 
 ## Model Learning Summary
 
 - status: `lessons_ready_for_shadow_challenger`
-- material_deviation_samples: `1652`
+- material_deviation_samples: `1666`
 - minimum_samples_before_weight_change: `20`
 - recommended_challenger: `challenger_v2_error_learning`
 - baseline_v1_policy: `frozen_do_not_rewrite`
 
 ### Lessons
 
-- `news_data_gap_limited_attribution` count `1652`: 新闻数据缺口会限制归因质量，需要标记而不是事后编故事。 Action: keep_observing_until_forward_sample_gate
-- `model_underestimated_upside_or_repair` count `909`: 模型低估了修复/反抽强度，需要检查事件催化、波动率修复和价格确认。 Action: keep_observing_until_forward_sample_gate
-- `model_underestimated_downside_or_failed_bounce` count `743`: 模型低估了下跌延续或反抽失败风险，需要检查信用、宽度、波动率和新闻风险。 Action: keep_observing_until_forward_sample_gate
-- `news_event_risk_underweighted` count `743`: 风险新闻如果被价格确认，应提高风险路径权重。 Action: shadow-test risk_event_confirmation：risk-off 新闻得到价格确认才提高风险路径。
-- `risk_off_news_overweighted_or_resolved` count `695`: risk-off 新闻若快速缓和或未被价格确认，不应继续压低主路径。 Action: shadow-test news_decay：未被价格确认或快速缓和的 risk-off 新闻权重衰减。
-- `breadth_conflict_underweighted` count `277`: 指数上涨但内部参与不足时，失败反抽风险可能被低估。 Action: shadow-test breadth_conflict_penalty：宽度冲突提高 failed_bounce 风险。
-- `volatility_repair_underweighted` count `227`: 波动率结构修复会放大短线反抽，需要进入 1d/3d/5d 权重验证。 Action: shadow-test vol_repair_boost：VIX term 修复提高短周期 bounce 权重。
-- `risk_off_flow_underweighted` count `217`: risk-off flow 与价格走弱同向时，下跌延续风险可能被低估。 Action: shadow-test flow_conflict_penalty：risk-off flow 提高 downside continuation。
-- `breadth_follow_through_underweighted` count `173`: 宽度改善后的持续承接可能被低估。 Action: shadow-test breadth_follow_through：宽度改善持续两日以上才提高中期修复权重。
-- `risk_on_flow_underweighted` count `160`: risk-on flow 与成交量确认同向时，短线弹性可能被低估。 Action: shadow-test flow_confirmation_boost：risk-on flow 与成交量共振提高短线弹性。
-- `volatility_or_tail_risk_underweighted` count `104`: 尾部风险或波动率重新上升时，失败反抽/风险扩散可能被低估。 Action: shadow-test tail_risk_penalty：VVIX/SKEW/VIX term 恶化时提高风险路径。
+- `news_data_gap_limited_attribution` count `1666`: 新闻数据缺口会限制归因质量，需要标记而不是事后编故事。 Action: keep_observing_until_forward_sample_gate
+- `model_underestimated_upside_or_repair` count `921`: 模型低估了修复/反抽强度，需要检查事件催化、波动率修复和价格确认。 Action: keep_observing_until_forward_sample_gate
+- `model_underestimated_downside_or_failed_bounce` count `745`: 模型低估了下跌延续或反抽失败风险，需要检查信用、宽度、波动率和新闻风险。 Action: keep_observing_until_forward_sample_gate
+- `news_event_risk_underweighted` count `745`: 风险新闻如果被价格确认，应提高风险路径权重。 Action: shadow-test risk_event_confirmation：risk-off 新闻得到价格确认才提高风险路径。
+- `risk_off_news_overweighted_or_resolved` count `707`: risk-off 新闻若快速缓和或未被价格确认，不应继续压低主路径。 Action: shadow-test news_decay：未被价格确认或快速缓和的 risk-off 新闻权重衰减。
+- `breadth_conflict_underweighted` count `278`: 指数上涨但内部参与不足时，失败反抽风险可能被低估。 Action: shadow-test breadth_conflict_penalty：宽度冲突提高 failed_bounce 风险。
+- `volatility_repair_underweighted` count `236`: 波动率结构修复会放大短线反抽，需要进入 1d/3d/5d 权重验证。 Action: shadow-test vol_repair_boost：VIX term 修复提高短周期 bounce 权重。
+- `risk_off_flow_underweighted` count `218`: risk-off flow 与价格走弱同向时，下跌延续风险可能被低估。 Action: shadow-test flow_conflict_penalty：risk-off flow 提高 downside continuation。
+- `breadth_follow_through_underweighted` count `176`: 宽度改善后的持续承接可能被低估。 Action: shadow-test breadth_follow_through：宽度改善持续两日以上才提高中期修复权重。
+- `risk_on_flow_underweighted` count `167`: risk-on flow 与成交量确认同向时，短线弹性可能被低估。 Action: shadow-test flow_confirmation_boost：risk-on flow 与成交量共振提高短线弹性。
+- `volatility_or_tail_risk_underweighted` count `105`: 尾部风险或波动率重新上升时，失败反抽/风险扩散可能被低估。 Action: shadow-test tail_risk_penalty：VVIX/SKEW/VIX term 恶化时提高风险路径。
 
 ## Model Upgrade Plan
 
