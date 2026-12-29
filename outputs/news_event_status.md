@@ -1,10 +1,10 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-29T08:24:18.190009+00:00`
+- generated_at: `2026-12-29T11:43:07.715381+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `23`
-- event_detection_confidence: `77`
+- major_event_count: `18`
+- event_detection_confidence: `78`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
 - narrative_direction: `supports_risk_expansion`
@@ -27,9 +27,49 @@
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Dollar holds firm after US strikes on Cuba, yen near 5-month low - Reuters
+- headline: Is the US attack on Cuba legal? - Reuters
 - source: Reuters
-- published_at: `2026-12-29T06:31:15+00:00`
+- published_at: `2026-12-29T10:32:27+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Yemen's Houthis say Saudi airstrike kills 28 in Mocha - Reuters
+- source: Reuters
+- published_at: `2026-12-29T10:20:23+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Dollar pauses after rally as investors take Cuba strike in stride - Reuters
+- source: Reuters
+- published_at: `2026-12-29T09:52:43+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Oil prices rise as Hormuz tanker attacks revive supply concerns - Reuters
+- source: Reuters
+- published_at: `2026-12-29T09:21:13+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups - Reuters
+- source: Reuters
+- published_at: `2026-12-29T09:20:05+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Trump's Cuba strikes defy voters' midterm rebuke - Reuters
+- source: Reuters
+- published_at: `2026-12-29T08:10:09+00:00`
 - importance_score: `100`
 - confidence: `high`
 
@@ -43,25 +83,9 @@
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Oil prices rise as Hormuz tanker attacks revive supply concern - Reuters
+- headline: Malaysia's Anwar drops Ahmad Zahid as deputy PM, offers him new role - Reuters
 - source: Reuters
-- published_at: `2026-12-29T05:32:16+00:00`
-- importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Is the US attack on Cuba legal? - Reuters
-- source: Reuters
-- published_at: `2026-12-29T05:21:28+00:00`
-- importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana - Reuters
-- source: Reuters
-- published_at: `2026-12-29T04:33:43+00:00`
+- published_at: `2026-12-29T05:04:54+00:00`
 - importance_score: `100`
 - confidence: `high`
 
@@ -78,29 +102,5 @@
 - headline: US prepared for Cuba retaliation that never came - Reuters
 - source: Reuters
 - published_at: `2026-12-29T04:21:18+00:00`
-- importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups - Reuters
-- source: Reuters
-- published_at: `2026-12-29T04:13:32+00:00`
-- importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Trump's Cuba strikes defy voters' midterm rebuke - Reuters
-- source: Reuters
-- published_at: `2026-12-29T04:07:57+00:00`
-- importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Indian shares see muted start as Hormuz attacks lift oil prices - Reuters
-- source: Reuters
-- published_at: `2026-12-29T03:49:23+00:00`
 - importance_score: `100`
 - confidence: `high`

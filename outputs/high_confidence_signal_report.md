@@ -1,6 +1,6 @@
 # High Confidence Signal Report
 
-Generated at: `2026-12-29T08:24:18.181052+00:00`
+Generated at: `2026-12-29T11:43:07.706333+00:00`
 
 This report does not confirm alpha. It checks whether higher-confidence historical analog candidates look better than lower-confidence candidates.
 
