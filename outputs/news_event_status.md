@@ -1,9 +1,9 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-29T03:06:56.013694+00:00`
+- generated_at: `2026-12-29T03:59:41.570067+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `20`
+- major_event_count: `21`
 - event_detection_confidence: `77`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
@@ -29,7 +29,23 @@
 
 - headline: Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana - Reuters
 - source: Reuters
-- published_at: `2026-12-29T01:41:40+00:00`
+- published_at: `2026-12-29T03:04:15+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Oil edges up as Hormuz attacks stoke supply concern - Reuters
+- source: Reuters
+- published_at: `2026-12-29T01:44:51+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Dollar stands strong as strikes on Cuba lift safe-haven demand, yen lingers - Reuters
+- source: Reuters
+- published_at: `2026-12-29T01:05:08+00:00`
 - importance_score: `100`
 - confidence: `high`
 
@@ -75,14 +91,6 @@
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Oil prices settle lower, shaking off US strike on Cuba - Reuters
-- source: Reuters
-- published_at: `2026-12-28T20:40:17+00:00`
-- importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
 - headline: Macron calls US strikes on Cuba a violation of international law - Reuters
 - source: Reuters
 - published_at: `2026-12-28T19:23:52+00:00`
@@ -94,13 +102,5 @@
 - headline: Trump's Cuba strikes defy voters' midterm rebuke - Reuters
 - source: Reuters
 - published_at: `2026-12-28T18:25:07+00:00`
-- importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Cuba strike, chip stocks, and initiations — it's a busy Monday for investors
-- source: CNBC
-- published_at: `2026-12-28T16:54:21+00:00`
 - importance_score: `100`
 - confidence: `high`
