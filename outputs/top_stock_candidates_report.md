@@ -1,6 +1,6 @@
 # Next-Day Stock Radar v1
 
-Generated at: `2026-12-29T11:43:22.216419+00:00`
+Generated at: `2026-12-29T20:01:56.515296+00:00`
 As of: `None`
 
 This report ranks next-day high-elasticity stock forecast candidates. It is not a trading report and does not contain buy/sell instructions.
@@ -19,9 +19,9 @@ This report ranks next-day high-elasticity stock forecast candidates. It is not 
 
 | Rank | Ticker | Type | Radar | Alpha | Elasticity | Confluence | Catalyst | Risk | Range | Trigger | Invalidation | Reason |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- | ---: | ---: | --- |
-| 1 | CEG | failed_bounce_risk | 62.73 | 59.5 | 81.31 | 48.46 | 61.51 | 52.15 | 270.24-279.47 | 283.53 | 225.43 | failed_bounce_risk: Alpha 60 / 弹性 81 / 成交量 41 / 相对强弱 100 / 催化 62 / 大盘 risk_off_pressure / 板块 supportive |
-| 2 | SMR | downside_continuation | 54.22 | 35.0 | 100 | 36.92 | 63.08 | 59.77 | 2.89-3.18 | 4.03 | 2.56 | downside_continuation: Alpha 35 / 弹性 100 / 成交量 58 / 相对强弱 32 / 催化 63 / 大盘 risk_off_pressure / 板块 conflicting |
-| 3 | NVDA | downside_continuation | 45.0 | 28.5 | 100 | 33.42 | 63.3 | 61.26 | 138.27-144.68 | 159.98 | 118.25 | downside_continuation: Alpha 28 / 弹性 100 / 成交量 31 / 相对强弱 0 / 催化 63 / 大盘 risk_off_pressure / 板块 conflicting |
-| 4 | TSLA | failed_bounce_risk | 44.85 | 3.5 | 85.95 | 35.96 | 63.96 | 55.64 | 378.17-392.33 | 430.5 | 343.6 | failed_bounce_risk: Alpha 4 / 弹性 86 / 成交量 47 / 相对强弱 38 / 催化 64 / 大盘 risk_off_pressure / 板块 neutral |
+| 1 | CEG | event_driven_move | 63.24 | 59.5 | 81.62 | 48.89 | 61.41 | 52.32 | 272.47-281.75 | 283.53 | 225.43 | event_driven_move: Alpha 60 / 弹性 82 / 成交量 44 / 相对强弱 100 / 催化 61 / 大盘 risk_off_pressure / 板块 supportive |
+| 2 | SMR | downside_continuation | 51.04 | 35.0 | 100 | 35.89 | 62.69 | 60.44 | 2.78-3.08 | 4.03 | 2.56 | downside_continuation: Alpha 35 / 弹性 100 / 成交量 50 / 相对强弱 17 / 催化 63 / 大盘 risk_off_pressure / 板块 conflicting |
+| 3 | NVDA | downside_continuation | 44.01 | 30.5 | 100 | 32.43 | 63.09 | 61.56 | 136.2-142.58 | 159.98 | 118.25 | downside_continuation: Alpha 30 / 弹性 100 / 成交量 23 / 相对强弱 0 / 催化 63 / 大盘 risk_off_pressure / 板块 conflicting |
+| 4 | TSLA | failed_bounce_risk | 38.74 | 0.5 | 85.22 | 29.88 | 63.75 | 56.08 | 376.43-389.95 | 430.5 | 343.6 | failed_bounce_risk: Alpha 0 / 弹性 85 / 成交量 30 / 相对强弱 28 / 催化 64 / 大盘 risk_off_pressure / 板块 conflicting |
 
 Validation status: `not_yet_validated` until enough forward samples complete.

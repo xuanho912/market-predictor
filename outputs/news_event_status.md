@@ -1,9 +1,9 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-29T11:43:07.715381+00:00`
+- generated_at: `2026-12-29T20:01:44.866620+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `18`
+- major_event_count: `13`
 - event_detection_confidence: `78`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
@@ -27,49 +27,17 @@
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Is the US attack on Cuba legal? - Reuters
-- source: Reuters
-- published_at: `2026-12-29T10:32:27+00:00`
-- importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Yemen's Houthis say Saudi airstrike kills 28 in Mocha - Reuters
-- source: Reuters
-- published_at: `2026-12-29T10:20:23+00:00`
-- importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Dollar pauses after rally as investors take Cuba strike in stride - Reuters
-- source: Reuters
-- published_at: `2026-12-29T09:52:43+00:00`
-- importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Oil prices rise as Hormuz tanker attacks revive supply concerns - Reuters
-- source: Reuters
-- published_at: `2026-12-29T09:21:13+00:00`
-- importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
 - headline: Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups - Reuters
 - source: Reuters
-- published_at: `2026-12-29T09:20:05+00:00`
+- published_at: `2026-12-29T16:33:22+00:00`
 - importance_score: `100`
 - confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Trump's Cuba strikes defy voters' midterm rebuke - Reuters
+- headline: Google says attacker stole code of two Gemini AI models in data breach - Reuters
 - source: Reuters
-- published_at: `2026-12-29T08:10:09+00:00`
+- published_at: `2026-12-29T15:58:19+00:00`
 - importance_score: `100`
 - confidence: `high`
 
@@ -77,30 +45,62 @@
 
 - headline: Trump faces mounting questions over Cuba strikes as US weighs next steps - Reuters
 - source: Reuters
-- published_at: `2026-12-29T06:21:45+00:00`
+- published_at: `2026-12-29T15:47:27+00:00`
 - importance_score: `100`
 - confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Malaysia's Anwar drops Ahmad Zahid as deputy PM, offers him new role - Reuters
+- headline: FAA extends Cuba airspace ban for US airlines after military strikes - Reuters
 - source: Reuters
-- published_at: `2026-12-29T05:04:54+00:00`
+- published_at: `2026-12-29T15:21:36+00:00`
 - importance_score: `100`
 - confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters
+- headline: Is the US attack on Cuba legal? - Reuters
 - source: Reuters
-- published_at: `2026-12-29T04:28:28+00:00`
+- published_at: `2026-12-29T15:20:06+00:00`
 - importance_score: `100`
 - confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: US prepared for Cuba retaliation that never came - Reuters
+- headline: China condemns US strike on Cuba but hails steady ties with Washington - Reuters
 - source: Reuters
-- published_at: `2026-12-29T04:21:18+00:00`
+- published_at: `2026-12-29T15:02:53+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Oil prices steady, though Hormuz tanker attacks revive supply concerns - Reuters
+- source: Reuters
+- published_at: `2026-12-29T13:54:37+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Burnham says UK has not seen the evidence to back US strike on Cuba - Reuters
+- source: Reuters
+- published_at: `2026-12-29T13:54:08+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Yemen's Houthis say Saudi airstrike kills 28 in Mocha - Reuters
+- source: Reuters
+- published_at: `2026-12-29T13:53:54+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Most Gulf bourses rise despite U.S.-Iran tensions, shipping attacks - Reuters
+- source: Reuters
+- published_at: `2026-12-29T13:51:12+00:00`
 - importance_score: `100`
 - confidence: `high`
