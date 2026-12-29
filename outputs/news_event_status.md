@@ -1,10 +1,10 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-28T22:31:38.143457+00:00`
+- generated_at: `2026-12-29T03:06:56.013694+00:00`
 - status: `available`
 - validation_type: `daily`
 - major_event_count: `20`
-- event_detection_confidence: `79`
+- event_detection_confidence: `77`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
 - narrative_direction: `supports_risk_expansion`
@@ -29,7 +29,47 @@
 
 - headline: Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana - Reuters
 - source: Reuters
-- published_at: `2026-12-28T21:29:40+00:00`
+- published_at: `2026-12-29T01:41:40+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: US prepared for Cuba retaliation that never came - Reuters
+- source: Reuters
+- published_at: `2026-12-28T23:49:25+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters
+- source: Reuters
+- published_at: `2026-12-28T23:42:23+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Explainer: Is the US attack on Cuba legal? - Reuters
+- source: Reuters
+- published_at: `2026-12-28T22:48:22+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: World stocks under pressure, dollar gains after US strike on Cuba - Reuters
+- source: Reuters
+- published_at: `2026-12-28T21:58:25+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Cuba strikes spur Democrats to seek limits on Trump's war powers - Reuters
+- source: Reuters
+- published_at: `2026-12-28T21:41:01+00:00`
 - importance_score: `100`
 - confidence: `high`
 
@@ -43,33 +83,9 @@
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: US prepared for Cuba retaliation that never came - Reuters
-- source: Reuters
-- published_at: `2026-12-28T19:39:02+00:00`
-- importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
 - headline: Macron calls US strikes on Cuba a violation of international law - Reuters
 - source: Reuters
 - published_at: `2026-12-28T19:23:52+00:00`
-- importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: US attack on Cuba pressures world stocks, lifts dollar - Reuters
-- source: Reuters
-- published_at: `2026-12-28T18:35:06+00:00`
-- importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Cuba strikes spur Democrats to seek limits on Trump's war powers - Reuters
-- source: Reuters
-- published_at: `2026-12-28T18:30:05+00:00`
 - importance_score: `100`
 - confidence: `high`
 
@@ -86,21 +102,5 @@
 - headline: Cuba strike, chip stocks, and initiations — it's a busy Monday for investors
 - source: CNBC
 - published_at: `2026-12-28T16:54:21+00:00`
-- importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Skies over Cuba empty after US strikes, airspace bans - Reuters
-- source: Reuters
-- published_at: `2026-12-28T16:02:04+00:00`
-- importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_easing / risk_on
-
-- headline: UN chief Guterres condemns US strikes on Cuba, calls for de-escalation - Reuters
-- source: Reuters
-- published_at: `2026-12-28T15:46:05+00:00`
 - importance_score: `100`
 - confidence: `high`

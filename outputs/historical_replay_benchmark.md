@@ -1,6 +1,6 @@
 # Historical Replay Benchmark
 
-Generated at: `2026-12-28T22:31:49.316997+00:00`
+Generated at: `2026-12-29T03:07:07.429068+00:00`
 Validation type: `historical_replay`
 Status: `research_evaluation_only_not_forward_validation`
 Sample size: `80`
@@ -29,7 +29,7 @@ Overfit warning: `{'level': 'low', 'reasons': [], 'rule': 'If historical replay 
 - secondary_mean_absolute_error: `0.017149`
 - primary_error_advantage: `0.001666`
 - close_call_sample_size: `20`
-- close_call_primary_closer_rate: `0.55`
+- close_call_primary_closer_rate: `0.4`
 
 ### 5d
 - sample_size: `80`
@@ -41,7 +41,7 @@ Overfit warning: `{'level': 'low', 'reasons': [], 'rule': 'If historical replay 
 - secondary_mean_absolute_error: `0.026794`
 - primary_error_advantage: `0.007378`
 - close_call_sample_size: `20`
-- close_call_primary_closer_rate: `0.75`
+- close_call_primary_closer_rate: `0.35`
 
 ### 10d
 - sample_size: `80`
@@ -53,7 +53,7 @@ Overfit warning: `{'level': 'low', 'reasons': [], 'rule': 'If historical replay 
 - secondary_mean_absolute_error: `0.034444`
 - primary_error_advantage: `0.000381`
 - close_call_sample_size: `20`
-- close_call_primary_closer_rate: `0.55`
+- close_call_primary_closer_rate: `0.2`
 
 ### 20d
 - sample_size: `80`
@@ -65,7 +65,7 @@ Overfit warning: `{'level': 'low', 'reasons': [], 'rule': 'If historical replay 
 - secondary_mean_absolute_error: `0.080289`
 - primary_error_advantage: `0.013281`
 - close_call_sample_size: `20`
-- close_call_primary_closer_rate: `0.6`
+- close_call_primary_closer_rate: `0.65`
 
 ### 60d
 - sample_size: `80`
@@ -77,7 +77,7 @@ Overfit warning: `{'level': 'low', 'reasons': [], 'rule': 'If historical replay 
 - secondary_mean_absolute_error: `0.101064`
 - primary_error_advantage: `-0.002681`
 - close_call_sample_size: `20`
-- close_call_primary_closer_rate: `0.3`
+- close_call_primary_closer_rate: `0.65`
 
 ## Scenario Type Performance
 

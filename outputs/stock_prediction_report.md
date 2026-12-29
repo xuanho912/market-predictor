@@ -1,6 +1,6 @@
 # Stock Prediction Report
 
-Generated at: `2026-12-28T22:31:49.816120+00:00`
+Generated at: `2026-12-29T03:07:07.993412+00:00`
 Model version: `stock_baseline_v1`
 
 This module extends the dashboard to watchlist stocks. It is not a trading system and does not produce execution instructions.
@@ -25,7 +25,7 @@ This module extends the dashboard to watchlist stocks. It is not a trading syste
 - primary: `stock_downside_continuation` / `27.7%`
 - secondary: `stock_failed_bounce` / `24.8%`
 - risk: `stock_event_risk` / `13.8%`
-- stock_confluence_score: `33.41` / `weak`
+- stock_confluence_score: `33.42` / `weak`
 - stock_alpha_score_v1: `28.5` / `weak_or_no_alpha_edge`
 - 20d_outperformance_probability: `41.4%`
 - 60d_expected_return: `-2.1%`
@@ -54,12 +54,12 @@ This module extends the dashboard to watchlist stocks. It is not a trading syste
 - primary: `stock_failed_bounce` / `26.2%`
 - secondary: `stock_downside_continuation` / `20.1%`
 - risk: `stock_event_risk` / `14.9%`
-- stock_confluence_score: `35.95` / `weak`
+- stock_confluence_score: `35.96` / `weak`
 - stock_alpha_score_v1: `3.5` / `weak_or_no_alpha_edge`
 - 20d_outperformance_probability: `33.2%`
 - 60d_expected_return: `-1.1%`
 - risk_reward_ratio: `0.51`
-- strongest_alert: `Stock Failed Bounce Risk` / `NO_ALERT` / `31.56`
+- strongest_alert: `Stock Failed Bounce Risk` / `NO_ALERT` / `31.54`
 - historical_analog_support: `weak` / samples `10`
 - validation_status: `not_yet_validated`
 
@@ -83,7 +83,7 @@ This module extends the dashboard to watchlist stocks. It is not a trading syste
 - primary: `stock_downside_continuation` / `30.4%`
 - secondary: `stock_failed_bounce` / `19.6%`
 - risk: `stock_event_risk` / `13.5%`
-- stock_confluence_score: `36.91` / `weak`
+- stock_confluence_score: `36.92` / `weak`
 - stock_alpha_score_v1: `0` / `weak_or_no_alpha_edge`
 - 20d_outperformance_probability: `30.0%`
 - 60d_expected_return: `-3.6%`

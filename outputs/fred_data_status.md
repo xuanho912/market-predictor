@@ -1,6 +1,6 @@
 # FRED Data Status
 
-Generated at: `2026-12-28T22:31:50.355427Z`
+Generated at: `2026-12-29T03:07:08.541167Z`
 
 ## Provider
 
@@ -8,7 +8,7 @@ Generated at: `2026-12-28T22:31:50.355427Z`
 - provider available: `True`
 - fallback used: `False`
 - rate limited: `False`
-- successful series: `IG_OAS, HY_OAS, DGS2, DGS10, BAA_SPREAD, DFII10, RECESSION, DGS3MO, FINANCIAL_STRESS`
+- successful series: `IG_OAS, HY_OAS, DGS2, DGS3MO, DGS10, BAA_SPREAD, RECESSION, FINANCIAL_STRESS, DFII10`
 - failed series: `none`
 
 ## Series
@@ -20,7 +20,7 @@ Generated at: `2026-12-28T22:31:50.355427Z`
 | DGS10 | DGS10 | True | 2026-12-24 | 5.04 | fred-api | False |  |
 | DGS2 | DGS2 | True | 2026-12-24 | 4.85 | fred-api | False |  |
 | DGS3MO | DGS3MO | True | 2026-12-24 | 4.46 | fred-api | False |  |
-| FINANCIAL_STRESS | STLFSI4 | True | 2026-12-18 | -0.2358 | fred-api | False |  |
+| FINANCIAL_STRESS | STLFSI4 | True | 2026-12-18 | -0.2358 | fred-api | True |  |
 | HY_OAS | BAMLH0A0HYM2 | True | 2026-12-24 | 3.53 | fred-api | False |  |
 | IG_OAS | BAMLC0A0CM | True | 2026-12-24 | 0.96 | fred-api | False |  |
 | RECESSION | USREC | True | 2026-11-01 | 0.0 | fred-api | True |  |
@@ -37,10 +37,10 @@ Generated at: `2026-12-28T22:31:50.355427Z`
 
 | symbol | edge without | edge with | primary without | primary with | risk expansion delta | failed bounce delta |
 |---|---|---|---|---|---:|---:|
-| SPY | MODERATE_EDGE | MODERATE_EDGE | bounce_path | bounce_path | 0.0527 | 0.0157 |
-| QQQ | MODERATE_EDGE | MODERATE_EDGE | bounce_path | bounce_path | 0.0526 | 0.0157 |
-| IWM | WEAK_EDGE | WEAK_EDGE | bearish_path | bearish_path | 0.0526 | 0.0178 |
-| DIA | MODERATE_EDGE | MODERATE_EDGE | bounce_path | bounce_path | 0.0526 | 0.0157 |
+| SPY | MODERATE_EDGE | MODERATE_EDGE | bounce_path | bounce_path | 0.0527 | 0.0156 |
+| QQQ | MODERATE_EDGE | MODERATE_EDGE | bearish_path | bearish_path | 0.0526 | 0.0178 |
+| IWM | WEAK_EDGE | WEAK_EDGE | bearish_path | bearish_path | 0.0526 | 0.0179 |
+| DIA | MODERATE_EDGE | MODERATE_EDGE | bounce_path | bounce_path | 0.0527 | 0.0157 |
 
 ## Warning
 
