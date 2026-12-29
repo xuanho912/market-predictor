@@ -1,6 +1,6 @@
 # Historical Replay Benchmark
 
-Generated at: `2026-12-29T04:30:29.596155+00:00`
+Generated at: `2026-12-29T04:39:15.002543+00:00`
 Validation type: `historical_replay`
 Status: `research_evaluation_only_not_forward_validation`
 Sample size: `80`
@@ -28,8 +28,8 @@ Overfit warning: `{'level': 'low', 'reasons': [], 'rule': 'If historical replay 
 - primary_mean_absolute_error: `0.015483`
 - secondary_mean_absolute_error: `0.017149`
 - primary_error_advantage: `0.001666`
-- close_call_sample_size: `20`
-- close_call_primary_closer_rate: `0.4`
+- close_call_sample_size: `40`
+- close_call_primary_closer_rate: `0.475`
 
 ### 5d
 - sample_size: `80`
@@ -40,8 +40,8 @@ Overfit warning: `{'level': 'low', 'reasons': [], 'rule': 'If historical replay 
 - primary_mean_absolute_error: `0.019416`
 - secondary_mean_absolute_error: `0.026794`
 - primary_error_advantage: `0.007378`
-- close_call_sample_size: `20`
-- close_call_primary_closer_rate: `0.35`
+- close_call_sample_size: `40`
+- close_call_primary_closer_rate: `0.5`
 
 ### 10d
 - sample_size: `80`
@@ -52,8 +52,8 @@ Overfit warning: `{'level': 'low', 'reasons': [], 'rule': 'If historical replay 
 - primary_mean_absolute_error: `0.034063`
 - secondary_mean_absolute_error: `0.034444`
 - primary_error_advantage: `0.000381`
-- close_call_sample_size: `20`
-- close_call_primary_closer_rate: `0.2`
+- close_call_sample_size: `40`
+- close_call_primary_closer_rate: `0.325`
 
 ### 20d
 - sample_size: `80`
@@ -64,8 +64,8 @@ Overfit warning: `{'level': 'low', 'reasons': [], 'rule': 'If historical replay 
 - primary_mean_absolute_error: `0.067008`
 - secondary_mean_absolute_error: `0.080289`
 - primary_error_advantage: `0.013281`
-- close_call_sample_size: `20`
-- close_call_primary_closer_rate: `0.65`
+- close_call_sample_size: `40`
+- close_call_primary_closer_rate: `0.625`
 
 ### 60d
 - sample_size: `80`
@@ -76,8 +76,8 @@ Overfit warning: `{'level': 'low', 'reasons': [], 'rule': 'If historical replay 
 - primary_mean_absolute_error: `0.103745`
 - secondary_mean_absolute_error: `0.101064`
 - primary_error_advantage: `-0.002681`
-- close_call_sample_size: `20`
-- close_call_primary_closer_rate: `0.65`
+- close_call_sample_size: `40`
+- close_call_primary_closer_rate: `0.55`
 
 ## Scenario Type Performance
 
@@ -142,20 +142,20 @@ Overfit warning: `{'level': 'low', 'reasons': [], 'rule': 'If historical replay 
 - 60d: sample `20`, primary_hit `0.8`, primary_closer `0.8`, primary_mae `0.085386`, avg `-0.056453`, median `-0.074396`
 
 ### trend_reversal_predictor
-- sample_size: `20`
-- 3d: sample `20`, primary_hit `0.55`, primary_closer `0.55`, primary_mae `0.020511`, avg `-0.00228`, median `-0.003501`
-- 5d: sample `20`, primary_hit `0.7`, primary_closer `0.75`, primary_mae `0.02818`, avg `-0.010188`, median `-0.013457`
-- 10d: sample `20`, primary_hit `0.55`, primary_closer `0.55`, primary_mae `0.054795`, avg `-0.000753`, median `-0.004046`
-- 20d: sample `20`, primary_hit `0.4`, primary_closer `0.6`, primary_mae `0.092196`, avg `0.015712`, median `0.011628`
-- 60d: sample `20`, primary_hit `0.25`, primary_closer `0.3`, primary_mae `0.152374`, avg `0.031956`, median `0.055291`
-
-### risk_expansion_predictor
 - sample_size: `0`
 - 3d: sample `0`, primary_hit `None`, primary_closer `None`, primary_mae `None`, avg `None`, median `None`
 - 5d: sample `0`, primary_hit `None`, primary_closer `None`, primary_mae `None`, avg `None`, median `None`
 - 10d: sample `0`, primary_hit `None`, primary_closer `None`, primary_mae `None`, avg `None`, median `None`
 - 20d: sample `0`, primary_hit `None`, primary_closer `None`, primary_mae `None`, avg `None`, median `None`
 - 60d: sample `0`, primary_hit `None`, primary_closer `None`, primary_mae `None`, avg `None`, median `None`
+
+### risk_expansion_predictor
+- sample_size: `20`
+- 3d: sample `20`, primary_hit `0.55`, primary_closer `0.55`, primary_mae `0.020511`, avg `-0.00228`, median `-0.003501`
+- 5d: sample `20`, primary_hit `0.7`, primary_closer `0.75`, primary_mae `0.02818`, avg `-0.010188`, median `-0.013457`
+- 10d: sample `20`, primary_hit `0.55`, primary_closer `0.55`, primary_mae `0.054795`, avg `-0.000753`, median `-0.004046`
+- 20d: sample `20`, primary_hit `0.4`, primary_closer `0.6`, primary_mae `0.092196`, avg `0.015712`, median `0.011628`
+- 60d: sample `20`, primary_hit `0.25`, primary_closer `0.3`, primary_mae `0.152374`, avg `0.031956`, median `0.055291`
 
 ## Best Predictor By Horizon
 

@@ -1,9 +1,9 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-29T04:30:17.169672+00:00`
+- generated_at: `2026-12-29T04:39:02.744301+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `21`
+- major_event_count: `22`
 - event_detection_confidence: `77`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
@@ -29,7 +29,15 @@
 
 - headline: Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana - Reuters
 - source: Reuters
-- published_at: `2026-12-29T03:04:15+00:00`
+- published_at: `2026-12-29T04:18:52+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups - Reuters
+- source: Reuters
+- published_at: `2026-12-29T02:23:45+00:00`
 - importance_score: `100`
 - confidence: `high`
 
@@ -94,13 +102,5 @@
 - headline: Macron calls US strikes on Cuba a violation of international law - Reuters
 - source: Reuters
 - published_at: `2026-12-28T19:23:52+00:00`
-- importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Trump's Cuba strikes defy voters' midterm rebuke - Reuters
-- source: Reuters
-- published_at: `2026-12-28T18:25:07+00:00`
 - importance_score: `100`
 - confidence: `high`

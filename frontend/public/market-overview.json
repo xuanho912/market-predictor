@@ -6,10 +6,10 @@
     "can_append_forecast_record": true,
     "can_backfill_completed_outcomes": true,
     "current_date": "2026-12-28",
-    "current_time_us_eastern": "2026-12-28T23:30:28.283566-05:00",
+    "current_time_us_eastern": "2026-12-28T23:39:14.072336-05:00",
     "data_freshness_status": "fresh",
     "expected_latest_trading_date": "2026-12-28",
-    "generated_at": "2026-12-29T04:30:28.283566+00:00",
+    "generated_at": "2026-12-29T04:39:14.072336+00:00",
     "guardrails": [
       "If status is stale or provider_failed, the dashboard must not present the snapshot as a current-day forecast.",
       "If status is market_open_unconfirmed, the snapshot is intraday only and must not append a baseline forecast record.",
@@ -993,8 +993,8 @@
           "primary_scenario_with_fred": "bounce_path",
           "primary_scenario_without_fred": "bounce_path",
           "risk_expansion_delta": 0.0527,
-          "risk_expansion_with_fred": 0.3428,
-          "risk_expansion_without_fred": 0.2901
+          "risk_expansion_with_fred": 0.3449,
+          "risk_expansion_without_fred": 0.2922
         },
         "IWM": {
           "edge_status_changed": false,
@@ -1006,9 +1006,9 @@
           "primary_scenario_changed": false,
           "primary_scenario_with_fred": "bearish_path",
           "primary_scenario_without_fred": "bearish_path",
-          "risk_expansion_delta": 0.0526,
-          "risk_expansion_with_fred": 0.4317,
-          "risk_expansion_without_fred": 0.3791
+          "risk_expansion_delta": 0.0527,
+          "risk_expansion_with_fred": 0.4338,
+          "risk_expansion_without_fred": 0.3811
         },
         "QQQ": {
           "edge_status_changed": false,
@@ -1021,8 +1021,8 @@
           "primary_scenario_with_fred": "bearish_path",
           "primary_scenario_without_fred": "bearish_path",
           "risk_expansion_delta": 0.0526,
-          "risk_expansion_with_fred": 0.4612,
-          "risk_expansion_without_fred": 0.4086
+          "risk_expansion_with_fred": 0.4633,
+          "risk_expansion_without_fred": 0.4107
         },
         "SPY": {
           "edge_status_changed": false,
@@ -1035,8 +1035,8 @@
           "primary_scenario_with_fred": "bounce_path",
           "primary_scenario_without_fred": "bounce_path",
           "risk_expansion_delta": 0.0527,
-          "risk_expansion_with_fred": 0.3414,
-          "risk_expansion_without_fred": 0.2887
+          "risk_expansion_with_fred": 0.3435,
+          "risk_expansion_without_fred": 0.2908
         }
       },
       "target_85_met_with_fred": true
@@ -1048,14 +1048,14 @@
     "fred_rate_limited": false,
     "fred_required": true,
     "fred_successful_series": [
-      "IG_OAS",
       "HY_OAS",
-      "BAA_SPREAD",
       "DGS2",
-      "DGS10",
       "DGS3MO",
-      "RECESSION",
+      "IG_OAS",
+      "DGS10",
+      "BAA_SPREAD",
       "FINANCIAL_STRESS",
+      "RECESSION",
       "DFII10"
     ],
     "freshness_warning_message": "核心行情已更新至最新应有交易日 2026-12-28。 部分辅助数据源使用缓存或存在 stale 标记，但核心 SPY/QQQ/IWM/DIA 行情已到最新应有交易日。",
@@ -1090,8 +1090,8 @@
       "event_detection_confidence": 77,
       "event_risk_level": "high",
       "headline_count": 40,
-      "last_update": "2026-12-29T04:30:17.169672+00:00",
-      "major_event_count": 21,
+      "last_update": "2026-12-29T04:39:02.744301+00:00",
+      "major_event_count": 22,
       "missing_reason": null,
       "news_direction": "risk_off",
       "news_event_partial": false,
@@ -1102,7 +1102,7 @@
     },
     "news_event_available": true,
     "news_event_event_risk_level": "high",
-    "news_event_major_count": 21,
+    "news_event_major_count": 22,
     "news_event_missing_reason": null,
     "news_event_narrative": "geopolitics_escalation_risk_off",
     "news_event_partial": false,
@@ -1230,7 +1230,7 @@
         "flow_quality": 1.0,
         "internal_resonance": 0.6779,
         "options_quality": 0.92,
-        "predictor_consistency": 0.6315,
+        "predictor_consistency": 0.6335999999999999,
         "prior_confidence": 0.67,
         "signal_confirmation": 0.7
       },
@@ -1319,7 +1319,7 @@
       "status": "failed"
     },
     "event_risk_level": "high",
-    "major_event_count": 21,
+    "major_event_count": 22,
     "market_narrative": {
       "affected_scenarios": [
         "bearish_path"
@@ -1362,7 +1362,19 @@
           "expected_market_direction": "risk_off",
           "headline": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana - Reuters",
           "importance_score": 100,
-          "published_at": "2026-12-29T03:04:15+00:00",
+          "published_at": "2026-12-29T04:18:52+00:00",
+          "source": "Reuters"
+        },
+        {
+          "confidence": "high",
+          "detected_event_conditions": [
+            "geopolitical_risk_escalation"
+          ],
+          "event_type": "geopolitical_risk_escalation",
+          "expected_market_direction": "risk_off",
+          "headline": "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups - Reuters",
+          "importance_score": 100,
+          "published_at": "2026-12-29T02:23:45+00:00",
           "source": "Reuters"
         },
         {
@@ -1412,18 +1424,6 @@
           "importance_score": 100,
           "published_at": "2026-12-28T23:42:23+00:00",
           "source": "Reuters"
-        },
-        {
-          "confidence": "high",
-          "detected_event_conditions": [
-            "geopolitical_risk_escalation"
-          ],
-          "event_type": "geopolitical_risk_escalation",
-          "expected_market_direction": "risk_off",
-          "headline": "Explainer: Is the US attack on Cuba legal? - Reuters",
-          "importance_score": 100,
-          "published_at": "2026-12-28T22:48:22+00:00",
-          "source": "Reuters"
         }
       ]
     },
@@ -1433,7 +1433,7 @@
       "direction": "supports_risk_expansion",
       "event_risk_level": "high",
       "macro_event_risk_flag": false,
-      "major_event_count": 21,
+      "major_event_count": 22,
       "not_a_trading_signal": true,
       "price_reaction_confirmed": true,
       "symbols": {
@@ -1474,9 +1474,9 @@
           "validation_type": "daily"
         },
         "IWM": {
-          "after_primary_probability": 0.3994,
+          "after_primary_probability": 0.3995,
           "after_primary_scenario": "bearish_path",
-          "before_primary_probability": 0.3598,
+          "before_primary_probability": 0.3599,
           "before_primary_scenario": "bearish_path",
           "confirmation_delta": -6.5,
           "impact": "supports_primary",
@@ -1510,9 +1510,9 @@
           "validation_type": "daily"
         },
         "QQQ": {
-          "after_primary_probability": 0.3437,
+          "after_primary_probability": 0.3439,
           "after_primary_scenario": "bearish_path",
-          "before_primary_probability": 0.3022,
+          "before_primary_probability": 0.3024,
           "before_primary_scenario": "bearish_path",
           "confirmation_delta": -6.5,
           "impact": "supports_primary",
@@ -1546,9 +1546,9 @@
           "validation_type": "daily"
         },
         "SPY": {
-          "after_primary_probability": 0.3518,
+          "after_primary_probability": 0.3517,
           "after_primary_scenario": "bounce_path",
-          "before_primary_probability": 0.3828,
+          "before_primary_probability": 0.3827,
           "before_primary_scenario": "bounce_path",
           "confirmation_delta": -6.5,
           "impact": "conflicts_primary",
@@ -2774,7 +2774,7 @@
       "analog_path_weight": 0.1998,
       "as_of": "2026-12-28",
       "base_path_weight": 0.1758,
-      "bearish_path_weight": 0.2829,
+      "bearish_path_weight": 0.283,
       "bounce_path_weight": 0.3415,
       "bounce_probability": 0.57070947,
       "confluence": {
@@ -2812,7 +2812,7 @@
           {
             "detail": "路径分歧较大，不宜给强结论。",
             "name": "主次路径差距小",
-            "score": 5.86,
+            "score": 5.85,
             "source": "scenario_gap"
           }
         ],
@@ -2843,7 +2843,7 @@
         "primary_label": "反抽情景",
         "primary_probability": 0.3415,
         "primary_scenario": "bounce_path",
-        "probability_gap": 0.0586,
+        "probability_gap": 0.0585,
         "related_price_levels": {
           "primary_confirmation_level": {
             "confidence": "medium",
@@ -2878,7 +2878,7 @@
             "source_type": "price_structure"
           }
         },
-        "secondary_probability": 0.2829,
+        "secondary_probability": 0.283,
         "secondary_scenario": "bearish_path",
         "strong_conclusion_allowed": false,
         "supporting_evidence": [
@@ -3107,10 +3107,10 @@
           "ig_oas_20d_change": -0.030000000000000027
         },
         "daily_market_brief": {
-          "brief": "Finnhub quote 504.08; news risk 10%; macro event risk flagged; rates pressure 24%.",
+          "brief": "Finnhub quote 504.08; news risk 15%; macro event risk flagged; rates pressure 24%.",
           "finnhub_quote_available": true,
           "macro_event_risk_flag": true,
-          "news_risk_score": 0.1,
+          "news_risk_score": 0.15,
           "rates_pressure_score": 0.2401552875012905,
           "symbol": "DIA"
         },
@@ -3177,13 +3177,13 @@
         "news": {
           "market_news_status": "available",
           "news_item_count": 40,
-          "news_risk_score": 0.1,
+          "news_risk_score": 0.15,
           "top_headlines": [
             "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana - Reuters",
-            "Oil edges up as Hormuz attacks stoke supply concern - Reuters",
-            "Dollar stands strong as strikes on Cuba lift safe-haven demand, yen lingers - Reuters",
-            "US prepared for Cuba retaliation that never came - Reuters",
-            "Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters"
+            "Ant Group-founded AI firm Robbyant raises $840 million in funding round - Reuters",
+            "US lawmakers, experts question Trump's claim of \"deadly threat\" from Cuba - Reuters",
+            "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups - Reuters",
+            "Oil edges up as Hormuz attacks stoke supply concern - Reuters"
           ]
         },
         "price": {
@@ -4092,7 +4092,7 @@
           "flow_quality": 1.0,
           "internal_resonance": 0.6779,
           "options_quality": 0.92,
-          "predictor_consistency": 0.6315,
+          "predictor_consistency": 0.6335999999999999,
           "prior_confidence": 0.67,
           "signal_confirmation": 0.7
         },
@@ -4137,12 +4137,39 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 97,
+            "freshness_score": 99,
             "headline": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
-            "published_at": "2026-12-29T03:04:15+00:00",
+            "published_at": "2026-12-29T04:18:52+00:00",
+            "source": "Reuters"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
+            ],
+            "confidence": "high",
+            "confidence_score": 80,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
+            "expected_market_direction": "risk_off",
+            "freshness_score": 95,
+            "headline": "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups - Reuters",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
+            "provider": "finnhub",
+            "published_at": "2026-12-29T02:23:45+00:00",
             "source": "Reuters"
           },
           {
@@ -4184,14 +4211,14 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 80,
+            "confidence_score": 79,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 92,
+            "freshness_score": 91,
             "headline": "Dollar stands strong as strikes on Cuba lift safe-haven demand, yen lingers - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -4218,7 +4245,7 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 89,
+            "freshness_score": 88,
             "headline": "US prepared for Cuba retaliation that never came - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -4251,33 +4278,6 @@
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
             "published_at": "2026-12-28T23:42:23+00:00",
-            "source": "Reuters"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "high",
-            "confidence_score": 78,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 86,
-            "headline": "Explainer: Is the US attack on Cuba legal? - Reuters",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-28T22:48:22+00:00",
             "source": "Reuters"
           }
         ],
@@ -4323,7 +4323,19 @@
               "expected_market_direction": "risk_off",
               "headline": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana - Reuters",
               "importance_score": 100,
-              "published_at": "2026-12-29T03:04:15+00:00",
+              "published_at": "2026-12-29T04:18:52+00:00",
+              "source": "Reuters"
+            },
+            {
+              "confidence": "high",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
+              "headline": "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups - Reuters",
+              "importance_score": 100,
+              "published_at": "2026-12-29T02:23:45+00:00",
               "source": "Reuters"
             },
             {
@@ -4372,18 +4384,6 @@
               "headline": "Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters",
               "importance_score": 100,
               "published_at": "2026-12-28T23:42:23+00:00",
-              "source": "Reuters"
-            },
-            {
-              "confidence": "high",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "Explainer: Is the US attack on Cuba legal? - Reuters",
-              "importance_score": 100,
-              "published_at": "2026-12-28T22:48:22+00:00",
               "source": "Reuters"
             }
           ]
@@ -4480,7 +4480,7 @@
       "path_weight_model": {
         "analog_path_weight": 0.1998,
         "base_path_weight": 0.1758,
-        "bearish_path_weight": 0.2829,
+        "bearish_path_weight": 0.283,
         "bounce_path_weight": 0.3415,
         "low_confidence_simulation": false,
         "news_event_overlay_applied": true,
@@ -4507,12 +4507,12 @@
           "news_event_direction": "supports_risk_expansion",
           "news_event_macro_risk": 0.0,
           "news_event_price_confirmed": 1.0,
-          "news_risk": 0.1,
+          "news_risk": 0.15,
           "options_quality": 0.92,
           "options_stress": 0.134,
           "panic_release": 0.78,
           "rates_pressure": 0.2402,
-          "risk_expansion": 0.3428,
+          "risk_expansion": 0.3449,
           "signal_agreement": 0.65,
           "signal_confirmation": 0.7,
           "tail_risk": 0.3599,
@@ -4561,7 +4561,7 @@
           "failed_bounce_risk": 0.7343412638306889,
           "historical_support": "weak",
           "market_edge_status": "MODERATE_EDGE",
-          "risk_expansion_probability": 0.3656,
+          "risk_expansion_probability": 0.3696,
           "trend_reversal_probability": 0.3514,
           "up_probability": 0.4611123042576423
         },
@@ -4620,7 +4620,7 @@
           "failed_bounce_risk": 0.6343412638306889,
           "historical_support": "supportive",
           "market_edge_status": "MODERATE_EDGE",
-          "risk_expansion_probability": 0.3656,
+          "risk_expansion_probability": 0.3696,
           "trend_reversal_probability": 0.3514,
           "up_probability": 0.5935949315239596
         }
@@ -4710,7 +4710,7 @@
           "best_horizon": "20d-60d",
           "breadth_quality": 1.0,
           "breadth_risk": 0.3773,
-          "confidence": 0.616,
+          "confidence": 0.6174,
           "credit_risk": 0.1671,
           "crowding_proxy_score": 0.1353,
           "failed_bounce_options_risk": 0.1957,
@@ -4736,8 +4736,8 @@
             "news_event_overlay:+0.035"
           ],
           "options_quality": 0.92,
-          "probability": 0.3776,
-          "risk_expansion_probability": 0.3776,
+          "probability": 0.3797,
+          "risk_expansion_probability": 0.3797,
           "tail_risk_score": 0.3599,
           "term_structure_state": "contango",
           "volatility_risk": 0.134
@@ -4865,7 +4865,7 @@
           "best_horizon": "20d-60d",
           "breadth_quality": 1.0,
           "breadth_risk": 0.3773,
-          "confidence": 0.616,
+          "confidence": 0.6174,
           "credit_risk": 0.1671,
           "crowding_proxy_score": 0.1353,
           "failed_bounce_options_risk": 0.1957,
@@ -4891,8 +4891,8 @@
             "news_event_overlay:+0.035"
           ],
           "options_quality": 0.92,
-          "probability": 0.3776,
-          "risk_expansion_probability": 0.3776,
+          "probability": 0.3797,
+          "risk_expansion_probability": 0.3797,
           "tail_risk_score": 0.3599,
           "term_structure_state": "contango",
           "volatility_risk": 0.134
@@ -4949,7 +4949,7 @@
             "confidence": "medium",
             "expected_horizon": "3d-10d",
             "label": "失败反抽情景",
-            "probability": 0.2829,
+            "probability": 0.283,
             "reason": "Downside/Risk predictors 为 37%/34%，若波动率、信用或价格低点恶化，反抽会失败。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay.",
             "scenario": "bearish_path"
           },
@@ -4982,7 +4982,7 @@
           "scenario": "bounce_path"
         },
         "primary_scenario": "bounce_path",
-        "primary_secondary_gap": 0.0586,
+        "primary_secondary_gap": 0.0585,
         "primary_to_secondary_switch_conditions": [
           "VIX 与新闻方向背离",
           "HYG/LQD 转弱",
@@ -4991,7 +4991,7 @@
           "油价或美元重新走强",
           "第二路径 bearish_path 获得多源确认"
         ],
-        "probability_gap": 0.0586,
+        "probability_gap": 0.0585,
         "ranking_note": "Scenario ranking includes a bounded News/Event overlay when a major event or macro calendar risk is detected. It is probabilistic, not deterministic.",
         "risk_scenario": "bearish_path",
         "scenario_probability": 0.3415,
@@ -4999,7 +4999,7 @@
           "confidence": "medium",
           "expected_horizon": "3d-10d",
           "label": "失败反抽情景",
-          "probability": 0.2829,
+          "probability": 0.283,
           "reason": "Downside/Risk predictors 为 37%/34%，若波动率、信用或价格低点恶化，反抽会失败。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay.",
           "scenario": "bearish_path"
         },
@@ -5023,7 +5023,7 @@
       },
       "scenario_weights": {
         "base_scenario": 0.1819,
-        "bearish_scenario": 0.2392,
+        "bearish_scenario": 0.2393,
         "bounce_scenario": 0.3721,
         "historical_analog_average": 0.2067
       },
@@ -5307,8 +5307,8 @@
       "analog_path_weight": 0.1916,
       "as_of": "2026-12-28",
       "base_path_weight": 0.1789,
-      "bearish_path_weight": 0.3994,
-      "bounce_path_weight": 0.2301,
+      "bearish_path_weight": 0.3995,
+      "bounce_path_weight": 0.23,
       "bounce_probability": 0.40434541,
       "confluence": {
         "conflicting_evidence": [
@@ -5386,9 +5386,9 @@
         ],
         "not_trading_advice": "This is forecast confirmation only, not a buy/sell/entry/exit or position-sizing recommendation.",
         "primary_label": "失败反抽情景",
-        "primary_probability": 0.3994,
+        "primary_probability": 0.3995,
         "primary_scenario": "bearish_path",
-        "probability_gap": 0.1693,
+        "probability_gap": 0.1695,
         "related_price_levels": {
           "primary_confirmation_level": {
             "confidence": "medium",
@@ -5423,7 +5423,7 @@
             "source_type": "price_structure"
           }
         },
-        "secondary_probability": 0.2301,
+        "secondary_probability": 0.23,
         "secondary_scenario": "bounce_path",
         "strong_conclusion_allowed": false,
         "supporting_evidence": [
@@ -5440,9 +5440,9 @@
             "source": "breadth"
           },
           {
-            "detail": "primary-secondary gap 16.9%",
+            "detail": "primary-secondary gap 17.0%",
             "name": "主次路径差距可观察",
-            "score": 16.93,
+            "score": 16.95,
             "source": "scenario_gap"
           },
           {
@@ -5628,10 +5628,10 @@
           "ig_oas_20d_change": -0.030000000000000027
         },
         "daily_market_brief": {
-          "brief": "Finnhub quote 267.21; news risk 10%; macro event risk flagged; rates pressure 24%.",
+          "brief": "Finnhub quote 267.21; news risk 15%; macro event risk flagged; rates pressure 24%.",
           "finnhub_quote_available": true,
           "macro_event_risk_flag": true,
-          "news_risk_score": 0.1,
+          "news_risk_score": 0.15,
           "rates_pressure_score": 0.2401552875012905,
           "symbol": "IWM"
         },
@@ -5698,13 +5698,13 @@
         "news": {
           "market_news_status": "available",
           "news_item_count": 40,
-          "news_risk_score": 0.1,
+          "news_risk_score": 0.15,
           "top_headlines": [
             "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana - Reuters",
-            "Oil edges up as Hormuz attacks stoke supply concern - Reuters",
-            "Dollar stands strong as strikes on Cuba lift safe-haven demand, yen lingers - Reuters",
-            "US prepared for Cuba retaliation that never came - Reuters",
-            "Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters"
+            "Ant Group-founded AI firm Robbyant raises $840 million in funding round - Reuters",
+            "US lawmakers, experts question Trump's claim of \"deadly threat\" from Cuba - Reuters",
+            "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups - Reuters",
+            "Oil edges up as Hormuz attacks stoke supply concern - Reuters"
           ]
         },
         "price": {
@@ -6656,12 +6656,39 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 97,
+            "freshness_score": 99,
             "headline": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
-            "published_at": "2026-12-29T03:04:15+00:00",
+            "published_at": "2026-12-29T04:18:52+00:00",
+            "source": "Reuters"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
+            ],
+            "confidence": "high",
+            "confidence_score": 80,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
+            "expected_market_direction": "risk_off",
+            "freshness_score": 95,
+            "headline": "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups - Reuters",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
+            "provider": "finnhub",
+            "published_at": "2026-12-29T02:23:45+00:00",
             "source": "Reuters"
           },
           {
@@ -6703,14 +6730,14 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 80,
+            "confidence_score": 79,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 92,
+            "freshness_score": 91,
             "headline": "Dollar stands strong as strikes on Cuba lift safe-haven demand, yen lingers - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -6737,7 +6764,7 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 89,
+            "freshness_score": 88,
             "headline": "US prepared for Cuba retaliation that never came - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -6770,33 +6797,6 @@
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
             "published_at": "2026-12-28T23:42:23+00:00",
-            "source": "Reuters"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "high",
-            "confidence_score": 78,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 86,
-            "headline": "Explainer: Is the US attack on Cuba legal? - Reuters",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-28T22:48:22+00:00",
             "source": "Reuters"
           }
         ],
@@ -6842,7 +6842,19 @@
               "expected_market_direction": "risk_off",
               "headline": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana - Reuters",
               "importance_score": 100,
-              "published_at": "2026-12-29T03:04:15+00:00",
+              "published_at": "2026-12-29T04:18:52+00:00",
+              "source": "Reuters"
+            },
+            {
+              "confidence": "high",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
+              "headline": "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups - Reuters",
+              "importance_score": 100,
+              "published_at": "2026-12-29T02:23:45+00:00",
               "source": "Reuters"
             },
             {
@@ -6892,26 +6904,14 @@
               "importance_score": 100,
               "published_at": "2026-12-28T23:42:23+00:00",
               "source": "Reuters"
-            },
-            {
-              "confidence": "high",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "Explainer: Is the US attack on Cuba legal? - Reuters",
-              "importance_score": 100,
-              "published_at": "2026-12-28T22:48:22+00:00",
-              "source": "Reuters"
             }
           ]
         },
         "news_direction": "risk_off",
         "prediction_logic_effect": {
-          "after_primary_probability": 0.3994,
+          "after_primary_probability": 0.3995,
           "after_primary_scenario": "bearish_path",
-          "before_primary_probability": 0.3598,
+          "before_primary_probability": 0.3599,
           "before_primary_scenario": "bearish_path",
           "confirmation_delta": -6.5,
           "impact": "supports_primary",
@@ -6999,8 +6999,8 @@
       "path_weight_model": {
         "analog_path_weight": 0.1916,
         "base_path_weight": 0.1789,
-        "bearish_path_weight": 0.3994,
-        "bounce_path_weight": 0.2301,
+        "bearish_path_weight": 0.3995,
+        "bounce_path_weight": 0.23,
         "low_confidence_simulation": true,
         "news_event_overlay_applied": true,
         "news_event_overlay_note": "risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay",
@@ -7026,12 +7026,12 @@
           "news_event_direction": "supports_risk_expansion",
           "news_event_macro_risk": 0.0,
           "news_event_price_confirmed": 1.0,
-          "news_risk": 0.1,
+          "news_risk": 0.15,
           "options_quality": 0.92,
           "options_stress": 0.134,
           "panic_release": 0.78,
           "rates_pressure": 0.2402,
-          "risk_expansion": 0.4317,
+          "risk_expansion": 0.4338,
           "signal_agreement": 0.48,
           "signal_confirmation": 0.38,
           "tail_risk": 0.3599,
@@ -7080,7 +7080,7 @@
           "failed_bounce_risk": 1.0,
           "historical_support": "weak",
           "market_edge_status": "WEAK_EDGE",
-          "risk_expansion_probability": 0.4313,
+          "risk_expansion_probability": 0.4353,
           "trend_reversal_probability": 0.1798,
           "up_probability": 0.35485859344879894
         },
@@ -7139,7 +7139,7 @@
           "failed_bounce_risk": 1.0,
           "historical_support": "weak",
           "market_edge_status": "WEAK_EDGE",
-          "risk_expansion_probability": 0.4313,
+          "risk_expansion_probability": 0.4353,
           "trend_reversal_probability": 0.1798,
           "up_probability": 0.34933673551084066
         }
@@ -7266,8 +7266,8 @@
             "news_event_overlay:+0.035"
           ],
           "options_quality": 0.92,
-          "probability": 0.4665,
-          "risk_expansion_probability": 0.4665,
+          "probability": 0.4686,
+          "risk_expansion_probability": 0.4686,
           "tail_risk_score": 0.3599,
           "term_structure_state": "contango",
           "volatility_risk": 0.134
@@ -7432,8 +7432,8 @@
             "news_event_overlay:+0.035"
           ],
           "options_quality": 0.92,
-          "probability": 0.4665,
-          "risk_expansion_probability": 0.4665,
+          "probability": 0.4686,
+          "risk_expansion_probability": 0.4686,
           "tail_risk_score": 0.3599,
           "term_structure_state": "contango",
           "volatility_risk": 0.134
@@ -7482,7 +7482,7 @@
             "confidence": "low",
             "expected_horizon": "3d-10d",
             "label": "失败反抽情景",
-            "probability": 0.3994,
+            "probability": 0.3995,
             "reason": "Downside/Risk predictors 为 61%/43%，若波动率、信用或价格低点恶化，反抽会失败。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay.",
             "scenario": "bearish_path"
           },
@@ -7490,7 +7490,7 @@
             "confidence": "low",
             "expected_horizon": "10d-20d",
             "label": "反抽情景",
-            "probability": 0.2301,
+            "probability": 0.23,
             "reason": "Bounce Predictor 44%，多源确认 38/100，20d/60d historical support 为 weak。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay.",
             "scenario": "bounce_path"
           },
@@ -7518,12 +7518,12 @@
           "confidence": "low",
           "expected_horizon": "3d-10d",
           "label": "失败反抽情景",
-          "probability": 0.3994,
+          "probability": 0.3995,
           "reason": "Downside/Risk predictors 为 61%/43%，若波动率、信用或价格低点恶化，反抽会失败。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay.",
           "scenario": "bearish_path"
         },
         "primary_scenario": "bearish_path",
-        "primary_secondary_gap": 0.1693,
+        "primary_secondary_gap": 0.1695,
         "primary_to_secondary_switch_conditions": [
           "VIX 与新闻方向背离",
           "HYG/LQD 转弱",
@@ -7532,15 +7532,15 @@
           "IWM 重新站上主路径确认价",
           "第二路径 bounce_path 获得多源确认"
         ],
-        "probability_gap": 0.1693,
+        "probability_gap": 0.1695,
         "ranking_note": "Scenario ranking includes a bounded News/Event overlay when a major event or macro calendar risk is detected. It is probabilistic, not deterministic.",
         "risk_scenario": "bearish_path",
-        "scenario_probability": 0.3994,
+        "scenario_probability": 0.3995,
         "secondary": {
           "confidence": "low",
           "expected_horizon": "10d-20d",
           "label": "反抽情景",
-          "probability": 0.2301,
+          "probability": 0.23,
           "reason": "Bounce Predictor 44%，多源确认 38/100，20d/60d historical support 为 weak。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay.",
           "scenario": "bounce_path"
         },
@@ -7564,8 +7564,8 @@
       },
       "scenario_weights": {
         "base_scenario": 0.1851,
-        "bearish_scenario": 0.3598,
-        "bounce_scenario": 0.2568,
+        "bearish_scenario": 0.3599,
+        "bounce_scenario": 0.2567,
         "historical_analog_average": 0.1983
       },
       "shadow_evidence_v1": {
@@ -7851,10 +7851,10 @@
       "trend_reversal_probability": 0.05
     },
     "QQQ": {
-      "analog_path_weight": 0.2335,
+      "analog_path_weight": 0.2334,
       "as_of": "2026-12-28",
-      "base_path_weight": 0.1714,
-      "bearish_path_weight": 0.3437,
+      "base_path_weight": 0.1713,
+      "bearish_path_weight": 0.3439,
       "bounce_path_weight": 0.2513,
       "bounce_probability": 0.38471703,
       "confluence": {
@@ -7933,9 +7933,9 @@
         ],
         "not_trading_advice": "This is forecast confirmation only, not a buy/sell/entry/exit or position-sizing recommendation.",
         "primary_label": "失败反抽情景",
-        "primary_probability": 0.3437,
+        "primary_probability": 0.3439,
         "primary_scenario": "bearish_path",
-        "probability_gap": 0.0924,
+        "probability_gap": 0.0926,
         "related_price_levels": {
           "primary_confirmation_level": {
             "confidence": "medium",
@@ -8017,9 +8017,9 @@
             "source": "signal_confirmation"
           },
           {
-            "detail": "primary-secondary gap 9.2%",
+            "detail": "primary-secondary gap 9.3%",
             "name": "主次路径差距可观察",
-            "score": 9.24,
+            "score": 9.26,
             "source": "scenario_gap"
           },
           {
@@ -8187,10 +8187,10 @@
           "ig_oas_20d_change": -0.030000000000000027
         },
         "daily_market_brief": {
-          "brief": "Finnhub quote 678.67; news risk 10%; macro event risk flagged; rates pressure 24%.",
+          "brief": "Finnhub quote 678.67; news risk 15%; macro event risk flagged; rates pressure 24%.",
           "finnhub_quote_available": true,
           "macro_event_risk_flag": true,
-          "news_risk_score": 0.1,
+          "news_risk_score": 0.15,
           "rates_pressure_score": 0.2401552875012905,
           "symbol": "QQQ"
         },
@@ -8257,13 +8257,13 @@
         "news": {
           "market_news_status": "available",
           "news_item_count": 40,
-          "news_risk_score": 0.1,
+          "news_risk_score": 0.15,
           "top_headlines": [
             "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana - Reuters",
-            "Oil edges up as Hormuz attacks stoke supply concern - Reuters",
-            "Dollar stands strong as strikes on Cuba lift safe-haven demand, yen lingers - Reuters",
-            "US prepared for Cuba retaliation that never came - Reuters",
-            "Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters"
+            "Ant Group-founded AI firm Robbyant raises $840 million in funding round - Reuters",
+            "US lawmakers, experts question Trump's claim of \"deadly threat\" from Cuba - Reuters",
+            "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups - Reuters",
+            "Oil edges up as Hormuz attacks stoke supply concern - Reuters"
           ]
         },
         "price": {
@@ -9220,12 +9220,39 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 97,
+            "freshness_score": 99,
             "headline": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
-            "published_at": "2026-12-29T03:04:15+00:00",
+            "published_at": "2026-12-29T04:18:52+00:00",
+            "source": "Reuters"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
+            ],
+            "confidence": "high",
+            "confidence_score": 80,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
+            "expected_market_direction": "risk_off",
+            "freshness_score": 95,
+            "headline": "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups - Reuters",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
+            "provider": "finnhub",
+            "published_at": "2026-12-29T02:23:45+00:00",
             "source": "Reuters"
           },
           {
@@ -9267,14 +9294,14 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 80,
+            "confidence_score": 79,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 92,
+            "freshness_score": 91,
             "headline": "Dollar stands strong as strikes on Cuba lift safe-haven demand, yen lingers - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -9301,7 +9328,7 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 89,
+            "freshness_score": 88,
             "headline": "US prepared for Cuba retaliation that never came - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -9334,33 +9361,6 @@
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
             "published_at": "2026-12-28T23:42:23+00:00",
-            "source": "Reuters"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "high",
-            "confidence_score": 78,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 86,
-            "headline": "Explainer: Is the US attack on Cuba legal? - Reuters",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-28T22:48:22+00:00",
             "source": "Reuters"
           }
         ],
@@ -9406,7 +9406,19 @@
               "expected_market_direction": "risk_off",
               "headline": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana - Reuters",
               "importance_score": 100,
-              "published_at": "2026-12-29T03:04:15+00:00",
+              "published_at": "2026-12-29T04:18:52+00:00",
+              "source": "Reuters"
+            },
+            {
+              "confidence": "high",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
+              "headline": "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups - Reuters",
+              "importance_score": 100,
+              "published_at": "2026-12-29T02:23:45+00:00",
               "source": "Reuters"
             },
             {
@@ -9456,26 +9468,14 @@
               "importance_score": 100,
               "published_at": "2026-12-28T23:42:23+00:00",
               "source": "Reuters"
-            },
-            {
-              "confidence": "high",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "Explainer: Is the US attack on Cuba legal? - Reuters",
-              "importance_score": 100,
-              "published_at": "2026-12-28T22:48:22+00:00",
-              "source": "Reuters"
             }
           ]
         },
         "news_direction": "risk_off",
         "prediction_logic_effect": {
-          "after_primary_probability": 0.3437,
+          "after_primary_probability": 0.3439,
           "after_primary_scenario": "bearish_path",
-          "before_primary_probability": 0.3022,
+          "before_primary_probability": 0.3024,
           "before_primary_scenario": "bearish_path",
           "confirmation_delta": -6.5,
           "impact": "supports_primary",
@@ -9561,9 +9561,9 @@
         "validation_type": "daily"
       },
       "path_weight_model": {
-        "analog_path_weight": 0.2335,
-        "base_path_weight": 0.1714,
-        "bearish_path_weight": 0.3437,
+        "analog_path_weight": 0.2334,
+        "base_path_weight": 0.1713,
+        "bearish_path_weight": 0.3439,
         "bounce_path_weight": 0.2513,
         "low_confidence_simulation": false,
         "news_event_overlay_applied": true,
@@ -9590,12 +9590,12 @@
           "news_event_direction": "supports_risk_expansion",
           "news_event_macro_risk": 0.0,
           "news_event_price_confirmed": 1.0,
-          "news_risk": 0.1,
+          "news_risk": 0.15,
           "options_quality": 0.92,
           "options_stress": 0.134,
           "panic_release": 0.78,
           "rates_pressure": 0.2402,
-          "risk_expansion": 0.4612,
+          "risk_expansion": 0.4633,
           "signal_agreement": 0.69,
           "signal_confirmation": 0.67,
           "tail_risk": 0.3599,
@@ -9644,7 +9644,7 @@
           "failed_bounce_risk": 0.5596883065275395,
           "historical_support": "supportive",
           "market_edge_status": "STRONG_EDGE",
-          "risk_expansion_probability": 0.4821,
+          "risk_expansion_probability": 0.4861,
           "trend_reversal_probability": 0.4765,
           "up_probability": 0.5847730927580697
         },
@@ -9703,7 +9703,7 @@
           "failed_bounce_risk": 0.5596883065275395,
           "historical_support": "supportive",
           "market_edge_status": "STRONG_EDGE",
-          "risk_expansion_probability": 0.4821,
+          "risk_expansion_probability": 0.4861,
           "trend_reversal_probability": 0.4765,
           "up_probability": 0.6028307608939542
         }
@@ -9799,7 +9799,7 @@
           "best_horizon": "20d-60d",
           "breadth_quality": 0.04,
           "breadth_risk": 0.6907,
-          "confidence": 0.6567,
+          "confidence": 0.6581,
           "credit_risk": 0.1671,
           "crowding_proxy_score": 0.2089,
           "failed_bounce_options_risk": 0.1957,
@@ -9825,8 +9825,8 @@
             "news_event_overlay:+0.035"
           ],
           "options_quality": 0.92,
-          "probability": 0.496,
-          "risk_expansion_probability": 0.496,
+          "probability": 0.4981,
+          "risk_expansion_probability": 0.4981,
           "tail_risk_score": 0.3599,
           "term_structure_state": "contango",
           "volatility_risk": 0.134
@@ -9960,7 +9960,7 @@
           "best_horizon": "20d-60d",
           "breadth_quality": 0.04,
           "breadth_risk": 0.6907,
-          "confidence": 0.6567,
+          "confidence": 0.6581,
           "credit_risk": 0.1671,
           "crowding_proxy_score": 0.2089,
           "failed_bounce_options_risk": 0.1957,
@@ -9986,8 +9986,8 @@
             "news_event_overlay:+0.035"
           ],
           "options_quality": 0.92,
-          "probability": 0.496,
-          "risk_expansion_probability": 0.496,
+          "probability": 0.4981,
+          "risk_expansion_probability": 0.4981,
           "tail_risk_score": 0.3599,
           "term_structure_state": "contango",
           "volatility_risk": 0.134
@@ -10036,7 +10036,7 @@
             "confidence": "medium",
             "expected_horizon": "3d-10d",
             "label": "失败反抽情景",
-            "probability": 0.3437,
+            "probability": 0.3439,
             "reason": "Downside/Risk predictors 为 46%/46%，若波动率、信用或价格低点恶化，反抽会失败。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay.",
             "scenario": "bearish_path"
           },
@@ -10052,7 +10052,7 @@
             "confidence": "medium",
             "expected_horizon": "20d-60d",
             "label": "历史均值情景",
-            "probability": 0.2335,
+            "probability": 0.2334,
             "reason": "历史相似样本质量 high，样本数 20，中期支持 supportive。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay.",
             "scenario": "analog_average_path"
           },
@@ -10060,7 +10060,7 @@
             "confidence": "medium",
             "expected_horizon": "3d-20d",
             "label": "综合期望情景",
-            "probability": 0.1714,
+            "probability": 0.1713,
             "reason": "综合期望用于平衡反抽、失败反抽、历史均值和数据不完整带来的不确定性。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay.",
             "scenario": "expected_path"
           }
@@ -10072,12 +10072,12 @@
           "confidence": "medium",
           "expected_horizon": "3d-10d",
           "label": "失败反抽情景",
-          "probability": 0.3437,
+          "probability": 0.3439,
           "reason": "Downside/Risk predictors 为 46%/46%，若波动率、信用或价格低点恶化，反抽会失败。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay.",
           "scenario": "bearish_path"
         },
         "primary_scenario": "bearish_path",
-        "primary_secondary_gap": 0.0924,
+        "primary_secondary_gap": 0.0926,
         "primary_to_secondary_switch_conditions": [
           "VIX 与新闻方向背离",
           "HYG/LQD 转弱",
@@ -10086,10 +10086,10 @@
           "QQQ 重新站上主路径确认价",
           "第二路径 bounce_path 获得多源确认"
         ],
-        "probability_gap": 0.0924,
+        "probability_gap": 0.0926,
         "ranking_note": "Scenario ranking includes a bounded News/Event overlay when a major event or macro calendar risk is detected. It is probabilistic, not deterministic.",
         "risk_scenario": "bearish_path",
-        "scenario_probability": 0.3437,
+        "scenario_probability": 0.3439,
         "secondary": {
           "confidence": "medium",
           "expected_horizon": "10d-20d",
@@ -10111,16 +10111,16 @@
           "confidence": "medium",
           "expected_horizon": "20d-60d",
           "label": "历史均值情景",
-          "probability": 0.2335,
+          "probability": 0.2334,
           "reason": "历史相似样本质量 high，样本数 20，中期支持 supportive。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay.",
           "scenario": "analog_average_path"
         }
       },
       "scenario_weights": {
-        "base_scenario": 0.1774,
-        "bearish_scenario": 0.3022,
+        "base_scenario": 0.1773,
+        "bearish_scenario": 0.3024,
         "bounce_scenario": 0.2788,
-        "historical_analog_average": 0.2416
+        "historical_analog_average": 0.2415
       },
       "shadow_evidence_v1": {
         "alert_status_by_type": {
@@ -10422,9 +10422,9 @@
     "SPY": {
       "analog_path_weight": 0.2035,
       "as_of": "2026-12-28",
-      "base_path_weight": 0.1728,
-      "bearish_path_weight": 0.2718,
-      "bounce_path_weight": 0.3518,
+      "base_path_weight": 0.1727,
+      "bearish_path_weight": 0.272,
+      "bounce_path_weight": 0.3517,
       "bounce_probability": 0.59293002,
       "confluence": {
         "conflicting_evidence": [
@@ -10451,6 +10451,12 @@
             "name": "macro event risk",
             "score": 8,
             "source": "signal_confirmation"
+          },
+          {
+            "detail": "路径分歧较大，不宜给强结论。",
+            "name": "主次路径差距小",
+            "score": 7.97,
+            "source": "scenario_gap"
           }
         ],
         "confluence_level": "mixed",
@@ -10478,9 +10484,9 @@
         ],
         "not_trading_advice": "This is forecast confirmation only, not a buy/sell/entry/exit or position-sizing recommendation.",
         "primary_label": "反抽情景",
-        "primary_probability": 0.3518,
+        "primary_probability": 0.3517,
         "primary_scenario": "bounce_path",
-        "probability_gap": 0.08,
+        "probability_gap": 0.0797,
         "related_price_levels": {
           "primary_confirmation_level": {
             "confidence": "medium_high",
@@ -10515,7 +10521,7 @@
             "source_type": "price_structure"
           }
         },
-        "secondary_probability": 0.2718,
+        "secondary_probability": 0.272,
         "secondary_scenario": "bearish_path",
         "strong_conclusion_allowed": false,
         "supporting_evidence": [
@@ -10595,7 +10601,7 @@
         "symbol": "SPY",
         "version": "confluence_engine_v1"
       },
-      "current_integrated_judgment": "SPY 当前 edge 状态：MODERATE_EDGE。最大概率路径是“反抽情景”(38%)，第二路径是“失败反抽情景”(23%)，差距 16%。多源确认分数 70/100，模型可信度 75/100。可以观察主路径，但仍需按失效条件动态切换。",
+      "current_integrated_judgment": "SPY 当前 edge 状态：MODERATE_EDGE。最大概率路径是“反抽情景”(38%)，第二路径是“失败反抽情景”(23%)，差距 15%。多源确认分数 70/100，模型可信度 75/100。可以观察主路径，但仍需按失效条件动态切换。",
       "current_price": 738.5800170898438,
       "data_source_status": "real_market_data",
       "distance_to_threshold": -0.26758691,
@@ -10744,10 +10750,10 @@
           "ig_oas_20d_change": -0.030000000000000027
         },
         "daily_market_brief": {
-          "brief": "Finnhub quote 738.58; news risk 10%; macro event risk flagged; rates pressure 24%.",
+          "brief": "Finnhub quote 738.58; news risk 15%; macro event risk flagged; rates pressure 24%.",
           "finnhub_quote_available": true,
           "macro_event_risk_flag": true,
-          "news_risk_score": 0.1,
+          "news_risk_score": 0.15,
           "rates_pressure_score": 0.2401552875012905,
           "symbol": "SPY"
         },
@@ -10814,13 +10820,13 @@
         "news": {
           "market_news_status": "available",
           "news_item_count": 40,
-          "news_risk_score": 0.1,
+          "news_risk_score": 0.15,
           "top_headlines": [
             "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana - Reuters",
-            "Oil edges up as Hormuz attacks stoke supply concern - Reuters",
-            "Dollar stands strong as strikes on Cuba lift safe-haven demand, yen lingers - Reuters",
-            "US prepared for Cuba retaliation that never came - Reuters",
-            "Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters"
+            "Ant Group-founded AI firm Robbyant raises $840 million in funding round - Reuters",
+            "US lawmakers, experts question Trump's claim of \"deadly threat\" from Cuba - Reuters",
+            "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups - Reuters",
+            "Oil edges up as Hormuz attacks stoke supply concern - Reuters"
           ]
         },
         "price": {
@@ -11792,12 +11798,39 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 97,
+            "freshness_score": 99,
             "headline": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
-            "published_at": "2026-12-29T03:04:15+00:00",
+            "published_at": "2026-12-29T04:18:52+00:00",
+            "source": "Reuters"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
+            ],
+            "confidence": "high",
+            "confidence_score": 80,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
+            "expected_market_direction": "risk_off",
+            "freshness_score": 95,
+            "headline": "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups - Reuters",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
+            "provider": "finnhub",
+            "published_at": "2026-12-29T02:23:45+00:00",
             "source": "Reuters"
           },
           {
@@ -11839,14 +11872,14 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 80,
+            "confidence_score": 79,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 92,
+            "freshness_score": 91,
             "headline": "Dollar stands strong as strikes on Cuba lift safe-haven demand, yen lingers - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -11873,7 +11906,7 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 89,
+            "freshness_score": 88,
             "headline": "US prepared for Cuba retaliation that never came - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -11906,33 +11939,6 @@
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
             "published_at": "2026-12-28T23:42:23+00:00",
-            "source": "Reuters"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "high",
-            "confidence_score": 78,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 86,
-            "headline": "Explainer: Is the US attack on Cuba legal? - Reuters",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-28T22:48:22+00:00",
             "source": "Reuters"
           }
         ],
@@ -11978,7 +11984,19 @@
               "expected_market_direction": "risk_off",
               "headline": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana - Reuters",
               "importance_score": 100,
-              "published_at": "2026-12-29T03:04:15+00:00",
+              "published_at": "2026-12-29T04:18:52+00:00",
+              "source": "Reuters"
+            },
+            {
+              "confidence": "high",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
+              "headline": "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups - Reuters",
+              "importance_score": 100,
+              "published_at": "2026-12-29T02:23:45+00:00",
               "source": "Reuters"
             },
             {
@@ -12028,26 +12046,14 @@
               "importance_score": 100,
               "published_at": "2026-12-28T23:42:23+00:00",
               "source": "Reuters"
-            },
-            {
-              "confidence": "high",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "Explainer: Is the US attack on Cuba legal? - Reuters",
-              "importance_score": 100,
-              "published_at": "2026-12-28T22:48:22+00:00",
-              "source": "Reuters"
             }
           ]
         },
         "news_direction": "risk_off",
         "prediction_logic_effect": {
-          "after_primary_probability": 0.3518,
+          "after_primary_probability": 0.3517,
           "after_primary_scenario": "bounce_path",
-          "before_primary_probability": 0.3828,
+          "before_primary_probability": 0.3827,
           "before_primary_scenario": "bounce_path",
           "confirmation_delta": -6.5,
           "impact": "conflicts_primary",
@@ -12134,9 +12140,9 @@
       },
       "path_weight_model": {
         "analog_path_weight": 0.2035,
-        "base_path_weight": 0.1728,
-        "bearish_path_weight": 0.2718,
-        "bounce_path_weight": 0.3518,
+        "base_path_weight": 0.1727,
+        "bearish_path_weight": 0.272,
+        "bounce_path_weight": 0.3517,
         "low_confidence_simulation": false,
         "news_event_overlay_applied": true,
         "news_event_overlay_note": "risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay",
@@ -12162,12 +12168,12 @@
           "news_event_direction": "supports_risk_expansion",
           "news_event_macro_risk": 0.0,
           "news_event_price_confirmed": 1.0,
-          "news_risk": 0.1,
+          "news_risk": 0.15,
           "options_quality": 0.92,
           "options_stress": 0.134,
           "panic_release": 0.78,
           "rates_pressure": 0.2402,
-          "risk_expansion": 0.3414,
+          "risk_expansion": 0.3435,
           "signal_agreement": 0.7,
           "signal_confirmation": 0.7,
           "tail_risk": 0.3599,
@@ -12216,7 +12222,7 @@
           "failed_bounce_risk": 0.5782622623249096,
           "historical_support": "supportive",
           "market_edge_status": "MODERATE_EDGE",
-          "risk_expansion_probability": 0.3767,
+          "risk_expansion_probability": 0.3807,
           "trend_reversal_probability": 0.3797,
           "up_probability": 0.5986472027495641
         },
@@ -12275,7 +12281,7 @@
           "failed_bounce_risk": 0.6782622623249096,
           "historical_support": "weak",
           "market_edge_status": "MODERATE_EDGE",
-          "risk_expansion_probability": 0.3767,
+          "risk_expansion_probability": 0.3807,
           "trend_reversal_probability": 0.3797,
           "up_probability": 0.47772064615413384
         }
@@ -12365,7 +12371,7 @@
           "best_horizon": "20d-60d",
           "breadth_quality": 1.0,
           "breadth_risk": 0.2467,
-          "confidence": 0.6198,
+          "confidence": 0.6212,
           "credit_risk": 0.1671,
           "crowding_proxy_score": 0.1155,
           "failed_bounce_options_risk": 0.1957,
@@ -12391,8 +12397,8 @@
             "news_event_overlay:+0.035"
           ],
           "options_quality": 0.92,
-          "probability": 0.3762,
-          "risk_expansion_probability": 0.3762,
+          "probability": 0.3783,
+          "risk_expansion_probability": 0.3783,
           "tail_risk_score": 0.3599,
           "term_structure_state": "contango",
           "volatility_risk": 0.134
@@ -12520,7 +12526,7 @@
           "best_horizon": "20d-60d",
           "breadth_quality": 1.0,
           "breadth_risk": 0.2467,
-          "confidence": 0.6198,
+          "confidence": 0.6212,
           "credit_risk": 0.1671,
           "crowding_proxy_score": 0.1155,
           "failed_bounce_options_risk": 0.1957,
@@ -12546,8 +12552,8 @@
             "news_event_overlay:+0.035"
           ],
           "options_quality": 0.92,
-          "probability": 0.3762,
-          "risk_expansion_probability": 0.3762,
+          "probability": 0.3783,
+          "risk_expansion_probability": 0.3783,
           "tail_risk_score": 0.3599,
           "term_structure_state": "contango",
           "volatility_risk": 0.134
@@ -12596,7 +12602,7 @@
             "confidence": "medium",
             "expected_horizon": "10d-20d",
             "label": "反抽情景",
-            "probability": 0.3518,
+            "probability": 0.3517,
             "reason": "Bounce Predictor 72%，多源确认 70/100，20d/60d historical support 为 weak。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay.",
             "scenario": "bounce_path"
           },
@@ -12604,7 +12610,7 @@
             "confidence": "medium",
             "expected_horizon": "3d-10d",
             "label": "失败反抽情景",
-            "probability": 0.2718,
+            "probability": 0.272,
             "reason": "Downside/Risk predictors 为 33%/34%，若波动率、信用或价格低点恶化，反抽会失败。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay.",
             "scenario": "bearish_path"
           },
@@ -12620,24 +12626,24 @@
             "confidence": "medium",
             "expected_horizon": "3d-20d",
             "label": "综合期望情景",
-            "probability": 0.1728,
+            "probability": 0.1727,
             "reason": "综合期望用于平衡反抽、失败反抽、历史均值和数据不完整带来的不确定性。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay.",
             "scenario": "expected_path"
           }
         ],
-        "close_call": false,
-        "close_call_note": "",
+        "close_call": true,
+        "close_call_note": "路径分歧较大，不宜过度押注单一路径。",
         "path_reliability": "medium",
         "primary": {
           "confidence": "medium",
           "expected_horizon": "10d-20d",
           "label": "反抽情景",
-          "probability": 0.3518,
+          "probability": 0.3517,
           "reason": "Bounce Predictor 72%，多源确认 70/100，20d/60d historical support 为 weak。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay.",
           "scenario": "bounce_path"
         },
         "primary_scenario": "bounce_path",
-        "primary_secondary_gap": 0.08,
+        "primary_secondary_gap": 0.0797,
         "primary_to_secondary_switch_conditions": [
           "VIX 与新闻方向背离",
           "HYG/LQD 转弱",
@@ -12646,15 +12652,15 @@
           "油价或美元重新走强",
           "第二路径 bearish_path 获得多源确认"
         ],
-        "probability_gap": 0.08,
+        "probability_gap": 0.0797,
         "ranking_note": "Scenario ranking includes a bounded News/Event overlay when a major event or macro calendar risk is detected. It is probabilistic, not deterministic.",
         "risk_scenario": "bearish_path",
-        "scenario_probability": 0.3518,
+        "scenario_probability": 0.3517,
         "secondary": {
           "confidence": "medium",
           "expected_horizon": "3d-10d",
           "label": "失败反抽情景",
-          "probability": 0.2718,
+          "probability": 0.272,
           "reason": "Downside/Risk predictors 为 33%/34%，若波动率、信用或价格低点恶化，反抽会失败。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay. News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay.",
           "scenario": "bearish_path"
         },
@@ -12677,9 +12683,9 @@
         }
       },
       "scenario_weights": {
-        "base_scenario": 0.1788,
-        "bearish_scenario": 0.2278,
-        "bounce_scenario": 0.3828,
+        "base_scenario": 0.1787,
+        "bearish_scenario": 0.228,
+        "bounce_scenario": 0.3827,
         "historical_analog_average": 0.2106
       },
       "shadow_evidence_v1": {
