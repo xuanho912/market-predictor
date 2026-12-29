@@ -1,14 +1,19 @@
 {
   "as_of": "2026-12-28",
   "data_freshness_status": {
-    "affected_symbols": [],
-    "can_append_forecast_record": true,
+    "affected_symbols": [
+      "SPY",
+      "QQQ",
+      "IWM",
+      "DIA"
+    ],
+    "can_append_forecast_record": false,
     "can_backfill_completed_outcomes": true,
-    "current_date": "2026-12-28",
-    "current_time_us_eastern": "2026-12-28T23:39:14.072336-05:00",
-    "data_freshness_status": "fresh",
+    "current_date": "2026-12-29",
+    "current_time_us_eastern": "2026-12-29T03:24:29.785367-05:00",
+    "data_freshness_status": "market_open_unconfirmed",
     "expected_latest_trading_date": "2026-12-28",
-    "generated_at": "2026-12-29T04:39:14.072336+00:00",
+    "generated_at": "2026-12-29T08:24:29.785367+00:00",
     "guardrails": [
       "If status is stale or provider_failed, the dashboard must not present the snapshot as a current-day forecast.",
       "If status is market_open_unconfirmed, the snapshot is intraday only and must not append a baseline forecast record.",
@@ -22,7 +27,7 @@
     "last_successful_update": "2026-12-28",
     "latest_confirmed_market_date": "2026-12-28",
     "latest_market_date": "2026-12-28",
-    "latest_market_session_status": "completed_or_prior_session",
+    "latest_market_session_status": "intraday_unconfirmed",
     "provider_status": {
       "BAA_SPREAD": {
         "fallback_used": false,
@@ -939,7 +944,7 @@
     },
     "stale_days": 0,
     "version": "data_freshness_gate_v3",
-    "warning_message": "核心行情已更新至最新应有交易日 2026-12-28。 部分辅助数据源使用缓存或存在 stale 标记，但核心 SPY/QQQ/IWM/DIA 行情已到最新应有交易日。"
+    "warning_message": "当前仍处于美股盘中或收盘确认前，尚未形成完整收盘数据。 当前盘中快照日期为 2026-12-28，最近完整收盘交易日为 2026-12-28；正式 baseline_v1 预测记录应等美东 16:30 后重新生成。"
   },
   "data_quality_summary": {
     "average_breadth_quality_score": 67.0,
@@ -960,10 +965,10 @@
       "IWM"
     ],
     "breadth_required": true,
-    "can_append_forecast_record": true,
+    "can_append_forecast_record": false,
     "data_completeness_score": 87.0,
     "data_completeness_score_before_news_event": 85.0,
-    "data_freshness_status": "fresh",
+    "data_freshness_status": "market_open_unconfirmed",
     "data_source_status": "real_core_with_proxies",
     "expected_latest_trading_date": "2026-12-28",
     "fallback_used": true,
@@ -1047,17 +1052,17 @@
     "fred_rate_limited": false,
     "fred_required": true,
     "fred_successful_series": [
-      "HY_OAS",
-      "DGS2",
-      "DGS3MO",
       "IG_OAS",
       "DGS10",
+      "DGS2",
       "BAA_SPREAD",
+      "DGS3MO",
+      "HY_OAS",
+      "DFII10",
       "FINANCIAL_STRESS",
-      "RECESSION",
-      "DFII10"
+      "RECESSION"
     ],
-    "freshness_warning_message": "核心行情已更新至最新应有交易日 2026-12-28。 部分辅助数据源使用缓存或存在 stale 标记，但核心 SPY/QQQ/IWM/DIA 行情已到最新应有交易日。",
+    "freshness_warning_message": "当前仍处于美股盘中或收盘确认前，尚未形成完整收盘数据。 当前盘中快照日期为 2026-12-28，最近完整收盘交易日为 2026-12-28；正式 baseline_v1 预测记录应等美东 16:30 后重新生成。",
     "gamma_available": false,
     "gamma_exposure_available": false,
     "latest_confirmed_market_date": "2026-12-28",
@@ -1089,8 +1094,8 @@
       "event_detection_confidence": 77,
       "event_risk_level": "high",
       "headline_count": 40,
-      "last_update": "2026-12-29T04:39:02.744301+00:00",
-      "major_event_count": 22,
+      "last_update": "2026-12-29T08:24:18.190009+00:00",
+      "major_event_count": 23,
       "missing_reason": null,
       "news_direction": "risk_off",
       "news_event_partial": false,
@@ -1101,7 +1106,7 @@
     },
     "news_event_available": true,
     "news_event_event_risk_level": "high",
-    "news_event_major_count": 22,
+    "news_event_major_count": 23,
     "news_event_missing_reason": null,
     "news_event_narrative": "geopolitics_escalation_risk_off",
     "news_event_partial": false,
@@ -1151,7 +1156,7 @@
       "status": "failed"
     },
     "event_risk_level": "high",
-    "major_event_count": 22,
+    "major_event_count": 23,
     "market_narrative": {
       "affected_scenarios": [
         "bearish_path"
@@ -1172,7 +1177,7 @@
           "event_type": "geopolitical_risk_easing",
           "expected_market_direction": "risk_on",
           "headline": "UN chief Guterres condemns US strikes on Cuba, calls for de-escalation - Reuters",
-          "importance_score": 100,
+          "importance_score": 99,
           "published_at": "2026-12-28T15:46:05+00:00",
           "source": "Reuters"
         }
@@ -1192,57 +1197,57 @@
           ],
           "event_type": "geopolitical_risk_escalation",
           "expected_market_direction": "risk_off",
+          "headline": "Dollar holds firm after US strikes on Cuba, yen near 5-month low - Reuters",
+          "importance_score": 100,
+          "published_at": "2026-12-29T06:31:15+00:00",
+          "source": "Reuters"
+        },
+        {
+          "confidence": "high",
+          "detected_event_conditions": [
+            "geopolitical_risk_escalation"
+          ],
+          "event_type": "geopolitical_risk_escalation",
+          "expected_market_direction": "risk_off",
+          "headline": "Trump faces mounting questions over Cuba strikes as US weighs next steps - Reuters",
+          "importance_score": 100,
+          "published_at": "2026-12-29T06:21:45+00:00",
+          "source": "Reuters"
+        },
+        {
+          "confidence": "high",
+          "detected_event_conditions": [
+            "geopolitical_risk_escalation"
+          ],
+          "event_type": "geopolitical_risk_escalation",
+          "expected_market_direction": "risk_off",
+          "headline": "Oil prices rise as Hormuz tanker attacks revive supply concern - Reuters",
+          "importance_score": 100,
+          "published_at": "2026-12-29T05:32:16+00:00",
+          "source": "Reuters"
+        },
+        {
+          "confidence": "high",
+          "detected_event_conditions": [
+            "geopolitical_risk_escalation"
+          ],
+          "event_type": "geopolitical_risk_escalation",
+          "expected_market_direction": "risk_off",
+          "headline": "Is the US attack on Cuba legal? - Reuters",
+          "importance_score": 100,
+          "published_at": "2026-12-29T05:21:28+00:00",
+          "source": "Reuters"
+        },
+        {
+          "confidence": "high",
+          "detected_event_conditions": [
+            "geopolitical_risk_escalation"
+          ],
+          "event_type": "geopolitical_risk_escalation",
+          "expected_market_direction": "risk_off",
           "headline": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana - Reuters",
           "importance_score": 100,
-          "published_at": "2026-12-29T04:18:52+00:00",
-          "source": "Reuters"
-        },
-        {
-          "confidence": "high",
-          "detected_event_conditions": [
-            "geopolitical_risk_escalation"
-          ],
-          "event_type": "geopolitical_risk_escalation",
-          "expected_market_direction": "risk_off",
-          "headline": "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups - Reuters",
-          "importance_score": 100,
-          "published_at": "2026-12-29T02:23:45+00:00",
-          "source": "Reuters"
-        },
-        {
-          "confidence": "high",
-          "detected_event_conditions": [
-            "geopolitical_risk_escalation"
-          ],
-          "event_type": "geopolitical_risk_escalation",
-          "expected_market_direction": "risk_off",
-          "headline": "Oil edges up as Hormuz attacks stoke supply concern - Reuters",
-          "importance_score": 100,
-          "published_at": "2026-12-29T01:44:51+00:00",
-          "source": "Reuters"
-        },
-        {
-          "confidence": "high",
-          "detected_event_conditions": [
-            "geopolitical_risk_escalation"
-          ],
-          "event_type": "geopolitical_risk_escalation",
-          "expected_market_direction": "risk_off",
-          "headline": "Dollar stands strong as strikes on Cuba lift safe-haven demand, yen lingers - Reuters",
-          "importance_score": 100,
-          "published_at": "2026-12-29T01:05:08+00:00",
-          "source": "Reuters"
-        },
-        {
-          "confidence": "high",
-          "detected_event_conditions": [
-            "geopolitical_risk_escalation"
-          ],
-          "event_type": "geopolitical_risk_escalation",
-          "expected_market_direction": "risk_off",
-          "headline": "US prepared for Cuba retaliation that never came - Reuters",
-          "importance_score": 100,
-          "published_at": "2026-12-28T23:49:25+00:00",
+          "published_at": "2026-12-29T04:33:43+00:00",
           "source": "Reuters"
         },
         {
@@ -1254,7 +1259,7 @@
           "expected_market_direction": "risk_off",
           "headline": "Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters",
           "importance_score": 100,
-          "published_at": "2026-12-28T23:42:23+00:00",
+          "published_at": "2026-12-29T04:28:28+00:00",
           "source": "Reuters"
         }
       ]
@@ -1265,7 +1270,7 @@
       "direction": "supports_risk_expansion",
       "event_risk_level": "high",
       "macro_event_risk_flag": false,
-      "major_event_count": 22,
+      "major_event_count": 23,
       "not_a_trading_signal": true,
       "price_reaction_confirmed": true,
       "symbols": {
@@ -1420,7 +1425,7 @@
     "price_reaction_confirmation": {
       "asset_reaction_summary": {
         "avg_equity_1d_return": -0.0024,
-        "avg_equity_futures_1d_return": -0.0003,
+        "avg_equity_futures_1d_return": -0.0006,
         "confirmed_checks": [
           "股票ETF或股指期货下跌",
           "VIX 上升",
@@ -1436,7 +1441,7 @@
           "HYG/LQD 走弱"
         ],
         "hyg_lqd_1d_relative_return": 0.0001,
-        "oil_proxy_1d_return": 0.0047,
+        "oil_proxy_1d_return": 0.0023,
         "oil_proxy_symbols_used": [
           "USO",
           "CL=F"
@@ -1962,6 +1967,7 @@
     },
     "version": "shadow_evidence_v1"
   },
+  "status_note": "当前仍处于美股盘中或收盘确认前，尚未形成完整收盘数据。 当前盘中快照日期为 2026-12-28，最近完整收盘交易日为 2026-12-28；正式 baseline_v1 预测记录应等美东 16:30 后重新生成。",
   "symbols": {
     "DIA": {
       "analog_path_weight": 0.1998,
@@ -2328,11 +2334,11 @@
           "news_item_count": 40,
           "news_risk_score": 0.15,
           "top_headlines": [
-            "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana - Reuters",
-            "Ant Group-founded AI firm Robbyant raises $840 million in funding round - Reuters",
+            "Dollar holds firm after US strikes on Cuba, yen near 5-month low - Reuters",
+            "Trump faces mounting questions over Cuba strikes as US weighs next steps - Reuters",
             "US lawmakers, experts question Trump's claim of \"deadly threat\" from Cuba - Reuters",
-            "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups - Reuters",
-            "Oil edges up as Hormuz attacks stoke supply concern - Reuters"
+            "South Korea plans income tax relief to address cost-of-living pressure - Reuters",
+            "Oil prices rise as Hormuz tanker attacks revive supply concern - Reuters"
           ]
         },
         "price": {
@@ -3672,9 +3678,9 @@
           }
         },
         "stress_inputs": {
-          "combined_market_stress": 0.10341261446682072,
+          "combined_market_stress": 0.10341261089054203,
           "credit_deterioration_score": 0.011165347343271848,
-          "liquidity_stress_proxy": 0.10739489819821378,
+          "liquidity_stress_proxy": 0.10739488389309904,
           "oversold_score": 0.0,
           "vix_percentile": 0.1626984126984127
         },
@@ -3727,19 +3733,19 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 81,
+            "confidence_score": 80,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 99,
-            "headline": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana - Reuters",
+            "freshness_score": 95,
+            "headline": "Dollar holds firm after US strikes on Cuba, yen near 5-month low - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
-            "published_at": "2026-12-29T04:18:52+00:00",
+            "published_at": "2026-12-29T06:31:15+00:00",
             "source": "Reuters"
           },
           {
@@ -3762,11 +3768,11 @@
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
             "freshness_score": 95,
-            "headline": "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups - Reuters",
+            "headline": "Trump faces mounting questions over Cuba strikes as US weighs next steps - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
-            "published_at": "2026-12-29T02:23:45+00:00",
+            "published_at": "2026-12-29T06:21:45+00:00",
             "source": "Reuters"
           },
           {
@@ -3789,11 +3795,38 @@
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
             "freshness_score": 93,
-            "headline": "Oil edges up as Hormuz attacks stoke supply concern - Reuters",
+            "headline": "Oil prices rise as Hormuz tanker attacks revive supply concern - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
-            "published_at": "2026-12-29T01:44:51+00:00",
+            "published_at": "2026-12-29T05:32:16+00:00",
+            "source": "Reuters"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
+            ],
+            "confidence": "high",
+            "confidence_score": 80,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
+            "expected_market_direction": "risk_off",
+            "freshness_score": 93,
+            "headline": "Is the US attack on Cuba legal? - Reuters",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
+            "provider": "finnhub",
+            "published_at": "2026-12-29T05:21:28+00:00",
             "source": "Reuters"
           },
           {
@@ -3816,11 +3849,11 @@
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
             "freshness_score": 91,
-            "headline": "Dollar stands strong as strikes on Cuba lift safe-haven demand, yen lingers - Reuters",
+            "headline": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
-            "published_at": "2026-12-29T01:05:08+00:00",
+            "published_at": "2026-12-29T04:33:43+00:00",
             "source": "Reuters"
           },
           {
@@ -3842,39 +3875,12 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 88,
-            "headline": "US prepared for Cuba retaliation that never came - Reuters",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-28T23:49:25+00:00",
-            "source": "Reuters"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "high",
-            "confidence_score": 79,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 88,
+            "freshness_score": 91,
             "headline": "Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
-            "published_at": "2026-12-28T23:42:23+00:00",
+            "published_at": "2026-12-29T04:28:28+00:00",
             "source": "Reuters"
           }
         ],
@@ -3898,7 +3904,7 @@
               "event_type": "geopolitical_risk_easing",
               "expected_market_direction": "risk_on",
               "headline": "UN chief Guterres condemns US strikes on Cuba, calls for de-escalation - Reuters",
-              "importance_score": 100,
+              "importance_score": 99,
               "published_at": "2026-12-28T15:46:05+00:00",
               "source": "Reuters"
             }
@@ -3918,57 +3924,57 @@
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_market_direction": "risk_off",
+              "headline": "Dollar holds firm after US strikes on Cuba, yen near 5-month low - Reuters",
+              "importance_score": 100,
+              "published_at": "2026-12-29T06:31:15+00:00",
+              "source": "Reuters"
+            },
+            {
+              "confidence": "high",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
+              "headline": "Trump faces mounting questions over Cuba strikes as US weighs next steps - Reuters",
+              "importance_score": 100,
+              "published_at": "2026-12-29T06:21:45+00:00",
+              "source": "Reuters"
+            },
+            {
+              "confidence": "high",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
+              "headline": "Oil prices rise as Hormuz tanker attacks revive supply concern - Reuters",
+              "importance_score": 100,
+              "published_at": "2026-12-29T05:32:16+00:00",
+              "source": "Reuters"
+            },
+            {
+              "confidence": "high",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
+              "headline": "Is the US attack on Cuba legal? - Reuters",
+              "importance_score": 100,
+              "published_at": "2026-12-29T05:21:28+00:00",
+              "source": "Reuters"
+            },
+            {
+              "confidence": "high",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
               "headline": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana - Reuters",
               "importance_score": 100,
-              "published_at": "2026-12-29T04:18:52+00:00",
-              "source": "Reuters"
-            },
-            {
-              "confidence": "high",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups - Reuters",
-              "importance_score": 100,
-              "published_at": "2026-12-29T02:23:45+00:00",
-              "source": "Reuters"
-            },
-            {
-              "confidence": "high",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "Oil edges up as Hormuz attacks stoke supply concern - Reuters",
-              "importance_score": 100,
-              "published_at": "2026-12-29T01:44:51+00:00",
-              "source": "Reuters"
-            },
-            {
-              "confidence": "high",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "Dollar stands strong as strikes on Cuba lift safe-haven demand, yen lingers - Reuters",
-              "importance_score": 100,
-              "published_at": "2026-12-29T01:05:08+00:00",
-              "source": "Reuters"
-            },
-            {
-              "confidence": "high",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "US prepared for Cuba retaliation that never came - Reuters",
-              "importance_score": 100,
-              "published_at": "2026-12-28T23:49:25+00:00",
+              "published_at": "2026-12-29T04:33:43+00:00",
               "source": "Reuters"
             },
             {
@@ -3980,7 +3986,7 @@
               "expected_market_direction": "risk_off",
               "headline": "Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters",
               "importance_score": 100,
-              "published_at": "2026-12-28T23:42:23+00:00",
+              "published_at": "2026-12-29T04:28:28+00:00",
               "source": "Reuters"
             }
           ]
@@ -4025,7 +4031,7 @@
         "price_reaction_confirmation": {
           "asset_reaction_summary": {
             "avg_equity_1d_return": -0.0024,
-            "avg_equity_futures_1d_return": -0.0003,
+            "avg_equity_futures_1d_return": -0.0006,
             "confirmed_checks": [
               "股票ETF或股指期货下跌",
               "VIX 上升",
@@ -4041,7 +4047,7 @@
               "HYG/LQD 走弱"
             ],
             "hyg_lqd_1d_relative_return": 0.0001,
-            "oil_proxy_1d_return": 0.0047,
+            "oil_proxy_1d_return": 0.0023,
             "oil_proxy_symbols_used": [
               "USO",
               "CL=F"
@@ -6525,11 +6531,11 @@
           "news_item_count": 40,
           "news_risk_score": 0.15,
           "top_headlines": [
-            "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana - Reuters",
-            "Ant Group-founded AI firm Robbyant raises $840 million in funding round - Reuters",
+            "Dollar holds firm after US strikes on Cuba, yen near 5-month low - Reuters",
+            "Trump faces mounting questions over Cuba strikes as US weighs next steps - Reuters",
             "US lawmakers, experts question Trump's claim of \"deadly threat\" from Cuba - Reuters",
-            "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups - Reuters",
-            "Oil edges up as Hormuz attacks stoke supply concern - Reuters"
+            "South Korea plans income tax relief to address cost-of-living pressure - Reuters",
+            "Oil prices rise as Hormuz tanker attacks revive supply concern - Reuters"
           ]
         },
         "price": {
@@ -7865,9 +7871,9 @@
           }
         },
         "stress_inputs": {
-          "combined_market_stress": 0.10341261446682072,
+          "combined_market_stress": 0.10341261089054203,
           "credit_deterioration_score": 0.011165347343271848,
-          "liquidity_stress_proxy": 0.10739489819821378,
+          "liquidity_stress_proxy": 0.10739488389309904,
           "oversold_score": 0.2182409365651975,
           "vix_percentile": 0.1626984126984127
         },
@@ -7922,19 +7928,19 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 81,
+            "confidence_score": 80,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 99,
-            "headline": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana - Reuters",
+            "freshness_score": 95,
+            "headline": "Dollar holds firm after US strikes on Cuba, yen near 5-month low - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
-            "published_at": "2026-12-29T04:18:52+00:00",
+            "published_at": "2026-12-29T06:31:15+00:00",
             "source": "Reuters"
           },
           {
@@ -7957,11 +7963,11 @@
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
             "freshness_score": 95,
-            "headline": "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups - Reuters",
+            "headline": "Trump faces mounting questions over Cuba strikes as US weighs next steps - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
-            "published_at": "2026-12-29T02:23:45+00:00",
+            "published_at": "2026-12-29T06:21:45+00:00",
             "source": "Reuters"
           },
           {
@@ -7984,11 +7990,38 @@
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
             "freshness_score": 93,
-            "headline": "Oil edges up as Hormuz attacks stoke supply concern - Reuters",
+            "headline": "Oil prices rise as Hormuz tanker attacks revive supply concern - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
-            "published_at": "2026-12-29T01:44:51+00:00",
+            "published_at": "2026-12-29T05:32:16+00:00",
+            "source": "Reuters"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
+            ],
+            "confidence": "high",
+            "confidence_score": 80,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
+            "expected_market_direction": "risk_off",
+            "freshness_score": 93,
+            "headline": "Is the US attack on Cuba legal? - Reuters",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
+            "provider": "finnhub",
+            "published_at": "2026-12-29T05:21:28+00:00",
             "source": "Reuters"
           },
           {
@@ -8011,11 +8044,11 @@
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
             "freshness_score": 91,
-            "headline": "Dollar stands strong as strikes on Cuba lift safe-haven demand, yen lingers - Reuters",
+            "headline": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
-            "published_at": "2026-12-29T01:05:08+00:00",
+            "published_at": "2026-12-29T04:33:43+00:00",
             "source": "Reuters"
           },
           {
@@ -8037,39 +8070,12 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 88,
-            "headline": "US prepared for Cuba retaliation that never came - Reuters",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-28T23:49:25+00:00",
-            "source": "Reuters"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "high",
-            "confidence_score": 79,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 88,
+            "freshness_score": 91,
             "headline": "Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
-            "published_at": "2026-12-28T23:42:23+00:00",
+            "published_at": "2026-12-29T04:28:28+00:00",
             "source": "Reuters"
           }
         ],
@@ -8093,7 +8099,7 @@
               "event_type": "geopolitical_risk_easing",
               "expected_market_direction": "risk_on",
               "headline": "UN chief Guterres condemns US strikes on Cuba, calls for de-escalation - Reuters",
-              "importance_score": 100,
+              "importance_score": 99,
               "published_at": "2026-12-28T15:46:05+00:00",
               "source": "Reuters"
             }
@@ -8113,57 +8119,57 @@
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_market_direction": "risk_off",
+              "headline": "Dollar holds firm after US strikes on Cuba, yen near 5-month low - Reuters",
+              "importance_score": 100,
+              "published_at": "2026-12-29T06:31:15+00:00",
+              "source": "Reuters"
+            },
+            {
+              "confidence": "high",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
+              "headline": "Trump faces mounting questions over Cuba strikes as US weighs next steps - Reuters",
+              "importance_score": 100,
+              "published_at": "2026-12-29T06:21:45+00:00",
+              "source": "Reuters"
+            },
+            {
+              "confidence": "high",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
+              "headline": "Oil prices rise as Hormuz tanker attacks revive supply concern - Reuters",
+              "importance_score": 100,
+              "published_at": "2026-12-29T05:32:16+00:00",
+              "source": "Reuters"
+            },
+            {
+              "confidence": "high",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
+              "headline": "Is the US attack on Cuba legal? - Reuters",
+              "importance_score": 100,
+              "published_at": "2026-12-29T05:21:28+00:00",
+              "source": "Reuters"
+            },
+            {
+              "confidence": "high",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
               "headline": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana - Reuters",
               "importance_score": 100,
-              "published_at": "2026-12-29T04:18:52+00:00",
-              "source": "Reuters"
-            },
-            {
-              "confidence": "high",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups - Reuters",
-              "importance_score": 100,
-              "published_at": "2026-12-29T02:23:45+00:00",
-              "source": "Reuters"
-            },
-            {
-              "confidence": "high",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "Oil edges up as Hormuz attacks stoke supply concern - Reuters",
-              "importance_score": 100,
-              "published_at": "2026-12-29T01:44:51+00:00",
-              "source": "Reuters"
-            },
-            {
-              "confidence": "high",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "Dollar stands strong as strikes on Cuba lift safe-haven demand, yen lingers - Reuters",
-              "importance_score": 100,
-              "published_at": "2026-12-29T01:05:08+00:00",
-              "source": "Reuters"
-            },
-            {
-              "confidence": "high",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "US prepared for Cuba retaliation that never came - Reuters",
-              "importance_score": 100,
-              "published_at": "2026-12-28T23:49:25+00:00",
+              "published_at": "2026-12-29T04:33:43+00:00",
               "source": "Reuters"
             },
             {
@@ -8175,7 +8181,7 @@
               "expected_market_direction": "risk_off",
               "headline": "Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters",
               "importance_score": 100,
-              "published_at": "2026-12-28T23:42:23+00:00",
+              "published_at": "2026-12-29T04:28:28+00:00",
               "source": "Reuters"
             }
           ]
@@ -8220,7 +8226,7 @@
         "price_reaction_confirmation": {
           "asset_reaction_summary": {
             "avg_equity_1d_return": -0.0024,
-            "avg_equity_futures_1d_return": -0.0003,
+            "avg_equity_futures_1d_return": -0.0006,
             "confirmed_checks": [
               "股票ETF或股指期货下跌",
               "VIX 上升",
@@ -8236,7 +8242,7 @@
               "HYG/LQD 走弱"
             ],
             "hyg_lqd_1d_relative_return": 0.0001,
-            "oil_proxy_1d_return": 0.0047,
+            "oil_proxy_1d_return": 0.0023,
             "oil_proxy_symbols_used": [
               "USO",
               "CL=F"
@@ -10761,11 +10767,11 @@
           "news_item_count": 40,
           "news_risk_score": 0.15,
           "top_headlines": [
-            "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana - Reuters",
-            "Ant Group-founded AI firm Robbyant raises $840 million in funding round - Reuters",
+            "Dollar holds firm after US strikes on Cuba, yen near 5-month low - Reuters",
+            "Trump faces mounting questions over Cuba strikes as US weighs next steps - Reuters",
             "US lawmakers, experts question Trump's claim of \"deadly threat\" from Cuba - Reuters",
-            "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups - Reuters",
-            "Oil edges up as Hormuz attacks stoke supply concern - Reuters"
+            "South Korea plans income tax relief to address cost-of-living pressure - Reuters",
+            "Oil prices rise as Hormuz tanker attacks revive supply concern - Reuters"
           ]
         },
         "price": {
@@ -12106,9 +12112,9 @@
           }
         },
         "stress_inputs": {
-          "combined_market_stress": 0.10341261446682072,
+          "combined_market_stress": 0.10341261089054203,
           "credit_deterioration_score": 0.011165347343271848,
-          "liquidity_stress_proxy": 0.10739489819821378,
+          "liquidity_stress_proxy": 0.10739488389309904,
           "oversold_score": 0.0,
           "vix_percentile": 0.1626984126984127
         },
@@ -12163,19 +12169,19 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 81,
+            "confidence_score": 80,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 99,
-            "headline": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana - Reuters",
+            "freshness_score": 95,
+            "headline": "Dollar holds firm after US strikes on Cuba, yen near 5-month low - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
-            "published_at": "2026-12-29T04:18:52+00:00",
+            "published_at": "2026-12-29T06:31:15+00:00",
             "source": "Reuters"
           },
           {
@@ -12198,11 +12204,11 @@
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
             "freshness_score": 95,
-            "headline": "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups - Reuters",
+            "headline": "Trump faces mounting questions over Cuba strikes as US weighs next steps - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
-            "published_at": "2026-12-29T02:23:45+00:00",
+            "published_at": "2026-12-29T06:21:45+00:00",
             "source": "Reuters"
           },
           {
@@ -12225,11 +12231,38 @@
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
             "freshness_score": 93,
-            "headline": "Oil edges up as Hormuz attacks stoke supply concern - Reuters",
+            "headline": "Oil prices rise as Hormuz tanker attacks revive supply concern - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
-            "published_at": "2026-12-29T01:44:51+00:00",
+            "published_at": "2026-12-29T05:32:16+00:00",
+            "source": "Reuters"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
+            ],
+            "confidence": "high",
+            "confidence_score": 80,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
+            "expected_market_direction": "risk_off",
+            "freshness_score": 93,
+            "headline": "Is the US attack on Cuba legal? - Reuters",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
+            "provider": "finnhub",
+            "published_at": "2026-12-29T05:21:28+00:00",
             "source": "Reuters"
           },
           {
@@ -12252,11 +12285,11 @@
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
             "freshness_score": 91,
-            "headline": "Dollar stands strong as strikes on Cuba lift safe-haven demand, yen lingers - Reuters",
+            "headline": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
-            "published_at": "2026-12-29T01:05:08+00:00",
+            "published_at": "2026-12-29T04:33:43+00:00",
             "source": "Reuters"
           },
           {
@@ -12278,39 +12311,12 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 88,
-            "headline": "US prepared for Cuba retaliation that never came - Reuters",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-28T23:49:25+00:00",
-            "source": "Reuters"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "high",
-            "confidence_score": 79,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 88,
+            "freshness_score": 91,
             "headline": "Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
-            "published_at": "2026-12-28T23:42:23+00:00",
+            "published_at": "2026-12-29T04:28:28+00:00",
             "source": "Reuters"
           }
         ],
@@ -12334,7 +12340,7 @@
               "event_type": "geopolitical_risk_easing",
               "expected_market_direction": "risk_on",
               "headline": "UN chief Guterres condemns US strikes on Cuba, calls for de-escalation - Reuters",
-              "importance_score": 100,
+              "importance_score": 99,
               "published_at": "2026-12-28T15:46:05+00:00",
               "source": "Reuters"
             }
@@ -12354,57 +12360,57 @@
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_market_direction": "risk_off",
+              "headline": "Dollar holds firm after US strikes on Cuba, yen near 5-month low - Reuters",
+              "importance_score": 100,
+              "published_at": "2026-12-29T06:31:15+00:00",
+              "source": "Reuters"
+            },
+            {
+              "confidence": "high",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
+              "headline": "Trump faces mounting questions over Cuba strikes as US weighs next steps - Reuters",
+              "importance_score": 100,
+              "published_at": "2026-12-29T06:21:45+00:00",
+              "source": "Reuters"
+            },
+            {
+              "confidence": "high",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
+              "headline": "Oil prices rise as Hormuz tanker attacks revive supply concern - Reuters",
+              "importance_score": 100,
+              "published_at": "2026-12-29T05:32:16+00:00",
+              "source": "Reuters"
+            },
+            {
+              "confidence": "high",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
+              "headline": "Is the US attack on Cuba legal? - Reuters",
+              "importance_score": 100,
+              "published_at": "2026-12-29T05:21:28+00:00",
+              "source": "Reuters"
+            },
+            {
+              "confidence": "high",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
               "headline": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana - Reuters",
               "importance_score": 100,
-              "published_at": "2026-12-29T04:18:52+00:00",
-              "source": "Reuters"
-            },
-            {
-              "confidence": "high",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups - Reuters",
-              "importance_score": 100,
-              "published_at": "2026-12-29T02:23:45+00:00",
-              "source": "Reuters"
-            },
-            {
-              "confidence": "high",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "Oil edges up as Hormuz attacks stoke supply concern - Reuters",
-              "importance_score": 100,
-              "published_at": "2026-12-29T01:44:51+00:00",
-              "source": "Reuters"
-            },
-            {
-              "confidence": "high",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "Dollar stands strong as strikes on Cuba lift safe-haven demand, yen lingers - Reuters",
-              "importance_score": 100,
-              "published_at": "2026-12-29T01:05:08+00:00",
-              "source": "Reuters"
-            },
-            {
-              "confidence": "high",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "US prepared for Cuba retaliation that never came - Reuters",
-              "importance_score": 100,
-              "published_at": "2026-12-28T23:49:25+00:00",
+              "published_at": "2026-12-29T04:33:43+00:00",
               "source": "Reuters"
             },
             {
@@ -12416,7 +12422,7 @@
               "expected_market_direction": "risk_off",
               "headline": "Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters",
               "importance_score": 100,
-              "published_at": "2026-12-28T23:42:23+00:00",
+              "published_at": "2026-12-29T04:28:28+00:00",
               "source": "Reuters"
             }
           ]
@@ -12461,7 +12467,7 @@
         "price_reaction_confirmation": {
           "asset_reaction_summary": {
             "avg_equity_1d_return": -0.0024,
-            "avg_equity_futures_1d_return": -0.0003,
+            "avg_equity_futures_1d_return": -0.0006,
             "confirmed_checks": [
               "股票ETF或股指期货下跌",
               "VIX 上升",
@@ -12477,7 +12483,7 @@
               "HYG/LQD 走弱"
             ],
             "hyg_lqd_1d_relative_return": 0.0001,
-            "oil_proxy_1d_return": 0.0047,
+            "oil_proxy_1d_return": 0.0023,
             "oil_proxy_symbols_used": [
               "USO",
               "CL=F"
@@ -15000,11 +15006,11 @@
           "news_item_count": 40,
           "news_risk_score": 0.15,
           "top_headlines": [
-            "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana - Reuters",
-            "Ant Group-founded AI firm Robbyant raises $840 million in funding round - Reuters",
+            "Dollar holds firm after US strikes on Cuba, yen near 5-month low - Reuters",
+            "Trump faces mounting questions over Cuba strikes as US weighs next steps - Reuters",
             "US lawmakers, experts question Trump's claim of \"deadly threat\" from Cuba - Reuters",
-            "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups - Reuters",
-            "Oil edges up as Hormuz attacks stoke supply concern - Reuters"
+            "South Korea plans income tax relief to address cost-of-living pressure - Reuters",
+            "Oil prices rise as Hormuz tanker attacks revive supply concern - Reuters"
           ]
         },
         "price": {
@@ -16362,9 +16368,9 @@
           }
         },
         "stress_inputs": {
-          "combined_market_stress": 0.10341261446682072,
+          "combined_market_stress": 0.10341261089054203,
           "credit_deterioration_score": 0.011165347343271848,
-          "liquidity_stress_proxy": 0.10739489819821378,
+          "liquidity_stress_proxy": 0.10739488389309904,
           "oversold_score": 0.0,
           "vix_percentile": 0.1626984126984127
         },
@@ -16417,19 +16423,19 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 81,
+            "confidence_score": 80,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 99,
-            "headline": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana - Reuters",
+            "freshness_score": 95,
+            "headline": "Dollar holds firm after US strikes on Cuba, yen near 5-month low - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
-            "published_at": "2026-12-29T04:18:52+00:00",
+            "published_at": "2026-12-29T06:31:15+00:00",
             "source": "Reuters"
           },
           {
@@ -16452,11 +16458,11 @@
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
             "freshness_score": 95,
-            "headline": "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups - Reuters",
+            "headline": "Trump faces mounting questions over Cuba strikes as US weighs next steps - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
-            "published_at": "2026-12-29T02:23:45+00:00",
+            "published_at": "2026-12-29T06:21:45+00:00",
             "source": "Reuters"
           },
           {
@@ -16479,11 +16485,38 @@
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
             "freshness_score": 93,
-            "headline": "Oil edges up as Hormuz attacks stoke supply concern - Reuters",
+            "headline": "Oil prices rise as Hormuz tanker attacks revive supply concern - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
-            "published_at": "2026-12-29T01:44:51+00:00",
+            "published_at": "2026-12-29T05:32:16+00:00",
+            "source": "Reuters"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
+            ],
+            "confidence": "high",
+            "confidence_score": 80,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
+            "expected_market_direction": "risk_off",
+            "freshness_score": 93,
+            "headline": "Is the US attack on Cuba legal? - Reuters",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
+            "provider": "finnhub",
+            "published_at": "2026-12-29T05:21:28+00:00",
             "source": "Reuters"
           },
           {
@@ -16506,11 +16539,11 @@
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
             "freshness_score": 91,
-            "headline": "Dollar stands strong as strikes on Cuba lift safe-haven demand, yen lingers - Reuters",
+            "headline": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
-            "published_at": "2026-12-29T01:05:08+00:00",
+            "published_at": "2026-12-29T04:33:43+00:00",
             "source": "Reuters"
           },
           {
@@ -16532,39 +16565,12 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 88,
-            "headline": "US prepared for Cuba retaliation that never came - Reuters",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-28T23:49:25+00:00",
-            "source": "Reuters"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "high",
-            "confidence_score": 79,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 88,
+            "freshness_score": 91,
             "headline": "Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
-            "published_at": "2026-12-28T23:42:23+00:00",
+            "published_at": "2026-12-29T04:28:28+00:00",
             "source": "Reuters"
           }
         ],
@@ -16588,7 +16594,7 @@
               "event_type": "geopolitical_risk_easing",
               "expected_market_direction": "risk_on",
               "headline": "UN chief Guterres condemns US strikes on Cuba, calls for de-escalation - Reuters",
-              "importance_score": 100,
+              "importance_score": 99,
               "published_at": "2026-12-28T15:46:05+00:00",
               "source": "Reuters"
             }
@@ -16608,57 +16614,57 @@
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_market_direction": "risk_off",
+              "headline": "Dollar holds firm after US strikes on Cuba, yen near 5-month low - Reuters",
+              "importance_score": 100,
+              "published_at": "2026-12-29T06:31:15+00:00",
+              "source": "Reuters"
+            },
+            {
+              "confidence": "high",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
+              "headline": "Trump faces mounting questions over Cuba strikes as US weighs next steps - Reuters",
+              "importance_score": 100,
+              "published_at": "2026-12-29T06:21:45+00:00",
+              "source": "Reuters"
+            },
+            {
+              "confidence": "high",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
+              "headline": "Oil prices rise as Hormuz tanker attacks revive supply concern - Reuters",
+              "importance_score": 100,
+              "published_at": "2026-12-29T05:32:16+00:00",
+              "source": "Reuters"
+            },
+            {
+              "confidence": "high",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
+              "headline": "Is the US attack on Cuba legal? - Reuters",
+              "importance_score": 100,
+              "published_at": "2026-12-29T05:21:28+00:00",
+              "source": "Reuters"
+            },
+            {
+              "confidence": "high",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
               "headline": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana - Reuters",
               "importance_score": 100,
-              "published_at": "2026-12-29T04:18:52+00:00",
-              "source": "Reuters"
-            },
-            {
-              "confidence": "high",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups - Reuters",
-              "importance_score": 100,
-              "published_at": "2026-12-29T02:23:45+00:00",
-              "source": "Reuters"
-            },
-            {
-              "confidence": "high",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "Oil edges up as Hormuz attacks stoke supply concern - Reuters",
-              "importance_score": 100,
-              "published_at": "2026-12-29T01:44:51+00:00",
-              "source": "Reuters"
-            },
-            {
-              "confidence": "high",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "Dollar stands strong as strikes on Cuba lift safe-haven demand, yen lingers - Reuters",
-              "importance_score": 100,
-              "published_at": "2026-12-29T01:05:08+00:00",
-              "source": "Reuters"
-            },
-            {
-              "confidence": "high",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "US prepared for Cuba retaliation that never came - Reuters",
-              "importance_score": 100,
-              "published_at": "2026-12-28T23:49:25+00:00",
+              "published_at": "2026-12-29T04:33:43+00:00",
               "source": "Reuters"
             },
             {
@@ -16670,7 +16676,7 @@
               "expected_market_direction": "risk_off",
               "headline": "Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters",
               "importance_score": 100,
-              "published_at": "2026-12-28T23:42:23+00:00",
+              "published_at": "2026-12-29T04:28:28+00:00",
               "source": "Reuters"
             }
           ]
@@ -16715,7 +16721,7 @@
         "price_reaction_confirmation": {
           "asset_reaction_summary": {
             "avg_equity_1d_return": -0.0024,
-            "avg_equity_futures_1d_return": -0.0003,
+            "avg_equity_futures_1d_return": -0.0006,
             "confirmed_checks": [
               "股票ETF或股指期货下跌",
               "VIX 上升",
@@ -16731,7 +16737,7 @@
               "HYG/LQD 走弱"
             ],
             "hyg_lqd_1d_relative_return": 0.0001,
-            "oil_proxy_1d_return": 0.0047,
+            "oil_proxy_1d_return": 0.0023,
             "oil_proxy_symbols_used": [
               "USO",
               "CL=F"
