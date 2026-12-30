@@ -1,10 +1,10 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-30T03:28:54.706917+00:00`
+- generated_at: `2026-12-30T07:59:38.294860+00:00`
 - status: `available`
 - validation_type: `daily`
 - major_event_count: `15`
-- event_detection_confidence: `77`
+- event_detection_confidence: `75`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
 - narrative_direction: `supports_risk_expansion`
@@ -24,6 +24,22 @@
 - high_importance_event_count: `0`
 
 ## Major Events
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Over 100 international law experts say US attack on Cuba was 'manifestly unlawful' - Reuters
+- source: Reuters
+- published_at: `2026-12-30T03:17:39+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Trump pressured to justify Cuba attack as US vows to drive out communism - Reuters
+- source: Reuters
+- published_at: `2026-12-30T03:16:13+00:00`
+- importance_score: `100`
+- confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
 
@@ -51,17 +67,9 @@
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Trump faces mounting questions over Cuba strikes as US considers next moves - Reuters
+- headline: Green hailed as Warriors legend after reported blockbuster Davis trade - Reuters
 - source: Reuters
-- published_at: `2026-12-29T22:26:15+00:00`
-- importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: More than 100 law experts say in letter US attack on Cuba was 'manifestly unlawful' - Reuters
-- source: Reuters
-- published_at: `2026-12-29T22:21:58+00:00`
+- published_at: `2026-12-29T21:42:07+00:00`
 - importance_score: `100`
 - confidence: `high`
 
@@ -75,11 +83,11 @@
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Yemen's Houthis say Saudi airstrike kills 37 in Mocha - Reuters
+- headline: Slovak government office hit by cyberattack, basic services unaffected - Reuters
 - source: Reuters
-- published_at: `2026-12-29T19:10:08+00:00`
+- published_at: `2026-12-29T19:45:43+00:00`
 - importance_score: `100`
-- confidence: `high`
+- confidence: `medium`
 
 ### geopolitical_risk_escalation / risk_off
 
@@ -87,7 +95,7 @@
 - source: Reuters
 - published_at: `2026-12-29T18:59:06+00:00`
 - importance_score: `100`
-- confidence: `high`
+- confidence: `medium`
 
 ### geopolitical_risk_escalation / risk_off
 
@@ -95,12 +103,4 @@
 - source: Reuters
 - published_at: `2026-12-29T18:57:46+00:00`
 - importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups - Reuters
-- source: Reuters
-- published_at: `2026-12-29T16:33:22+00:00`
-- importance_score: `100`
-- confidence: `high`
+- confidence: `medium`

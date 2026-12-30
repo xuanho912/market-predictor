@@ -1,14 +1,19 @@
 {
   "as_of": "2026-12-29",
   "data_freshness_status": {
-    "affected_symbols": [],
-    "can_append_forecast_record": true,
+    "affected_symbols": [
+      "SPY",
+      "QQQ",
+      "IWM",
+      "DIA"
+    ],
+    "can_append_forecast_record": false,
     "can_backfill_completed_outcomes": true,
-    "current_date": "2026-12-29",
-    "current_time_us_eastern": "2026-12-29T22:29:04.827974-05:00",
-    "data_freshness_status": "fresh",
+    "current_date": "2026-12-30",
+    "current_time_us_eastern": "2026-12-30T02:59:47.566753-05:00",
+    "data_freshness_status": "market_open_unconfirmed",
     "expected_latest_trading_date": "2026-12-29",
-    "generated_at": "2026-12-30T03:29:04.827974+00:00",
+    "generated_at": "2026-12-30T07:59:47.566753+00:00",
     "guardrails": [
       "If status is stale or provider_failed, the dashboard must not present the snapshot as a current-day forecast.",
       "If status is market_open_unconfirmed, the snapshot is intraday only and must not append a baseline forecast record.",
@@ -22,7 +27,7 @@
     "last_successful_update": "2026-12-29",
     "latest_confirmed_market_date": "2026-12-29",
     "latest_market_date": "2026-12-29",
-    "latest_market_session_status": "completed_or_prior_session",
+    "latest_market_session_status": "intraday_unconfirmed",
     "provider_status": {
       "BAA_SPREAD": {
         "fallback_used": false,
@@ -939,7 +944,7 @@
     },
     "stale_days": 0,
     "version": "data_freshness_gate_v3",
-    "warning_message": "核心行情已更新至最新应有交易日 2026-12-29。 部分辅助数据源使用缓存或存在 stale 标记，但核心 SPY/QQQ/IWM/DIA 行情已到最新应有交易日。"
+    "warning_message": "当前仍处于美股盘中或收盘确认前，尚未形成完整收盘数据。 当前盘中快照日期为 2026-12-29，最近完整收盘交易日为 2026-12-29；正式 baseline_v1 预测记录应等美东 16:30 后重新生成。"
   },
   "data_quality_summary": {
     "average_breadth_quality_score": 67.0,
@@ -960,10 +965,10 @@
       "IWM"
     ],
     "breadth_required": true,
-    "can_append_forecast_record": true,
+    "can_append_forecast_record": false,
     "data_completeness_score": 87.0,
     "data_completeness_score_before_news_event": 85.0,
-    "data_freshness_status": "fresh",
+    "data_freshness_status": "market_open_unconfirmed",
     "data_source_status": "real_core_with_proxies",
     "expected_latest_trading_date": "2026-12-29",
     "fallback_used": true,
@@ -1047,17 +1052,17 @@
     "fred_rate_limited": false,
     "fred_required": true,
     "fred_successful_series": [
-      "HY_OAS",
-      "IG_OAS",
-      "DGS10",
       "BAA_SPREAD",
+      "IG_OAS",
       "DGS3MO",
+      "HY_OAS",
       "DGS2",
-      "RECESSION",
+      "DGS10",
+      "DFII10",
       "FINANCIAL_STRESS",
-      "DFII10"
+      "RECESSION"
     ],
-    "freshness_warning_message": "核心行情已更新至最新应有交易日 2026-12-29。 部分辅助数据源使用缓存或存在 stale 标记，但核心 SPY/QQQ/IWM/DIA 行情已到最新应有交易日。",
+    "freshness_warning_message": "当前仍处于美股盘中或收盘确认前，尚未形成完整收盘数据。 当前盘中快照日期为 2026-12-29，最近完整收盘交易日为 2026-12-29；正式 baseline_v1 预测记录应等美东 16:30 后重新生成。",
     "gamma_available": false,
     "gamma_exposure_available": false,
     "latest_confirmed_market_date": "2026-12-29",
@@ -1086,10 +1091,10 @@
     ],
     "news_event": {
       "available": true,
-      "event_detection_confidence": 77,
+      "event_detection_confidence": 75,
       "event_risk_level": "high",
       "headline_count": 39,
-      "last_update": "2026-12-30T03:28:54.706917+00:00",
+      "last_update": "2026-12-30T07:59:38.294860+00:00",
       "major_event_count": 15,
       "missing_reason": null,
       "news_direction": "risk_off",
@@ -1162,7 +1167,28 @@
         "QQQ",
         "SPY"
       ],
-      "conflicting_headlines": [],
+      "conflicting_headlines": [
+        {
+          "confidence": "high",
+          "detected_event_conditions": [],
+          "event_type": "fed_dovish",
+          "expected_market_direction": "risk_on",
+          "headline": "Iran-backed Kataib Hezbollah reaffirms Iraq arms pact in sign of easing tensions - Reuters",
+          "importance_score": 87,
+          "published_at": "2026-12-30T07:02:14+00:00",
+          "source": "Reuters"
+        },
+        {
+          "confidence": "high",
+          "detected_event_conditions": [],
+          "event_type": "inflation_cooling",
+          "expected_market_direction": "risk_on",
+          "headline": "Indian shares gain as oil prices ease - Reuters",
+          "importance_score": 82,
+          "published_at": "2026-12-30T04:23:18+00:00",
+          "source": "Reuters"
+        }
+      ],
       "detected_event_conditions": [
         "geopolitical_risk_escalation"
       ],
@@ -1171,6 +1197,30 @@
       "narrative_strength": 100,
       "summary": "地缘风险升级会提高尾部风险和风险扩散概率，尤其需要观察油价、VIX、美元和信用代理。",
       "supporting_headlines": [
+        {
+          "confidence": "high",
+          "detected_event_conditions": [
+            "geopolitical_risk_escalation"
+          ],
+          "event_type": "geopolitical_risk_escalation",
+          "expected_market_direction": "risk_off",
+          "headline": "Over 100 international law experts say US attack on Cuba was 'manifestly unlawful' - Reuters",
+          "importance_score": 100,
+          "published_at": "2026-12-30T03:17:39+00:00",
+          "source": "Reuters"
+        },
+        {
+          "confidence": "high",
+          "detected_event_conditions": [
+            "geopolitical_risk_escalation"
+          ],
+          "event_type": "geopolitical_risk_escalation",
+          "expected_market_direction": "risk_off",
+          "headline": "Trump pressured to justify Cuba attack as US vows to drive out communism - Reuters",
+          "importance_score": 100,
+          "published_at": "2026-12-30T03:16:13+00:00",
+          "source": "Reuters"
+        },
         {
           "confidence": "high",
           "detected_event_conditions": [
@@ -1214,33 +1264,9 @@
           ],
           "event_type": "geopolitical_risk_escalation",
           "expected_market_direction": "risk_off",
-          "headline": "Trump faces mounting questions over Cuba strikes as US considers next moves - Reuters",
+          "headline": "Green hailed as Warriors legend after reported blockbuster Davis trade - Reuters",
           "importance_score": 100,
-          "published_at": "2026-12-29T22:26:15+00:00",
-          "source": "Reuters"
-        },
-        {
-          "confidence": "high",
-          "detected_event_conditions": [
-            "geopolitical_risk_escalation"
-          ],
-          "event_type": "geopolitical_risk_escalation",
-          "expected_market_direction": "risk_off",
-          "headline": "More than 100 law experts say in letter US attack on Cuba was 'manifestly unlawful' - Reuters",
-          "importance_score": 100,
-          "published_at": "2026-12-29T22:21:58+00:00",
-          "source": "Reuters"
-        },
-        {
-          "confidence": "high",
-          "detected_event_conditions": [
-            "geopolitical_risk_escalation"
-          ],
-          "event_type": "geopolitical_risk_escalation",
-          "expected_market_direction": "risk_off",
-          "headline": "At least five people killed in Russian strikes on Ukraine's Zaporizhzhia, governor says - Reuters",
-          "importance_score": 100,
-          "published_at": "2026-12-29T21:34:10+00:00",
+          "published_at": "2026-12-29T21:42:07+00:00",
           "source": "Reuters"
         }
       ]
@@ -1406,7 +1432,7 @@
     "price_reaction_confirmation": {
       "asset_reaction_summary": {
         "avg_equity_1d_return": -0.003,
-        "avg_equity_futures_1d_return": 0.001,
+        "avg_equity_futures_1d_return": 0.0009,
         "confirmed_checks": [
           "股票ETF或股指期货下跌",
           "VIX 上升",
@@ -1422,7 +1448,7 @@
           "HYG/LQD 走弱"
         ],
         "hyg_lqd_1d_relative_return": 0.0012,
-        "oil_proxy_1d_return": -0.0122,
+        "oil_proxy_1d_return": -0.014,
         "oil_proxy_symbols_used": [
           "USO",
           "CL=F"
@@ -1948,6 +1974,7 @@
     },
     "version": "shadow_evidence_v1"
   },
+  "status_note": "当前仍处于美股盘中或收盘确认前，尚未形成完整收盘数据。 当前盘中快照日期为 2026-12-29，最近完整收盘交易日为 2026-12-29；正式 baseline_v1 预测记录应等美东 16:30 后重新生成。",
   "symbols": {
     "DIA": {
       "analog_path_weight": 0.2019,
@@ -2308,11 +2335,11 @@
           "news_item_count": 40,
           "news_risk_score": 0.05,
           "top_headlines": [
-            "FAA eases Cuba airspace restrictions for US airlines after military strikes - Reuters",
-            "Red Cross delivers medical supplies to Yemen's besieged Taiz - Reuters",
-            "Yemen's Houthis say they attacked energy facilities across Saudi Arabia - Reuters",
-            "Bomb threat prompts evacuation of Frontier Airlines plane at New York airport - Reuters",
-            "Musk, Altman among AI bosses to face US Congress as Democrats seek regulation - Reuters"
+            "Iran-backed Kataib Hezbollah reaffirms Iraq arms pact in sign of easing tensions - Reuters",
+            "Saudi Arabia lifts Jazan alert; UKMTO says tanker hit at refinery - Reuters",
+            "Indian shares gain as oil prices ease - Reuters",
+            "EXCLUSIVE: Trump was briefed on Israeli intelligence asserting a Cuba drone threat, sources say - Reuters",
+            "Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips, the Information reports - Reuters"
           ]
         },
         "price": {
@@ -3701,14 +3728,68 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 80,
+            "confidence_score": 79,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 93,
+            "freshness_score": 89,
+            "headline": "Over 100 international law experts say US attack on Cuba was 'manifestly unlawful' - Reuters",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
+            "provider": "finnhub",
+            "published_at": "2026-12-30T03:17:39+00:00",
+            "source": "Reuters"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
+            ],
+            "confidence": "high",
+            "confidence_score": 79,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
+            "expected_market_direction": "risk_off",
+            "freshness_score": 89,
+            "headline": "Trump pressured to justify Cuba attack as US vows to drive out communism - Reuters",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
+            "provider": "finnhub",
+            "published_at": "2026-12-30T03:16:13+00:00",
+            "source": "Reuters"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
+            ],
+            "confidence": "high",
+            "confidence_score": 77,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
+            "expected_market_direction": "risk_off",
+            "freshness_score": 82,
             "headline": "FAA eases Cuba airspace restrictions for US airlines after military strikes - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -3728,14 +3809,14 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 79,
+            "confidence_score": 77,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 91,
+            "freshness_score": 80,
             "headline": "Yemen's Houthis say they attacked energy facilities across Saudi Arabia - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -3755,14 +3836,14 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 79,
+            "confidence_score": 76,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 88,
+            "freshness_score": 78,
             "headline": "Cuba arrests dissident hours after US attack, activist group says - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -3782,73 +3863,19 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 79,
+            "confidence_score": 75,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 88,
-            "headline": "Trump faces mounting questions over Cuba strikes as US considers next moves - Reuters",
+            "freshness_score": 75,
+            "headline": "Green hailed as Warriors legend after reported blockbuster Davis trade - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
-            "published_at": "2026-12-29T22:26:15+00:00",
-            "source": "Reuters"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "high",
-            "confidence_score": 79,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 88,
-            "headline": "More than 100 law experts say in letter US attack on Cuba was 'manifestly unlawful' - Reuters",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-29T22:21:58+00:00",
-            "source": "Reuters"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "high",
-            "confidence_score": 78,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 86,
-            "headline": "At least five people killed in Russian strikes on Ukraine's Zaporizhzhia, governor says - Reuters",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-29T21:34:10+00:00",
+            "published_at": "2026-12-29T21:42:07+00:00",
             "source": "Reuters"
           }
         ],
@@ -3862,7 +3889,28 @@
             "QQQ",
             "SPY"
           ],
-          "conflicting_headlines": [],
+          "conflicting_headlines": [
+            {
+              "confidence": "high",
+              "detected_event_conditions": [],
+              "event_type": "fed_dovish",
+              "expected_market_direction": "risk_on",
+              "headline": "Iran-backed Kataib Hezbollah reaffirms Iraq arms pact in sign of easing tensions - Reuters",
+              "importance_score": 87,
+              "published_at": "2026-12-30T07:02:14+00:00",
+              "source": "Reuters"
+            },
+            {
+              "confidence": "high",
+              "detected_event_conditions": [],
+              "event_type": "inflation_cooling",
+              "expected_market_direction": "risk_on",
+              "headline": "Indian shares gain as oil prices ease - Reuters",
+              "importance_score": 82,
+              "published_at": "2026-12-30T04:23:18+00:00",
+              "source": "Reuters"
+            }
+          ],
           "detected_event_conditions": [
             "geopolitical_risk_escalation"
           ],
@@ -3871,6 +3919,30 @@
           "narrative_strength": 100,
           "summary": "地缘风险升级会提高尾部风险和风险扩散概率，尤其需要观察油价、VIX、美元和信用代理。",
           "supporting_headlines": [
+            {
+              "confidence": "high",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
+              "headline": "Over 100 international law experts say US attack on Cuba was 'manifestly unlawful' - Reuters",
+              "importance_score": 100,
+              "published_at": "2026-12-30T03:17:39+00:00",
+              "source": "Reuters"
+            },
+            {
+              "confidence": "high",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
+              "headline": "Trump pressured to justify Cuba attack as US vows to drive out communism - Reuters",
+              "importance_score": 100,
+              "published_at": "2026-12-30T03:16:13+00:00",
+              "source": "Reuters"
+            },
             {
               "confidence": "high",
               "detected_event_conditions": [
@@ -3914,33 +3986,9 @@
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_market_direction": "risk_off",
-              "headline": "Trump faces mounting questions over Cuba strikes as US considers next moves - Reuters",
+              "headline": "Green hailed as Warriors legend after reported blockbuster Davis trade - Reuters",
               "importance_score": 100,
-              "published_at": "2026-12-29T22:26:15+00:00",
-              "source": "Reuters"
-            },
-            {
-              "confidence": "high",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "More than 100 law experts say in letter US attack on Cuba was 'manifestly unlawful' - Reuters",
-              "importance_score": 100,
-              "published_at": "2026-12-29T22:21:58+00:00",
-              "source": "Reuters"
-            },
-            {
-              "confidence": "high",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "At least five people killed in Russian strikes on Ukraine's Zaporizhzhia, governor says - Reuters",
-              "importance_score": 100,
-              "published_at": "2026-12-29T21:34:10+00:00",
+              "published_at": "2026-12-29T21:42:07+00:00",
               "source": "Reuters"
             }
           ]
@@ -3985,7 +4033,7 @@
         "price_reaction_confirmation": {
           "asset_reaction_summary": {
             "avg_equity_1d_return": -0.003,
-            "avg_equity_futures_1d_return": 0.001,
+            "avg_equity_futures_1d_return": 0.0009,
             "confirmed_checks": [
               "股票ETF或股指期货下跌",
               "VIX 上升",
@@ -4001,7 +4049,7 @@
               "HYG/LQD 走弱"
             ],
             "hyg_lqd_1d_relative_return": 0.0012,
-            "oil_proxy_1d_return": -0.0122,
+            "oil_proxy_1d_return": -0.014,
             "oil_proxy_symbols_used": [
               "USO",
               "CL=F"
@@ -6485,11 +6533,11 @@
           "news_item_count": 40,
           "news_risk_score": 0.05,
           "top_headlines": [
-            "FAA eases Cuba airspace restrictions for US airlines after military strikes - Reuters",
-            "Red Cross delivers medical supplies to Yemen's besieged Taiz - Reuters",
-            "Yemen's Houthis say they attacked energy facilities across Saudi Arabia - Reuters",
-            "Bomb threat prompts evacuation of Frontier Airlines plane at New York airport - Reuters",
-            "Musk, Altman among AI bosses to face US Congress as Democrats seek regulation - Reuters"
+            "Iran-backed Kataib Hezbollah reaffirms Iraq arms pact in sign of easing tensions - Reuters",
+            "Saudi Arabia lifts Jazan alert; UKMTO says tanker hit at refinery - Reuters",
+            "Indian shares gain as oil prices ease - Reuters",
+            "EXCLUSIVE: Trump was briefed on Israeli intelligence asserting a Cuba drone threat, sources say - Reuters",
+            "Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips, the Information reports - Reuters"
           ]
         },
         "price": {
@@ -7869,14 +7917,68 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 80,
+            "confidence_score": 79,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 93,
+            "freshness_score": 89,
+            "headline": "Over 100 international law experts say US attack on Cuba was 'manifestly unlawful' - Reuters",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
+            "provider": "finnhub",
+            "published_at": "2026-12-30T03:17:39+00:00",
+            "source": "Reuters"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
+            ],
+            "confidence": "high",
+            "confidence_score": 79,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
+            "expected_market_direction": "risk_off",
+            "freshness_score": 89,
+            "headline": "Trump pressured to justify Cuba attack as US vows to drive out communism - Reuters",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
+            "provider": "finnhub",
+            "published_at": "2026-12-30T03:16:13+00:00",
+            "source": "Reuters"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
+            ],
+            "confidence": "high",
+            "confidence_score": 77,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
+            "expected_market_direction": "risk_off",
+            "freshness_score": 82,
             "headline": "FAA eases Cuba airspace restrictions for US airlines after military strikes - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -7896,14 +7998,14 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 79,
+            "confidence_score": 77,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 91,
+            "freshness_score": 80,
             "headline": "Yemen's Houthis say they attacked energy facilities across Saudi Arabia - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -7923,14 +8025,14 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 79,
+            "confidence_score": 76,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 88,
+            "freshness_score": 78,
             "headline": "Cuba arrests dissident hours after US attack, activist group says - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -7950,73 +8052,19 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 79,
+            "confidence_score": 75,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 88,
-            "headline": "Trump faces mounting questions over Cuba strikes as US considers next moves - Reuters",
+            "freshness_score": 75,
+            "headline": "Green hailed as Warriors legend after reported blockbuster Davis trade - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
-            "published_at": "2026-12-29T22:26:15+00:00",
-            "source": "Reuters"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "high",
-            "confidence_score": 79,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 88,
-            "headline": "More than 100 law experts say in letter US attack on Cuba was 'manifestly unlawful' - Reuters",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-29T22:21:58+00:00",
-            "source": "Reuters"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "high",
-            "confidence_score": 78,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 86,
-            "headline": "At least five people killed in Russian strikes on Ukraine's Zaporizhzhia, governor says - Reuters",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-29T21:34:10+00:00",
+            "published_at": "2026-12-29T21:42:07+00:00",
             "source": "Reuters"
           }
         ],
@@ -8030,7 +8078,28 @@
             "QQQ",
             "SPY"
           ],
-          "conflicting_headlines": [],
+          "conflicting_headlines": [
+            {
+              "confidence": "high",
+              "detected_event_conditions": [],
+              "event_type": "fed_dovish",
+              "expected_market_direction": "risk_on",
+              "headline": "Iran-backed Kataib Hezbollah reaffirms Iraq arms pact in sign of easing tensions - Reuters",
+              "importance_score": 87,
+              "published_at": "2026-12-30T07:02:14+00:00",
+              "source": "Reuters"
+            },
+            {
+              "confidence": "high",
+              "detected_event_conditions": [],
+              "event_type": "inflation_cooling",
+              "expected_market_direction": "risk_on",
+              "headline": "Indian shares gain as oil prices ease - Reuters",
+              "importance_score": 82,
+              "published_at": "2026-12-30T04:23:18+00:00",
+              "source": "Reuters"
+            }
+          ],
           "detected_event_conditions": [
             "geopolitical_risk_escalation"
           ],
@@ -8039,6 +8108,30 @@
           "narrative_strength": 100,
           "summary": "地缘风险升级会提高尾部风险和风险扩散概率，尤其需要观察油价、VIX、美元和信用代理。",
           "supporting_headlines": [
+            {
+              "confidence": "high",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
+              "headline": "Over 100 international law experts say US attack on Cuba was 'manifestly unlawful' - Reuters",
+              "importance_score": 100,
+              "published_at": "2026-12-30T03:17:39+00:00",
+              "source": "Reuters"
+            },
+            {
+              "confidence": "high",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
+              "headline": "Trump pressured to justify Cuba attack as US vows to drive out communism - Reuters",
+              "importance_score": 100,
+              "published_at": "2026-12-30T03:16:13+00:00",
+              "source": "Reuters"
+            },
             {
               "confidence": "high",
               "detected_event_conditions": [
@@ -8082,33 +8175,9 @@
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_market_direction": "risk_off",
-              "headline": "Trump faces mounting questions over Cuba strikes as US considers next moves - Reuters",
+              "headline": "Green hailed as Warriors legend after reported blockbuster Davis trade - Reuters",
               "importance_score": 100,
-              "published_at": "2026-12-29T22:26:15+00:00",
-              "source": "Reuters"
-            },
-            {
-              "confidence": "high",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "More than 100 law experts say in letter US attack on Cuba was 'manifestly unlawful' - Reuters",
-              "importance_score": 100,
-              "published_at": "2026-12-29T22:21:58+00:00",
-              "source": "Reuters"
-            },
-            {
-              "confidence": "high",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "At least five people killed in Russian strikes on Ukraine's Zaporizhzhia, governor says - Reuters",
-              "importance_score": 100,
-              "published_at": "2026-12-29T21:34:10+00:00",
+              "published_at": "2026-12-29T21:42:07+00:00",
               "source": "Reuters"
             }
           ]
@@ -8153,7 +8222,7 @@
         "price_reaction_confirmation": {
           "asset_reaction_summary": {
             "avg_equity_1d_return": -0.003,
-            "avg_equity_futures_1d_return": 0.001,
+            "avg_equity_futures_1d_return": 0.0009,
             "confirmed_checks": [
               "股票ETF或股指期货下跌",
               "VIX 上升",
@@ -8169,7 +8238,7 @@
               "HYG/LQD 走弱"
             ],
             "hyg_lqd_1d_relative_return": 0.0012,
-            "oil_proxy_1d_return": -0.0122,
+            "oil_proxy_1d_return": -0.014,
             "oil_proxy_symbols_used": [
               "USO",
               "CL=F"
@@ -10688,11 +10757,11 @@
           "news_item_count": 40,
           "news_risk_score": 0.05,
           "top_headlines": [
-            "FAA eases Cuba airspace restrictions for US airlines after military strikes - Reuters",
-            "Red Cross delivers medical supplies to Yemen's besieged Taiz - Reuters",
-            "Yemen's Houthis say they attacked energy facilities across Saudi Arabia - Reuters",
-            "Bomb threat prompts evacuation of Frontier Airlines plane at New York airport - Reuters",
-            "Musk, Altman among AI bosses to face US Congress as Democrats seek regulation - Reuters"
+            "Iran-backed Kataib Hezbollah reaffirms Iraq arms pact in sign of easing tensions - Reuters",
+            "Saudi Arabia lifts Jazan alert; UKMTO says tanker hit at refinery - Reuters",
+            "Indian shares gain as oil prices ease - Reuters",
+            "EXCLUSIVE: Trump was briefed on Israeli intelligence asserting a Cuba drone threat, sources say - Reuters",
+            "Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips, the Information reports - Reuters"
           ]
         },
         "price": {
@@ -12051,14 +12120,68 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 80,
+            "confidence_score": 79,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 93,
+            "freshness_score": 89,
+            "headline": "Over 100 international law experts say US attack on Cuba was 'manifestly unlawful' - Reuters",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
+            "provider": "finnhub",
+            "published_at": "2026-12-30T03:17:39+00:00",
+            "source": "Reuters"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
+            ],
+            "confidence": "high",
+            "confidence_score": 79,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
+            "expected_market_direction": "risk_off",
+            "freshness_score": 89,
+            "headline": "Trump pressured to justify Cuba attack as US vows to drive out communism - Reuters",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
+            "provider": "finnhub",
+            "published_at": "2026-12-30T03:16:13+00:00",
+            "source": "Reuters"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
+            ],
+            "confidence": "high",
+            "confidence_score": 77,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
+            "expected_market_direction": "risk_off",
+            "freshness_score": 82,
             "headline": "FAA eases Cuba airspace restrictions for US airlines after military strikes - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -12078,14 +12201,14 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 79,
+            "confidence_score": 77,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 91,
+            "freshness_score": 80,
             "headline": "Yemen's Houthis say they attacked energy facilities across Saudi Arabia - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -12105,14 +12228,14 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 79,
+            "confidence_score": 76,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 88,
+            "freshness_score": 78,
             "headline": "Cuba arrests dissident hours after US attack, activist group says - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -12132,73 +12255,19 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 79,
+            "confidence_score": 75,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 88,
-            "headline": "Trump faces mounting questions over Cuba strikes as US considers next moves - Reuters",
+            "freshness_score": 75,
+            "headline": "Green hailed as Warriors legend after reported blockbuster Davis trade - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
-            "published_at": "2026-12-29T22:26:15+00:00",
-            "source": "Reuters"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "high",
-            "confidence_score": 79,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 88,
-            "headline": "More than 100 law experts say in letter US attack on Cuba was 'manifestly unlawful' - Reuters",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-29T22:21:58+00:00",
-            "source": "Reuters"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "high",
-            "confidence_score": 78,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 86,
-            "headline": "At least five people killed in Russian strikes on Ukraine's Zaporizhzhia, governor says - Reuters",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-29T21:34:10+00:00",
+            "published_at": "2026-12-29T21:42:07+00:00",
             "source": "Reuters"
           }
         ],
@@ -12212,7 +12281,28 @@
             "QQQ",
             "SPY"
           ],
-          "conflicting_headlines": [],
+          "conflicting_headlines": [
+            {
+              "confidence": "high",
+              "detected_event_conditions": [],
+              "event_type": "fed_dovish",
+              "expected_market_direction": "risk_on",
+              "headline": "Iran-backed Kataib Hezbollah reaffirms Iraq arms pact in sign of easing tensions - Reuters",
+              "importance_score": 87,
+              "published_at": "2026-12-30T07:02:14+00:00",
+              "source": "Reuters"
+            },
+            {
+              "confidence": "high",
+              "detected_event_conditions": [],
+              "event_type": "inflation_cooling",
+              "expected_market_direction": "risk_on",
+              "headline": "Indian shares gain as oil prices ease - Reuters",
+              "importance_score": 82,
+              "published_at": "2026-12-30T04:23:18+00:00",
+              "source": "Reuters"
+            }
+          ],
           "detected_event_conditions": [
             "geopolitical_risk_escalation"
           ],
@@ -12221,6 +12311,30 @@
           "narrative_strength": 100,
           "summary": "地缘风险升级会提高尾部风险和风险扩散概率，尤其需要观察油价、VIX、美元和信用代理。",
           "supporting_headlines": [
+            {
+              "confidence": "high",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
+              "headline": "Over 100 international law experts say US attack on Cuba was 'manifestly unlawful' - Reuters",
+              "importance_score": 100,
+              "published_at": "2026-12-30T03:17:39+00:00",
+              "source": "Reuters"
+            },
+            {
+              "confidence": "high",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
+              "headline": "Trump pressured to justify Cuba attack as US vows to drive out communism - Reuters",
+              "importance_score": 100,
+              "published_at": "2026-12-30T03:16:13+00:00",
+              "source": "Reuters"
+            },
             {
               "confidence": "high",
               "detected_event_conditions": [
@@ -12264,33 +12378,9 @@
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_market_direction": "risk_off",
-              "headline": "Trump faces mounting questions over Cuba strikes as US considers next moves - Reuters",
+              "headline": "Green hailed as Warriors legend after reported blockbuster Davis trade - Reuters",
               "importance_score": 100,
-              "published_at": "2026-12-29T22:26:15+00:00",
-              "source": "Reuters"
-            },
-            {
-              "confidence": "high",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "More than 100 law experts say in letter US attack on Cuba was 'manifestly unlawful' - Reuters",
-              "importance_score": 100,
-              "published_at": "2026-12-29T22:21:58+00:00",
-              "source": "Reuters"
-            },
-            {
-              "confidence": "high",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "At least five people killed in Russian strikes on Ukraine's Zaporizhzhia, governor says - Reuters",
-              "importance_score": 100,
-              "published_at": "2026-12-29T21:34:10+00:00",
+              "published_at": "2026-12-29T21:42:07+00:00",
               "source": "Reuters"
             }
           ]
@@ -12335,7 +12425,7 @@
         "price_reaction_confirmation": {
           "asset_reaction_summary": {
             "avg_equity_1d_return": -0.003,
-            "avg_equity_futures_1d_return": 0.001,
+            "avg_equity_futures_1d_return": 0.0009,
             "confirmed_checks": [
               "股票ETF或股指期货下跌",
               "VIX 上升",
@@ -12351,7 +12441,7 @@
               "HYG/LQD 走弱"
             ],
             "hyg_lqd_1d_relative_return": 0.0012,
-            "oil_proxy_1d_return": -0.0122,
+            "oil_proxy_1d_return": -0.014,
             "oil_proxy_symbols_used": [
               "USO",
               "CL=F"
@@ -14869,11 +14959,11 @@
           "news_item_count": 40,
           "news_risk_score": 0.05,
           "top_headlines": [
-            "FAA eases Cuba airspace restrictions for US airlines after military strikes - Reuters",
-            "Red Cross delivers medical supplies to Yemen's besieged Taiz - Reuters",
-            "Yemen's Houthis say they attacked energy facilities across Saudi Arabia - Reuters",
-            "Bomb threat prompts evacuation of Frontier Airlines plane at New York airport - Reuters",
-            "Musk, Altman among AI bosses to face US Congress as Democrats seek regulation - Reuters"
+            "Iran-backed Kataib Hezbollah reaffirms Iraq arms pact in sign of easing tensions - Reuters",
+            "Saudi Arabia lifts Jazan alert; UKMTO says tanker hit at refinery - Reuters",
+            "Indian shares gain as oil prices ease - Reuters",
+            "EXCLUSIVE: Trump was briefed on Israeli intelligence asserting a Cuba drone threat, sources say - Reuters",
+            "Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips, the Information reports - Reuters"
           ]
         },
         "price": {
@@ -16268,14 +16358,68 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 80,
+            "confidence_score": 79,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 93,
+            "freshness_score": 89,
+            "headline": "Over 100 international law experts say US attack on Cuba was 'manifestly unlawful' - Reuters",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
+            "provider": "finnhub",
+            "published_at": "2026-12-30T03:17:39+00:00",
+            "source": "Reuters"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
+            ],
+            "confidence": "high",
+            "confidence_score": 79,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
+            "expected_market_direction": "risk_off",
+            "freshness_score": 89,
+            "headline": "Trump pressured to justify Cuba attack as US vows to drive out communism - Reuters",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
+            "provider": "finnhub",
+            "published_at": "2026-12-30T03:16:13+00:00",
+            "source": "Reuters"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
+            ],
+            "confidence": "high",
+            "confidence_score": 77,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
+            "expected_market_direction": "risk_off",
+            "freshness_score": 82,
             "headline": "FAA eases Cuba airspace restrictions for US airlines after military strikes - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -16295,14 +16439,14 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 79,
+            "confidence_score": 77,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 91,
+            "freshness_score": 80,
             "headline": "Yemen's Houthis say they attacked energy facilities across Saudi Arabia - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -16322,14 +16466,14 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 79,
+            "confidence_score": 76,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 88,
+            "freshness_score": 78,
             "headline": "Cuba arrests dissident hours after US attack, activist group says - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -16349,73 +16493,19 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 79,
+            "confidence_score": 75,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 88,
-            "headline": "Trump faces mounting questions over Cuba strikes as US considers next moves - Reuters",
+            "freshness_score": 75,
+            "headline": "Green hailed as Warriors legend after reported blockbuster Davis trade - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
-            "published_at": "2026-12-29T22:26:15+00:00",
-            "source": "Reuters"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "high",
-            "confidence_score": 79,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 88,
-            "headline": "More than 100 law experts say in letter US attack on Cuba was 'manifestly unlawful' - Reuters",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-29T22:21:58+00:00",
-            "source": "Reuters"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "high",
-            "confidence_score": 78,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 86,
-            "headline": "At least five people killed in Russian strikes on Ukraine's Zaporizhzhia, governor says - Reuters",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-29T21:34:10+00:00",
+            "published_at": "2026-12-29T21:42:07+00:00",
             "source": "Reuters"
           }
         ],
@@ -16429,7 +16519,28 @@
             "QQQ",
             "SPY"
           ],
-          "conflicting_headlines": [],
+          "conflicting_headlines": [
+            {
+              "confidence": "high",
+              "detected_event_conditions": [],
+              "event_type": "fed_dovish",
+              "expected_market_direction": "risk_on",
+              "headline": "Iran-backed Kataib Hezbollah reaffirms Iraq arms pact in sign of easing tensions - Reuters",
+              "importance_score": 87,
+              "published_at": "2026-12-30T07:02:14+00:00",
+              "source": "Reuters"
+            },
+            {
+              "confidence": "high",
+              "detected_event_conditions": [],
+              "event_type": "inflation_cooling",
+              "expected_market_direction": "risk_on",
+              "headline": "Indian shares gain as oil prices ease - Reuters",
+              "importance_score": 82,
+              "published_at": "2026-12-30T04:23:18+00:00",
+              "source": "Reuters"
+            }
+          ],
           "detected_event_conditions": [
             "geopolitical_risk_escalation"
           ],
@@ -16438,6 +16549,30 @@
           "narrative_strength": 100,
           "summary": "地缘风险升级会提高尾部风险和风险扩散概率，尤其需要观察油价、VIX、美元和信用代理。",
           "supporting_headlines": [
+            {
+              "confidence": "high",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
+              "headline": "Over 100 international law experts say US attack on Cuba was 'manifestly unlawful' - Reuters",
+              "importance_score": 100,
+              "published_at": "2026-12-30T03:17:39+00:00",
+              "source": "Reuters"
+            },
+            {
+              "confidence": "high",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
+              "headline": "Trump pressured to justify Cuba attack as US vows to drive out communism - Reuters",
+              "importance_score": 100,
+              "published_at": "2026-12-30T03:16:13+00:00",
+              "source": "Reuters"
+            },
             {
               "confidence": "high",
               "detected_event_conditions": [
@@ -16481,33 +16616,9 @@
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_market_direction": "risk_off",
-              "headline": "Trump faces mounting questions over Cuba strikes as US considers next moves - Reuters",
+              "headline": "Green hailed as Warriors legend after reported blockbuster Davis trade - Reuters",
               "importance_score": 100,
-              "published_at": "2026-12-29T22:26:15+00:00",
-              "source": "Reuters"
-            },
-            {
-              "confidence": "high",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "More than 100 law experts say in letter US attack on Cuba was 'manifestly unlawful' - Reuters",
-              "importance_score": 100,
-              "published_at": "2026-12-29T22:21:58+00:00",
-              "source": "Reuters"
-            },
-            {
-              "confidence": "high",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "At least five people killed in Russian strikes on Ukraine's Zaporizhzhia, governor says - Reuters",
-              "importance_score": 100,
-              "published_at": "2026-12-29T21:34:10+00:00",
+              "published_at": "2026-12-29T21:42:07+00:00",
               "source": "Reuters"
             }
           ]
@@ -16552,7 +16663,7 @@
         "price_reaction_confirmation": {
           "asset_reaction_summary": {
             "avg_equity_1d_return": -0.003,
-            "avg_equity_futures_1d_return": 0.001,
+            "avg_equity_futures_1d_return": 0.0009,
             "confirmed_checks": [
               "股票ETF或股指期货下跌",
               "VIX 上升",
@@ -16568,7 +16679,7 @@
               "HYG/LQD 走弱"
             ],
             "hyg_lqd_1d_relative_return": 0.0012,
-            "oil_proxy_1d_return": -0.0122,
+            "oil_proxy_1d_return": -0.014,
             "oil_proxy_symbols_used": [
               "USO",
               "CL=F"
