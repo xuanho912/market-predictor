@@ -1,6 +1,6 @@
 # Forecast Learning Queue
 
-Generated at: `2026-12-30T07:59:48.361130+00:00`
+Generated at: `2026-12-30T11:17:54.442374+00:00`
 
 This report turns forecast deviations into safe challenger-model hypotheses. It does not alter baseline_v1.
 

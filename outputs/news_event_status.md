@@ -1,10 +1,10 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-30T07:59:38.294860+00:00`
+- generated_at: `2026-12-30T11:17:42.276284+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `15`
-- event_detection_confidence: `75`
+- major_event_count: `12`
+- event_detection_confidence: `74`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
 - narrative_direction: `supports_risk_expansion`
@@ -35,14 +35,6 @@
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Trump pressured to justify Cuba attack as US vows to drive out communism - Reuters
-- source: Reuters
-- published_at: `2026-12-30T03:16:13+00:00`
-- importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
 - headline: FAA eases Cuba airspace restrictions for US airlines after military strikes - Reuters
 - source: Reuters
 - published_at: `2026-12-30T00:35:40+00:00`
@@ -63,7 +55,7 @@
 - source: Reuters
 - published_at: `2026-12-29T22:37:57+00:00`
 - importance_score: `100`
-- confidence: `high`
+- confidence: `medium`
 
 ### geopolitical_risk_escalation / risk_off
 
@@ -71,7 +63,7 @@
 - source: Reuters
 - published_at: `2026-12-29T21:42:07+00:00`
 - importance_score: `100`
-- confidence: `high`
+- confidence: `medium`
 
 ### geopolitical_risk_escalation / risk_off
 
@@ -79,7 +71,7 @@
 - source: Reuters
 - published_at: `2026-12-29T21:34:10+00:00`
 - importance_score: `100`
-- confidence: `high`
+- confidence: `medium`
 
 ### geopolitical_risk_escalation / risk_off
 
@@ -102,5 +94,13 @@
 - headline: Two LNG tankers change course away from Florida Straits after US strikes on Cuba, data shows - Reuters
 - source: Reuters
 - published_at: `2026-12-29T18:57:46+00:00`
+- importance_score: `100`
+- confidence: `medium`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Airlines suspend flights to Cuba following US military strikes - Reuters
+- source: Reuters
+- published_at: `2026-12-29T18:28:13+00:00`
 - importance_score: `100`
 - confidence: `medium`
