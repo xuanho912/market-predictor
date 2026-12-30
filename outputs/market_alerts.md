@@ -3,15 +3,15 @@
 These alerts are forecast-validation and scenario-confirmation warnings only. They are not trading recommendations.
 
 - version: market_alert_engine_v1
-- generated_at: 2026-12-30T11:17:53.615904+00:00
+- generated_at: 2026-12-30T19:35:58.074542+00:00
 
 | Alert | Level | Score | Symbols | Top evidence | Validation |
 | --- | --- | ---: | --- | --- | --- |
-| Trend Repair Alert | HIGH_CONVICTION | 84/100 | DIA | 波动率结构修复 | not_yet_forward_validated |
-| Bounce Setup Alert | HIGH_CONVICTION | 84/100 | SPY | 宽度改善支持反抽 | not_yet_forward_validated |
-| Trend Repair Alert | HIGH_CONVICTION | 84/100 | SPY | 波动率结构修复 | not_yet_forward_validated |
-| Bounce Setup Alert | HIGH_CONVICTION | 83/100 | DIA | 宽度改善支持反抽 | not_yet_forward_validated |
-| Bottoming Setup Alert | WARNING | 71/100 | QQQ | 信用压力停止恶化 | not_yet_forward_validated |
-| Bottoming Setup Alert | WARNING | 67/100 | IWM | 信用压力停止恶化 | not_yet_forward_validated |
-| Bottoming Setup Alert | WARNING | 61/100 | DIA | 内部宽度改善 | not_yet_forward_validated |
-| Bottoming Setup Alert | WARNING | 61/100 | SPY | 内部宽度改善 | not_yet_forward_validated |
+| Bounce Setup Alert | HIGH_CONVICTION | 79/100 | DIA | 信用压力未继续恶化 | not_yet_forward_validated |
+| Bounce Setup Alert | WARNING | 85/100 | SPY | 信用压力未继续恶化 | not_yet_forward_validated |
+| Trend Repair Alert | WARNING | 82/100 | SPY | 信用稳定支持修复 | not_yet_forward_validated |
+| Trend Repair Alert | WARNING | 81/100 | DIA | 信用稳定支持修复 | not_yet_forward_validated |
+| Failed Bounce Alert | WARNING | 68/100 | IWM | 反抽缺少内部参与确认 | not_yet_forward_validated |
+| Bounce Setup Alert | WARNING | 55/100 | IWM | 信用压力未继续恶化 | not_yet_forward_validated |
+| Bottoming Setup Alert | WATCH | 58/100 | IWM | 信用压力停止恶化 | not_yet_forward_validated |
+| Failed Bounce Alert | WATCH | 58/100 | QQQ | 反抽缺少内部参与确认 | not_yet_forward_validated |
