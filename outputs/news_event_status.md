@@ -1,10 +1,10 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-29T20:01:44.866620+00:00`
+- generated_at: `2026-12-30T02:19:24.393266+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `13`
-- event_detection_confidence: `78`
+- major_event_count: `16`
+- event_detection_confidence: `77`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
 - narrative_direction: `supports_risk_expansion`
@@ -27,80 +27,80 @@
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups - Reuters
+- headline: FAA eases Cuba airspace restrictions for US airlines after military strikes - Reuters
 - source: Reuters
-- published_at: `2026-12-29T16:33:22+00:00`
+- published_at: `2026-12-30T00:35:40+00:00`
 - importance_score: `100`
 - confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Google says attacker stole code of two Gemini AI models in data breach - Reuters
+- headline: Yemen's Houthis say they attacked energy facilities across Saudi Arabia - Reuters
 - source: Reuters
-- published_at: `2026-12-29T15:58:19+00:00`
+- published_at: `2026-12-29T23:40:15+00:00`
 - importance_score: `100`
 - confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Trump faces mounting questions over Cuba strikes as US weighs next steps - Reuters
+- headline: Cuba arrests dissident hours after US attack, activist group says - Reuters
 - source: Reuters
-- published_at: `2026-12-29T15:47:27+00:00`
+- published_at: `2026-12-29T22:37:57+00:00`
 - importance_score: `100`
 - confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: FAA extends Cuba airspace ban for US airlines after military strikes - Reuters
+- headline: Oil prices dip despite Gulf tanker attacks - Reuters
 - source: Reuters
-- published_at: `2026-12-29T15:21:36+00:00`
+- published_at: `2026-12-29T22:33:19+00:00`
 - importance_score: `100`
 - confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Is the US attack on Cuba legal? - Reuters
+- headline: Trump faces mounting questions over Cuba strikes as US considers next moves - Reuters
 - source: Reuters
-- published_at: `2026-12-29T15:20:06+00:00`
+- published_at: `2026-12-29T22:26:15+00:00`
 - importance_score: `100`
 - confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: China condemns US strike on Cuba but hails steady ties with Washington - Reuters
+- headline: More than 100 law experts say in letter US attack on Cuba was 'manifestly unlawful' - Reuters
 - source: Reuters
-- published_at: `2026-12-29T15:02:53+00:00`
+- published_at: `2026-12-29T22:21:58+00:00`
 - importance_score: `100`
 - confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Oil prices steady, though Hormuz tanker attacks revive supply concerns - Reuters
+- headline: At least five people killed in Russian strikes on Ukraine's Zaporizhzhia, governor says - Reuters
 - source: Reuters
-- published_at: `2026-12-29T13:54:37+00:00`
+- published_at: `2026-12-29T21:34:10+00:00`
 - importance_score: `100`
 - confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Burnham says UK has not seen the evidence to back US strike on Cuba - Reuters
+- headline: Yemen's Houthis say Saudi airstrike kills 37 in Mocha - Reuters
 - source: Reuters
-- published_at: `2026-12-29T13:54:08+00:00`
+- published_at: `2026-12-29T19:10:08+00:00`
 - importance_score: `100`
 - confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Yemen's Houthis say Saudi airstrike kills 28 in Mocha - Reuters
+- headline: Strikes 'significantly reduced' Russian military use of Crimea, Ukraine's drone forces chief says - Reuters
 - source: Reuters
-- published_at: `2026-12-29T13:53:54+00:00`
+- published_at: `2026-12-29T18:59:06+00:00`
 - importance_score: `100`
 - confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Most Gulf bourses rise despite U.S.-Iran tensions, shipping attacks - Reuters
+- headline: Two LNG tankers change course away from Florida Straits after US strikes on Cuba, data shows - Reuters
 - source: Reuters
-- published_at: `2026-12-29T13:51:12+00:00`
+- published_at: `2026-12-29T18:57:46+00:00`
 - importance_score: `100`
 - confidence: `high`

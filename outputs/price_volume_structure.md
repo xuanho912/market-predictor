@@ -3,11 +3,11 @@
 This report is a forecast-confirmation layer only. It is not a trading system and does not provide buy/sell/entry/exit/PnL guidance.
 
 - version: price_volume_structure_v1
-- generated_at: 2026-12-29T20:01:54.981039+00:00
+- generated_at: 2026-12-30T02:19:37.225758+00:00
 
 | Symbol | Candle | Price structure | Volume confirmation | Reversal | Breakdown risk | Breakout confirmation |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| DIA | bearish | 51/100 | 49/100 | 35/100 | 28/100 | 38/100 |
-| IWM | bearish | 13/100 | 47/100 | 25/100 | 52/100 | 30/100 |
-| QQQ | bearish | 42/100 | 55/100 | 25/100 | 44/100 | 46/100 |
+| DIA | bullish | 51/100 | 49/100 | 35/100 | 28/100 | 38/100 |
+| IWM | bearish | 23/100 | 41/100 | 35/100 | 36/100 | 30/100 |
+| QQQ | bearish | 42/100 | 49/100 | 13/100 | 44/100 | 46/100 |
 | SPY | bearish | 51/100 | 49/100 | 25/100 | 28/100 | 38/100 |

@@ -1,6 +1,6 @@
 # Options / Volatility Structure Status
 
-Generated at: `2026-12-29T20:01:33.062600+00:00`
+Generated at: `2026-12-30T02:12:34.241284+00:00`
 
 ## Summary
 
@@ -18,29 +18,29 @@ Generated at: `2026-12-29T20:01:33.062600+00:00`
 
 ## Market Snapshot
 
-- VIX: `15.680000305175781`
-- VIX9D: `13.229999542236328`
-- VIX3M: `18.459999084472656`
-- VIX6M: `21.010000228881836`
-- VVIX: `80.87999725341797`
-- SKEW: `153.72999572753906`
+- VIX: `15.550000190734863`
+- VIX9D: `13.079999923706055`
+- VIX3M: `18.450000762939453`
+- VIX6M: `20.959999084472656`
+- VVIX: `81.0`
+- SKEW: `149.9499969482422`
 - term_structure_state: `contango`
 - volatility_reversal_score: `1.0`
 - panic_release_score: `0.78`
-- tail_risk_score: `0.3629`
-- option_stress_score: `0.1476`
-- failed_bounce_options_risk: `0.2038`
+- tail_risk_score: `0.316`
+- option_stress_score: `0.1272`
+- failed_bounce_options_risk: `0.1831`
 
 ## Sources
 
 | symbol | status | latest_date | latest_value | source | real_data | stale |
 |---|---|---|---:|---|---:|---:|
-| ^SKEW | available | 2026-12-28 | 153.72999572753906 | yahoo-chart | True | False |
-| ^VIX | available | 2026-12-29 | 15.680000305175781 | yahoo-chart | True | False |
-| ^VIX3M | available | 2026-12-29 | 18.459999084472656 | yahoo-chart | True | False |
-| ^VIX6M | available | 2026-12-29 | 21.010000228881836 | yahoo-chart | True | False |
-| ^VIX9D | available | 2026-12-29 | 13.229999542236328 | yahoo-chart | True | False |
-| ^VVIX | available | 2026-12-29 | 80.87999725341797 | yahoo-chart | True | False |
+| ^SKEW | available | 2026-12-29 | 149.9499969482422 | yahoo-chart | True | False |
+| ^VIX | available | 2026-12-29 | 15.550000190734863 | yahoo-chart | True | False |
+| ^VIX3M | available | 2026-12-29 | 18.450000762939453 | yahoo-chart | True | False |
+| ^VIX6M | available | 2026-12-29 | 20.959999084472656 | yahoo-chart | True | False |
+| ^VIX9D | available | 2026-12-29 | 13.079999923706055 | yahoo-chart | True | False |
+| ^VVIX | available | 2026-12-29 | 81.0 | yahoo-chart | True | False |
 
 ## Guardrails
 
