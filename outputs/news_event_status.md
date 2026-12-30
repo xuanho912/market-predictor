@@ -1,9 +1,9 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-30T02:19:24.393266+00:00`
+- generated_at: `2026-12-30T03:07:52.762929+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `16`
+- major_event_count: `15`
 - event_detection_confidence: `77`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
@@ -46,14 +46,6 @@
 - headline: Cuba arrests dissident hours after US attack, activist group says - Reuters
 - source: Reuters
 - published_at: `2026-12-29T22:37:57+00:00`
-- importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Oil prices dip despite Gulf tanker attacks - Reuters
-- source: Reuters
-- published_at: `2026-12-29T22:33:19+00:00`
 - importance_score: `100`
 - confidence: `high`
 
@@ -102,5 +94,13 @@
 - headline: Two LNG tankers change course away from Florida Straits after US strikes on Cuba, data shows - Reuters
 - source: Reuters
 - published_at: `2026-12-29T18:57:46+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups - Reuters
+- source: Reuters
+- published_at: `2026-12-29T16:33:22+00:00`
 - importance_score: `100`
 - confidence: `high`

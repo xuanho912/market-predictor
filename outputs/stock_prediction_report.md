@@ -1,6 +1,6 @@
 # Stock Prediction Report
 
-Generated at: `2026-12-30T02:19:38.908102+00:00`
+Generated at: `2026-12-30T03:08:05.006191+00:00`
 Model version: `stock_baseline_v1`
 
 This module extends the dashboard to watchlist stocks. It is not a trading system and does not produce execution instructions.
@@ -25,7 +25,7 @@ This module extends the dashboard to watchlist stocks. It is not a trading syste
 - primary: `stock_downside_continuation` / `28.4%`
 - secondary: `stock_failed_bounce` / `24.8%`
 - risk: `stock_event_risk` / `13.5%`
-- stock_confluence_score: `31.11` / `weak`
+- stock_confluence_score: `32.8` / `weak`
 - stock_alpha_score_v1: `28.5` / `weak_or_no_alpha_edge`
 - 20d_outperformance_probability: `40.9%`
 - 60d_expected_return: `-2.2%`
@@ -54,12 +54,12 @@ This module extends the dashboard to watchlist stocks. It is not a trading syste
 - primary: `stock_failed_bounce` / `25.9%`
 - secondary: `stock_downside_continuation` / `21.9%`
 - risk: `stock_event_risk` / `14.6%`
-- stock_confluence_score: `29.49` / `weak`
+- stock_confluence_score: `30.49` / `weak`
 - stock_alpha_score_v1: `3.5` / `weak_or_no_alpha_edge`
 - 20d_outperformance_probability: `31.7%`
 - 60d_expected_return: `-1.2%`
 - risk_reward_ratio: `0.5`
-- strongest_alert: `Stock Failed Bounce Risk` / `NO_ALERT` / `35.59`
+- strongest_alert: `Stock Failed Bounce Risk` / `NO_ALERT` / `32.84`
 - historical_analog_support: `conflicting` / samples `10`
 - validation_status: `not_yet_validated`
 
@@ -83,7 +83,7 @@ This module extends the dashboard to watchlist stocks. It is not a trading syste
 - primary: `stock_downside_continuation` / `32.7%`
 - secondary: `stock_failed_bounce` / `18.3%`
 - risk: `stock_event_risk` / `13.2%`
-- stock_confluence_score: `34.91` / `weak`
+- stock_confluence_score: `37.76` / `weak`
 - stock_alpha_score_v1: `0` / `weak_or_no_alpha_edge`
 - 20d_outperformance_probability: `24.6%`
 - 60d_expected_return: `-4.3%`
@@ -112,13 +112,13 @@ This module extends the dashboard to watchlist stocks. It is not a trading syste
 - primary: `stock_trend_repair` / `23.9%`
 - secondary: `stock_failed_bounce` / `23.0%`
 - risk: `stock_downside_continuation` / `17.9%`
-- stock_confluence_score: `48.44` / `mixed`
+- stock_confluence_score: `51.63` / `mixed`
 - stock_alpha_score_v1: `59.5` / `wait_for_confirmation`
 - 20d_outperformance_probability: `74.5%`
-- 60d_expected_return: `0.0%`
+- 60d_expected_return: `-0.0%`
 - risk_reward_ratio: `0.73`
 - strongest_alert: `Relative Strength Alert` / `WATCH` / `52.36`
-- historical_analog_support: `conflicting` / samples `10`
+- historical_analog_support: `weak` / samples `10`
 - validation_status: `not_yet_validated`
 
 - primary_confirmation_level: `283.53`
