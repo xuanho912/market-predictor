@@ -1,16 +1,16 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-31T11:37:00.318622+00:00`
+- generated_at: `2026-12-31T19:53:41.167292+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `14`
-- event_detection_confidence: `78`
+- major_event_count: `9`
+- event_detection_confidence: `81`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
 - narrative_direction: `supports_risk_expansion`
 - narrative_strength: `100`
 - price_reaction_confirmed: `True`
-- confirmation_score: `100`
+- confirmation_score: `80`
 
 ## Dashboard Note
 
@@ -27,33 +27,17 @@
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Oil prices up 6% after report that US is weighing new Iran strikes - Reuters
-- source: Reuters
-- published_at: `2026-12-31T10:53:16+00:00`
-- importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Iran warns it is ready for return to war as Trump said to mull resuming strikes - Reuters
-- source: Reuters
-- published_at: `2026-12-31T10:42:30+00:00`
-- importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
 - headline: US intelligence has not found that Cuba is developing missiles cited by Trump, sources say - Reuters
 - source: Reuters
-- published_at: `2026-12-31T08:34:27+00:00`
+- published_at: `2026-12-31T19:19:55+00:00`
 - importance_score: `100`
 - confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Trump's Cuba strikes open new chapter with no clear endgame - Reuters
+- headline: Iran says it is ready for renewed war as Trump weighs resuming strikes - Reuters
 - source: Reuters
-- published_at: `2026-12-31T08:33:53+00:00`
+- published_at: `2026-12-31T18:49:11+00:00`
 - importance_score: `100`
 - confidence: `high`
 
@@ -61,46 +45,54 @@
 
 - headline: Wars, hacks and the AI race top investors' 2027 geopolitical risk watchlist - Reuters
 - source: Reuters
-- published_at: `2026-12-31T08:23:09+00:00`
+- published_at: `2026-12-31T17:40:49+00:00`
 - importance_score: `100`
 - confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Earthquake of magnitude 6.1 strikes south of Indonesia's Java, GFZ says - Reuters
+- headline: Oil surges 7% as Trump weighs resuming Iran strikes - Reuters
 - source: Reuters
-- published_at: `2026-12-31T03:12:48+00:00`
+- published_at: `2026-12-31T16:58:36+00:00`
 - importance_score: `100`
 - confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Yemen's Houthis threaten Riyadh commercial tower as Saudi Arabia intercepts missile - Reuters
+- headline: Trump's Cuba strikes open new chapter with no clear endgame - Reuters
 - source: Reuters
-- published_at: `2026-12-31T02:36:49+00:00`
+- published_at: `2026-12-31T16:51:25+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: UN rights chief urges probe of strike in Sudan that killed Al Jazeera cameraman - Reuters
+- source: Reuters
+- published_at: `2026-12-31T15:27:50+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Fed rate hike fears drag gold towards worst annual loss since 2013 - Reuters
+- source: Reuters
+- published_at: `2026-12-31T13:45:03+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Flood, avalanche warnings posted as California braces for year-end storms - Reuters
+- source: Reuters
+- published_at: `2026-12-31T08:04:55+00:00`
 - importance_score: `100`
 - confidence: `high`
 
 ### fed_hawkish / risk_off
 
-- headline: Fed tightening sets gold for worst year since 2013 - Reuters
+- headline: Wall St headed for weakest year since 2022 as AI jitters, rate hikes dent appetite - Reuters
 - source: Reuters
-- published_at: `2026-12-31T11:08:16+00:00`
-- importance_score: `89`
+- published_at: `2026-12-31T15:02:04+00:00`
+- importance_score: `88`
 - confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Houthis say they attacked four Saudi sites after tanker struck at Aramco refinery - Reuters
-- source: Reuters
-- published_at: `2026-12-31T00:05:19+00:00`
-- importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Ukrainian prisoner of war proposes to girlfriend on camera after release - Reuters
-- source: Reuters
-- published_at: `2026-12-30T22:10:04+00:00`
-- importance_score: `100`
-- confidence: `medium`
