@@ -1,10 +1,10 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-30T19:35:48.025046+00:00`
+- generated_at: `2026-12-31T01:27:37.348257+00:00`
 - status: `available`
 - validation_type: `daily`
 - major_event_count: `13`
-- event_detection_confidence: `79`
+- event_detection_confidence: `76`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
 - narrative_direction: `supports_risk_expansion`
@@ -27,17 +27,33 @@
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Malta's biggest bank partially resumes services after suspected cyber attack - Reuters
+- headline: Ukrainian drone attack kills 18 in Russia's border Kursk region, governor says - Reuters
 - source: Reuters
-- published_at: `2026-12-30T18:01:43+00:00`
+- published_at: `2026-12-30T22:09:48+00:00`
 - importance_score: `100`
 - confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Ukrainian drone attack kills 15 in Russia's border Kursk region, governor says - Reuters
+- headline: EXCLUSIVE: Cyberattack on IT provider affects dozens of Italian financial firms, sources say - Reuters
 - source: Reuters
-- published_at: `2026-12-30T17:20:10+00:00`
+- published_at: `2026-12-30T22:08:45+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Houthis say they attacked four Saudi sites after tanker struck at Aramco refinery - Reuters
+- source: Reuters
+- published_at: `2026-12-30T21:55:35+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Malta's biggest bank partially resumes services after suspected cyber attack - Reuters
+- source: Reuters
+- published_at: `2026-12-30T18:01:43+00:00`
 - importance_score: `100`
 - confidence: `high`
 
@@ -57,6 +73,14 @@
 - importance_score: `100`
 - confidence: `high`
 
+### oil_shock_relief / risk_on
+
+- headline: World shares stay down after hawkish Fed minutes, oil drops - Reuters
+- source: Reuters
+- published_at: `2026-12-30T22:04:56+00:00`
+- importance_score: `93`
+- confidence: `high`
+
 ### geopolitical_risk_escalation / risk_off
 
 - headline: Spain arrests man suspected of AI-powered cyberattack on traffic authority - Reuters
@@ -67,40 +91,16 @@
 
 ### geopolitical_risk_escalation / risk_off
 
+- headline: Airlines suspend flights to Cuba following US military strikes - Reuters
+- source: Reuters
+- published_at: `2026-12-30T14:57:57+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
 - headline: Pope Leo calls for 'sincere and constructive' US-Cuba talks after airstrikes - Reuters
 - source: Reuters
 - published_at: `2026-12-30T12:44:07+00:00`
 - importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Trump's Cuba strikes raise stakes for Rubio in 2028
-- source: CNBC
-- published_at: `2026-12-30T12:00:01+00:00`
-- importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: France facing wave of cyberattacks of "unprecedented" intensity, PM Lecornu says - Reuters
-- source: Reuters
-- published_at: `2026-12-30T11:52:21+00:00`
-- importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Russia launches around 55 missiles and 350 drones at Ukraine, Zelenskiy says - Reuters
-- source: Reuters
-- published_at: `2026-12-30T11:32:43+00:00`
-- importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: EXCLUSIVE: India asks banks to simulate cyberattacks as AI-powered threats mount, sources say - Reuters
-- source: Reuters
-- published_at: `2026-12-30T10:33:23+00:00`
-- importance_score: `100`
-- confidence: `high`
+- confidence: `medium`

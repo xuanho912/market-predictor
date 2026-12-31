@@ -1,10 +1,10 @@
 # Stock Radar Validation Scorecard
 
-Generated at: `2026-12-30T19:35:59.367488+00:00`
+Generated at: `2026-12-31T01:27:50.214824+00:00`
 
-- total_records: `549`
+- total_records: `553`
 - completed_next_day_samples: `0`
-- pending_records: `549`
+- pending_records: `553`
 - evidence_level: `insufficient_samples`
 - validation_status: `not_yet_validated`
 - warning: `not_enough_forward_samples`
