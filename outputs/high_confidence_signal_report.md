@@ -1,6 +1,6 @@
 # High Confidence Signal Report
 
-Generated at: `2026-12-31T08:01:17.274929+00:00`
+Generated at: `2026-12-31T11:37:00.311281+00:00`
 
 This report does not confirm alpha. It checks whether higher-confidence historical analog candidates look better than lower-confidence candidates.
 
@@ -27,12 +27,12 @@ Conclusion: `confidence_not_yet_validated`
 - 60d: hit_rate `0.6875`, avg `0.0308`, median `0.0453`, brier `0.2138`, calibration_gap `0.0748`
 
 ### strong_signal_only
-- sample_size: `60`
-- 3d: hit_rate `0.4167`, avg `-0.0040`, median `-0.0069`, brier `0.3213`, calibration_gap `0.2671`
-- 5d: hit_rate `0.4500`, avg `-0.0044`, median `-0.0032`, brier `0.3096`, calibration_gap `0.2338`
-- 10d: hit_rate `0.4833`, avg `-0.0010`, median `-0.0031`, brier `0.2959`, calibration_gap `0.2005`
-- 20d: hit_rate `0.6667`, avg `0.0169`, median `0.0214`, brier `0.2309`, calibration_gap `0.0171`
-- 60d: hit_rate `0.7000`, avg `0.0422`, median `0.0448`, brier `0.2206`, calibration_gap `-0.0162`
+- sample_size: `20`
+- 3d: hit_rate `0.3000`, avg `-0.0104`, median `-0.0101`, brier `0.3829`, calibration_gap `0.4161`
+- 5d: hit_rate `0.3000`, avg `-0.0121`, median `-0.0130`, brier `0.3858`, calibration_gap `0.4161`
+- 10d: hit_rate `0.3500`, avg `-0.0027`, median `-0.0065`, brier `0.3617`, calibration_gap `0.3661`
+- 20d: hit_rate `0.6500`, avg `0.0131`, median `0.0246`, brier `0.2365`, calibration_gap `0.0661`
+- 60d: hit_rate `0.5000`, avg `0.0186`, median `0.0036`, brier `0.2966`, calibration_gap `0.2161`
 
 ### low_confidence_reference
 - sample_size: `16`
