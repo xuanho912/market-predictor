@@ -1,10 +1,10 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-31T03:39:50.229651+00:00`
+- generated_at: `2026-12-31T08:01:17.280738+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `12`
-- event_detection_confidence: `76`
+- major_event_count: `15`
+- event_detection_confidence: `74`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
 - narrative_direction: `supports_risk_expansion`
@@ -24,6 +24,22 @@
 - high_importance_event_count: `0`
 
 ## Major Events
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: US intelligence has not found that Cuba is developing missiles cited by Trump, sources say - Reuters
+- source: Reuters
+- published_at: `2026-12-31T05:49:37+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Oil prices up nearly 4% following report that US is weighing new Iran strikes - Reuters
+- source: Reuters
+- published_at: `2026-12-31T04:35:12+00:00`
+- importance_score: `100`
+- confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
 
@@ -57,13 +73,21 @@
 - importance_score: `100`
 - confidence: `high`
 
+### fed_hawkish / risk_off
+
+- headline: Gold heads for worst year since 2013 as rate hikes dim its shine - Reuters
+- source: Reuters
+- published_at: `2026-12-31T05:54:10+00:00`
+- importance_score: `88`
+- confidence: `high`
+
 ### geopolitical_risk_escalation / risk_off
 
 - headline: Malta's biggest bank partially resumes services after suspected cyber attack - Reuters
 - source: Reuters
 - published_at: `2026-12-30T18:01:43+00:00`
 - importance_score: `100`
-- confidence: `high`
+- confidence: `medium`
 
 ### geopolitical_risk_escalation / risk_off
 
@@ -71,7 +95,7 @@
 - source: Reuters
 - published_at: `2026-12-30T16:19:32+00:00`
 - importance_score: `100`
-- confidence: `high`
+- confidence: `medium`
 
 ### geopolitical_risk_escalation / risk_off
 
@@ -79,28 +103,4 @@
 - source: Reuters
 - published_at: `2026-12-30T15:57:18+00:00`
 - importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Spain arrests man suspected of AI-powered cyberattack on traffic authority - Reuters
-- source: Reuters
-- published_at: `2026-12-30T15:13:50+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Airlines suspend flights to Cuba following US military strikes - Reuters
-- source: Reuters
-- published_at: `2026-12-30T14:57:57+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
-### fed_hawkish / risk_off
-
-- headline: Gold wallows at five-week low on Fed's hawkish tilt, dollar strength - Reuters
-- source: Reuters
-- published_at: `2026-12-30T20:03:46+00:00`
-- importance_score: `87`
 - confidence: `medium`
