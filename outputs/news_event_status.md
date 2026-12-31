@@ -1,9 +1,9 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-31T02:06:19.886699+00:00`
+- generated_at: `2026-12-31T03:12:44.527198+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `13`
+- major_event_count: `12`
 - event_detection_confidence: `76`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
@@ -24,6 +24,14 @@
 - high_importance_event_count: `0`
 
 ## Major Events
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Yemen's Houthis threaten Riyadh commercial tower as Saudi Arabia intercepts missile - Reuters
+- source: Reuters
+- published_at: `2026-12-31T02:36:49+00:00`
+- importance_score: `100`
+- confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
 
@@ -79,15 +87,7 @@
 - source: Reuters
 - published_at: `2026-12-30T15:13:50+00:00`
 - importance_score: `100`
-- confidence: `high`
-
-### oil_shock_relief / risk_on
-
-- headline: World shares stay down after hawkish Fed minutes, oil drops - Reuters
-- source: Reuters
-- published_at: `2026-12-30T22:04:56+00:00`
-- importance_score: `93`
-- confidence: `high`
+- confidence: `medium`
 
 ### geopolitical_risk_escalation / risk_off
 
@@ -95,12 +95,12 @@
 - source: Reuters
 - published_at: `2026-12-30T14:57:57+00:00`
 - importance_score: `100`
-- confidence: `high`
+- confidence: `medium`
 
-### geopolitical_risk_escalation / risk_off
+### fed_hawkish / risk_off
 
-- headline: Pope Leo calls for 'sincere and constructive' US-Cuba talks after airstrikes - Reuters
+- headline: Gold wallows at five-week low on Fed's hawkish tilt, dollar strength - Reuters
 - source: Reuters
-- published_at: `2026-12-30T12:44:07+00:00`
-- importance_score: `100`
+- published_at: `2026-12-30T20:03:46+00:00`
+- importance_score: `87`
 - confidence: `medium`
