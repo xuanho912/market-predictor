@@ -5,10 +5,10 @@
     "can_append_forecast_record": true,
     "can_backfill_completed_outcomes": true,
     "current_date": "2026-12-30",
-    "current_time_us_eastern": "2026-12-30T20:27:49.038914-05:00",
+    "current_time_us_eastern": "2026-12-30T21:06:30.036856-05:00",
     "data_freshness_status": "fresh",
     "expected_latest_trading_date": "2026-12-30",
-    "generated_at": "2026-12-31T01:27:49.038914+00:00",
+    "generated_at": "2026-12-31T02:06:30.036856+00:00",
     "guardrails": [
       "If status is stale or provider_failed, the dashboard must not present the snapshot as a current-day forecast.",
       "If status is market_open_unconfirmed, the snapshot is intraday only and must not append a baseline forecast record.",
@@ -1047,15 +1047,15 @@
     "fred_rate_limited": false,
     "fred_required": true,
     "fred_successful_series": [
-      "HY_OAS",
-      "IG_OAS",
-      "BAA_SPREAD",
       "DGS10",
-      "DGS3MO",
+      "IG_OAS",
+      "HY_OAS",
+      "BAA_SPREAD",
       "DGS2",
-      "FINANCIAL_STRESS",
+      "DGS3MO",
+      "DFII10",
       "RECESSION",
-      "DFII10"
+      "FINANCIAL_STRESS"
     ],
     "freshness_warning_message": "核心行情已更新至最新应有交易日 2026-12-30。 部分辅助数据源使用缓存或存在 stale 标记，但核心 SPY/QQQ/IWM/DIA 行情已到最新应有交易日。",
     "gamma_available": false,
@@ -1089,7 +1089,7 @@
       "event_detection_confidence": 76,
       "event_risk_level": "high",
       "headline_count": 40,
-      "last_update": "2026-12-31T01:27:37.348257+00:00",
+      "last_update": "2026-12-31T02:06:19.886699+00:00",
       "major_event_count": 13,
       "missing_reason": null,
       "news_direction": "risk_off",
@@ -1201,6 +1201,18 @@
           ],
           "event_type": "geopolitical_risk_escalation",
           "expected_market_direction": "risk_off",
+          "headline": "Houthis say they attacked four Saudi sites after tanker struck at Aramco refinery - Reuters",
+          "importance_score": 100,
+          "published_at": "2026-12-31T00:05:19+00:00",
+          "source": "Reuters"
+        },
+        {
+          "confidence": "high",
+          "detected_event_conditions": [
+            "geopolitical_risk_escalation"
+          ],
+          "event_type": "geopolitical_risk_escalation",
+          "expected_market_direction": "risk_off",
           "headline": "Ukrainian drone attack kills 18 in Russia's border Kursk region, governor says - Reuters",
           "importance_score": 100,
           "published_at": "2026-12-30T22:09:48+00:00",
@@ -1216,18 +1228,6 @@
           "headline": "EXCLUSIVE: Cyberattack on IT provider affects dozens of Italian financial firms, sources say - Reuters",
           "importance_score": 100,
           "published_at": "2026-12-30T22:08:45+00:00",
-          "source": "Reuters"
-        },
-        {
-          "confidence": "high",
-          "detected_event_conditions": [
-            "geopolitical_risk_escalation"
-          ],
-          "event_type": "geopolitical_risk_escalation",
-          "expected_market_direction": "risk_off",
-          "headline": "Houthis say they attacked four Saudi sites after tanker struck at Aramco refinery - Reuters",
-          "importance_score": 100,
-          "published_at": "2026-12-30T21:55:35+00:00",
           "source": "Reuters"
         },
         {
@@ -2324,11 +2324,11 @@
           "news_item_count": 40,
           "news_risk_score": 0.1,
           "top_headlines": [
+            "Houthis say they attacked four Saudi sites after tanker struck at Aramco refinery - Reuters",
             "Trump aides meet on Iran next steps, possibly Cuba, sources say - Reuters",
+            "Iranian state media carry video threatening Trump shooting - Reuters",
             "Ukrainian drone attack kills 18 in Russia's border Kursk region, governor says - Reuters",
-            "EXCLUSIVE: Cyberattack on IT provider affects dozens of Italian financial firms, sources say - Reuters",
-            "World shares stay down after hawkish Fed minutes, oil drops - Reuters",
-            "Houthis say they attacked four Saudi sites after tanker struck at Aramco refinery - Reuters"
+            "EXCLUSIVE: Cyberattack on IT provider affects dozens of Italian financial firms, sources say - Reuters"
           ]
         },
         "price": {
@@ -3709,7 +3709,34 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 92,
+            "freshness_score": 95,
+            "headline": "Houthis say they attacked four Saudi sites after tanker struck at Aramco refinery - Reuters",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
+            "provider": "finnhub",
+            "published_at": "2026-12-31T00:05:19+00:00",
+            "source": "Reuters"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
+            ],
+            "confidence": "high",
+            "confidence_score": 79,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
+            "expected_market_direction": "risk_off",
+            "freshness_score": 91,
             "headline": "Ukrainian drone attack kills 18 in Russia's border Kursk region, governor says - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -3729,46 +3756,19 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 80,
+            "confidence_score": 79,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 92,
+            "freshness_score": 90,
             "headline": "EXCLUSIVE: Cyberattack on IT provider affects dozens of Italian financial firms, sources say - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
             "published_at": "2026-12-30T22:08:45+00:00",
-            "source": "Reuters"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "high",
-            "confidence_score": 80,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 92,
-            "headline": "Houthis say they attacked four Saudi sites after tanker struck at Aramco refinery - Reuters",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-30T21:55:35+00:00",
             "source": "Reuters"
           },
           {
@@ -3790,7 +3790,7 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 82,
+            "freshness_score": 81,
             "headline": "Malta's biggest bank partially resumes services after suspected cyber attack - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -3817,7 +3817,7 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 78,
+            "freshness_score": 77,
             "headline": "American commercial jets fly over Cuba en route to Jamaica, first since military strikes - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -3844,7 +3844,7 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 77,
+            "freshness_score": 76,
             "headline": "Russian drivers face the price of Ukraine drone strikes - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -3902,6 +3902,18 @@
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_market_direction": "risk_off",
+              "headline": "Houthis say they attacked four Saudi sites after tanker struck at Aramco refinery - Reuters",
+              "importance_score": 100,
+              "published_at": "2026-12-31T00:05:19+00:00",
+              "source": "Reuters"
+            },
+            {
+              "confidence": "high",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
               "headline": "Ukrainian drone attack kills 18 in Russia's border Kursk region, governor says - Reuters",
               "importance_score": 100,
               "published_at": "2026-12-30T22:09:48+00:00",
@@ -3917,18 +3929,6 @@
               "headline": "EXCLUSIVE: Cyberattack on IT provider affects dozens of Italian financial firms, sources say - Reuters",
               "importance_score": 100,
               "published_at": "2026-12-30T22:08:45+00:00",
-              "source": "Reuters"
-            },
-            {
-              "confidence": "high",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "Houthis say they attacked four Saudi sites after tanker struck at Aramco refinery - Reuters",
-              "importance_score": 100,
-              "published_at": "2026-12-30T21:55:35+00:00",
               "source": "Reuters"
             },
             {
@@ -6497,11 +6497,11 @@
           "news_item_count": 40,
           "news_risk_score": 0.1,
           "top_headlines": [
+            "Houthis say they attacked four Saudi sites after tanker struck at Aramco refinery - Reuters",
             "Trump aides meet on Iran next steps, possibly Cuba, sources say - Reuters",
+            "Iranian state media carry video threatening Trump shooting - Reuters",
             "Ukrainian drone attack kills 18 in Russia's border Kursk region, governor says - Reuters",
-            "EXCLUSIVE: Cyberattack on IT provider affects dozens of Italian financial firms, sources say - Reuters",
-            "World shares stay down after hawkish Fed minutes, oil drops - Reuters",
-            "Houthis say they attacked four Saudi sites after tanker struck at Aramco refinery - Reuters"
+            "EXCLUSIVE: Cyberattack on IT provider affects dozens of Italian financial firms, sources say - Reuters"
           ]
         },
         "price": {
@@ -7896,7 +7896,34 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 92,
+            "freshness_score": 95,
+            "headline": "Houthis say they attacked four Saudi sites after tanker struck at Aramco refinery - Reuters",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
+            "provider": "finnhub",
+            "published_at": "2026-12-31T00:05:19+00:00",
+            "source": "Reuters"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
+            ],
+            "confidence": "high",
+            "confidence_score": 79,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
+            "expected_market_direction": "risk_off",
+            "freshness_score": 91,
             "headline": "Ukrainian drone attack kills 18 in Russia's border Kursk region, governor says - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -7916,46 +7943,19 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 80,
+            "confidence_score": 79,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 92,
+            "freshness_score": 90,
             "headline": "EXCLUSIVE: Cyberattack on IT provider affects dozens of Italian financial firms, sources say - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
             "published_at": "2026-12-30T22:08:45+00:00",
-            "source": "Reuters"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "high",
-            "confidence_score": 80,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 92,
-            "headline": "Houthis say they attacked four Saudi sites after tanker struck at Aramco refinery - Reuters",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-30T21:55:35+00:00",
             "source": "Reuters"
           },
           {
@@ -7977,7 +7977,7 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 82,
+            "freshness_score": 81,
             "headline": "Malta's biggest bank partially resumes services after suspected cyber attack - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -8004,7 +8004,7 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 78,
+            "freshness_score": 77,
             "headline": "American commercial jets fly over Cuba en route to Jamaica, first since military strikes - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -8031,7 +8031,7 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 77,
+            "freshness_score": 76,
             "headline": "Russian drivers face the price of Ukraine drone strikes - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -8089,6 +8089,18 @@
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_market_direction": "risk_off",
+              "headline": "Houthis say they attacked four Saudi sites after tanker struck at Aramco refinery - Reuters",
+              "importance_score": 100,
+              "published_at": "2026-12-31T00:05:19+00:00",
+              "source": "Reuters"
+            },
+            {
+              "confidence": "high",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
               "headline": "Ukrainian drone attack kills 18 in Russia's border Kursk region, governor says - Reuters",
               "importance_score": 100,
               "published_at": "2026-12-30T22:09:48+00:00",
@@ -8104,18 +8116,6 @@
               "headline": "EXCLUSIVE: Cyberattack on IT provider affects dozens of Italian financial firms, sources say - Reuters",
               "importance_score": 100,
               "published_at": "2026-12-30T22:08:45+00:00",
-              "source": "Reuters"
-            },
-            {
-              "confidence": "high",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "Houthis say they attacked four Saudi sites after tanker struck at Aramco refinery - Reuters",
-              "importance_score": 100,
-              "published_at": "2026-12-30T21:55:35+00:00",
               "source": "Reuters"
             },
             {
@@ -10724,11 +10724,11 @@
           "news_item_count": 40,
           "news_risk_score": 0.1,
           "top_headlines": [
+            "Houthis say they attacked four Saudi sites after tanker struck at Aramco refinery - Reuters",
             "Trump aides meet on Iran next steps, possibly Cuba, sources say - Reuters",
+            "Iranian state media carry video threatening Trump shooting - Reuters",
             "Ukrainian drone attack kills 18 in Russia's border Kursk region, governor says - Reuters",
-            "EXCLUSIVE: Cyberattack on IT provider affects dozens of Italian financial firms, sources say - Reuters",
-            "World shares stay down after hawkish Fed minutes, oil drops - Reuters",
-            "Houthis say they attacked four Saudi sites after tanker struck at Aramco refinery - Reuters"
+            "EXCLUSIVE: Cyberattack on IT provider affects dozens of Italian financial firms, sources say - Reuters"
           ]
         },
         "price": {
@@ -12081,7 +12081,34 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 92,
+            "freshness_score": 95,
+            "headline": "Houthis say they attacked four Saudi sites after tanker struck at Aramco refinery - Reuters",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
+            "provider": "finnhub",
+            "published_at": "2026-12-31T00:05:19+00:00",
+            "source": "Reuters"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
+            ],
+            "confidence": "high",
+            "confidence_score": 79,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
+            "expected_market_direction": "risk_off",
+            "freshness_score": 91,
             "headline": "Ukrainian drone attack kills 18 in Russia's border Kursk region, governor says - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -12101,46 +12128,19 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 80,
+            "confidence_score": 79,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 92,
+            "freshness_score": 90,
             "headline": "EXCLUSIVE: Cyberattack on IT provider affects dozens of Italian financial firms, sources say - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
             "published_at": "2026-12-30T22:08:45+00:00",
-            "source": "Reuters"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "high",
-            "confidence_score": 80,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 92,
-            "headline": "Houthis say they attacked four Saudi sites after tanker struck at Aramco refinery - Reuters",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-30T21:55:35+00:00",
             "source": "Reuters"
           },
           {
@@ -12162,7 +12162,7 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 82,
+            "freshness_score": 81,
             "headline": "Malta's biggest bank partially resumes services after suspected cyber attack - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -12189,7 +12189,7 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 78,
+            "freshness_score": 77,
             "headline": "American commercial jets fly over Cuba en route to Jamaica, first since military strikes - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -12216,7 +12216,7 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 77,
+            "freshness_score": 76,
             "headline": "Russian drivers face the price of Ukraine drone strikes - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -12274,6 +12274,18 @@
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_market_direction": "risk_off",
+              "headline": "Houthis say they attacked four Saudi sites after tanker struck at Aramco refinery - Reuters",
+              "importance_score": 100,
+              "published_at": "2026-12-31T00:05:19+00:00",
+              "source": "Reuters"
+            },
+            {
+              "confidence": "high",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
               "headline": "Ukrainian drone attack kills 18 in Russia's border Kursk region, governor says - Reuters",
               "importance_score": 100,
               "published_at": "2026-12-30T22:09:48+00:00",
@@ -12289,18 +12301,6 @@
               "headline": "EXCLUSIVE: Cyberattack on IT provider affects dozens of Italian financial firms, sources say - Reuters",
               "importance_score": 100,
               "published_at": "2026-12-30T22:08:45+00:00",
-              "source": "Reuters"
-            },
-            {
-              "confidence": "high",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "Houthis say they attacked four Saudi sites after tanker struck at Aramco refinery - Reuters",
-              "importance_score": 100,
-              "published_at": "2026-12-30T21:55:35+00:00",
               "source": "Reuters"
             },
             {
@@ -14908,11 +14908,11 @@
           "news_item_count": 40,
           "news_risk_score": 0.1,
           "top_headlines": [
+            "Houthis say they attacked four Saudi sites after tanker struck at Aramco refinery - Reuters",
             "Trump aides meet on Iran next steps, possibly Cuba, sources say - Reuters",
+            "Iranian state media carry video threatening Trump shooting - Reuters",
             "Ukrainian drone attack kills 18 in Russia's border Kursk region, governor says - Reuters",
-            "EXCLUSIVE: Cyberattack on IT provider affects dozens of Italian financial firms, sources say - Reuters",
-            "World shares stay down after hawkish Fed minutes, oil drops - Reuters",
-            "Houthis say they attacked four Saudi sites after tanker struck at Aramco refinery - Reuters"
+            "EXCLUSIVE: Cyberattack on IT provider affects dozens of Italian financial firms, sources say - Reuters"
           ]
         },
         "price": {
@@ -16301,7 +16301,34 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 92,
+            "freshness_score": 95,
+            "headline": "Houthis say they attacked four Saudi sites after tanker struck at Aramco refinery - Reuters",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
+            "provider": "finnhub",
+            "published_at": "2026-12-31T00:05:19+00:00",
+            "source": "Reuters"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
+            ],
+            "confidence": "high",
+            "confidence_score": 79,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
+            "expected_market_direction": "risk_off",
+            "freshness_score": 91,
             "headline": "Ukrainian drone attack kills 18 in Russia's border Kursk region, governor says - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -16321,46 +16348,19 @@
               "TLT"
             ],
             "confidence": "high",
-            "confidence_score": 80,
+            "confidence_score": 79,
             "detected_event_conditions": [
               "geopolitical_risk_escalation"
             ],
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 92,
+            "freshness_score": 90,
             "headline": "EXCLUSIVE: Cyberattack on IT provider affects dozens of Italian financial firms, sources say - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
             "published_at": "2026-12-30T22:08:45+00:00",
-            "source": "Reuters"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "high",
-            "confidence_score": 80,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 92,
-            "headline": "Houthis say they attacked four Saudi sites after tanker struck at Aramco refinery - Reuters",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2026-12-30T21:55:35+00:00",
             "source": "Reuters"
           },
           {
@@ -16382,7 +16382,7 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 82,
+            "freshness_score": 81,
             "headline": "Malta's biggest bank partially resumes services after suspected cyber attack - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -16409,7 +16409,7 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 78,
+            "freshness_score": 77,
             "headline": "American commercial jets fly over Cuba en route to Jamaica, first since military strikes - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -16436,7 +16436,7 @@
             "event_type": "geopolitical_risk_escalation",
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
-            "freshness_score": 77,
+            "freshness_score": 76,
             "headline": "Russian drivers face the price of Ukraine drone strikes - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
@@ -16494,6 +16494,18 @@
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_market_direction": "risk_off",
+              "headline": "Houthis say they attacked four Saudi sites after tanker struck at Aramco refinery - Reuters",
+              "importance_score": 100,
+              "published_at": "2026-12-31T00:05:19+00:00",
+              "source": "Reuters"
+            },
+            {
+              "confidence": "high",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
               "headline": "Ukrainian drone attack kills 18 in Russia's border Kursk region, governor says - Reuters",
               "importance_score": 100,
               "published_at": "2026-12-30T22:09:48+00:00",
@@ -16509,18 +16521,6 @@
               "headline": "EXCLUSIVE: Cyberattack on IT provider affects dozens of Italian financial firms, sources say - Reuters",
               "importance_score": 100,
               "published_at": "2026-12-30T22:08:45+00:00",
-              "source": "Reuters"
-            },
-            {
-              "confidence": "high",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "Houthis say they attacked four Saudi sites after tanker struck at Aramco refinery - Reuters",
-              "importance_score": 100,
-              "published_at": "2026-12-30T21:55:35+00:00",
               "source": "Reuters"
             },
             {

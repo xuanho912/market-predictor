@@ -1,6 +1,6 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-31T01:27:37.348257+00:00`
+- generated_at: `2026-12-31T02:06:19.886699+00:00`
 - status: `available`
 - validation_type: `daily`
 - major_event_count: `13`
@@ -27,6 +27,14 @@
 
 ### geopolitical_risk_escalation / risk_off
 
+- headline: Houthis say they attacked four Saudi sites after tanker struck at Aramco refinery - Reuters
+- source: Reuters
+- published_at: `2026-12-31T00:05:19+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
 - headline: Ukrainian drone attack kills 18 in Russia's border Kursk region, governor says - Reuters
 - source: Reuters
 - published_at: `2026-12-30T22:09:48+00:00`
@@ -38,14 +46,6 @@
 - headline: EXCLUSIVE: Cyberattack on IT provider affects dozens of Italian financial firms, sources say - Reuters
 - source: Reuters
 - published_at: `2026-12-30T22:08:45+00:00`
-- importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Houthis say they attacked four Saudi sites after tanker struck at Aramco refinery - Reuters
-- source: Reuters
-- published_at: `2026-12-30T21:55:35+00:00`
 - importance_score: `100`
 - confidence: `high`
 
@@ -73,20 +73,20 @@
 - importance_score: `100`
 - confidence: `high`
 
-### oil_shock_relief / risk_on
-
-- headline: World shares stay down after hawkish Fed minutes, oil drops - Reuters
-- source: Reuters
-- published_at: `2026-12-30T22:04:56+00:00`
-- importance_score: `93`
-- confidence: `high`
-
 ### geopolitical_risk_escalation / risk_off
 
 - headline: Spain arrests man suspected of AI-powered cyberattack on traffic authority - Reuters
 - source: Reuters
 - published_at: `2026-12-30T15:13:50+00:00`
 - importance_score: `100`
+- confidence: `high`
+
+### oil_shock_relief / risk_on
+
+- headline: World shares stay down after hawkish Fed minutes, oil drops - Reuters
+- source: Reuters
+- published_at: `2026-12-30T22:04:56+00:00`
+- importance_score: `93`
 - confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
