@@ -1,6 +1,6 @@
 # Breadth Data Status
 
-Generated at: 2026-12-31T19:53:26.291375+00:00
+Generated at: 2027-01-01T01:32:33.423938+00:00
 
 Provider available: True
 True breadth available: False
@@ -11,14 +11,14 @@ Stale data: True
 
 ## Market Internal Resonance
 
-- resonance_score: 46.35
+- resonance_score: 46.42
 - resonance_state: surface_only
 - label: index_surface_strength
 - aligned_symbols: none
 - surface_only_symbols: SPY, QQQ, DIA, IWM
 - sector_score: 16.0
-- equal_weight_vs_cap_weight_20d: -0.007785
-- small_cap_vs_large_cap_20d: -0.040565
+- equal_weight_vs_cap_weight_20d: -0.007775
+- small_cap_vs_large_cap_20d: -0.040576
 
 ## Universe Status
 
@@ -91,8 +91,8 @@ Stale data: True
 - advancers / decliners / A-D ratio: None / None / None
 - new highs/lows 20d: None / None
 - new highs/lows 52w: None / None
-- improvement / deterioration / confirmation / conflict / quality: 27.39 / 82.18 / 36.54 / 70.64 / 64
-- internal_resonance: surface_only / score 19.12 / IWM 指数表面强但内部没充分跟上：confirmation 37，conflict 71，RSP/SPY -0.78%，IWM/SPY -4.06%。
+- improvement / deterioration / confirmation / conflict / quality: 28.0 / 81.6 / 37.0 / 70.2 / 64
+- internal_resonance: surface_only / score 19.31 / IWM 指数表面强但内部没充分跟上：confirmation 37，conflict 70，RSP/SPY -0.78%，IWM/SPY -4.06%。
 
 ## Notes
 

@@ -1,10 +1,10 @@
 # News / Event Intelligence Status
 
-- generated_at: `2026-12-31T19:53:41.167292+00:00`
+- generated_at: `2027-01-01T01:39:41.128180+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `9`
-- event_detection_confidence: `81`
+- major_event_count: `10`
+- event_detection_confidence: `79`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
 - narrative_direction: `supports_risk_expansion`
@@ -27,17 +27,41 @@
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: US intelligence has not found that Cuba is developing missiles cited by Trump, sources say - Reuters
+- headline: Iran says it is ready for renewed war as Trump weighs resuming strikes - Reuters
 - source: Reuters
-- published_at: `2026-12-31T19:19:55+00:00`
+- published_at: `2026-12-31T23:26:00+00:00`
 - importance_score: `100`
 - confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Iran says it is ready for renewed war as Trump weighs resuming strikes - Reuters
+- headline: US intelligence has not found that Cuba is developing missiles cited by Trump, sources say - Reuters
 - source: Reuters
-- published_at: `2026-12-31T18:49:11+00:00`
+- published_at: `2026-12-31T22:09:32+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: FAA strikes deal for potential stake in AI firm Air Space Intelligence
+- source: CNBC
+- published_at: `2026-12-31T21:18:13+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Oil surges 7% as Trump weighs resuming Iran strikes - Reuters
+- source: Reuters
+- published_at: `2026-12-31T20:03:15+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: UN rights chief urges probe of strike in Sudan that killed Al Jazeera cameraman - Reuters
+- source: Reuters
+- published_at: `2026-12-31T17:42:16+00:00`
 - importance_score: `100`
 - confidence: `high`
 
@@ -51,14 +75,6 @@
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Oil surges 7% as Trump weighs resuming Iran strikes - Reuters
-- source: Reuters
-- published_at: `2026-12-31T16:58:36+00:00`
-- importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
 - headline: Trump's Cuba strikes open new chapter with no clear endgame - Reuters
 - source: Reuters
 - published_at: `2026-12-31T16:51:25+00:00`
@@ -67,19 +83,11 @@
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: UN rights chief urges probe of strike in Sudan that killed Al Jazeera cameraman - Reuters
+- headline: Outflows, Iran war end Indian shares' 11-year winning streak; earnings brighten 2027 outlook - Reuters
 - source: Reuters
-- published_at: `2026-12-31T15:27:50+00:00`
+- published_at: `2026-12-31T10:56:44+00:00`
 - importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Fed rate hike fears drag gold towards worst annual loss since 2013 - Reuters
-- source: Reuters
-- published_at: `2026-12-31T13:45:03+00:00`
-- importance_score: `100`
-- confidence: `high`
+- confidence: `medium`
 
 ### geopolitical_risk_escalation / risk_off
 
@@ -87,12 +95,12 @@
 - source: Reuters
 - published_at: `2026-12-31T08:04:55+00:00`
 - importance_score: `100`
-- confidence: `high`
+- confidence: `medium`
 
 ### fed_hawkish / risk_off
 
-- headline: Wall St headed for weakest year since 2022 as AI jitters, rate hikes dent appetite - Reuters
+- headline: Traders expect three Fed rate hikes by June as inflation risks rise - Reuters
 - source: Reuters
-- published_at: `2026-12-31T15:02:04+00:00`
+- published_at: `2026-12-31T19:20:48+00:00`
 - importance_score: `88`
-- confidence: `high`
+- confidence: `medium`
