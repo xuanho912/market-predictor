@@ -1,10 +1,10 @@
 # News / Event Intelligence Status
 
-- generated_at: `2027-01-01T03:46:13.645251+00:00`
+- generated_at: `2027-01-01T08:28:31.484032+00:00`
 - status: `available`
 - validation_type: `daily`
 - major_event_count: `10`
-- event_detection_confidence: `78`
+- event_detection_confidence: `73`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
 - narrative_direction: `supports_risk_expansion`
@@ -27,17 +27,9 @@
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Iran says it is ready for renewed war as Trump weighs resuming strikes - Reuters
+- headline: Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks - Reuters
 - source: Reuters
-- published_at: `2026-12-31T23:26:00+00:00`
-- importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: US intelligence has not found that Cuba is developing missiles cited by Trump, sources say - Reuters
-- source: Reuters
-- published_at: `2026-12-31T22:09:32+00:00`
+- published_at: `2027-01-01T02:59:49+00:00`
 - importance_score: `100`
 - confidence: `high`
 
@@ -59,11 +51,19 @@
 
 ### geopolitical_risk_escalation / risk_off
 
+- headline: Palestinian US citizen detained by Israel begins hunger strike, family says - Reuters
+- source: Reuters
+- published_at: `2026-12-31T19:45:52+00:00`
+- importance_score: `100`
+- confidence: `medium`
+
+### geopolitical_risk_escalation / risk_off
+
 - headline: UN rights chief urges probe of strike in Sudan that killed Al Jazeera cameraman - Reuters
 - source: Reuters
 - published_at: `2026-12-31T17:42:16+00:00`
 - importance_score: `100`
-- confidence: `high`
+- confidence: `medium`
 
 ### geopolitical_risk_escalation / risk_off
 
@@ -71,7 +71,7 @@
 - source: Reuters
 - published_at: `2026-12-31T17:40:49+00:00`
 - importance_score: `100`
-- confidence: `high`
+- confidence: `medium`
 
 ### geopolitical_risk_escalation / risk_off
 
@@ -79,7 +79,15 @@
 - source: Reuters
 - published_at: `2026-12-31T16:51:25+00:00`
 - importance_score: `100`
-- confidence: `high`
+- confidence: `medium`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Yemen's Houthis threaten Riyadh commercial tower as Saudi Arabia intercepts missile - Reuters
+- source: Reuters
+- published_at: `2026-12-31T11:24:07+00:00`
+- importance_score: `100`
+- confidence: `medium`
 
 ### geopolitical_risk_escalation / risk_off
 
@@ -89,18 +97,10 @@
 - importance_score: `100`
 - confidence: `medium`
 
-### geopolitical_risk_escalation / risk_off
-
-- headline: Flood, avalanche warnings posted as California braces for year-end storms - Reuters
-- source: Reuters
-- published_at: `2026-12-31T08:04:55+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
 ### fed_hawkish / risk_off
 
 - headline: Traders expect three Fed rate hikes by June as inflation risks rise - Reuters
 - source: Reuters
 - published_at: `2026-12-31T19:20:48+00:00`
-- importance_score: `87`
+- importance_score: `86`
 - confidence: `medium`
