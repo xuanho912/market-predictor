@@ -1,6 +1,6 @@
 # Stock Prediction Report
 
-Generated at: `2027-01-01T01:39:55.444471+00:00`
+Generated at: `2027-01-01T02:36:05.958286+00:00`
 Model version: `stock_baseline_v1`
 
 This module extends the dashboard to watchlist stocks. It is not a trading system and does not produce execution instructions.
@@ -25,7 +25,7 @@ This module extends the dashboard to watchlist stocks. It is not a trading syste
 - primary: `stock_downside_continuation` / `29.4%`
 - secondary: `stock_failed_bounce` / `25.6%`
 - risk: `stock_event_risk` / `13.0%`
-- stock_confluence_score: `30.05` / `weak`
+- stock_confluence_score: `31.64` / `weak`
 - stock_alpha_score_v1: `28.5` / `weak_or_no_alpha_edge`
 - 20d_outperformance_probability: `40.9%`
 - 60d_expected_return: `-2.3%`
@@ -54,12 +54,12 @@ This module extends the dashboard to watchlist stocks. It is not a trading syste
 - primary: `stock_failed_bounce` / `25.5%`
 - secondary: `stock_downside_continuation` / `22.7%`
 - risk: `stock_event_risk` / `14.4%`
-- stock_confluence_score: `31.24` / `weak`
+- stock_confluence_score: `32.74` / `weak`
 - stock_alpha_score_v1: `3.5` / `weak_or_no_alpha_edge`
 - 20d_outperformance_probability: `33.3%`
 - 60d_expected_return: `-1.1%`
 - risk_reward_ratio: `0.49`
-- strongest_alert: `Stock Failed Bounce Risk` / `NO_ALERT` / `35.06`
+- strongest_alert: `Stock Failed Bounce Risk` / `NO_ALERT` / `30.94`
 - historical_analog_support: `conflicting` / samples `10`
 - validation_status: `not_yet_validated`
 
@@ -83,7 +83,7 @@ This module extends the dashboard to watchlist stocks. It is not a trading syste
 - primary: `stock_downside_continuation` / `34.8%`
 - secondary: `stock_failed_bounce` / `17.5%`
 - risk: `stock_event_risk` / `12.5%`
-- stock_confluence_score: `36.73` / `weak`
+- stock_confluence_score: `38.83` / `weak`
 - stock_alpha_score_v1: `0` / `weak_or_no_alpha_edge`
 - 20d_outperformance_probability: `22.5%`
 - 60d_expected_return: `-4.2%`
@@ -112,12 +112,12 @@ This module extends the dashboard to watchlist stocks. It is not a trading syste
 - primary: `stock_failed_bounce` / `27.5%`
 - secondary: `stock_downside_continuation` / `19.1%`
 - risk: `stock_event_risk` / `11.6%`
-- stock_confluence_score: `47.44` / `mixed`
+- stock_confluence_score: `48.2` / `mixed`
 - stock_alpha_score_v1: `45.5` / `weak_or_no_alpha_edge`
 - 20d_outperformance_probability: `59.7%`
 - 60d_expected_return: `-0.9%`
 - risk_reward_ratio: `0.53`
-- strongest_alert: `Stock Failed Bounce Risk` / `NO_ALERT` / `29.68`
+- strongest_alert: `Stock Failed Bounce Risk` / `NO_ALERT` / `27.61`
 - historical_analog_support: `weak` / samples `10`
 - validation_status: `not_yet_validated`
 

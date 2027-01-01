@@ -1,10 +1,10 @@
 # News / Event Intelligence Status
 
-- generated_at: `2027-01-01T01:39:41.128180+00:00`
+- generated_at: `2027-01-01T02:35:54.573714+00:00`
 - status: `available`
 - validation_type: `daily`
 - major_event_count: `10`
-- event_detection_confidence: `79`
+- event_detection_confidence: `78`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
 - narrative_direction: `supports_risk_expansion`
@@ -102,5 +102,5 @@
 - headline: Traders expect three Fed rate hikes by June as inflation risks rise - Reuters
 - source: Reuters
 - published_at: `2026-12-31T19:20:48+00:00`
-- importance_score: `88`
+- importance_score: `87`
 - confidence: `medium`
