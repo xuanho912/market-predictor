@@ -1,10 +1,10 @@
 # News / Event Intelligence Status
 
-- generated_at: `2027-01-01T11:52:44.491856+00:00`
+- generated_at: `2027-01-01T19:55:14.649227+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `11`
-- event_detection_confidence: `71`
+- major_event_count: `12`
+- event_detection_confidence: `69`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
 - narrative_direction: `supports_risk_expansion`
@@ -27,11 +27,43 @@
 
 ### geopolitical_risk_escalation / risk_off
 
+- headline: Pope Leo urges Mozambique to protect Christians after deadly attacks - Reuters
+- source: Reuters
+- published_at: `2027-01-01T12:01:44+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
 - headline: Zelenskiy tells Ukrainians to take pride in wartime accomplishments - Reuters
 - source: Reuters
 - published_at: `2027-01-01T07:41:43+00:00`
 - importance_score: `100`
-- confidence: `high`
+- confidence: `medium`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Trump urges federal probes using Cold War-era law that outlawed Communist Party - Reuters
+- source: Reuters
+- published_at: `2027-01-01T02:16:00+00:00`
+- importance_score: `100`
+- confidence: `medium`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Cuba releases dissident detained shortly after US attack, activist group says - Reuters
+- source: Reuters
+- published_at: `2026-12-31T21:46:58+00:00`
+- importance_score: `100`
+- confidence: `medium`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Nigeria recalls UN ambassador over reported remarks on US strikes on Cuba - Reuters
+- source: Reuters
+- published_at: `2026-12-31T21:43:44+00:00`
+- importance_score: `100`
+- confidence: `medium`
 
 ### geopolitical_risk_escalation / risk_off
 
@@ -47,7 +79,7 @@
 - source: Reuters
 - published_at: `2026-12-31T20:03:15+00:00`
 - importance_score: `100`
-- confidence: `high`
+- confidence: `medium`
 
 ### geopolitical_risk_escalation / risk_off
 
@@ -70,37 +102,5 @@
 - headline: Wars, hacks and the AI race top investors' 2027 geopolitical risk watchlist - Reuters
 - source: Reuters
 - published_at: `2026-12-31T17:40:49+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Trump's Cuba strikes open new chapter with no clear endgame - Reuters
-- source: Reuters
-- published_at: `2026-12-31T16:51:25+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Outflows, Iran war end Indian shares' 11-year winning streak; earnings brighten 2027 outlook - Reuters
-- source: Reuters
-- published_at: `2026-12-31T10:56:44+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks - Reuters
-- source: Reuters
-- published_at: `2026-12-31T08:52:00+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Flood, avalanche warnings posted as California braces for year-end storms - Reuters
-- source: Reuters
-- published_at: `2026-12-31T08:04:55+00:00`
 - importance_score: `100`
 - confidence: `medium`
