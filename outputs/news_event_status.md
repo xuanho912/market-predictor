@@ -1,10 +1,10 @@
 # News / Event Intelligence Status
 
-- generated_at: `2027-01-01T08:28:31.484032+00:00`
+- generated_at: `2027-01-01T11:52:44.491856+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `10`
-- event_detection_confidence: `73`
+- major_event_count: `11`
+- event_detection_confidence: `71`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
 - narrative_direction: `supports_risk_expansion`
@@ -27,9 +27,9 @@
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks - Reuters
+- headline: Zelenskiy tells Ukrainians to take pride in wartime accomplishments - Reuters
 - source: Reuters
-- published_at: `2027-01-01T02:59:49+00:00`
+- published_at: `2027-01-01T07:41:43+00:00`
 - importance_score: `100`
 - confidence: `high`
 
@@ -39,7 +39,7 @@
 - source: CNBC
 - published_at: `2026-12-31T21:18:13+00:00`
 - importance_score: `100`
-- confidence: `high`
+- confidence: `medium`
 
 ### geopolitical_risk_escalation / risk_off
 
@@ -83,24 +83,24 @@
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Yemen's Houthis threaten Riyadh commercial tower as Saudi Arabia intercepts missile - Reuters
-- source: Reuters
-- published_at: `2026-12-31T11:24:07+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
-### geopolitical_risk_escalation / risk_off
-
 - headline: Outflows, Iran war end Indian shares' 11-year winning streak; earnings brighten 2027 outlook - Reuters
 - source: Reuters
 - published_at: `2026-12-31T10:56:44+00:00`
 - importance_score: `100`
 - confidence: `medium`
 
-### fed_hawkish / risk_off
+### geopolitical_risk_escalation / risk_off
 
-- headline: Traders expect three Fed rate hikes by June as inflation risks rise - Reuters
+- headline: Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks - Reuters
 - source: Reuters
-- published_at: `2026-12-31T19:20:48+00:00`
-- importance_score: `86`
+- published_at: `2026-12-31T08:52:00+00:00`
+- importance_score: `100`
+- confidence: `medium`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Flood, avalanche warnings posted as California braces for year-end storms - Reuters
+- source: Reuters
+- published_at: `2026-12-31T08:04:55+00:00`
+- importance_score: `100`
 - confidence: `medium`
