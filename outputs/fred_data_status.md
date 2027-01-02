@@ -1,6 +1,6 @@
 # FRED Data Status
 
-Generated at: `2027-01-02T02:59:30.206968Z`
+Generated at: `2027-01-02T03:21:38.920056Z`
 
 ## Provider
 
@@ -8,7 +8,7 @@ Generated at: `2027-01-02T02:59:30.206968Z`
 - provider available: `True`
 - fallback used: `False`
 - rate limited: `False`
-- successful series: `DGS2, BAA_SPREAD, DGS3MO, IG_OAS, DGS10, HY_OAS, RECESSION, FINANCIAL_STRESS, DFII10`
+- successful series: `BAA_SPREAD, DGS3MO, HY_OAS, DGS10, IG_OAS, DGS2, DFII10, FINANCIAL_STRESS, RECESSION`
 - failed series: `none`
 
 ## Series

@@ -1,6 +1,6 @@
 # News / Event Intelligence Status
 
-- generated_at: `2027-01-02T02:59:17.277097+00:00`
+- generated_at: `2027-01-02T03:21:23.764867+00:00`
 - status: `available`
 - validation_type: `daily`
 - major_event_count: `14`
@@ -103,4 +103,4 @@
 - source: Reuters
 - published_at: `2027-01-01T15:21:27+00:00`
 - importance_score: `100`
-- confidence: `high`
+- confidence: `medium`
