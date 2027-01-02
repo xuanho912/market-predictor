@@ -1,16 +1,16 @@
 # News / Event Intelligence Status
 
-- generated_at: `2027-01-01T19:55:14.649227+00:00`
+- generated_at: `2027-01-02T01:24:37.498504+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `12`
-- event_detection_confidence: `69`
+- major_event_count: `14`
+- event_detection_confidence: `75`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
 - narrative_direction: `supports_risk_expansion`
 - narrative_strength: `100`
 - price_reaction_confirmed: `True`
-- confirmation_score: `80`
+- confirmation_score: `75`
 
 ## Dashboard Note
 
@@ -27,80 +27,80 @@
 
 ### geopolitical_risk_escalation / risk_off
 
+- headline: US, Israel launch new airstrikes against Iran after months-long lull in fighting - Reuters
+- source: Reuters
+- published_at: `2027-01-01T23:51:43+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Trump says US struck Iran in missile, aerial and drone attack - Reuters
+- source: Reuters
+- published_at: `2027-01-01T23:31:43+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Yemen's Houthi-run Al Masirah TV says 11 killed in Saudi airstrike north of Sanaa - Reuters
+- source: Reuters
+- published_at: `2027-01-01T22:56:14+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: US, Israel launch fresh strikes on Iran, Axios reporter says - Reuters
+- source: Reuters
+- published_at: `2027-01-01T22:48:41+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_easing / risk_on
+
+- headline: Russia, Ukraine accuse each other of thousands of violations before New Year truce expires - Reuters
+- source: Reuters
+- published_at: `2027-01-01T22:42:59+00:00`
+- importance_score: `99`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: UK withdraws embassy staff from Iran as Trump weighs major military strikes
+- source: CNBC
+- published_at: `2027-01-01T20:58:33+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Israeli strikes in Gaza kill 20 in highest daily toll under Eisenkot - Reuters
+- source: Reuters
+- published_at: `2027-01-01T18:20:27+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Pope warns against 'worship of power' in New Year homily - Reuters
+- source: Reuters
+- published_at: `2027-01-01T15:21:27+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
 - headline: Pope Leo urges Mozambique to protect Christians after deadly attacks - Reuters
 - source: Reuters
 - published_at: `2027-01-01T12:01:44+00:00`
 - importance_score: `100`
-- confidence: `high`
+- confidence: `medium`
 
 ### geopolitical_risk_escalation / risk_off
 
 - headline: Zelenskiy tells Ukrainians to take pride in wartime accomplishments - Reuters
 - source: Reuters
 - published_at: `2027-01-01T07:41:43+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Trump urges federal probes using Cold War-era law that outlawed Communist Party - Reuters
-- source: Reuters
-- published_at: `2027-01-01T02:16:00+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Cuba releases dissident detained shortly after US attack, activist group says - Reuters
-- source: Reuters
-- published_at: `2026-12-31T21:46:58+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Nigeria recalls UN ambassador over reported remarks on US strikes on Cuba - Reuters
-- source: Reuters
-- published_at: `2026-12-31T21:43:44+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: FAA strikes deal for potential stake in AI firm Air Space Intelligence
-- source: CNBC
-- published_at: `2026-12-31T21:18:13+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Oil surges 7% as Trump weighs resuming Iran strikes - Reuters
-- source: Reuters
-- published_at: `2026-12-31T20:03:15+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Palestinian US citizen detained by Israel begins hunger strike, family says - Reuters
-- source: Reuters
-- published_at: `2026-12-31T19:45:52+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: UN rights chief urges probe of strike in Sudan that killed Al Jazeera cameraman - Reuters
-- source: Reuters
-- published_at: `2026-12-31T17:42:16+00:00`
-- importance_score: `100`
-- confidence: `medium`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Wars, hacks and the AI race top investors' 2027 geopolitical risk watchlist - Reuters
-- source: Reuters
-- published_at: `2026-12-31T17:40:49+00:00`
 - importance_score: `100`
 - confidence: `medium`

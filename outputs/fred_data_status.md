@@ -1,6 +1,6 @@
 # FRED Data Status
 
-Generated at: `2027-01-01T19:55:28.882401Z`
+Generated at: `2027-01-02T01:24:51.510594Z`
 
 ## Provider
 
@@ -8,7 +8,7 @@ Generated at: `2027-01-01T19:55:28.882401Z`
 - provider available: `True`
 - fallback used: `False`
 - rate limited: `False`
-- successful series: `IG_OAS, BAA_SPREAD, HY_OAS, DGS2, DGS3MO, DGS10, RECESSION, DFII10, FINANCIAL_STRESS`
+- successful series: `BAA_SPREAD, HY_OAS, IG_OAS, DGS3MO, DGS10, DGS2, DFII10, RECESSION, FINANCIAL_STRESS`
 - failed series: `none`
 
 ## Series
@@ -23,7 +23,7 @@ Generated at: `2027-01-01T19:55:28.882401Z`
 | FINANCIAL_STRESS | STLFSI4 | True | 2026-12-25 | -0.7245 | fred-api | False |  |
 | HY_OAS | BAMLH0A0HYM2 | True | 2026-12-30 | 3.56 | fred-api | False |  |
 | IG_OAS | BAMLC0A0CM | True | 2026-12-30 | 0.96 | fred-api | False |  |
-| RECESSION | USREC | True | 2026-11-01 | 0.0 | fred-api | True |  |
+| RECESSION | USREC | True | 2026-12-01 | 0.0 | fred-api | True |  |
 
 ## Data Completeness Effect
 
@@ -37,10 +37,10 @@ Generated at: `2027-01-01T19:55:28.882401Z`
 
 | symbol | edge without | edge with | primary without | primary with | risk expansion delta | failed bounce delta |
 |---|---|---|---|---|---:|---:|
-| SPY | WEAK_EDGE | WEAK_EDGE | bearish_path | bearish_path | 0.0195 | 0.0064 |
-| QQQ | WEAK_EDGE | WEAK_EDGE | bearish_path | bearish_path | 0.0195 | 0.0063 |
+| SPY | WEAK_EDGE | WEAK_EDGE | bearish_path | bearish_path | 0.0196 | 0.0064 |
+| QQQ | WEAK_EDGE | WEAK_EDGE | bearish_path | bearish_path | 0.0196 | 0.0063 |
 | IWM | WEAK_EDGE | WEAK_EDGE | bearish_path | bearish_path | 0.0195 | 0.0064 |
-| DIA | WEAK_EDGE | WEAK_EDGE | bearish_path | bearish_path | 0.0195 | 0.0064 |
+| DIA | WEAK_EDGE | WEAK_EDGE | bearish_path | bearish_path | 0.0196 | 0.0064 |
 
 ## Warning
 

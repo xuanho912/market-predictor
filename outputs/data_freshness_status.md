@@ -1,11 +1,11 @@
 # Data Freshness Status
 
-Generated at: `2027-01-01T19:55:26.240849+00:00`
+Generated at: `2027-01-02T01:24:49.162448+00:00`
 
 ## Summary
 
 - current_date: `2027-01-01`
-- current_time_us_eastern: `2027-01-01T14:55:26.240849-05:00`
+- current_time_us_eastern: `2027-01-01T20:24:49.162448-05:00`
 - latest_market_date: `2026-12-31`
 - latest_confirmed_market_date: `2026-12-31`
 - expected_latest_trading_date: `2026-12-31`
@@ -17,7 +17,7 @@ Generated at: `2027-01-01T19:55:26.240849+00:00`
 - data_freshness_status: `market_closed`
 - last_successful_core_market_update: `2026-12-31`
 - last_successful_update: `2026-12-31`
-- warning_message: 美股当前没有新的完整交易日，使用最近完成交易日 2026-12-31 的数据。 当前美东时间 2027-01-01 14:55。
+- warning_message: 美股当前没有新的完整交易日，使用最近完成交易日 2026-12-31 的数据。 当前美东时间 2027-01-01 20:24。
 
 ## Affected Symbols
 
@@ -39,7 +39,7 @@ Generated at: `2027-01-01T19:55:26.240849+00:00`
 - IWM: status=`available`, latest_date=`2026-12-31`, source=`yahoo-chart`, stale=`False`, fallback=`False`, real_data=`True`
 - LQD: status=`available`, latest_date=`2026-12-31`, source=`yahoo-chart`, stale=`False`, fallback=`False`, real_data=`True`
 - QQQ: status=`available`, latest_date=`2026-12-31`, source=`yahoo-chart`, stale=`False`, fallback=`False`, real_data=`True`
-- RECESSION: status=`stale`, latest_date=`2026-11-01`, source=`fred-api`, stale=`True`, fallback=`False`, real_data=`True`
+- RECESSION: status=`stale`, latest_date=`2026-12-01`, source=`fred-api`, stale=`True`, fallback=`False`, real_data=`True`
 - RSP: status=`available`, latest_date=`2026-12-31`, source=`yahoo-chart`, stale=`False`, fallback=`False`, real_data=`True`
 - SPHB: status=`available`, latest_date=`2026-12-31`, source=`yahoo-chart`, stale=`False`, fallback=`False`, real_data=`True`
 - SPLV: status=`available`, latest_date=`2026-12-31`, source=`yahoo-chart`, stale=`False`, fallback=`False`, real_data=`True`
@@ -85,7 +85,7 @@ Generated at: `2027-01-01T19:55:26.240849+00:00`
 - finnhub_quote_DIA: status=`stale`, latest_date=`None`, source=`finnhub`, stale=`True`, fallback=`False`, real_data=`True`
 - finnhub_quote_IWM: status=`stale`, latest_date=`None`, source=`finnhub`, stale=`True`, fallback=`False`, real_data=`True`
 - finnhub_quote_QQQ: status=`stale`, latest_date=`None`, source=`finnhub`, stale=`True`, fallback=`False`, real_data=`True`
-- finnhub_quote_SPY: status=`stale`, latest_date=`None`, source=`finnhub`, stale=`True`, fallback=`False`, real_data=`True`
+- finnhub_quote_SPY: status=`rate_limited`, latest_date=`None`, source=`finnhub`, stale=`False`, fallback=`False`, real_data=`False`
 - finnhub_rates_data: status=`missing`, latest_date=`None`, source=`finnhub`, stale=`False`, fallback=`False`, real_data=`False`
 - flow_DIA: status=`proxy`, latest_date=`2026-12-31`, source=`market_data_proxy`, stale=`False`, fallback=`True`, real_data=`False`
 - flow_IWM: status=`proxy`, latest_date=`2026-12-31`, source=`market_data_proxy`, stale=`False`, fallback=`True`, real_data=`False`
