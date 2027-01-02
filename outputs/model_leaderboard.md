@@ -1,6 +1,6 @@
 # Model Leaderboard
 
-Generated at: `2027-01-02T07:48:24.505066+00:00`
+Generated at: `2027-01-02T10:52:02.721812+00:00`
 Active model: `baseline_v1`
 
 > This is forecast model validation, not execution guidance or portfolio accounting.

@@ -1,11 +1,11 @@
 # Data Freshness Status
 
-Generated at: `2027-01-02T07:48:22.790750+00:00`
+Generated at: `2027-01-02T10:52:01.647568+00:00`
 
 ## Summary
 
 - current_date: `2027-01-02`
-- current_time_us_eastern: `2027-01-02T02:48:22.790750-05:00`
+- current_time_us_eastern: `2027-01-02T05:52:01.647568-05:00`
 - latest_market_date: `2026-12-31`
 - latest_confirmed_market_date: `2026-12-31`
 - expected_latest_trading_date: `2026-12-31`
@@ -17,7 +17,7 @@ Generated at: `2027-01-02T07:48:22.790750+00:00`
 - data_freshness_status: `market_closed`
 - last_successful_core_market_update: `2026-12-31`
 - last_successful_update: `2026-12-31`
-- warning_message: 美股当前没有新的完整交易日，使用最近完成交易日 2026-12-31 的数据。 当前美东时间 2027-01-02 02:48。
+- warning_message: 美股当前没有新的完整交易日，使用最近完成交易日 2026-12-31 的数据。 当前美东时间 2027-01-02 05:52。
 
 ## Affected Symbols
 

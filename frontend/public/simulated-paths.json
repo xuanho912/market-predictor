@@ -5,10 +5,10 @@
     "can_append_forecast_record": true,
     "can_backfill_completed_outcomes": true,
     "current_date": "2027-01-02",
-    "current_time_us_eastern": "2027-01-02T02:48:22.790750-05:00",
+    "current_time_us_eastern": "2027-01-02T05:52:01.647568-05:00",
     "data_freshness_status": "market_closed",
     "expected_latest_trading_date": "2026-12-31",
-    "generated_at": "2027-01-02T07:48:22.790750+00:00",
+    "generated_at": "2027-01-02T10:52:01.647568+00:00",
     "guardrails": [
       "If status is stale or provider_failed, the dashboard must not present the snapshot as a current-day forecast.",
       "If status is market_open_unconfirmed, the snapshot is intraday only and must not append a baseline forecast record.",
@@ -939,7 +939,7 @@
     },
     "stale_days": 0,
     "version": "data_freshness_gate_v3",
-    "warning_message": "美股当前没有新的完整交易日，使用最近完成交易日 2026-12-31 的数据。 当前美东时间 2027-01-02 02:48。"
+    "warning_message": "美股当前没有新的完整交易日，使用最近完成交易日 2026-12-31 的数据。 当前美东时间 2027-01-02 05:52。"
   },
   "data_quality_summary": {
     "average_breadth_quality_score": 67.0,
@@ -992,8 +992,8 @@
           "primary_scenario_with_fred": "bearish_path",
           "primary_scenario_without_fred": "bearish_path",
           "risk_expansion_delta": 0.0196,
-          "risk_expansion_with_fred": 0.3946,
-          "risk_expansion_without_fred": 0.375
+          "risk_expansion_with_fred": 0.3925,
+          "risk_expansion_without_fred": 0.3729
         },
         "IWM": {
           "edge_status_changed": false,
@@ -1006,8 +1006,8 @@
           "primary_scenario_with_fred": "bearish_path",
           "primary_scenario_without_fred": "bearish_path",
           "risk_expansion_delta": 0.0195,
-          "risk_expansion_with_fred": 0.4532,
-          "risk_expansion_without_fred": 0.4337
+          "risk_expansion_with_fred": 0.4512,
+          "risk_expansion_without_fred": 0.4317
         },
         "QQQ": {
           "edge_status_changed": false,
@@ -1020,8 +1020,8 @@
           "primary_scenario_with_fred": "bearish_path",
           "primary_scenario_without_fred": "bearish_path",
           "risk_expansion_delta": 0.0196,
-          "risk_expansion_with_fred": 0.4776,
-          "risk_expansion_without_fred": 0.458
+          "risk_expansion_with_fred": 0.4755,
+          "risk_expansion_without_fred": 0.4559
         },
         "SPY": {
           "edge_status_changed": false,
@@ -1034,8 +1034,8 @@
           "primary_scenario_with_fred": "bearish_path",
           "primary_scenario_without_fred": "bearish_path",
           "risk_expansion_delta": 0.0196,
-          "risk_expansion_with_fred": 0.4018,
-          "risk_expansion_without_fred": 0.3822
+          "risk_expansion_with_fred": 0.3997,
+          "risk_expansion_without_fred": 0.3801
         }
       },
       "target_85_met_with_fred": true
@@ -1047,17 +1047,17 @@
     "fred_rate_limited": false,
     "fred_required": true,
     "fred_successful_series": [
-      "IG_OAS",
-      "DGS2",
-      "BAA_SPREAD",
       "HY_OAS",
-      "DGS10",
+      "IG_OAS",
       "DGS3MO",
-      "DFII10",
+      "DGS10",
+      "BAA_SPREAD",
+      "DGS2",
       "RECESSION",
+      "DFII10",
       "FINANCIAL_STRESS"
     ],
-    "freshness_warning_message": "美股当前没有新的完整交易日，使用最近完成交易日 2026-12-31 的数据。 当前美东时间 2027-01-02 02:48。",
+    "freshness_warning_message": "美股当前没有新的完整交易日，使用最近完成交易日 2026-12-31 的数据。 当前美东时间 2027-01-02 05:52。",
     "gamma_available": false,
     "gamma_exposure_available": false,
     "latest_confirmed_market_date": "2026-12-31",
@@ -1086,11 +1086,11 @@
     ],
     "news_event": {
       "available": true,
-      "event_detection_confidence": 80,
+      "event_detection_confidence": 79,
       "event_risk_level": "high",
       "headline_count": 40,
-      "last_update": "2027-01-02T07:48:10.734494+00:00",
-      "major_event_count": 15,
+      "last_update": "2027-01-02T10:51:51.575669+00:00",
+      "major_event_count": 16,
       "missing_reason": null,
       "news_direction": "risk_off",
       "news_event_partial": false,
@@ -1101,7 +1101,7 @@
     },
     "news_event_available": true,
     "news_event_event_risk_level": "high",
-    "news_event_major_count": 15,
+    "news_event_major_count": 16,
     "news_event_missing_reason": null,
     "news_event_narrative": "geopolitics_escalation_risk_off",
     "news_event_partial": false,
@@ -1151,7 +1151,7 @@
       "status": "failed"
     },
     "event_risk_level": "high",
-    "major_event_count": 15,
+    "major_event_count": 16,
     "market_narrative": {
       "affected_scenarios": [
         "bearish_path"
@@ -1164,14 +1164,14 @@
       ],
       "conflicting_headlines": [
         {
-          "confidence": "high",
+          "confidence": "medium",
           "detected_event_conditions": [
             "geopolitical_risk_easing"
           ],
           "event_type": "geopolitical_risk_easing",
           "expected_market_direction": "risk_on",
           "headline": "Russia, Ukraine accuse each other of thousands of violations before New Year truce expires - Reuters",
-          "importance_score": 98,
+          "importance_score": 97,
           "published_at": "2027-01-01T22:42:59+00:00",
           "source": "Reuters"
         }
@@ -1191,9 +1191,9 @@
           ],
           "event_type": "geopolitical_risk_escalation",
           "expected_market_direction": "risk_off",
-          "headline": "Renewed attacks on Iran put fresh upward pressure on oil prices - Reuters",
+          "headline": "US, Israel strike Iran in major escalation of 10-month-old war - Reuters",
           "importance_score": 100,
-          "published_at": "2027-01-02T07:02:00+00:00",
+          "published_at": "2027-01-02T10:09:07+00:00",
           "source": "Reuters"
         },
         {
@@ -1203,9 +1203,45 @@
           ],
           "event_type": "geopolitical_risk_escalation",
           "expected_market_direction": "risk_off",
-          "headline": "US, Israel strike Iran in major escalation of 10-month-old war - Reuters",
+          "headline": "With strikes on Cuba and Iran Trump looks past risks to his legacy - Reuters",
           "importance_score": 100,
-          "published_at": "2027-01-02T06:52:17+00:00",
+          "published_at": "2027-01-02T09:14:16+00:00",
+          "source": "Reuters"
+        },
+        {
+          "confidence": "high",
+          "detected_event_conditions": [
+            "geopolitical_risk_escalation"
+          ],
+          "event_type": "geopolitical_risk_escalation",
+          "expected_market_direction": "risk_off",
+          "headline": "Renewed attacks on Iran put fresh upward pressure on oil prices - Reuters",
+          "importance_score": 100,
+          "published_at": "2027-01-02T08:31:56+00:00",
+          "source": "Reuters"
+        },
+        {
+          "confidence": "high",
+          "detected_event_conditions": [
+            "geopolitical_risk_escalation"
+          ],
+          "event_type": "geopolitical_risk_escalation",
+          "expected_market_direction": "risk_off",
+          "headline": "US-Israeli attacks raise question over fate of Iran’s new supreme leader - Reuters",
+          "importance_score": 100,
+          "published_at": "2027-01-02T08:23:20+00:00",
+          "source": "Reuters"
+        },
+        {
+          "confidence": "high",
+          "detected_event_conditions": [
+            "geopolitical_risk_escalation"
+          ],
+          "event_type": "geopolitical_risk_escalation",
+          "expected_market_direction": "risk_off",
+          "headline": "UN watchdog IAEA says Iran confirms attacks on Fordow nuclear facility - Reuters",
+          "importance_score": 100,
+          "published_at": "2027-01-02T07:58:45+00:00",
           "source": "Reuters"
         },
         {
@@ -1219,42 +1255,6 @@
           "importance_score": 100,
           "published_at": "2027-01-02T06:16:43+00:00",
           "source": "Reuters"
-        },
-        {
-          "confidence": "high",
-          "detected_event_conditions": [
-            "geopolitical_risk_escalation"
-          ],
-          "event_type": "geopolitical_risk_escalation",
-          "expected_market_direction": "risk_off",
-          "headline": "At least 10 killed in strikes on Iraq's Popular Mobilisation Forces - Reuters",
-          "importance_score": 100,
-          "published_at": "2027-01-02T05:14:49+00:00",
-          "source": "Reuters"
-        },
-        {
-          "confidence": "high",
-          "detected_event_conditions": [
-            "geopolitical_risk_escalation"
-          ],
-          "event_type": "geopolitical_risk_escalation",
-          "expected_market_direction": "risk_off",
-          "headline": "Iran's effort to weaponize fentanyl started after February US-Israeli attacks, sources say - Reuters",
-          "importance_score": 100,
-          "published_at": "2027-01-02T04:59:34+00:00",
-          "source": "Reuters"
-        },
-        {
-          "confidence": "high",
-          "detected_event_conditions": [
-            "geopolitical_risk_escalation"
-          ],
-          "event_type": "geopolitical_risk_escalation",
-          "expected_market_direction": "risk_off",
-          "headline": "US-Israel attacks raise question over fate of Iran’s new supreme leader - Reuters",
-          "importance_score": 100,
-          "published_at": "2027-01-02T03:19:15+00:00",
-          "source": "Reuters"
         }
       ]
     },
@@ -1264,14 +1264,14 @@
       "direction": "supports_risk_expansion",
       "event_risk_level": "high",
       "macro_event_risk_flag": false,
-      "major_event_count": 15,
+      "major_event_count": 16,
       "not_a_trading_signal": true,
       "price_reaction_confirmed": true,
       "symbols": {
         "DIA": {
-          "after_primary_probability": 0.357,
+          "after_primary_probability": 0.3568,
           "after_primary_scenario": "bearish_path",
-          "before_primary_probability": 0.3159,
+          "before_primary_probability": 0.3157,
           "before_primary_scenario": "bearish_path",
           "confirmation_delta": -6.5,
           "impact": "supports_primary",
@@ -1305,9 +1305,9 @@
           "validation_type": "daily"
         },
         "IWM": {
-          "after_primary_probability": 0.4414,
+          "after_primary_probability": 0.4412,
           "after_primary_scenario": "bearish_path",
-          "before_primary_probability": 0.4032,
+          "before_primary_probability": 0.4031,
           "before_primary_scenario": "bearish_path",
           "confirmation_delta": -6.5,
           "impact": "supports_primary",
@@ -1335,15 +1335,15 @@
             "risk_expansion_predictor": 0.0348,
             "trend_reversal_predictor": 0.0
           },
-          "primary_probability_delta": 0.0382,
+          "primary_probability_delta": 0.0381,
           "primary_scenario_changed": false,
           "reason": "risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay",
           "validation_type": "daily"
         },
         "QQQ": {
-          "after_primary_probability": 0.3687,
+          "after_primary_probability": 0.3686,
           "after_primary_scenario": "bearish_path",
-          "before_primary_probability": 0.328,
+          "before_primary_probability": 0.3279,
           "before_primary_scenario": "bearish_path",
           "confirmation_delta": -6.5,
           "impact": "supports_primary",
@@ -1377,9 +1377,9 @@
           "validation_type": "daily"
         },
         "SPY": {
-          "after_primary_probability": 0.3486,
+          "after_primary_probability": 0.3484,
           "after_primary_scenario": "bearish_path",
-          "before_primary_probability": 0.3072,
+          "before_primary_probability": 0.307,
           "before_primary_scenario": "bearish_path",
           "confirmation_delta": -6.5,
           "impact": "supports_primary",
@@ -1963,10 +1963,10 @@
   },
   "symbols": {
     "DIA": {
-      "analog_path_weight": 0.2052,
+      "analog_path_weight": 0.2053,
       "as_of": "2026-12-31",
-      "base_path_weight": 0.1924,
-      "bearish_path_weight": 0.357,
+      "base_path_weight": 0.1925,
+      "bearish_path_weight": 0.3568,
       "bounce_path_weight": 0.2454,
       "bounce_probability": 0.57070947,
       "confluence": {
@@ -2027,9 +2027,9 @@
         ],
         "not_trading_advice": "This is forecast confirmation only, not a buy/sell/entry/exit or position-sizing recommendation.",
         "primary_label": "失败反抽情景",
-        "primary_probability": 0.357,
+        "primary_probability": 0.3568,
         "primary_scenario": "bearish_path",
-        "probability_gap": 0.1116,
+        "probability_gap": 0.1114,
         "related_price_levels": {
           "primary_confirmation_level": {
             "confidence": "medium",
@@ -2093,9 +2093,9 @@
             "source": "signal_confirmation"
           },
           {
-            "detail": "primary-secondary gap 11.2%",
+            "detail": "primary-secondary gap 11.1%",
             "name": "主次路径差距可观察",
-            "score": 11.16,
+            "score": 11.14,
             "source": "scenario_gap"
           },
           {
@@ -2219,10 +2219,10 @@
           "ig_oas_20d_change": 0.010000000000000009
         },
         "daily_market_brief": {
-          "brief": "Finnhub quote 494.26; news risk 25%; no major macro event flag; rates pressure 5%.",
+          "brief": "Finnhub quote 494.26; news risk 20%; no major macro event flag; rates pressure 5%.",
           "finnhub_quote_available": true,
           "macro_event_risk_flag": false,
-          "news_risk_score": 0.25,
+          "news_risk_score": 0.2,
           "rates_pressure_score": 0.0506922273977129,
           "symbol": "DIA"
         },
@@ -2289,13 +2289,13 @@
         "news": {
           "market_news_status": "available",
           "news_item_count": 40,
-          "news_risk_score": 0.25,
+          "news_risk_score": 0.2,
           "top_headlines": [
-            "Renewed attacks on Iran put fresh upward pressure on oil prices - Reuters",
             "US, Israel strike Iran in major escalation of 10-month-old war - Reuters",
-            "US Intelligence chiefs say Iran accelerating chemical-weapons development - Reuters",
-            "Abu Dhabi reports one person hurt by falling debris on building - Reuters",
-            "UN watchdog IAEA seeks nuclear safety information from Iran - Reuters"
+            "With strikes on Cuba and Iran Trump looks past risks to his legacy - Reuters",
+            "US Embassy in Riyadh is hit, no casualties, WSJ reports - Reuters",
+            "Renewed attacks on Iran put fresh upward pressure on oil prices - Reuters",
+            "One killed, 12 injured by debris from air defence interception in Dubai, media office says - Reuters"
           ]
         },
         "price": {
@@ -2383,7 +2383,7 @@
             "primary_scenario": "bearish_path",
             "primary_scenario_label": "风险路径",
             "primary_scenario_price": 479.26,
-            "probability_of_reaching_primary_price": 0.357,
+            "probability_of_reaching_primary_price": 0.3568,
             "risk_scenario": "bearish_path",
             "risk_scenario_label": "风险路径",
             "risk_scenario_price": 479.26,
@@ -2404,7 +2404,7 @@
             "primary_scenario": "bearish_path",
             "primary_scenario_label": "风险路径",
             "primary_scenario_price": 488.86,
-            "probability_of_reaching_primary_price": 0.357,
+            "probability_of_reaching_primary_price": 0.3568,
             "risk_scenario": "bearish_path",
             "risk_scenario_label": "风险路径",
             "risk_scenario_price": 488.86,
@@ -2425,7 +2425,7 @@
             "primary_scenario": "bearish_path",
             "primary_scenario_label": "风险路径",
             "primary_scenario_price": 468.46,
-            "probability_of_reaching_primary_price": 0.357,
+            "probability_of_reaching_primary_price": 0.3568,
             "risk_scenario": "bearish_path",
             "risk_scenario_label": "风险路径",
             "risk_scenario_price": 468.46,
@@ -2446,7 +2446,7 @@
             "primary_scenario": "bearish_path",
             "primary_scenario_label": "风险路径",
             "primary_scenario_price": 489.63,
-            "probability_of_reaching_primary_price": 0.357,
+            "probability_of_reaching_primary_price": 0.3568,
             "risk_scenario": "bearish_path",
             "risk_scenario_label": "风险路径",
             "risk_scenario_price": 489.63,
@@ -2467,7 +2467,7 @@
             "primary_scenario": "bearish_path",
             "primary_scenario_label": "风险路径",
             "primary_scenario_price": 492.59,
-            "probability_of_reaching_primary_price": 0.357,
+            "probability_of_reaching_primary_price": 0.3568,
             "risk_scenario": "bearish_path",
             "risk_scenario_label": "风险路径",
             "risk_scenario_price": 492.59,
@@ -2488,7 +2488,7 @@
             "primary_scenario": "bearish_path",
             "primary_scenario_label": "风险路径",
             "primary_scenario_price": 468.85,
-            "probability_of_reaching_primary_price": 0.357,
+            "probability_of_reaching_primary_price": 0.3568,
             "risk_scenario": "bearish_path",
             "risk_scenario_label": "风险路径",
             "risk_scenario_price": 468.85,
@@ -2508,7 +2508,7 @@
             "lower_confidence_price": 479.26,
             "not_guaranteed_forecast": true,
             "primary_scenario_price": 479.26,
-            "probability_of_reaching_primary_price": 0.357,
+            "probability_of_reaching_primary_price": 0.3568,
             "risk_scenario_price": 479.26,
             "secondary_scenario_price": 494.36,
             "source": "simulated_path",
@@ -2522,7 +2522,7 @@
             "lower_confidence_price": 488.86,
             "not_guaranteed_forecast": true,
             "primary_scenario_price": 488.86,
-            "probability_of_reaching_primary_price": 0.357,
+            "probability_of_reaching_primary_price": 0.3568,
             "risk_scenario_price": 488.86,
             "secondary_scenario_price": 493.41,
             "source": "simulated_path",
@@ -2536,7 +2536,7 @@
             "lower_confidence_price": 468.46,
             "not_guaranteed_forecast": true,
             "primary_scenario_price": 468.46,
-            "probability_of_reaching_primary_price": 0.357,
+            "probability_of_reaching_primary_price": 0.3568,
             "risk_scenario_price": 468.46,
             "secondary_scenario_price": 514.38,
             "source": "simulated_path",
@@ -2550,7 +2550,7 @@
             "lower_confidence_price": 489.63,
             "not_guaranteed_forecast": true,
             "primary_scenario_price": 489.63,
-            "probability_of_reaching_primary_price": 0.357,
+            "probability_of_reaching_primary_price": 0.3568,
             "risk_scenario_price": 489.63,
             "secondary_scenario_price": 495.23,
             "source": "simulated_path",
@@ -2564,7 +2564,7 @@
             "lower_confidence_price": 491.02,
             "not_guaranteed_forecast": true,
             "primary_scenario_price": 492.59,
-            "probability_of_reaching_primary_price": 0.357,
+            "probability_of_reaching_primary_price": 0.3568,
             "risk_scenario_price": 492.59,
             "secondary_scenario_price": 493.6,
             "source": "simulated_path",
@@ -2578,7 +2578,7 @@
             "lower_confidence_price": 468.85,
             "not_guaranteed_forecast": true,
             "primary_scenario_price": 468.85,
-            "probability_of_reaching_primary_price": 0.357,
+            "probability_of_reaching_primary_price": 0.3568,
             "risk_scenario_price": 468.85,
             "secondary_scenario_price": 520.56,
             "source": "simulated_path",
@@ -2682,10 +2682,10 @@
             "price": 489.63,
             "source": "confluence"
           },
-          "primary_probability": 0.357,
+          "primary_probability": 0.3568,
           "primary_scenario": "bearish_path",
-          "probability_gap": 0.1116,
-          "risk_probability": 0.2052,
+          "probability_gap": 0.1114,
+          "risk_probability": 0.2053,
           "risk_scenario_activation_level": {
             "condition": "若价格跌破该价位，失败反抽 / 下跌延续路径开始接管。",
             "distance_from_current": -25.8,
@@ -2732,9 +2732,9 @@
           "source": "price_structure",
           "status": "available"
         },
-        "primary_probability": 0.357,
+        "primary_probability": 0.3568,
         "primary_scenario": "bearish_path",
-        "risk_probability": 0.2052,
+        "risk_probability": 0.2053,
         "risk_scenario": "analog_average_path",
         "secondary_probability": 0.2454,
         "secondary_scenario": "bounce_path",
@@ -3656,38 +3656,11 @@
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
             "freshness_score": 98,
-            "headline": "Renewed attacks on Iran put fresh upward pressure on oil prices - Reuters",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2027-01-02T07:02:00+00:00",
-            "source": "Reuters"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "high",
-            "confidence_score": 99,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 98,
             "headline": "US, Israel strike Iran in major escalation of 10-month-old war - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
-            "published_at": "2027-01-02T06:52:17+00:00",
+            "published_at": "2027-01-02T10:09:07+00:00",
             "source": "Reuters"
           },
           {
@@ -3710,11 +3683,38 @@
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
             "freshness_score": 96,
-            "headline": "Saudi Arabia says it intercepts seven missiles launched from Iran, reserves right to respond - Reuters",
+            "headline": "With strikes on Cuba and Iran Trump looks past risks to his legacy - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
-            "published_at": "2027-01-02T06:16:43+00:00",
+            "published_at": "2027-01-02T09:14:16+00:00",
+            "source": "Reuters"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
+            ],
+            "confidence": "high",
+            "confidence_score": 98,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
+            "expected_market_direction": "risk_off",
+            "freshness_score": 94,
+            "headline": "Renewed attacks on Iran put fresh upward pressure on oil prices - Reuters",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
+            "provider": "finnhub",
+            "published_at": "2027-01-02T08:31:56+00:00",
             "source": "Reuters"
           },
           {
@@ -3737,11 +3737,11 @@
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
             "freshness_score": 94,
-            "headline": "At least 10 killed in strikes on Iraq's Popular Mobilisation Forces - Reuters",
+            "headline": "US-Israeli attacks raise question over fate of Iran’s new supreme leader - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
-            "published_at": "2027-01-02T05:14:49+00:00",
+            "published_at": "2027-01-02T08:23:20+00:00",
             "source": "Reuters"
           },
           {
@@ -3764,11 +3764,11 @@
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
             "freshness_score": 93,
-            "headline": "Iran's effort to weaponize fentanyl started after February US-Israeli attacks, sources say - Reuters",
+            "headline": "UN watchdog IAEA says Iran confirms attacks on Fordow nuclear facility - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
-            "published_at": "2027-01-02T04:59:34+00:00",
+            "published_at": "2027-01-02T07:58:45+00:00",
             "source": "Reuters"
           },
           {
@@ -3791,11 +3791,11 @@
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
             "freshness_score": 89,
-            "headline": "US-Israel attacks raise question over fate of Iran’s new supreme leader - Reuters",
+            "headline": "Saudi Arabia says it intercepts seven missiles launched from Iran, reserves right to respond - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
-            "published_at": "2027-01-02T03:19:15+00:00",
+            "published_at": "2027-01-02T06:16:43+00:00",
             "source": "Reuters"
           }
         ],
@@ -3811,14 +3811,14 @@
           ],
           "conflicting_headlines": [
             {
-              "confidence": "high",
+              "confidence": "medium",
               "detected_event_conditions": [
                 "geopolitical_risk_easing"
               ],
               "event_type": "geopolitical_risk_easing",
               "expected_market_direction": "risk_on",
               "headline": "Russia, Ukraine accuse each other of thousands of violations before New Year truce expires - Reuters",
-              "importance_score": 98,
+              "importance_score": 97,
               "published_at": "2027-01-01T22:42:59+00:00",
               "source": "Reuters"
             }
@@ -3838,9 +3838,9 @@
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_market_direction": "risk_off",
-              "headline": "Renewed attacks on Iran put fresh upward pressure on oil prices - Reuters",
+              "headline": "US, Israel strike Iran in major escalation of 10-month-old war - Reuters",
               "importance_score": 100,
-              "published_at": "2027-01-02T07:02:00+00:00",
+              "published_at": "2027-01-02T10:09:07+00:00",
               "source": "Reuters"
             },
             {
@@ -3850,9 +3850,45 @@
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_market_direction": "risk_off",
-              "headline": "US, Israel strike Iran in major escalation of 10-month-old war - Reuters",
+              "headline": "With strikes on Cuba and Iran Trump looks past risks to his legacy - Reuters",
               "importance_score": 100,
-              "published_at": "2027-01-02T06:52:17+00:00",
+              "published_at": "2027-01-02T09:14:16+00:00",
+              "source": "Reuters"
+            },
+            {
+              "confidence": "high",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
+              "headline": "Renewed attacks on Iran put fresh upward pressure on oil prices - Reuters",
+              "importance_score": 100,
+              "published_at": "2027-01-02T08:31:56+00:00",
+              "source": "Reuters"
+            },
+            {
+              "confidence": "high",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
+              "headline": "US-Israeli attacks raise question over fate of Iran’s new supreme leader - Reuters",
+              "importance_score": 100,
+              "published_at": "2027-01-02T08:23:20+00:00",
+              "source": "Reuters"
+            },
+            {
+              "confidence": "high",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
+              "headline": "UN watchdog IAEA says Iran confirms attacks on Fordow nuclear facility - Reuters",
+              "importance_score": 100,
+              "published_at": "2027-01-02T07:58:45+00:00",
               "source": "Reuters"
             },
             {
@@ -3866,50 +3902,14 @@
               "importance_score": 100,
               "published_at": "2027-01-02T06:16:43+00:00",
               "source": "Reuters"
-            },
-            {
-              "confidence": "high",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "At least 10 killed in strikes on Iraq's Popular Mobilisation Forces - Reuters",
-              "importance_score": 100,
-              "published_at": "2027-01-02T05:14:49+00:00",
-              "source": "Reuters"
-            },
-            {
-              "confidence": "high",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "Iran's effort to weaponize fentanyl started after February US-Israeli attacks, sources say - Reuters",
-              "importance_score": 100,
-              "published_at": "2027-01-02T04:59:34+00:00",
-              "source": "Reuters"
-            },
-            {
-              "confidence": "high",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "US-Israel attacks raise question over fate of Iran’s new supreme leader - Reuters",
-              "importance_score": 100,
-              "published_at": "2027-01-02T03:19:15+00:00",
-              "source": "Reuters"
             }
           ]
         },
         "news_direction": "risk_off",
         "prediction_logic_effect": {
-          "after_primary_probability": 0.357,
+          "after_primary_probability": 0.3568,
           "after_primary_scenario": "bearish_path",
-          "before_primary_probability": 0.3159,
+          "before_primary_probability": 0.3157,
           "before_primary_scenario": "bearish_path",
           "confirmation_delta": -6.5,
           "impact": "supports_primary",
@@ -4012,9 +4012,9 @@
         "基准情景：使用相似样本平均路径；所有路径都是概率情景，不是确定预测。"
       ],
       "path_weight_model": {
-        "analog_path_weight": 0.2052,
-        "base_path_weight": 0.1924,
-        "bearish_path_weight": 0.357,
+        "analog_path_weight": 0.2053,
+        "base_path_weight": 0.1925,
+        "bearish_path_weight": 0.3568,
         "bounce_path_weight": 0.2454,
         "low_confidence_simulation": true,
         "news_event_overlay_applied": true,
@@ -4041,12 +4041,12 @@
           "news_event_direction": "supports_risk_expansion",
           "news_event_macro_risk": 0.0,
           "news_event_price_confirmed": 1.0,
-          "news_risk": 0.25,
+          "news_risk": 0.2,
           "options_quality": 0.92,
           "options_stress": 0.4064,
           "panic_release": 0.3731,
           "rates_pressure": 0.0507,
-          "risk_expansion": 0.3946,
+          "risk_expansion": 0.3925,
           "signal_agreement": 0.49,
           "signal_confirmation": 0.49,
           "tail_risk": 0.3554,
@@ -5314,7 +5314,7 @@
           "failed_bounce_risk": 0.7284477478285182,
           "historical_support": "weak",
           "market_edge_status": "WEAK_EDGE",
-          "risk_expansion_probability": 0.4153,
+          "risk_expansion_probability": 0.4113,
           "trend_reversal_probability": 0.3119,
           "up_probability": 0.46361977373413765
         },
@@ -5373,7 +5373,7 @@
           "failed_bounce_risk": 0.6284477478285182,
           "historical_support": "neutral",
           "market_edge_status": "WEAK_EDGE",
-          "risk_expansion_probability": 0.4153,
+          "risk_expansion_probability": 0.4113,
           "trend_reversal_probability": 0.3119,
           "up_probability": 0.5416031513047813
         }
@@ -5495,8 +5495,8 @@
             "news_event_overlay:+0.035"
           ],
           "options_quality": 0.92,
-          "probability": 0.4294,
-          "risk_expansion_probability": 0.4294,
+          "probability": 0.4273,
+          "risk_expansion_probability": 0.4273,
           "tail_risk_score": 0.3554,
           "term_structure_state": "contango",
           "volatility_risk": 0.4064
@@ -5656,8 +5656,8 @@
             "news_event_overlay:+0.035"
           ],
           "options_quality": 0.92,
-          "probability": 0.4294,
-          "risk_expansion_probability": 0.4294,
+          "probability": 0.4273,
+          "risk_expansion_probability": 0.4273,
           "tail_risk_score": 0.3554,
           "term_structure_state": "contango",
           "volatility_risk": 0.4064
@@ -5710,7 +5710,7 @@
         {
           "name": "Base case",
           "name_cn": "基准情景",
-          "probability_weight": 0.1924,
+          "probability_weight": 0.1925,
           "return_20d": -0.0039930325694644666,
           "summary_cn": "按最相似历史样本的平均路径推演。"
         },
@@ -5724,14 +5724,14 @@
         {
           "name": "Bearish case",
           "name_cn": "失败反弹情景",
-          "probability_weight": 0.357,
+          "probability_weight": 0.3568,
           "return_20d": -0.05220400954338274,
           "summary_cn": "如果波动和信用代理恶化，路径更接近历史上较差的一组样本。"
         },
         {
           "name": "Historical analog case",
           "name_cn": "历史相似情景",
-          "probability_weight": 0.2052,
+          "probability_weight": 0.2053,
           "return_20d": -0.0039930325694644666,
           "summary_cn": "只看最相似历史样本后的实际表现，不做确定性预测。"
         }
@@ -5742,7 +5742,7 @@
             "confidence": "low",
             "expected_horizon": "3d-10d",
             "label": "失败反抽情景",
-            "probability": 0.357,
+            "probability": 0.3568,
             "reason": "Downside/Risk predictors 为 53%/39%，若波动率、信用或价格低点恶化，反抽会失败。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay.",
             "scenario": "bearish_path"
           },
@@ -5758,7 +5758,7 @@
             "confidence": "low",
             "expected_horizon": "20d-60d",
             "label": "历史均值情景",
-            "probability": 0.2052,
+            "probability": 0.2053,
             "reason": "历史相似样本质量 high，样本数 20，中期支持 weak。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay.",
             "scenario": "analog_average_path"
           },
@@ -5766,7 +5766,7 @@
             "confidence": "low",
             "expected_horizon": "3d-20d",
             "label": "综合期望情景",
-            "probability": 0.1924,
+            "probability": 0.1925,
             "reason": "综合期望用于平衡反抽、失败反抽、历史均值和数据不完整带来的不确定性。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay.",
             "scenario": "expected_path"
           }
@@ -5778,12 +5778,12 @@
           "confidence": "low",
           "expected_horizon": "3d-10d",
           "label": "失败反抽情景",
-          "probability": 0.357,
+          "probability": 0.3568,
           "reason": "Downside/Risk predictors 为 53%/39%，若波动率、信用或价格低点恶化，反抽会失败。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay.",
           "scenario": "bearish_path"
         },
         "primary_scenario": "bearish_path",
-        "primary_secondary_gap": 0.1116,
+        "primary_secondary_gap": 0.1114,
         "primary_to_secondary_switch_conditions": [
           "VIX 与新闻方向背离",
           "HYG/LQD 转弱",
@@ -5792,10 +5792,10 @@
           "DIA 重新站上主路径确认价",
           "第二路径 bounce_path 获得多源确认"
         ],
-        "probability_gap": 0.1116,
+        "probability_gap": 0.1114,
         "ranking_note": "Scenario ranking includes a bounded News/Event overlay when a major event or macro calendar risk is detected. It is probabilistic, not deterministic.",
         "risk_scenario": "bearish_path",
-        "scenario_probability": 0.357,
+        "scenario_probability": 0.3568,
         "secondary": {
           "confidence": "low",
           "expected_horizon": "10d-20d",
@@ -5817,16 +5817,16 @@
           "confidence": "low",
           "expected_horizon": "20d-60d",
           "label": "历史均值情景",
-          "probability": 0.2052,
+          "probability": 0.2053,
           "reason": "历史相似样本质量 high，样本数 20，中期支持 weak。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay.",
           "scenario": "analog_average_path"
         }
       },
       "scenario_weights": {
-        "base_scenario": 0.1924,
-        "bearish_scenario": 0.357,
+        "base_scenario": 0.1925,
+        "bearish_scenario": 0.3568,
         "bounce_scenario": 0.2454,
-        "historical_analog_average": 0.2052
+        "historical_analog_average": 0.2053
       },
       "shadow_evidence_v1": {
         "alert_status_by_type": {
@@ -6095,11 +6095,11 @@
       "trend_reversal_probability": 0.2648531949924967
     },
     "IWM": {
-      "analog_path_weight": 0.2109,
+      "analog_path_weight": 0.2108,
       "as_of": "2026-12-31",
       "base_path_weight": 0.1682,
-      "bearish_path_weight": 0.4414,
-      "bounce_path_weight": 0.1796,
+      "bearish_path_weight": 0.4412,
+      "bounce_path_weight": 0.1797,
       "bounce_probability": 0.40434541,
       "confluence": {
         "conflicting_evidence": [
@@ -6177,9 +6177,9 @@
         ],
         "not_trading_advice": "This is forecast confirmation only, not a buy/sell/entry/exit or position-sizing recommendation.",
         "primary_label": "失败反抽情景",
-        "primary_probability": 0.4414,
+        "primary_probability": 0.4412,
         "primary_scenario": "bearish_path",
-        "probability_gap": 0.2305,
+        "probability_gap": 0.2304,
         "related_price_levels": {
           "primary_confirmation_level": {
             "confidence": "medium",
@@ -6214,7 +6214,7 @@
             "source_type": "price_structure"
           }
         },
-        "secondary_probability": 0.2109,
+        "secondary_probability": 0.2108,
         "secondary_scenario": "analog_average_path",
         "strong_conclusion_allowed": false,
         "supporting_evidence": [
@@ -6237,9 +6237,9 @@
             "source": "price"
           },
           {
-            "detail": "primary-secondary gap 23.1%",
+            "detail": "primary-secondary gap 23.0%",
             "name": "主次路径差距可观察",
-            "score": 23.05,
+            "score": 23.04,
             "source": "scenario_gap"
           },
           {
@@ -6375,10 +6375,10 @@
           "ig_oas_20d_change": 0.010000000000000009
         },
         "daily_market_brief": {
-          "brief": "Finnhub quote 259.94; news risk 25%; no major macro event flag; rates pressure 5%.",
+          "brief": "Finnhub quote 259.94; news risk 20%; no major macro event flag; rates pressure 5%.",
           "finnhub_quote_available": true,
           "macro_event_risk_flag": false,
-          "news_risk_score": 0.25,
+          "news_risk_score": 0.2,
           "rates_pressure_score": 0.0506922273977129,
           "symbol": "IWM"
         },
@@ -6445,13 +6445,13 @@
         "news": {
           "market_news_status": "available",
           "news_item_count": 40,
-          "news_risk_score": 0.25,
+          "news_risk_score": 0.2,
           "top_headlines": [
-            "Renewed attacks on Iran put fresh upward pressure on oil prices - Reuters",
             "US, Israel strike Iran in major escalation of 10-month-old war - Reuters",
-            "US Intelligence chiefs say Iran accelerating chemical-weapons development - Reuters",
-            "Abu Dhabi reports one person hurt by falling debris on building - Reuters",
-            "UN watchdog IAEA seeks nuclear safety information from Iran - Reuters"
+            "With strikes on Cuba and Iran Trump looks past risks to his legacy - Reuters",
+            "US Embassy in Riyadh is hit, no casualties, WSJ reports - Reuters",
+            "Renewed attacks on Iran put fresh upward pressure on oil prices - Reuters",
+            "One killed, 12 injured by debris from air defence interception in Dubai, media office says - Reuters"
           ]
         },
         "price": {
@@ -6539,7 +6539,7 @@
             "primary_scenario": "bearish_path",
             "primary_scenario_label": "风险路径",
             "primary_scenario_price": 248.86,
-            "probability_of_reaching_primary_price": 0.4414,
+            "probability_of_reaching_primary_price": 0.4412,
             "risk_scenario": "bearish_path",
             "risk_scenario_label": "风险路径",
             "risk_scenario_price": 248.86,
@@ -6560,7 +6560,7 @@
             "primary_scenario": "bearish_path",
             "primary_scenario_label": "风险路径",
             "primary_scenario_price": 256.27,
-            "probability_of_reaching_primary_price": 0.4414,
+            "probability_of_reaching_primary_price": 0.4412,
             "risk_scenario": "bearish_path",
             "risk_scenario_label": "风险路径",
             "risk_scenario_price": 256.27,
@@ -6581,7 +6581,7 @@
             "primary_scenario": "bearish_path",
             "primary_scenario_label": "风险路径",
             "primary_scenario_price": 240.17,
-            "probability_of_reaching_primary_price": 0.4414,
+            "probability_of_reaching_primary_price": 0.4412,
             "risk_scenario": "bearish_path",
             "risk_scenario_label": "风险路径",
             "risk_scenario_price": 240.17,
@@ -6602,7 +6602,7 @@
             "primary_scenario": "bearish_path",
             "primary_scenario_label": "风险路径",
             "primary_scenario_price": 255.02,
-            "probability_of_reaching_primary_price": 0.4414,
+            "probability_of_reaching_primary_price": 0.4412,
             "risk_scenario": "bearish_path",
             "risk_scenario_label": "风险路径",
             "risk_scenario_price": 255.02,
@@ -6623,7 +6623,7 @@
             "primary_scenario": "bearish_path",
             "primary_scenario_label": "风险路径",
             "primary_scenario_price": 251.7,
-            "probability_of_reaching_primary_price": 0.4414,
+            "probability_of_reaching_primary_price": 0.4412,
             "risk_scenario": "bearish_path",
             "risk_scenario_label": "风险路径",
             "risk_scenario_price": 251.7,
@@ -6644,7 +6644,7 @@
             "primary_scenario": "bearish_path",
             "primary_scenario_label": "风险路径",
             "primary_scenario_price": 225.87,
-            "probability_of_reaching_primary_price": 0.4414,
+            "probability_of_reaching_primary_price": 0.4412,
             "risk_scenario": "bearish_path",
             "risk_scenario_label": "风险路径",
             "risk_scenario_price": 225.87,
@@ -6664,7 +6664,7 @@
             "lower_confidence_price": 248.86,
             "not_guaranteed_forecast": true,
             "primary_scenario_price": 248.86,
-            "probability_of_reaching_primary_price": 0.4414,
+            "probability_of_reaching_primary_price": 0.4412,
             "risk_scenario_price": 248.86,
             "secondary_scenario_price": 257.73,
             "source": "simulated_path",
@@ -6678,7 +6678,7 @@
             "lower_confidence_price": 256.27,
             "not_guaranteed_forecast": true,
             "primary_scenario_price": 256.27,
-            "probability_of_reaching_primary_price": 0.4414,
+            "probability_of_reaching_primary_price": 0.4412,
             "risk_scenario_price": 256.27,
             "secondary_scenario_price": 258.88,
             "source": "simulated_path",
@@ -6692,7 +6692,7 @@
             "lower_confidence_price": 240.17,
             "not_guaranteed_forecast": true,
             "primary_scenario_price": 240.17,
-            "probability_of_reaching_primary_price": 0.4414,
+            "probability_of_reaching_primary_price": 0.4412,
             "risk_scenario_price": 240.17,
             "secondary_scenario_price": 258.3,
             "source": "simulated_path",
@@ -6706,7 +6706,7 @@
             "lower_confidence_price": 255.02,
             "not_guaranteed_forecast": true,
             "primary_scenario_price": 255.02,
-            "probability_of_reaching_primary_price": 0.4414,
+            "probability_of_reaching_primary_price": 0.4412,
             "risk_scenario_price": 255.02,
             "secondary_scenario_price": 259.68,
             "source": "simulated_path",
@@ -6720,7 +6720,7 @@
             "lower_confidence_price": 251.7,
             "not_guaranteed_forecast": true,
             "primary_scenario_price": 251.7,
-            "probability_of_reaching_primary_price": 0.4414,
+            "probability_of_reaching_primary_price": 0.4412,
             "risk_scenario_price": 251.7,
             "secondary_scenario_price": 258.65,
             "source": "simulated_path",
@@ -6734,7 +6734,7 @@
             "lower_confidence_price": 225.87,
             "not_guaranteed_forecast": true,
             "primary_scenario_price": 225.87,
-            "probability_of_reaching_primary_price": 0.4414,
+            "probability_of_reaching_primary_price": 0.4412,
             "risk_scenario_price": 225.87,
             "secondary_scenario_price": 263.13,
             "source": "simulated_path",
@@ -6838,10 +6838,10 @@
             "price": 255.02,
             "source": "price_structure"
           },
-          "primary_probability": 0.4414,
+          "primary_probability": 0.4412,
           "primary_scenario": "bearish_path",
-          "probability_gap": 0.2305,
-          "risk_probability": 0.1796,
+          "probability_gap": 0.2304,
+          "risk_probability": 0.1797,
           "risk_scenario_activation_level": {
             "condition": "若价格跌破该价位，失败反抽 / 下跌延续路径开始接管。",
             "distance_from_current": -19.77,
@@ -6855,7 +6855,7 @@
             "price": 240.17,
             "source": "simulated_path"
           },
-          "secondary_probability": 0.2109,
+          "secondary_probability": 0.2108,
           "trend_reversal_confirmation_level": {
             "condition": "若价格突破该价位，趋势修复概率上升；仍需后续前向验证。",
             "distance_from_current": 16.77,
@@ -6888,11 +6888,11 @@
           "source": "price_structure",
           "status": "available"
         },
-        "primary_probability": 0.4414,
+        "primary_probability": 0.4412,
         "primary_scenario": "bearish_path",
-        "risk_probability": 0.1796,
+        "risk_probability": 0.1797,
         "risk_scenario": "bounce_path",
-        "secondary_probability": 0.2109,
+        "secondary_probability": 0.2108,
         "secondary_scenario": "analog_average_path",
         "source_note": "Derived from existing simulated paths, recent price structure and realized-volatility bands.",
         "summary": {
@@ -7802,38 +7802,11 @@
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
             "freshness_score": 98,
-            "headline": "Renewed attacks on Iran put fresh upward pressure on oil prices - Reuters",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2027-01-02T07:02:00+00:00",
-            "source": "Reuters"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "high",
-            "confidence_score": 99,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 98,
             "headline": "US, Israel strike Iran in major escalation of 10-month-old war - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
-            "published_at": "2027-01-02T06:52:17+00:00",
+            "published_at": "2027-01-02T10:09:07+00:00",
             "source": "Reuters"
           },
           {
@@ -7856,11 +7829,38 @@
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
             "freshness_score": 96,
-            "headline": "Saudi Arabia says it intercepts seven missiles launched from Iran, reserves right to respond - Reuters",
+            "headline": "With strikes on Cuba and Iran Trump looks past risks to his legacy - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
-            "published_at": "2027-01-02T06:16:43+00:00",
+            "published_at": "2027-01-02T09:14:16+00:00",
+            "source": "Reuters"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
+            ],
+            "confidence": "high",
+            "confidence_score": 98,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
+            "expected_market_direction": "risk_off",
+            "freshness_score": 94,
+            "headline": "Renewed attacks on Iran put fresh upward pressure on oil prices - Reuters",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
+            "provider": "finnhub",
+            "published_at": "2027-01-02T08:31:56+00:00",
             "source": "Reuters"
           },
           {
@@ -7883,11 +7883,11 @@
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
             "freshness_score": 94,
-            "headline": "At least 10 killed in strikes on Iraq's Popular Mobilisation Forces - Reuters",
+            "headline": "US-Israeli attacks raise question over fate of Iran’s new supreme leader - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
-            "published_at": "2027-01-02T05:14:49+00:00",
+            "published_at": "2027-01-02T08:23:20+00:00",
             "source": "Reuters"
           },
           {
@@ -7910,11 +7910,11 @@
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
             "freshness_score": 93,
-            "headline": "Iran's effort to weaponize fentanyl started after February US-Israeli attacks, sources say - Reuters",
+            "headline": "UN watchdog IAEA says Iran confirms attacks on Fordow nuclear facility - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
-            "published_at": "2027-01-02T04:59:34+00:00",
+            "published_at": "2027-01-02T07:58:45+00:00",
             "source": "Reuters"
           },
           {
@@ -7937,11 +7937,11 @@
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
             "freshness_score": 89,
-            "headline": "US-Israel attacks raise question over fate of Iran’s new supreme leader - Reuters",
+            "headline": "Saudi Arabia says it intercepts seven missiles launched from Iran, reserves right to respond - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
-            "published_at": "2027-01-02T03:19:15+00:00",
+            "published_at": "2027-01-02T06:16:43+00:00",
             "source": "Reuters"
           }
         ],
@@ -7957,14 +7957,14 @@
           ],
           "conflicting_headlines": [
             {
-              "confidence": "high",
+              "confidence": "medium",
               "detected_event_conditions": [
                 "geopolitical_risk_easing"
               ],
               "event_type": "geopolitical_risk_easing",
               "expected_market_direction": "risk_on",
               "headline": "Russia, Ukraine accuse each other of thousands of violations before New Year truce expires - Reuters",
-              "importance_score": 98,
+              "importance_score": 97,
               "published_at": "2027-01-01T22:42:59+00:00",
               "source": "Reuters"
             }
@@ -7984,9 +7984,9 @@
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_market_direction": "risk_off",
-              "headline": "Renewed attacks on Iran put fresh upward pressure on oil prices - Reuters",
+              "headline": "US, Israel strike Iran in major escalation of 10-month-old war - Reuters",
               "importance_score": 100,
-              "published_at": "2027-01-02T07:02:00+00:00",
+              "published_at": "2027-01-02T10:09:07+00:00",
               "source": "Reuters"
             },
             {
@@ -7996,9 +7996,45 @@
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_market_direction": "risk_off",
-              "headline": "US, Israel strike Iran in major escalation of 10-month-old war - Reuters",
+              "headline": "With strikes on Cuba and Iran Trump looks past risks to his legacy - Reuters",
               "importance_score": 100,
-              "published_at": "2027-01-02T06:52:17+00:00",
+              "published_at": "2027-01-02T09:14:16+00:00",
+              "source": "Reuters"
+            },
+            {
+              "confidence": "high",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
+              "headline": "Renewed attacks on Iran put fresh upward pressure on oil prices - Reuters",
+              "importance_score": 100,
+              "published_at": "2027-01-02T08:31:56+00:00",
+              "source": "Reuters"
+            },
+            {
+              "confidence": "high",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
+              "headline": "US-Israeli attacks raise question over fate of Iran’s new supreme leader - Reuters",
+              "importance_score": 100,
+              "published_at": "2027-01-02T08:23:20+00:00",
+              "source": "Reuters"
+            },
+            {
+              "confidence": "high",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
+              "headline": "UN watchdog IAEA says Iran confirms attacks on Fordow nuclear facility - Reuters",
+              "importance_score": 100,
+              "published_at": "2027-01-02T07:58:45+00:00",
               "source": "Reuters"
             },
             {
@@ -8012,50 +8048,14 @@
               "importance_score": 100,
               "published_at": "2027-01-02T06:16:43+00:00",
               "source": "Reuters"
-            },
-            {
-              "confidence": "high",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "At least 10 killed in strikes on Iraq's Popular Mobilisation Forces - Reuters",
-              "importance_score": 100,
-              "published_at": "2027-01-02T05:14:49+00:00",
-              "source": "Reuters"
-            },
-            {
-              "confidence": "high",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "Iran's effort to weaponize fentanyl started after February US-Israeli attacks, sources say - Reuters",
-              "importance_score": 100,
-              "published_at": "2027-01-02T04:59:34+00:00",
-              "source": "Reuters"
-            },
-            {
-              "confidence": "high",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "US-Israel attacks raise question over fate of Iran’s new supreme leader - Reuters",
-              "importance_score": 100,
-              "published_at": "2027-01-02T03:19:15+00:00",
-              "source": "Reuters"
             }
           ]
         },
         "news_direction": "risk_off",
         "prediction_logic_effect": {
-          "after_primary_probability": 0.4414,
+          "after_primary_probability": 0.4412,
           "after_primary_scenario": "bearish_path",
-          "before_primary_probability": 0.4032,
+          "before_primary_probability": 0.4031,
           "before_primary_scenario": "bearish_path",
           "confirmation_delta": -6.5,
           "impact": "supports_primary",
@@ -8083,7 +8083,7 @@
             "risk_expansion_predictor": 0.0348,
             "trend_reversal_predictor": 0.0
           },
-          "primary_probability_delta": 0.0382,
+          "primary_probability_delta": 0.0381,
           "primary_scenario_changed": false,
           "reason": "risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay",
           "validation_type": "daily"
@@ -8158,10 +8158,10 @@
         "基准情景：使用相似样本平均路径；所有路径都是概率情景，不是确定预测。"
       ],
       "path_weight_model": {
-        "analog_path_weight": 0.2109,
+        "analog_path_weight": 0.2108,
         "base_path_weight": 0.1682,
-        "bearish_path_weight": 0.4414,
-        "bounce_path_weight": 0.1796,
+        "bearish_path_weight": 0.4412,
+        "bounce_path_weight": 0.1797,
         "low_confidence_simulation": true,
         "news_event_overlay_applied": true,
         "news_event_overlay_note": "risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay",
@@ -8187,12 +8187,12 @@
           "news_event_direction": "supports_risk_expansion",
           "news_event_macro_risk": 0.0,
           "news_event_price_confirmed": 1.0,
-          "news_risk": 0.25,
+          "news_risk": 0.2,
           "options_quality": 0.92,
           "options_stress": 0.4064,
           "panic_release": 0.3731,
           "rates_pressure": 0.0507,
-          "risk_expansion": 0.4532,
+          "risk_expansion": 0.4512,
           "signal_agreement": 0.32,
           "signal_confirmation": 0.22,
           "tail_risk": 0.3554,
@@ -9460,7 +9460,7 @@
           "failed_bounce_risk": 0.7774995574117223,
           "historical_support": "weak",
           "market_edge_status": "WEAK_EDGE",
-          "risk_expansion_probability": 0.4938,
+          "risk_expansion_probability": 0.4898,
           "trend_reversal_probability": 0.2336,
           "up_probability": 0.43101346936733187
         },
@@ -9519,7 +9519,7 @@
           "failed_bounce_risk": 0.6774995574117223,
           "historical_support": "neutral",
           "market_edge_status": "WEAK_EDGE",
-          "risk_expansion_probability": 0.4938,
+          "risk_expansion_probability": 0.4898,
           "trend_reversal_probability": 0.2336,
           "up_probability": 0.5169550049533111
         }
@@ -9651,8 +9651,8 @@
             "news_event_overlay:+0.035"
           ],
           "options_quality": 0.92,
-          "probability": 0.488,
-          "risk_expansion_probability": 0.488,
+          "probability": 0.486,
+          "risk_expansion_probability": 0.486,
           "tail_risk_score": 0.3554,
           "term_structure_state": "contango",
           "volatility_risk": 0.4064
@@ -9822,8 +9822,8 @@
             "news_event_overlay:+0.035"
           ],
           "options_quality": 0.92,
-          "probability": 0.488,
-          "risk_expansion_probability": 0.488,
+          "probability": 0.486,
+          "risk_expansion_probability": 0.486,
           "tail_risk_score": 0.3554,
           "term_structure_state": "contango",
           "volatility_risk": 0.4064
@@ -9884,21 +9884,21 @@
         {
           "name": "Bounce case",
           "name_cn": "反弹情景",
-          "probability_weight": 0.1796,
+          "probability_weight": 0.1797,
           "return_20d": 0.07417097384618265,
           "summary_cn": "如果 Alpha v1 信号继续有效，路径更接近历史上较好的反抽样本。"
         },
         {
           "name": "Bearish case",
           "name_cn": "失败反弹情景",
-          "probability_weight": 0.4414,
+          "probability_weight": 0.4412,
           "return_20d": -0.07606729299157514,
           "summary_cn": "如果波动和信用代理恶化，路径更接近历史上较差的一组样本。"
         },
         {
           "name": "Historical analog case",
           "name_cn": "历史相似情景",
-          "probability_weight": 0.2109,
+          "probability_weight": 0.2108,
           "return_20d": -0.006300346022621239,
           "summary_cn": "只看最相似历史样本后的实际表现，不做确定性预测。"
         }
@@ -9909,7 +9909,7 @@
             "confidence": "low",
             "expected_horizon": "3d-10d",
             "label": "失败反抽情景",
-            "probability": 0.4414,
+            "probability": 0.4412,
             "reason": "Downside/Risk predictors 为 65%/45%，若波动率、信用或价格低点恶化，反抽会失败。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay.",
             "scenario": "bearish_path"
           },
@@ -9917,7 +9917,7 @@
             "confidence": "low",
             "expected_horizon": "20d-60d",
             "label": "历史均值情景",
-            "probability": 0.2109,
+            "probability": 0.2108,
             "reason": "历史相似样本质量 high，样本数 20，中期支持 weak。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay.",
             "scenario": "analog_average_path"
           },
@@ -9925,7 +9925,7 @@
             "confidence": "low",
             "expected_horizon": "10d-20d",
             "label": "反抽情景",
-            "probability": 0.1796,
+            "probability": 0.1797,
             "reason": "Bounce Predictor 27%，多源确认 22/100，20d/60d historical support 为 weak。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay.",
             "scenario": "bounce_path"
           },
@@ -9945,12 +9945,12 @@
           "confidence": "low",
           "expected_horizon": "3d-10d",
           "label": "失败反抽情景",
-          "probability": 0.4414,
+          "probability": 0.4412,
           "reason": "Downside/Risk predictors 为 65%/45%，若波动率、信用或价格低点恶化，反抽会失败。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay.",
           "scenario": "bearish_path"
         },
         "primary_scenario": "bearish_path",
-        "primary_secondary_gap": 0.2305,
+        "primary_secondary_gap": 0.2304,
         "primary_to_secondary_switch_conditions": [
           "VIX 与新闻方向背离",
           "HYG/LQD 转弱",
@@ -9959,15 +9959,15 @@
           "IWM 重新站上主路径确认价",
           "第二路径 analog_average_path 获得多源确认"
         ],
-        "probability_gap": 0.2305,
+        "probability_gap": 0.2304,
         "ranking_note": "Scenario ranking includes a bounded News/Event overlay when a major event or macro calendar risk is detected. It is probabilistic, not deterministic.",
         "risk_scenario": "bearish_path",
-        "scenario_probability": 0.4414,
+        "scenario_probability": 0.4412,
         "secondary": {
           "confidence": "low",
           "expected_horizon": "20d-60d",
           "label": "历史均值情景",
-          "probability": 0.2109,
+          "probability": 0.2108,
           "reason": "历史相似样本质量 high，样本数 20，中期支持 weak。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay.",
           "scenario": "analog_average_path"
         },
@@ -9984,16 +9984,16 @@
           "confidence": "low",
           "expected_horizon": "10d-20d",
           "label": "反抽情景",
-          "probability": 0.1796,
+          "probability": 0.1797,
           "reason": "Bounce Predictor 27%，多源确认 22/100，20d/60d historical support 为 weak。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay.",
           "scenario": "bounce_path"
         }
       },
       "scenario_weights": {
         "base_scenario": 0.1682,
-        "bearish_scenario": 0.4414,
-        "bounce_scenario": 0.1796,
-        "historical_analog_average": 0.2109
+        "bearish_scenario": 0.4412,
+        "bounce_scenario": 0.1797,
+        "historical_analog_average": 0.2108
       },
       "shadow_evidence_v1": {
         "alert_status_by_type": {
@@ -10267,10 +10267,10 @@
       "trend_reversal_probability": 0.28200917248756746
     },
     "QQQ": {
-      "analog_path_weight": 0.2436,
+      "analog_path_weight": 0.2437,
       "as_of": "2026-12-31",
       "base_path_weight": 0.2009,
-      "bearish_path_weight": 0.3687,
+      "bearish_path_weight": 0.3686,
       "bounce_path_weight": 0.1868,
       "bounce_probability": 0.38471703,
       "confluence": {
@@ -10349,9 +10349,9 @@
         ],
         "not_trading_advice": "This is forecast confirmation only, not a buy/sell/entry/exit or position-sizing recommendation.",
         "primary_label": "失败反抽情景",
-        "primary_probability": 0.3687,
+        "primary_probability": 0.3686,
         "primary_scenario": "bearish_path",
-        "probability_gap": 0.1251,
+        "probability_gap": 0.1249,
         "related_price_levels": {
           "primary_confirmation_level": {
             "confidence": "medium",
@@ -10386,7 +10386,7 @@
             "source_type": "price_structure"
           }
         },
-        "secondary_probability": 0.2436,
+        "secondary_probability": 0.2437,
         "secondary_scenario": "analog_average_path",
         "strong_conclusion_allowed": false,
         "supporting_evidence": [
@@ -10405,7 +10405,7 @@
           {
             "detail": "primary-secondary gap 12.5%",
             "name": "主次路径差距可观察",
-            "score": 12.51,
+            "score": 12.49,
             "source": "scenario_gap"
           },
           {
@@ -10547,10 +10547,10 @@
           "ig_oas_20d_change": 0.010000000000000009
         },
         "daily_market_brief": {
-          "brief": "Finnhub quote 662.52; news risk 25%; no major macro event flag; rates pressure 5%.",
+          "brief": "Finnhub quote 662.52; news risk 20%; no major macro event flag; rates pressure 5%.",
           "finnhub_quote_available": true,
           "macro_event_risk_flag": false,
-          "news_risk_score": 0.25,
+          "news_risk_score": 0.2,
           "rates_pressure_score": 0.0506922273977129,
           "symbol": "QQQ"
         },
@@ -10617,13 +10617,13 @@
         "news": {
           "market_news_status": "available",
           "news_item_count": 40,
-          "news_risk_score": 0.25,
+          "news_risk_score": 0.2,
           "top_headlines": [
-            "Renewed attacks on Iran put fresh upward pressure on oil prices - Reuters",
             "US, Israel strike Iran in major escalation of 10-month-old war - Reuters",
-            "US Intelligence chiefs say Iran accelerating chemical-weapons development - Reuters",
-            "Abu Dhabi reports one person hurt by falling debris on building - Reuters",
-            "UN watchdog IAEA seeks nuclear safety information from Iran - Reuters"
+            "With strikes on Cuba and Iran Trump looks past risks to his legacy - Reuters",
+            "US Embassy in Riyadh is hit, no casualties, WSJ reports - Reuters",
+            "Renewed attacks on Iran put fresh upward pressure on oil prices - Reuters",
+            "One killed, 12 injured by debris from air defence interception in Dubai, media office says - Reuters"
           ]
         },
         "price": {
@@ -10711,7 +10711,7 @@
             "primary_scenario": "bearish_path",
             "primary_scenario_label": "风险路径",
             "primary_scenario_price": 619.91,
-            "probability_of_reaching_primary_price": 0.3687,
+            "probability_of_reaching_primary_price": 0.3686,
             "risk_scenario": "bearish_path",
             "risk_scenario_label": "风险路径",
             "risk_scenario_price": 619.91,
@@ -10732,7 +10732,7 @@
             "primary_scenario": "bearish_path",
             "primary_scenario_label": "风险路径",
             "primary_scenario_price": 654.86,
-            "probability_of_reaching_primary_price": 0.3687,
+            "probability_of_reaching_primary_price": 0.3686,
             "risk_scenario": "bearish_path",
             "risk_scenario_label": "风险路径",
             "risk_scenario_price": 654.86,
@@ -10753,7 +10753,7 @@
             "primary_scenario": "bearish_path",
             "primary_scenario_label": "风险路径",
             "primary_scenario_price": 604.41,
-            "probability_of_reaching_primary_price": 0.3687,
+            "probability_of_reaching_primary_price": 0.3686,
             "risk_scenario": "bearish_path",
             "risk_scenario_label": "风险路径",
             "risk_scenario_price": 604.41,
@@ -10774,7 +10774,7 @@
             "primary_scenario": "bearish_path",
             "primary_scenario_label": "风险路径",
             "primary_scenario_price": 655.06,
-            "probability_of_reaching_primary_price": 0.3687,
+            "probability_of_reaching_primary_price": 0.3686,
             "risk_scenario": "bearish_path",
             "risk_scenario_label": "风险路径",
             "risk_scenario_price": 655.06,
@@ -10795,7 +10795,7 @@
             "primary_scenario": "bearish_path",
             "primary_scenario_label": "风险路径",
             "primary_scenario_price": 644.69,
-            "probability_of_reaching_primary_price": 0.3687,
+            "probability_of_reaching_primary_price": 0.3686,
             "risk_scenario": "bearish_path",
             "risk_scenario_label": "风险路径",
             "risk_scenario_price": 644.69,
@@ -10816,7 +10816,7 @@
             "primary_scenario": "bearish_path",
             "primary_scenario_label": "风险路径",
             "primary_scenario_price": 614.94,
-            "probability_of_reaching_primary_price": 0.3687,
+            "probability_of_reaching_primary_price": 0.3686,
             "risk_scenario": "bearish_path",
             "risk_scenario_label": "风险路径",
             "risk_scenario_price": 614.94,
@@ -10836,7 +10836,7 @@
             "lower_confidence_price": 619.91,
             "not_guaranteed_forecast": true,
             "primary_scenario_price": 619.91,
-            "probability_of_reaching_primary_price": 0.3687,
+            "probability_of_reaching_primary_price": 0.3686,
             "risk_scenario_price": 619.91,
             "secondary_scenario_price": 661.47,
             "source": "simulated_path",
@@ -10850,7 +10850,7 @@
             "lower_confidence_price": 654.86,
             "not_guaranteed_forecast": true,
             "primary_scenario_price": 654.86,
-            "probability_of_reaching_primary_price": 0.3687,
+            "probability_of_reaching_primary_price": 0.3686,
             "risk_scenario_price": 654.86,
             "secondary_scenario_price": 660.58,
             "source": "simulated_path",
@@ -10864,7 +10864,7 @@
             "lower_confidence_price": 604.41,
             "not_guaranteed_forecast": true,
             "primary_scenario_price": 604.41,
-            "probability_of_reaching_primary_price": 0.3687,
+            "probability_of_reaching_primary_price": 0.3686,
             "risk_scenario_price": 604.41,
             "secondary_scenario_price": 671.24,
             "source": "simulated_path",
@@ -10878,7 +10878,7 @@
             "lower_confidence_price": 655.06,
             "not_guaranteed_forecast": true,
             "primary_scenario_price": 655.06,
-            "probability_of_reaching_primary_price": 0.3687,
+            "probability_of_reaching_primary_price": 0.3686,
             "risk_scenario_price": 655.06,
             "secondary_scenario_price": 664.15,
             "source": "simulated_path",
@@ -10892,7 +10892,7 @@
             "lower_confidence_price": 644.69,
             "not_guaranteed_forecast": true,
             "primary_scenario_price": 644.69,
-            "probability_of_reaching_primary_price": 0.3687,
+            "probability_of_reaching_primary_price": 0.3686,
             "risk_scenario_price": 644.69,
             "secondary_scenario_price": 661.83,
             "source": "simulated_path",
@@ -10906,7 +10906,7 @@
             "lower_confidence_price": 614.94,
             "not_guaranteed_forecast": true,
             "primary_scenario_price": 614.94,
-            "probability_of_reaching_primary_price": 0.3687,
+            "probability_of_reaching_primary_price": 0.3686,
             "risk_scenario_price": 614.94,
             "secondary_scenario_price": 665.12,
             "source": "simulated_path",
@@ -11010,9 +11010,9 @@
             "price": 655.06,
             "source": "price_structure"
           },
-          "primary_probability": 0.3687,
+          "primary_probability": 0.3686,
           "primary_scenario": "bearish_path",
-          "probability_gap": 0.1251,
+          "probability_gap": 0.1249,
           "risk_probability": 0.2009,
           "risk_scenario_activation_level": {
             "condition": "若价格跌破该价位，失败反抽 / 下跌延续路径开始接管。",
@@ -11027,7 +11027,7 @@
             "price": 604.41,
             "source": "simulated_path"
           },
-          "secondary_probability": 0.2436,
+          "secondary_probability": 0.2437,
           "trend_reversal_confirmation_level": {
             "condition": "若价格突破该价位，趋势修复概率上升；仍需后续前向验证。",
             "distance_from_current": 18.32,
@@ -11060,11 +11060,11 @@
           "source": "price_structure",
           "status": "available"
         },
-        "primary_probability": 0.3687,
+        "primary_probability": 0.3686,
         "primary_scenario": "bearish_path",
         "risk_probability": 0.2009,
         "risk_scenario": "expected_path",
-        "secondary_probability": 0.2436,
+        "secondary_probability": 0.2437,
         "secondary_scenario": "analog_average_path",
         "source_note": "Derived from existing simulated paths, recent price structure and realized-volatility bands.",
         "summary": {
@@ -11959,38 +11959,11 @@
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
             "freshness_score": 98,
-            "headline": "Renewed attacks on Iran put fresh upward pressure on oil prices - Reuters",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2027-01-02T07:02:00+00:00",
-            "source": "Reuters"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "high",
-            "confidence_score": 99,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 98,
             "headline": "US, Israel strike Iran in major escalation of 10-month-old war - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
-            "published_at": "2027-01-02T06:52:17+00:00",
+            "published_at": "2027-01-02T10:09:07+00:00",
             "source": "Reuters"
           },
           {
@@ -12013,11 +11986,38 @@
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
             "freshness_score": 96,
-            "headline": "Saudi Arabia says it intercepts seven missiles launched from Iran, reserves right to respond - Reuters",
+            "headline": "With strikes on Cuba and Iran Trump looks past risks to his legacy - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
-            "published_at": "2027-01-02T06:16:43+00:00",
+            "published_at": "2027-01-02T09:14:16+00:00",
+            "source": "Reuters"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
+            ],
+            "confidence": "high",
+            "confidence_score": 98,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
+            "expected_market_direction": "risk_off",
+            "freshness_score": 94,
+            "headline": "Renewed attacks on Iran put fresh upward pressure on oil prices - Reuters",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
+            "provider": "finnhub",
+            "published_at": "2027-01-02T08:31:56+00:00",
             "source": "Reuters"
           },
           {
@@ -12040,11 +12040,11 @@
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
             "freshness_score": 94,
-            "headline": "At least 10 killed in strikes on Iraq's Popular Mobilisation Forces - Reuters",
+            "headline": "US-Israeli attacks raise question over fate of Iran’s new supreme leader - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
-            "published_at": "2027-01-02T05:14:49+00:00",
+            "published_at": "2027-01-02T08:23:20+00:00",
             "source": "Reuters"
           },
           {
@@ -12067,11 +12067,11 @@
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
             "freshness_score": 93,
-            "headline": "Iran's effort to weaponize fentanyl started after February US-Israeli attacks, sources say - Reuters",
+            "headline": "UN watchdog IAEA says Iran confirms attacks on Fordow nuclear facility - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
-            "published_at": "2027-01-02T04:59:34+00:00",
+            "published_at": "2027-01-02T07:58:45+00:00",
             "source": "Reuters"
           },
           {
@@ -12094,11 +12094,11 @@
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
             "freshness_score": 89,
-            "headline": "US-Israel attacks raise question over fate of Iran’s new supreme leader - Reuters",
+            "headline": "Saudi Arabia says it intercepts seven missiles launched from Iran, reserves right to respond - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
-            "published_at": "2027-01-02T03:19:15+00:00",
+            "published_at": "2027-01-02T06:16:43+00:00",
             "source": "Reuters"
           }
         ],
@@ -12114,14 +12114,14 @@
           ],
           "conflicting_headlines": [
             {
-              "confidence": "high",
+              "confidence": "medium",
               "detected_event_conditions": [
                 "geopolitical_risk_easing"
               ],
               "event_type": "geopolitical_risk_easing",
               "expected_market_direction": "risk_on",
               "headline": "Russia, Ukraine accuse each other of thousands of violations before New Year truce expires - Reuters",
-              "importance_score": 98,
+              "importance_score": 97,
               "published_at": "2027-01-01T22:42:59+00:00",
               "source": "Reuters"
             }
@@ -12141,9 +12141,9 @@
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_market_direction": "risk_off",
-              "headline": "Renewed attacks on Iran put fresh upward pressure on oil prices - Reuters",
+              "headline": "US, Israel strike Iran in major escalation of 10-month-old war - Reuters",
               "importance_score": 100,
-              "published_at": "2027-01-02T07:02:00+00:00",
+              "published_at": "2027-01-02T10:09:07+00:00",
               "source": "Reuters"
             },
             {
@@ -12153,9 +12153,45 @@
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_market_direction": "risk_off",
-              "headline": "US, Israel strike Iran in major escalation of 10-month-old war - Reuters",
+              "headline": "With strikes on Cuba and Iran Trump looks past risks to his legacy - Reuters",
               "importance_score": 100,
-              "published_at": "2027-01-02T06:52:17+00:00",
+              "published_at": "2027-01-02T09:14:16+00:00",
+              "source": "Reuters"
+            },
+            {
+              "confidence": "high",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
+              "headline": "Renewed attacks on Iran put fresh upward pressure on oil prices - Reuters",
+              "importance_score": 100,
+              "published_at": "2027-01-02T08:31:56+00:00",
+              "source": "Reuters"
+            },
+            {
+              "confidence": "high",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
+              "headline": "US-Israeli attacks raise question over fate of Iran’s new supreme leader - Reuters",
+              "importance_score": 100,
+              "published_at": "2027-01-02T08:23:20+00:00",
+              "source": "Reuters"
+            },
+            {
+              "confidence": "high",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
+              "headline": "UN watchdog IAEA says Iran confirms attacks on Fordow nuclear facility - Reuters",
+              "importance_score": 100,
+              "published_at": "2027-01-02T07:58:45+00:00",
               "source": "Reuters"
             },
             {
@@ -12169,50 +12205,14 @@
               "importance_score": 100,
               "published_at": "2027-01-02T06:16:43+00:00",
               "source": "Reuters"
-            },
-            {
-              "confidence": "high",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "At least 10 killed in strikes on Iraq's Popular Mobilisation Forces - Reuters",
-              "importance_score": 100,
-              "published_at": "2027-01-02T05:14:49+00:00",
-              "source": "Reuters"
-            },
-            {
-              "confidence": "high",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "Iran's effort to weaponize fentanyl started after February US-Israeli attacks, sources say - Reuters",
-              "importance_score": 100,
-              "published_at": "2027-01-02T04:59:34+00:00",
-              "source": "Reuters"
-            },
-            {
-              "confidence": "high",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "US-Israel attacks raise question over fate of Iran’s new supreme leader - Reuters",
-              "importance_score": 100,
-              "published_at": "2027-01-02T03:19:15+00:00",
-              "source": "Reuters"
             }
           ]
         },
         "news_direction": "risk_off",
         "prediction_logic_effect": {
-          "after_primary_probability": 0.3687,
+          "after_primary_probability": 0.3686,
           "after_primary_scenario": "bearish_path",
-          "before_primary_probability": 0.328,
+          "before_primary_probability": 0.3279,
           "before_primary_scenario": "bearish_path",
           "confirmation_delta": -6.5,
           "impact": "supports_primary",
@@ -12315,9 +12315,9 @@
         "基准情景：使用相似样本平均路径；所有路径都是概率情景，不是确定预测。"
       ],
       "path_weight_model": {
-        "analog_path_weight": 0.2436,
+        "analog_path_weight": 0.2437,
         "base_path_weight": 0.2009,
-        "bearish_path_weight": 0.3687,
+        "bearish_path_weight": 0.3686,
         "bounce_path_weight": 0.1868,
         "low_confidence_simulation": true,
         "news_event_overlay_applied": true,
@@ -12344,12 +12344,12 @@
           "news_event_direction": "supports_risk_expansion",
           "news_event_macro_risk": 0.0,
           "news_event_price_confirmed": 1.0,
-          "news_risk": 0.25,
+          "news_risk": 0.2,
           "options_quality": 0.92,
           "options_stress": 0.4064,
           "panic_release": 0.3731,
           "rates_pressure": 0.0507,
-          "risk_expansion": 0.4776,
+          "risk_expansion": 0.4755,
           "signal_agreement": 0.56,
           "signal_confirmation": 0.42,
           "tail_risk": 0.3554,
@@ -13617,7 +13617,7 @@
           "failed_bounce_risk": 0.5346883065275396,
           "historical_support": "supportive",
           "market_edge_status": "WEAK_EDGE",
-          "risk_expansion_probability": 0.5435,
+          "risk_expansion_probability": 0.5395,
           "trend_reversal_probability": 0.4324,
           "up_probability": 0.5857400815496234
         },
@@ -13676,7 +13676,7 @@
           "failed_bounce_risk": 0.5346883065275396,
           "historical_support": "supportive",
           "market_edge_status": "WEAK_EDGE",
-          "risk_expansion_probability": 0.5435,
+          "risk_expansion_probability": 0.5395,
           "trend_reversal_probability": 0.4324,
           "up_probability": 0.5746503602411022
         }
@@ -13777,7 +13777,7 @@
           "best_horizon": "20d-60d",
           "breadth_quality": 0.04,
           "breadth_risk": 0.6907,
-          "confidence": 0.6782,
+          "confidence": 0.6768,
           "credit_risk": 0.1226,
           "crowding_proxy_score": 0.0888,
           "failed_bounce_options_risk": 0.3948,
@@ -13803,8 +13803,8 @@
             "news_event_overlay:+0.035"
           ],
           "options_quality": 0.92,
-          "probability": 0.5124,
-          "risk_expansion_probability": 0.5124,
+          "probability": 0.5103,
+          "risk_expansion_probability": 0.5103,
           "tail_risk_score": 0.3554,
           "term_structure_state": "contango",
           "volatility_risk": 0.4064
@@ -13943,7 +13943,7 @@
           "best_horizon": "20d-60d",
           "breadth_quality": 0.04,
           "breadth_risk": 0.6907,
-          "confidence": 0.6782,
+          "confidence": 0.6768,
           "credit_risk": 0.1226,
           "crowding_proxy_score": 0.0888,
           "failed_bounce_options_risk": 0.3948,
@@ -13969,8 +13969,8 @@
             "news_event_overlay:+0.035"
           ],
           "options_quality": 0.92,
-          "probability": 0.5124,
-          "risk_expansion_probability": 0.5124,
+          "probability": 0.5103,
+          "risk_expansion_probability": 0.5103,
           "tail_risk_score": 0.3554,
           "term_structure_state": "contango",
           "volatility_risk": 0.4064
@@ -14037,14 +14037,14 @@
         {
           "name": "Bearish case",
           "name_cn": "失败反弹情景",
-          "probability_weight": 0.3687,
+          "probability_weight": 0.3686,
           "return_20d": -0.08770965639359522,
           "summary_cn": "如果波动和信用代理恶化，路径更接近历史上较差的一组样本。"
         },
         {
           "name": "Historical analog case",
           "name_cn": "历史相似情景",
-          "probability_weight": 0.2436,
+          "probability_weight": 0.2437,
           "return_20d": 0.013160198568830472,
           "summary_cn": "只看最相似历史样本后的实际表现，不做确定性预测。"
         }
@@ -14055,7 +14055,7 @@
             "confidence": "low",
             "expected_horizon": "3d-10d",
             "label": "失败反抽情景",
-            "probability": 0.3687,
+            "probability": 0.3686,
             "reason": "Downside/Risk predictors 为 53%/48%，若波动率、信用或价格低点恶化，反抽会失败。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay.",
             "scenario": "bearish_path"
           },
@@ -14063,7 +14063,7 @@
             "confidence": "low",
             "expected_horizon": "20d-60d",
             "label": "历史均值情景",
-            "probability": 0.2436,
+            "probability": 0.2437,
             "reason": "历史相似样本质量 high，样本数 20，中期支持 supportive。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay.",
             "scenario": "analog_average_path"
           },
@@ -14091,12 +14091,12 @@
           "confidence": "low",
           "expected_horizon": "3d-10d",
           "label": "失败反抽情景",
-          "probability": 0.3687,
+          "probability": 0.3686,
           "reason": "Downside/Risk predictors 为 53%/48%，若波动率、信用或价格低点恶化，反抽会失败。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay.",
           "scenario": "bearish_path"
         },
         "primary_scenario": "bearish_path",
-        "primary_secondary_gap": 0.1251,
+        "primary_secondary_gap": 0.1249,
         "primary_to_secondary_switch_conditions": [
           "VIX 与新闻方向背离",
           "HYG/LQD 转弱",
@@ -14105,15 +14105,15 @@
           "QQQ 重新站上主路径确认价",
           "第二路径 analog_average_path 获得多源确认"
         ],
-        "probability_gap": 0.1251,
+        "probability_gap": 0.1249,
         "ranking_note": "Scenario ranking includes a bounded News/Event overlay when a major event or macro calendar risk is detected. It is probabilistic, not deterministic.",
         "risk_scenario": "bearish_path",
-        "scenario_probability": 0.3687,
+        "scenario_probability": 0.3686,
         "secondary": {
           "confidence": "low",
           "expected_horizon": "20d-60d",
           "label": "历史均值情景",
-          "probability": 0.2436,
+          "probability": 0.2437,
           "reason": "历史相似样本质量 high，样本数 20，中期支持 supportive。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay.",
           "scenario": "analog_average_path"
         },
@@ -14137,9 +14137,9 @@
       },
       "scenario_weights": {
         "base_scenario": 0.2009,
-        "bearish_scenario": 0.3687,
+        "bearish_scenario": 0.3686,
         "bounce_scenario": 0.1868,
-        "historical_analog_average": 0.2436
+        "historical_analog_average": 0.2437
       },
       "shadow_evidence_v1": {
         "alert_status_by_type": {
@@ -14418,11 +14418,11 @@
       "trend_reversal_probability": 0.39786042307075964
     },
     "SPY": {
-      "analog_path_weight": 0.2061,
+      "analog_path_weight": 0.2062,
       "as_of": "2026-12-31",
       "base_path_weight": 0.1936,
-      "bearish_path_weight": 0.3486,
-      "bounce_path_weight": 0.2517,
+      "bearish_path_weight": 0.3484,
+      "bounce_path_weight": 0.2518,
       "bounce_probability": 0.59293002,
       "confluence": {
         "conflicting_evidence": [
@@ -14482,9 +14482,9 @@
         ],
         "not_trading_advice": "This is forecast confirmation only, not a buy/sell/entry/exit or position-sizing recommendation.",
         "primary_label": "失败反抽情景",
-        "primary_probability": 0.3486,
+        "primary_probability": 0.3484,
         "primary_scenario": "bearish_path",
-        "probability_gap": 0.0969,
+        "probability_gap": 0.0966,
         "related_price_levels": {
           "primary_confirmation_level": {
             "confidence": "medium",
@@ -14519,7 +14519,7 @@
             "source_type": "price_structure"
           }
         },
-        "secondary_probability": 0.2517,
+        "secondary_probability": 0.2518,
         "secondary_scenario": "bounce_path",
         "strong_conclusion_allowed": false,
         "supporting_evidence": [
@@ -14550,7 +14550,7 @@
           {
             "detail": "primary-secondary gap 9.7%",
             "name": "主次路径差距可观察",
-            "score": 9.69,
+            "score": 9.66,
             "source": "scenario_gap"
           },
           {
@@ -14674,10 +14674,10 @@
           "ig_oas_20d_change": 0.010000000000000009
         },
         "daily_market_brief": {
-          "brief": "Finnhub quote 723.41; news risk 25%; no major macro event flag; rates pressure 5%.",
+          "brief": "Finnhub quote 723.41; news risk 20%; no major macro event flag; rates pressure 5%.",
           "finnhub_quote_available": true,
           "macro_event_risk_flag": false,
-          "news_risk_score": 0.25,
+          "news_risk_score": 0.2,
           "rates_pressure_score": 0.0506922273977129,
           "symbol": "SPY"
         },
@@ -14744,13 +14744,13 @@
         "news": {
           "market_news_status": "available",
           "news_item_count": 40,
-          "news_risk_score": 0.25,
+          "news_risk_score": 0.2,
           "top_headlines": [
-            "Renewed attacks on Iran put fresh upward pressure on oil prices - Reuters",
             "US, Israel strike Iran in major escalation of 10-month-old war - Reuters",
-            "US Intelligence chiefs say Iran accelerating chemical-weapons development - Reuters",
-            "Abu Dhabi reports one person hurt by falling debris on building - Reuters",
-            "UN watchdog IAEA seeks nuclear safety information from Iran - Reuters"
+            "With strikes on Cuba and Iran Trump looks past risks to his legacy - Reuters",
+            "US Embassy in Riyadh is hit, no casualties, WSJ reports - Reuters",
+            "Renewed attacks on Iran put fresh upward pressure on oil prices - Reuters",
+            "One killed, 12 injured by debris from air defence interception in Dubai, media office says - Reuters"
           ]
         },
         "price": {
@@ -14838,7 +14838,7 @@
             "primary_scenario": "bearish_path",
             "primary_scenario_label": "风险路径",
             "primary_scenario_price": 706.56,
-            "probability_of_reaching_primary_price": 0.3486,
+            "probability_of_reaching_primary_price": 0.3484,
             "risk_scenario": "bearish_path",
             "risk_scenario_label": "风险路径",
             "risk_scenario_price": 706.56,
@@ -14859,7 +14859,7 @@
             "primary_scenario": "bearish_path",
             "primary_scenario_label": "风险路径",
             "primary_scenario_price": 716.31,
-            "probability_of_reaching_primary_price": 0.3486,
+            "probability_of_reaching_primary_price": 0.3484,
             "risk_scenario": "bearish_path",
             "risk_scenario_label": "风险路径",
             "risk_scenario_price": 716.31,
@@ -14880,7 +14880,7 @@
             "primary_scenario": "bearish_path",
             "primary_scenario_label": "风险路径",
             "primary_scenario_price": 691.23,
-            "probability_of_reaching_primary_price": 0.3486,
+            "probability_of_reaching_primary_price": 0.3484,
             "risk_scenario": "bearish_path",
             "risk_scenario_label": "风险路径",
             "risk_scenario_price": 691.23,
@@ -14901,7 +14901,7 @@
             "primary_scenario": "bearish_path",
             "primary_scenario_label": "风险路径",
             "primary_scenario_price": 719.06,
-            "probability_of_reaching_primary_price": 0.3486,
+            "probability_of_reaching_primary_price": 0.3484,
             "risk_scenario": "bearish_path",
             "risk_scenario_label": "风险路径",
             "risk_scenario_price": 719.06,
@@ -14922,7 +14922,7 @@
             "primary_scenario": "bearish_path",
             "primary_scenario_label": "风险路径",
             "primary_scenario_price": 720.2,
-            "probability_of_reaching_primary_price": 0.3486,
+            "probability_of_reaching_primary_price": 0.3484,
             "risk_scenario": "bearish_path",
             "risk_scenario_label": "风险路径",
             "risk_scenario_price": 720.2,
@@ -14943,7 +14943,7 @@
             "primary_scenario": "bearish_path",
             "primary_scenario_label": "风险路径",
             "primary_scenario_price": 669.71,
-            "probability_of_reaching_primary_price": 0.3486,
+            "probability_of_reaching_primary_price": 0.3484,
             "risk_scenario": "bearish_path",
             "risk_scenario_label": "风险路径",
             "risk_scenario_price": 669.71,
@@ -14963,7 +14963,7 @@
             "lower_confidence_price": 706.56,
             "not_guaranteed_forecast": true,
             "primary_scenario_price": 706.56,
-            "probability_of_reaching_primary_price": 0.3486,
+            "probability_of_reaching_primary_price": 0.3484,
             "risk_scenario_price": 706.56,
             "secondary_scenario_price": 720.28,
             "source": "simulated_path",
@@ -14977,7 +14977,7 @@
             "lower_confidence_price": 715.31,
             "not_guaranteed_forecast": true,
             "primary_scenario_price": 716.31,
-            "probability_of_reaching_primary_price": 0.3486,
+            "probability_of_reaching_primary_price": 0.3484,
             "risk_scenario_price": 716.31,
             "secondary_scenario_price": 717.76,
             "source": "simulated_path",
@@ -14991,7 +14991,7 @@
             "lower_confidence_price": 691.23,
             "not_guaranteed_forecast": true,
             "primary_scenario_price": 691.23,
-            "probability_of_reaching_primary_price": 0.3486,
+            "probability_of_reaching_primary_price": 0.3484,
             "risk_scenario_price": 691.23,
             "secondary_scenario_price": 758.41,
             "source": "simulated_path",
@@ -15005,7 +15005,7 @@
             "lower_confidence_price": 711.61,
             "not_guaranteed_forecast": true,
             "primary_scenario_price": 719.06,
-            "probability_of_reaching_primary_price": 0.3486,
+            "probability_of_reaching_primary_price": 0.3484,
             "risk_scenario_price": 719.06,
             "secondary_scenario_price": 711.61,
             "source": "simulated_path",
@@ -15019,7 +15019,7 @@
             "lower_confidence_price": 713.06,
             "not_guaranteed_forecast": true,
             "primary_scenario_price": 720.2,
-            "probability_of_reaching_primary_price": 0.3486,
+            "probability_of_reaching_primary_price": 0.3484,
             "risk_scenario_price": 720.2,
             "secondary_scenario_price": 713.06,
             "source": "simulated_path",
@@ -15033,7 +15033,7 @@
             "lower_confidence_price": 669.71,
             "not_guaranteed_forecast": true,
             "primary_scenario_price": 669.71,
-            "probability_of_reaching_primary_price": 0.3486,
+            "probability_of_reaching_primary_price": 0.3484,
             "risk_scenario_price": 669.71,
             "secondary_scenario_price": 782.13,
             "source": "simulated_path",
@@ -15137,10 +15137,10 @@
             "price": 711.61,
             "source": "price_structure"
           },
-          "primary_probability": 0.3486,
+          "primary_probability": 0.3484,
           "primary_scenario": "bearish_path",
-          "probability_gap": 0.0969,
-          "risk_probability": 0.2061,
+          "probability_gap": 0.0966,
+          "risk_probability": 0.2062,
           "risk_scenario_activation_level": {
             "condition": "若价格跌破该价位，失败反抽 / 下跌延续路径开始接管。",
             "distance_from_current": -34.84,
@@ -15154,7 +15154,7 @@
             "price": 688.57,
             "source": "simulated_path"
           },
-          "secondary_probability": 0.2517,
+          "secondary_probability": 0.2518,
           "trend_reversal_confirmation_level": {
             "condition": "若价格突破该价位，趋势修复概率上升；仍需后续前向验证。",
             "distance_from_current": 16.82,
@@ -15187,11 +15187,11 @@
           "source": "price_structure",
           "status": "available"
         },
-        "primary_probability": 0.3486,
+        "primary_probability": 0.3484,
         "primary_scenario": "bearish_path",
-        "risk_probability": 0.2061,
+        "risk_probability": 0.2062,
         "risk_scenario": "analog_average_path",
-        "secondary_probability": 0.2517,
+        "secondary_probability": 0.2518,
         "secondary_scenario": "bounce_path",
         "source_note": "Derived from existing simulated paths, recent price structure and realized-volatility bands.",
         "summary": {
@@ -16111,38 +16111,11 @@
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
             "freshness_score": 98,
-            "headline": "Renewed attacks on Iran put fresh upward pressure on oil prices - Reuters",
-            "importance_score": 100,
-            "narrative": "geopolitics_escalation_risk_off",
-            "provider": "finnhub",
-            "published_at": "2027-01-02T07:02:00+00:00",
-            "source": "Reuters"
-          },
-          {
-            "affected_assets": [
-              "SPY",
-              "QQQ",
-              "IWM",
-              "DIA",
-              "^VIX",
-              "USO",
-              "UUP",
-              "TLT"
-            ],
-            "confidence": "high",
-            "confidence_score": 99,
-            "detected_event_conditions": [
-              "geopolitical_risk_escalation"
-            ],
-            "event_type": "geopolitical_risk_escalation",
-            "expected_horizon": "intraday-5d",
-            "expected_market_direction": "risk_off",
-            "freshness_score": 98,
             "headline": "US, Israel strike Iran in major escalation of 10-month-old war - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
-            "published_at": "2027-01-02T06:52:17+00:00",
+            "published_at": "2027-01-02T10:09:07+00:00",
             "source": "Reuters"
           },
           {
@@ -16165,11 +16138,38 @@
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
             "freshness_score": 96,
-            "headline": "Saudi Arabia says it intercepts seven missiles launched from Iran, reserves right to respond - Reuters",
+            "headline": "With strikes on Cuba and Iran Trump looks past risks to his legacy - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
-            "published_at": "2027-01-02T06:16:43+00:00",
+            "published_at": "2027-01-02T09:14:16+00:00",
+            "source": "Reuters"
+          },
+          {
+            "affected_assets": [
+              "SPY",
+              "QQQ",
+              "IWM",
+              "DIA",
+              "^VIX",
+              "USO",
+              "UUP",
+              "TLT"
+            ],
+            "confidence": "high",
+            "confidence_score": 98,
+            "detected_event_conditions": [
+              "geopolitical_risk_escalation"
+            ],
+            "event_type": "geopolitical_risk_escalation",
+            "expected_horizon": "intraday-5d",
+            "expected_market_direction": "risk_off",
+            "freshness_score": 94,
+            "headline": "Renewed attacks on Iran put fresh upward pressure on oil prices - Reuters",
+            "importance_score": 100,
+            "narrative": "geopolitics_escalation_risk_off",
+            "provider": "finnhub",
+            "published_at": "2027-01-02T08:31:56+00:00",
             "source": "Reuters"
           },
           {
@@ -16192,11 +16192,11 @@
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
             "freshness_score": 94,
-            "headline": "At least 10 killed in strikes on Iraq's Popular Mobilisation Forces - Reuters",
+            "headline": "US-Israeli attacks raise question over fate of Iran’s new supreme leader - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
-            "published_at": "2027-01-02T05:14:49+00:00",
+            "published_at": "2027-01-02T08:23:20+00:00",
             "source": "Reuters"
           },
           {
@@ -16219,11 +16219,11 @@
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
             "freshness_score": 93,
-            "headline": "Iran's effort to weaponize fentanyl started after February US-Israeli attacks, sources say - Reuters",
+            "headline": "UN watchdog IAEA says Iran confirms attacks on Fordow nuclear facility - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
-            "published_at": "2027-01-02T04:59:34+00:00",
+            "published_at": "2027-01-02T07:58:45+00:00",
             "source": "Reuters"
           },
           {
@@ -16246,11 +16246,11 @@
             "expected_horizon": "intraday-5d",
             "expected_market_direction": "risk_off",
             "freshness_score": 89,
-            "headline": "US-Israel attacks raise question over fate of Iran’s new supreme leader - Reuters",
+            "headline": "Saudi Arabia says it intercepts seven missiles launched from Iran, reserves right to respond - Reuters",
             "importance_score": 100,
             "narrative": "geopolitics_escalation_risk_off",
             "provider": "finnhub",
-            "published_at": "2027-01-02T03:19:15+00:00",
+            "published_at": "2027-01-02T06:16:43+00:00",
             "source": "Reuters"
           }
         ],
@@ -16266,14 +16266,14 @@
           ],
           "conflicting_headlines": [
             {
-              "confidence": "high",
+              "confidence": "medium",
               "detected_event_conditions": [
                 "geopolitical_risk_easing"
               ],
               "event_type": "geopolitical_risk_easing",
               "expected_market_direction": "risk_on",
               "headline": "Russia, Ukraine accuse each other of thousands of violations before New Year truce expires - Reuters",
-              "importance_score": 98,
+              "importance_score": 97,
               "published_at": "2027-01-01T22:42:59+00:00",
               "source": "Reuters"
             }
@@ -16293,9 +16293,9 @@
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_market_direction": "risk_off",
-              "headline": "Renewed attacks on Iran put fresh upward pressure on oil prices - Reuters",
+              "headline": "US, Israel strike Iran in major escalation of 10-month-old war - Reuters",
               "importance_score": 100,
-              "published_at": "2027-01-02T07:02:00+00:00",
+              "published_at": "2027-01-02T10:09:07+00:00",
               "source": "Reuters"
             },
             {
@@ -16305,9 +16305,45 @@
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_market_direction": "risk_off",
-              "headline": "US, Israel strike Iran in major escalation of 10-month-old war - Reuters",
+              "headline": "With strikes on Cuba and Iran Trump looks past risks to his legacy - Reuters",
               "importance_score": 100,
-              "published_at": "2027-01-02T06:52:17+00:00",
+              "published_at": "2027-01-02T09:14:16+00:00",
+              "source": "Reuters"
+            },
+            {
+              "confidence": "high",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
+              "headline": "Renewed attacks on Iran put fresh upward pressure on oil prices - Reuters",
+              "importance_score": 100,
+              "published_at": "2027-01-02T08:31:56+00:00",
+              "source": "Reuters"
+            },
+            {
+              "confidence": "high",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
+              "headline": "US-Israeli attacks raise question over fate of Iran’s new supreme leader - Reuters",
+              "importance_score": 100,
+              "published_at": "2027-01-02T08:23:20+00:00",
+              "source": "Reuters"
+            },
+            {
+              "confidence": "high",
+              "detected_event_conditions": [
+                "geopolitical_risk_escalation"
+              ],
+              "event_type": "geopolitical_risk_escalation",
+              "expected_market_direction": "risk_off",
+              "headline": "UN watchdog IAEA says Iran confirms attacks on Fordow nuclear facility - Reuters",
+              "importance_score": 100,
+              "published_at": "2027-01-02T07:58:45+00:00",
               "source": "Reuters"
             },
             {
@@ -16321,50 +16357,14 @@
               "importance_score": 100,
               "published_at": "2027-01-02T06:16:43+00:00",
               "source": "Reuters"
-            },
-            {
-              "confidence": "high",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "At least 10 killed in strikes on Iraq's Popular Mobilisation Forces - Reuters",
-              "importance_score": 100,
-              "published_at": "2027-01-02T05:14:49+00:00",
-              "source": "Reuters"
-            },
-            {
-              "confidence": "high",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "Iran's effort to weaponize fentanyl started after February US-Israeli attacks, sources say - Reuters",
-              "importance_score": 100,
-              "published_at": "2027-01-02T04:59:34+00:00",
-              "source": "Reuters"
-            },
-            {
-              "confidence": "high",
-              "detected_event_conditions": [
-                "geopolitical_risk_escalation"
-              ],
-              "event_type": "geopolitical_risk_escalation",
-              "expected_market_direction": "risk_off",
-              "headline": "US-Israel attacks raise question over fate of Iran’s new supreme leader - Reuters",
-              "importance_score": 100,
-              "published_at": "2027-01-02T03:19:15+00:00",
-              "source": "Reuters"
             }
           ]
         },
         "news_direction": "risk_off",
         "prediction_logic_effect": {
-          "after_primary_probability": 0.3486,
+          "after_primary_probability": 0.3484,
           "after_primary_scenario": "bearish_path",
-          "before_primary_probability": 0.3072,
+          "before_primary_probability": 0.307,
           "before_primary_scenario": "bearish_path",
           "confirmation_delta": -6.5,
           "impact": "supports_primary",
@@ -16467,10 +16467,10 @@
         "基准情景：使用相似样本平均路径；所有路径都是概率情景，不是确定预测。"
       ],
       "path_weight_model": {
-        "analog_path_weight": 0.2061,
+        "analog_path_weight": 0.2062,
         "base_path_weight": 0.1936,
-        "bearish_path_weight": 0.3486,
-        "bounce_path_weight": 0.2517,
+        "bearish_path_weight": 0.3484,
+        "bounce_path_weight": 0.2518,
         "low_confidence_simulation": true,
         "news_event_overlay_applied": true,
         "news_event_overlay_note": "risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay",
@@ -16496,12 +16496,12 @@
           "news_event_direction": "supports_risk_expansion",
           "news_event_macro_risk": 0.0,
           "news_event_price_confirmed": 1.0,
-          "news_risk": 0.25,
+          "news_risk": 0.2,
           "options_quality": 0.92,
           "options_stress": 0.4064,
           "panic_release": 0.3731,
           "rates_pressure": 0.0507,
-          "risk_expansion": 0.4018,
+          "risk_expansion": 0.3997,
           "signal_agreement": 0.49,
           "signal_confirmation": 0.49,
           "tail_risk": 0.3554,
@@ -17769,7 +17769,7 @@
           "failed_bounce_risk": 0.6728494051758954,
           "historical_support": "weak",
           "market_edge_status": "WEAK_EDGE",
-          "risk_expansion_probability": 0.4389,
+          "risk_expansion_probability": 0.4349,
           "trend_reversal_probability": 0.3231,
           "up_probability": 0.4806863288076747
         },
@@ -17828,7 +17828,7 @@
           "failed_bounce_risk": 0.6728494051758954,
           "historical_support": "weak",
           "market_edge_status": "WEAK_EDGE",
-          "risk_expansion_probability": 0.4389,
+          "risk_expansion_probability": 0.4349,
           "trend_reversal_probability": 0.3231,
           "up_probability": 0.4750958314483028
         }
@@ -17950,8 +17950,8 @@
             "news_event_overlay:+0.035"
           ],
           "options_quality": 0.92,
-          "probability": 0.4366,
-          "risk_expansion_probability": 0.4366,
+          "probability": 0.4345,
+          "risk_expansion_probability": 0.4345,
           "tail_risk_score": 0.3554,
           "term_structure_state": "contango",
           "volatility_risk": 0.4064
@@ -18111,8 +18111,8 @@
             "news_event_overlay:+0.035"
           ],
           "options_quality": 0.92,
-          "probability": 0.4366,
-          "risk_expansion_probability": 0.4366,
+          "probability": 0.4345,
+          "risk_expansion_probability": 0.4345,
           "tail_risk_score": 0.3554,
           "term_structure_state": "contango",
           "volatility_risk": 0.4064
@@ -18172,21 +18172,21 @@
         {
           "name": "Bounce case",
           "name_cn": "反弹情景",
-          "probability_weight": 0.2517,
+          "probability_weight": 0.2518,
           "return_20d": 0.04838720625750721,
           "summary_cn": "如果 Alpha v1 信号继续有效，路径更接近历史上较好的反抽样本。"
         },
         {
           "name": "Bearish case",
           "name_cn": "失败反弹情景",
-          "probability_weight": 0.3486,
+          "probability_weight": 0.3484,
           "return_20d": -0.04448124647317062,
           "summary_cn": "如果波动和信用代理恶化，路径更接近历史上较差的一组样本。"
         },
         {
           "name": "Historical analog case",
           "name_cn": "历史相似情景",
-          "probability_weight": 0.2061,
+          "probability_weight": 0.2062,
           "return_20d": 0.0007152439299450974,
           "summary_cn": "只看最相似历史样本后的实际表现，不做确定性预测。"
         }
@@ -18197,7 +18197,7 @@
             "confidence": "low",
             "expected_horizon": "3d-10d",
             "label": "失败反抽情景",
-            "probability": 0.3486,
+            "probability": 0.3484,
             "reason": "Downside/Risk predictors 为 48%/40%，若波动率、信用或价格低点恶化，反抽会失败。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay.",
             "scenario": "bearish_path"
           },
@@ -18205,7 +18205,7 @@
             "confidence": "low",
             "expected_horizon": "10d-20d",
             "label": "反抽情景",
-            "probability": 0.2517,
+            "probability": 0.2518,
             "reason": "Bounce Predictor 47%，多源确认 49/100，20d/60d historical support 为 weak。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay.",
             "scenario": "bounce_path"
           },
@@ -18213,7 +18213,7 @@
             "confidence": "low",
             "expected_horizon": "20d-60d",
             "label": "历史均值情景",
-            "probability": 0.2061,
+            "probability": 0.2062,
             "reason": "历史相似样本质量 high，样本数 20，中期支持 weak。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay.",
             "scenario": "analog_average_path"
           },
@@ -18233,12 +18233,12 @@
           "confidence": "low",
           "expected_horizon": "3d-10d",
           "label": "失败反抽情景",
-          "probability": 0.3486,
+          "probability": 0.3484,
           "reason": "Downside/Risk predictors 为 48%/40%，若波动率、信用或价格低点恶化，反抽会失败。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay.",
           "scenario": "bearish_path"
         },
         "primary_scenario": "bearish_path",
-        "primary_secondary_gap": 0.0969,
+        "primary_secondary_gap": 0.0966,
         "primary_to_secondary_switch_conditions": [
           "VIX 与新闻方向背离",
           "HYG/LQD 转弱",
@@ -18247,15 +18247,15 @@
           "SPY 重新站上主路径确认价",
           "第二路径 bounce_path 获得多源确认"
         ],
-        "probability_gap": 0.0969,
+        "probability_gap": 0.0966,
         "ranking_note": "Scenario ranking includes a bounded News/Event overlay when a major event or macro calendar risk is detected. It is probabilistic, not deterministic.",
         "risk_scenario": "bearish_path",
-        "scenario_probability": 0.3486,
+        "scenario_probability": 0.3484,
         "secondary": {
           "confidence": "low",
           "expected_horizon": "10d-20d",
           "label": "反抽情景",
-          "probability": 0.2517,
+          "probability": 0.2518,
           "reason": "Bounce Predictor 47%，多源确认 49/100，20d/60d historical support 为 weak。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay.",
           "scenario": "bounce_path"
         },
@@ -18272,16 +18272,16 @@
           "confidence": "low",
           "expected_horizon": "20d-60d",
           "label": "历史均值情景",
-          "probability": 0.2061,
+          "probability": 0.2062,
           "reason": "历史相似样本质量 high，样本数 20，中期支持 weak。 News/Event overlay: risk-off news raised failed-bounce / risk-expansion path weight; signal confirmation adjusted -6.50 points; independent predictors adjusted by news/event overlay.",
           "scenario": "analog_average_path"
         }
       },
       "scenario_weights": {
         "base_scenario": 0.1936,
-        "bearish_scenario": 0.3486,
-        "bounce_scenario": 0.2517,
-        "historical_analog_average": 0.2061
+        "bearish_scenario": 0.3484,
+        "bounce_scenario": 0.2518,
+        "historical_analog_average": 0.2062
       },
       "shadow_evidence_v1": {
         "alert_status_by_type": {

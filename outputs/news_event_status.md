@@ -1,10 +1,10 @@
 # News / Event Intelligence Status
 
-- generated_at: `2027-01-02T07:48:10.734494+00:00`
+- generated_at: `2027-01-02T10:51:51.575669+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `15`
-- event_detection_confidence: `80`
+- major_event_count: `16`
+- event_detection_confidence: `79`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
 - narrative_direction: `supports_risk_expansion`
@@ -27,17 +27,41 @@
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: Renewed attacks on Iran put fresh upward pressure on oil prices - Reuters
+- headline: US, Israel strike Iran in major escalation of 10-month-old war - Reuters
 - source: Reuters
-- published_at: `2027-01-02T07:02:00+00:00`
+- published_at: `2027-01-02T10:09:07+00:00`
 - importance_score: `100`
 - confidence: `high`
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: US, Israel strike Iran in major escalation of 10-month-old war - Reuters
+- headline: With strikes on Cuba and Iran Trump looks past risks to his legacy - Reuters
 - source: Reuters
-- published_at: `2027-01-02T06:52:17+00:00`
+- published_at: `2027-01-02T09:14:16+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Renewed attacks on Iran put fresh upward pressure on oil prices - Reuters
+- source: Reuters
+- published_at: `2027-01-02T08:31:56+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: US-Israeli attacks raise question over fate of Iran’s new supreme leader - Reuters
+- source: Reuters
+- published_at: `2027-01-02T08:23:20+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: UN watchdog IAEA says Iran confirms attacks on Fordow nuclear facility - Reuters
+- source: Reuters
+- published_at: `2027-01-02T07:58:45+00:00`
 - importance_score: `100`
 - confidence: `high`
 
@@ -67,14 +91,6 @@
 
 ### geopolitical_risk_escalation / risk_off
 
-- headline: US-Israel attacks raise question over fate of Iran’s new supreme leader - Reuters
-- source: Reuters
-- published_at: `2027-01-02T03:19:15+00:00`
-- importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
 - headline: Trump says US struck Iran in missile, aerial and drone attack - Reuters
 - source: Reuters
 - published_at: `2027-01-01T23:31:43+00:00`
@@ -87,20 +103,4 @@
 - source: Reuters
 - published_at: `2027-01-01T22:56:14+00:00`
 - importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: US, Israel launch fresh strikes on Iran, Axios reporter says - Reuters
-- source: Reuters
-- published_at: `2027-01-01T22:48:41+00:00`
-- importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: UK withdraws embassy staff from Iran as Trump weighs major military strikes
-- source: CNBC
-- published_at: `2027-01-01T20:58:33+00:00`
-- importance_score: `100`
-- confidence: `high`
+- confidence: `medium`

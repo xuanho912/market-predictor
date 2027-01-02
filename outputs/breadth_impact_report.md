@@ -1,6 +1,6 @@
 # Breadth Impact Audit
 
-Generated at: `2027-01-02T07:48:22.779968Z`
+Generated at: `2027-01-02T10:52:01.640897Z`
 
 ## Summary
 
