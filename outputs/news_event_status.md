@@ -1,10 +1,10 @@
 # News / Event Intelligence Status
 
-- generated_at: `2027-01-02T03:21:23.764867+00:00`
+- generated_at: `2027-01-02T07:48:10.734494+00:00`
 - status: `available`
 - validation_type: `daily`
-- major_event_count: `14`
-- event_detection_confidence: `77`
+- major_event_count: `15`
+- event_detection_confidence: `80`
 - event_risk_level: `high`
 - narrative: `geopolitics_escalation_risk_off`
 - narrative_direction: `supports_risk_expansion`
@@ -27,25 +27,49 @@
 
 ### geopolitical_risk_escalation / risk_off
 
+- headline: Renewed attacks on Iran put fresh upward pressure on oil prices - Reuters
+- source: Reuters
+- published_at: `2027-01-02T07:02:00+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: US, Israel strike Iran in major escalation of 10-month-old war - Reuters
+- source: Reuters
+- published_at: `2027-01-02T06:52:17+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Saudi Arabia says it intercepts seven missiles launched from Iran, reserves right to respond - Reuters
+- source: Reuters
+- published_at: `2027-01-02T06:16:43+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: At least 10 killed in strikes on Iraq's Popular Mobilisation Forces - Reuters
+- source: Reuters
+- published_at: `2027-01-02T05:14:49+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
+- headline: Iran's effort to weaponize fentanyl started after February US-Israeli attacks, sources say - Reuters
+- source: Reuters
+- published_at: `2027-01-02T04:59:34+00:00`
+- importance_score: `100`
+- confidence: `high`
+
+### geopolitical_risk_escalation / risk_off
+
 - headline: US-Israel attacks raise question over fate of Iran’s new supreme leader - Reuters
 - source: Reuters
-- published_at: `2027-01-02T01:40:04+00:00`
-- importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: People have been killed in attacks on Iraq Popular Mobilisation Forces, it says - Reuters
-- source: Reuters
-- published_at: `2027-01-02T01:29:32+00:00`
-- importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: US, Israel launch new airstrikes against Iran after months-long lull in fighting - Reuters
-- source: Reuters
-- published_at: `2027-01-02T00:30:18+00:00`
+- published_at: `2027-01-02T03:19:15+00:00`
 - importance_score: `100`
 - confidence: `high`
 
@@ -73,14 +97,6 @@
 - importance_score: `100`
 - confidence: `high`
 
-### geopolitical_risk_easing / risk_on
-
-- headline: Russia, Ukraine accuse each other of thousands of violations before New Year truce expires - Reuters
-- source: Reuters
-- published_at: `2027-01-01T22:42:59+00:00`
-- importance_score: `99`
-- confidence: `high`
-
 ### geopolitical_risk_escalation / risk_off
 
 - headline: UK withdraws embassy staff from Iran as Trump weighs major military strikes
@@ -88,19 +104,3 @@
 - published_at: `2027-01-01T20:58:33+00:00`
 - importance_score: `100`
 - confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Israeli strikes in Gaza kill 20 in highest daily toll under Eisenkot - Reuters
-- source: Reuters
-- published_at: `2027-01-01T18:20:27+00:00`
-- importance_score: `100`
-- confidence: `high`
-
-### geopolitical_risk_escalation / risk_off
-
-- headline: Pope warns against 'worship of power' in New Year homily - Reuters
-- source: Reuters
-- published_at: `2027-01-01T15:21:27+00:00`
-- importance_score: `100`
-- confidence: `medium`
