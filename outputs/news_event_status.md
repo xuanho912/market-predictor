@@ -1,6 +1,6 @@
 # News / Event Intelligence Status
 
-- generated_at: `2027-01-02T01:24:37.498504+00:00`
+- generated_at: `2027-01-02T02:11:50.425933+00:00`
 - status: `available`
 - validation_type: `daily`
 - major_event_count: `14`
@@ -29,7 +29,7 @@
 
 - headline: US, Israel launch new airstrikes against Iran after months-long lull in fighting - Reuters
 - source: Reuters
-- published_at: `2027-01-01T23:51:43+00:00`
+- published_at: `2027-01-02T00:30:18+00:00`
 - importance_score: `100`
 - confidence: `high`
 

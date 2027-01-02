@@ -11377,7 +11377,7 @@
       "evidence_note": "Forward-only sample gate has opened; compare breadth-supported buckets against conflicted buckets before raising confidence.",
       "status": "forward_ready"
     },
-    "generated_at": "2027-01-02T01:24:49.153680Z",
+    "generated_at": "2027-01-02T02:12:00.486432Z",
     "notes": [
       "This audit compares the same run with true breadth provider disabled vs enabled.",
       "The audit does not change Alpha v1 and does not prove tradable alpha.",
@@ -11535,7 +11535,7 @@
   },
   "breadth_status": {
     "cache_root": "data/breadth_cache",
-    "generated_at": "2027-01-02T01:24:19.447411+00:00",
+    "generated_at": "2027-01-02T02:11:37.912593+00:00",
     "provider": "true_breadth_provider",
     "sector_participation_proxy": {
       "data_note": "Sector ETF proxy, not constituent-level sector breadth.",
@@ -12067,7 +12067,7 @@
   },
   "confluence_score": {
     "disclaimer": "Confluence is a forecast-confirmation layer, not a trading signal or execution recommendation.",
-    "generated_at": "2027-01-02T01:24:49.161871+00:00",
+    "generated_at": "2027-01-02T02:12:00.495822+00:00",
     "summary": {
       "average_confluence_score": 46.75,
       "mixed_or_no_edge_symbols": [
@@ -12716,10 +12716,10 @@
     "can_append_forecast_record": true,
     "can_backfill_completed_outcomes": true,
     "current_date": "2027-01-01",
-    "current_time_us_eastern": "2027-01-01T20:24:49.162448-05:00",
+    "current_time_us_eastern": "2027-01-01T21:12:00.496392-05:00",
     "data_freshness_status": "market_closed",
     "expected_latest_trading_date": "2026-12-31",
-    "generated_at": "2027-01-02T01:24:49.162448+00:00",
+    "generated_at": "2027-01-02T02:12:00.496392+00:00",
     "guardrails": [
       "If status is stale or provider_failed, the dashboard must not present the snapshot as a current-day forecast.",
       "If status is market_open_unconfirmed, the snapshot is intraday only and must not append a baseline forecast record.",
@@ -13458,13 +13458,13 @@
       "finnhub_quote_SPY": {
         "fallback_used": false,
         "latest_date": null,
-        "missing_data": true,
-        "point_in_time_safe": false,
-        "real_data": false,
-        "rows": 0,
+        "missing_data": false,
+        "point_in_time_safe": true,
+        "real_data": true,
+        "rows": 1,
         "source": "finnhub",
-        "stale_data": false,
-        "status": "rate_limited",
+        "stale_data": true,
+        "status": "stale",
         "symbol": "finnhub_quote_SPY"
       },
       "finnhub_rates_data": {
@@ -13650,7 +13650,7 @@
     },
     "stale_days": 0,
     "version": "data_freshness_gate_v3",
-    "warning_message": "美股当前没有新的完整交易日，使用最近完成交易日 2026-12-31 的数据。 当前美东时间 2027-01-01 20:24。"
+    "warning_message": "美股当前没有新的完整交易日，使用最近完成交易日 2026-12-31 的数据。 当前美东时间 2027-01-01 21:12。"
   },
   "data_quality_report": {
     "as_of": "2026-12-31",
@@ -13766,7 +13766,7 @@
         "status": "available"
       }
     },
-    "generated_at": "2027-01-02T01:24:37.491152+00:00",
+    "generated_at": "2027-01-02T02:11:50.418125+00:00",
     "notes": [
       "Flow / positioning is proxy-only unless a true fund-flow, CFTC, dealer-positioning or prime-brokerage feed is explicitly connected.",
       "Macro event risk uses rule-based calendar fallback until a real economic calendar is connected.",
@@ -14551,14 +14551,14 @@
       "finnhub_quote_SPY": {
         "fallback_used": false,
         "latest_date": null,
-        "missing_data": true,
-        "point_in_time_safe": false,
-        "rate_limited": true,
-        "real_data": false,
-        "rows": 0,
+        "missing_data": false,
+        "point_in_time_safe": true,
+        "rate_limited": false,
+        "real_data": true,
+        "rows": 1,
         "source": "finnhub",
-        "stale_data": false,
-        "status": "rate_limited",
+        "stale_data": true,
+        "status": "stale",
         "symbol": "finnhub_quote_SPY"
       },
       "finnhub_rates_data": {
@@ -14815,7 +14815,7 @@
       "fallback_used": true,
       "finnhub_available": true,
       "finnhub_missing": false,
-      "finnhub_rate_limited": true,
+      "finnhub_rate_limited": false,
       "flow_available": true,
       "flow_provider_status": "proxy",
       "flow_proxy_only": true,
@@ -14893,17 +14893,17 @@
       "fred_rate_limited": false,
       "fred_required": true,
       "fred_successful_series": [
-        "BAA_SPREAD",
-        "HY_OAS",
-        "IG_OAS",
         "DGS3MO",
         "DGS10",
         "DGS2",
-        "DFII10",
+        "IG_OAS",
+        "BAA_SPREAD",
+        "HY_OAS",
         "RECESSION",
-        "FINANCIAL_STRESS"
+        "FINANCIAL_STRESS",
+        "DFII10"
       ],
-      "freshness_warning_message": "美股当前没有新的完整交易日，使用最近完成交易日 2026-12-31 的数据。 当前美东时间 2027-01-01 20:24。",
+      "freshness_warning_message": "美股当前没有新的完整交易日，使用最近完成交易日 2026-12-31 的数据。 当前美东时间 2027-01-01 21:12。",
       "gamma_available": false,
       "gamma_exposure_available": false,
       "latest_confirmed_market_date": "2026-12-31",
@@ -14911,7 +14911,6 @@
       "latest_market_date": "2026-12-31",
       "missing_data": true,
       "missing_key_sources": [
-        "finnhub_quote_SPY",
         "finnhub_candle_SPY",
         "finnhub_candle_QQQ",
         "finnhub_candle_IWM",
@@ -14936,7 +14935,7 @@
         "event_detection_confidence": 75,
         "event_risk_level": "high",
         "headline_count": 40,
-        "last_update": "2027-01-02T01:24:37.498504+00:00",
+        "last_update": "2027-01-02T02:11:50.425933+00:00",
         "major_event_count": 14,
         "missing_reason": null,
         "news_direction": "risk_off",
@@ -14988,7 +14987,7 @@
   },
   "event_refresh": false,
   "feature_snapshot_v2": {
-    "generated_at": "2027-01-02T01:24:37.481178+00:00",
+    "generated_at": "2027-01-02T02:11:50.398739+00:00",
     "symbols": {
       "DIA": {
         "breadth": {
@@ -15226,7 +15225,7 @@
     "version": "market_intelligence_engine_v2_features"
   },
   "feature_snapshot_v3": {
-    "generated_at": "2027-01-02T01:24:37.485516+00:00",
+    "generated_at": "2027-01-02T02:11:50.408978+00:00",
     "symbols": {
       "DIA": {
         "breadth": {
@@ -15386,11 +15385,11 @@
           "news_item_count": 40,
           "news_risk_score": 0.25,
           "top_headlines": [
+            "Reuters | Breaking International News & Views - Reuters",
             "US, Israel launch new airstrikes against Iran after months-long lull in fighting - Reuters",
             "Trump says US struck Iran in missile, aerial and drone attack - Reuters",
             "Israel tried to assassinate Iran supreme leader Mojtaba Khamenei, Axios reports - Reuters",
-            "Hungarians hold candlelit vigil for slain Roma girl - Reuters",
-            "Yemen's Houthi-run Al Masirah TV says 11 killed in Saudi airstrike north of Sanaa - Reuters"
+            "Hungarians hold candlelit vigil for slain Roma girl - Reuters"
           ]
         },
         "price": {
@@ -15622,11 +15621,11 @@
           "news_item_count": 40,
           "news_risk_score": 0.25,
           "top_headlines": [
+            "Reuters | Breaking International News & Views - Reuters",
             "US, Israel launch new airstrikes against Iran after months-long lull in fighting - Reuters",
             "Trump says US struck Iran in missile, aerial and drone attack - Reuters",
             "Israel tried to assassinate Iran supreme leader Mojtaba Khamenei, Axios reports - Reuters",
-            "Hungarians hold candlelit vigil for slain Roma girl - Reuters",
-            "Yemen's Houthi-run Al Masirah TV says 11 killed in Saudi airstrike north of Sanaa - Reuters"
+            "Hungarians hold candlelit vigil for slain Roma girl - Reuters"
           ]
         },
         "price": {
@@ -15858,11 +15857,11 @@
           "news_item_count": 40,
           "news_risk_score": 0.25,
           "top_headlines": [
+            "Reuters | Breaking International News & Views - Reuters",
             "US, Israel launch new airstrikes against Iran after months-long lull in fighting - Reuters",
             "Trump says US struck Iran in missile, aerial and drone attack - Reuters",
             "Israel tried to assassinate Iran supreme leader Mojtaba Khamenei, Axios reports - Reuters",
-            "Hungarians hold candlelit vigil for slain Roma girl - Reuters",
-            "Yemen's Houthi-run Al Masirah TV says 11 killed in Saudi airstrike north of Sanaa - Reuters"
+            "Hungarians hold candlelit vigil for slain Roma girl - Reuters"
           ]
         },
         "price": {
@@ -16022,8 +16021,8 @@
           "ig_oas_20d_change": 0.010000000000000009
         },
         "daily_market_brief": {
-          "brief": "Finnhub quote unavailable; news risk 25%; no major macro event flag; rates pressure 5%.",
-          "finnhub_quote_available": false,
+          "brief": "Finnhub quote 723.41; news risk 25%; no major macro event flag; rates pressure 5%.",
+          "finnhub_quote_available": true,
           "macro_event_risk_flag": false,
           "news_risk_score": 0.25,
           "rates_pressure_score": 0.0506922273977129,
@@ -16032,11 +16031,11 @@
         "finnhub": {
           "candle_status": "failed",
           "news_sentiment_status": "failed",
-          "quote_change_percent": null,
-          "quote_previous_close": null,
-          "quote_price": null,
+          "quote_change_percent": -0.8498,
+          "quote_previous_close": 729.61,
+          "quote_price": 723.41,
           "quote_source": "finnhub",
-          "quote_status": "rate_limited",
+          "quote_status": "available",
           "sentiment_score": null
         },
         "flow_positioning_proxy": {
@@ -16094,11 +16093,11 @@
           "news_item_count": 40,
           "news_risk_score": 0.25,
           "top_headlines": [
+            "Reuters | Breaking International News & Views - Reuters",
             "US, Israel launch new airstrikes against Iran after months-long lull in fighting - Reuters",
             "Trump says US struck Iran in missile, aerial and drone attack - Reuters",
             "Israel tried to assassinate Iran supreme leader Mojtaba Khamenei, Axios reports - Reuters",
-            "Hungarians hold candlelit vigil for slain Roma girl - Reuters",
-            "Yemen's Houthi-run Al Masirah TV says 11 killed in Saudi airstrike north of Sanaa - Reuters"
+            "Hungarians hold candlelit vigil for slain Roma girl - Reuters"
           ]
         },
         "price": {
@@ -16176,7 +16175,7 @@
     "version": "market_intelligence_engine_v3_features"
   },
   "flow_positioning_status": {
-    "generated_at": "2027-01-02T01:24:27.543579+00:00",
+    "generated_at": "2027-01-02T02:11:43.411940+00:00",
     "latest_date": "2026-12-31",
     "provider": "flow_positioning_proxy",
     "sources": {
@@ -16627,7 +16626,7 @@
     ]
   },
   "flow_status": {
-    "generated_at": "2027-01-02T01:24:27.543579+00:00",
+    "generated_at": "2027-01-02T02:11:43.411940+00:00",
     "latest_date": "2026-12-31",
     "provider": "flow_positioning_proxy",
     "sources": {
@@ -18368,7 +18367,7 @@
       "primary_beats_secondary": "primary_path_not_better_than_secondary"
     },
     "current_evidence_level": "stronger_evidence",
-    "generated_at": "2027-01-02T01:24:49.893289+00:00",
+    "generated_at": "2027-01-02T02:12:01.186569+00:00",
     "guardrails": [
       "This scorecard validates probabilistic forecast paths, not trades.",
       "Forecast records are immutable except for future-outcome backfill fields.",
@@ -18484,7 +18483,7 @@
       "volatility_or_tail_risk_underweighted": 105,
       "volatility_repair_underweighted": 246
     },
-    "generated_at": "2027-01-02T01:24:50.402235+00:00",
+    "generated_at": "2027-01-02T02:12:01.759339+00:00",
     "guardrails": [
       "This is forecast error attribution, not a trading or PnL report.",
       "Attribution is diagnostic and probabilistic; it is not proof of causality.",
@@ -22447,7 +22446,7 @@
     },
     "dominant_error_theme": "news_data_gap_limited_attribution",
     "evidence_level": "stronger_evidence",
-    "generated_at": "2027-01-02T01:24:50.435577+00:00",
+    "generated_at": "2027-01-02T02:12:01.798942+00:00",
     "global_learning_status": "shadow_challenger_queue_ready",
     "guardrails": [
       "This queue does not change baseline_v1 or Alpha v1.",
@@ -22477,7 +22476,7 @@
       "5d": 536,
       "60d": 324
     },
-    "generated_at": "2027-01-02T01:24:49.762367+00:00",
+    "generated_at": "2027-01-02T02:12:01.045520+00:00",
     "immutability_note": "Forecast fields are write-once by forecast_id. Backfill may update only actual_return, best_matching_scenario, primary_hit, path_error and status fields.",
     "max_confirmed_market_date": "2026-12-31",
     "new_records_considered": 4,
@@ -22491,7 +22490,7 @@
   "forecast_price_levels": {
     "as_of": "2026-12-31",
     "disclaimer": "Forecast price levels are probabilistic scenario points derived from simulated paths, recent price structure and volatility bands. They are not execution instructions, risk-control rules, or guaranteed target prices.",
-    "generated_at": "2027-01-02T01:24:49.158209Z",
+    "generated_at": "2027-01-02T02:12:00.491232Z",
     "symbols": {
       "DIA": {
         "current_price": 494.260009765625,
@@ -24234,7 +24233,7 @@
     "version": "forecast_price_levels_v1"
   },
   "forecast_records": {
-    "generated_at": "2027-01-02T01:24:49.831489+00:00",
+    "generated_at": "2027-01-02T02:12:01.118190+00:00",
     "records": [
       {
         "actual_return_10d": 0.01680114442,
@@ -103108,7 +103107,7 @@
       "5d": 536,
       "60d": 324
     },
-    "generated_at": "2027-01-02T01:24:50.435500+00:00",
+    "generated_at": "2027-01-02T02:12:01.798858+00:00",
     "guardrails": [
       "This gate does not modify Alpha v1 threshold, baseline_v1 or historical forecast records.",
       "This is forecast reliability assessment, not trading advice.",
@@ -104815,7 +104814,7 @@
     },
     "forward_completed_sample_size": 320,
     "forward_validation_notice": "Forward samples have started to mature, but alpha status remains research-only until stability is proven.",
-    "generated_at": "2027-01-02T01:24:37.496111+00:00",
+    "generated_at": "2027-01-02T02:11:50.423283+00:00",
     "internal_resonance_forward_validation": {
       "aligned_internal_resonance": {
         "by_horizon": {
@@ -105716,7 +105715,7 @@
       }
     },
     "conclusion": "confidence_not_yet_validated",
-    "generated_at": "2027-01-02T01:24:37.490538+00:00",
+    "generated_at": "2027-01-02T02:11:50.417317+00:00",
     "high_confidence_better_than_low_confidence": false,
     "high_vs_low_comparison_by_horizon": {
       "10d": false,
@@ -108127,7 +108126,7 @@
       "note": "Historical replay cannot upgrade alpha or confidence until forward validation samples mature.",
       "sample_gate": "stronger_evidence"
     },
-    "generated_at": "2027-01-02T01:24:50.433468+00:00",
+    "generated_at": "2027-01-02T02:12:01.796482+00:00",
     "guardrails": [
       "Historical replay is research evaluation only and cannot replace daily forward validation.",
       "Historical replay results must not be described as confirmed alpha.",
@@ -109656,7 +109655,7 @@
   },
   "market_alerts": {
     "disclaimer": "Market alerts are forecast warnings and scenario-confirmation notes only. They are not trading signals or buy/sell/entry/exit guidance.",
-    "generated_at": "2027-01-02T01:24:49.162346+00:00",
+    "generated_at": "2027-01-02T02:12:00.496307+00:00",
     "summary": {
       "alert_count_by_level": {
         "EXTREME": 0,
@@ -112618,7 +112617,7 @@
           "status": "available"
         }
       },
-      "generated_at": "2027-01-02T01:24:37.480519+00:00",
+      "generated_at": "2027-01-02T02:11:50.397418+00:00",
       "notes": [
         "price/volatility/credit/rates/liquidity currently use public market proxies.",
         "options breadth macro flow are not treated as available unless real feeds are connected.",
@@ -112754,7 +112753,7 @@
       }
     },
     "feature_snapshot_v2": {
-      "generated_at": "2027-01-02T01:24:37.481178+00:00",
+      "generated_at": "2027-01-02T02:11:50.398739+00:00",
       "symbols": {
         "DIA": {
           "breadth": {
@@ -112991,7 +112990,7 @@
       },
       "version": "market_intelligence_engine_v2_features"
     },
-    "generated_at": "2027-01-02T01:24:37.481704+00:00",
+    "generated_at": "2027-01-02T02:11:50.399339+00:00",
     "model_confidence_by_symbol": {
       "DIA": {
         "components": {
@@ -113188,7 +113187,7 @@
           "status": "available"
         }
       },
-      "generated_at": "2027-01-02T01:24:37.487916+00:00",
+      "generated_at": "2027-01-02T02:11:50.414470+00:00",
       "notes": [
         "Flow / positioning is proxy-only unless a true fund-flow, CFTC, dealer-positioning or prime-brokerage feed is explicitly connected.",
         "Macro event risk uses rule-based calendar fallback until a real economic calendar is connected.",
@@ -113972,14 +113971,14 @@
         "finnhub_quote_SPY": {
           "fallback_used": false,
           "latest_date": null,
-          "missing_data": true,
-          "point_in_time_safe": false,
-          "rate_limited": true,
-          "real_data": false,
-          "rows": 0,
+          "missing_data": false,
+          "point_in_time_safe": true,
+          "rate_limited": false,
+          "real_data": true,
+          "rows": 1,
           "source": "finnhub",
-          "stale_data": false,
-          "status": "rate_limited",
+          "stale_data": true,
+          "status": "stale",
           "symbol": "finnhub_quote_SPY"
         },
         "finnhub_rates_data": {
@@ -114204,7 +114203,7 @@
         "fallback_used": true,
         "finnhub_available": true,
         "finnhub_missing": false,
-        "finnhub_rate_limited": true,
+        "finnhub_rate_limited": false,
         "flow_available": true,
         "flow_proxy_only": true,
         "flow_required": true,
@@ -114213,7 +114212,6 @@
         "latest_date": "2026-12-31",
         "missing_data": true,
         "missing_key_sources": [
-          "finnhub_quote_SPY",
           "finnhub_candle_SPY",
           "finnhub_candle_QQQ",
           "finnhub_candle_IWM",
@@ -114318,7 +114316,7 @@
       }
     },
     "feature_snapshot_v3": {
-      "generated_at": "2027-01-02T01:24:37.485516+00:00",
+      "generated_at": "2027-01-02T02:11:50.408978+00:00",
       "symbols": {
         "DIA": {
           "breadth": {
@@ -114478,11 +114476,11 @@
             "news_item_count": 40,
             "news_risk_score": 0.25,
             "top_headlines": [
+              "Reuters | Breaking International News & Views - Reuters",
               "US, Israel launch new airstrikes against Iran after months-long lull in fighting - Reuters",
               "Trump says US struck Iran in missile, aerial and drone attack - Reuters",
               "Israel tried to assassinate Iran supreme leader Mojtaba Khamenei, Axios reports - Reuters",
-              "Hungarians hold candlelit vigil for slain Roma girl - Reuters",
-              "Yemen's Houthi-run Al Masirah TV says 11 killed in Saudi airstrike north of Sanaa - Reuters"
+              "Hungarians hold candlelit vigil for slain Roma girl - Reuters"
             ]
           },
           "price": {
@@ -114714,11 +114712,11 @@
             "news_item_count": 40,
             "news_risk_score": 0.25,
             "top_headlines": [
+              "Reuters | Breaking International News & Views - Reuters",
               "US, Israel launch new airstrikes against Iran after months-long lull in fighting - Reuters",
               "Trump says US struck Iran in missile, aerial and drone attack - Reuters",
               "Israel tried to assassinate Iran supreme leader Mojtaba Khamenei, Axios reports - Reuters",
-              "Hungarians hold candlelit vigil for slain Roma girl - Reuters",
-              "Yemen's Houthi-run Al Masirah TV says 11 killed in Saudi airstrike north of Sanaa - Reuters"
+              "Hungarians hold candlelit vigil for slain Roma girl - Reuters"
             ]
           },
           "price": {
@@ -114950,11 +114948,11 @@
             "news_item_count": 40,
             "news_risk_score": 0.25,
             "top_headlines": [
+              "Reuters | Breaking International News & Views - Reuters",
               "US, Israel launch new airstrikes against Iran after months-long lull in fighting - Reuters",
               "Trump says US struck Iran in missile, aerial and drone attack - Reuters",
               "Israel tried to assassinate Iran supreme leader Mojtaba Khamenei, Axios reports - Reuters",
-              "Hungarians hold candlelit vigil for slain Roma girl - Reuters",
-              "Yemen's Houthi-run Al Masirah TV says 11 killed in Saudi airstrike north of Sanaa - Reuters"
+              "Hungarians hold candlelit vigil for slain Roma girl - Reuters"
             ]
           },
           "price": {
@@ -115114,8 +115112,8 @@
             "ig_oas_20d_change": 0.010000000000000009
           },
           "daily_market_brief": {
-            "brief": "Finnhub quote unavailable; news risk 25%; no major macro event flag; rates pressure 5%.",
-            "finnhub_quote_available": false,
+            "brief": "Finnhub quote 723.41; news risk 25%; no major macro event flag; rates pressure 5%.",
+            "finnhub_quote_available": true,
             "macro_event_risk_flag": false,
             "news_risk_score": 0.25,
             "rates_pressure_score": 0.0506922273977129,
@@ -115124,11 +115122,11 @@
           "finnhub": {
             "candle_status": "failed",
             "news_sentiment_status": "failed",
-            "quote_change_percent": null,
-            "quote_previous_close": null,
-            "quote_price": null,
+            "quote_change_percent": -0.8498,
+            "quote_previous_close": 729.61,
+            "quote_price": 723.41,
             "quote_source": "finnhub",
-            "quote_status": "rate_limited",
+            "quote_status": "available",
             "sentiment_score": null
           },
           "flow_positioning_proxy": {
@@ -115186,11 +115184,11 @@
             "news_item_count": 40,
             "news_risk_score": 0.25,
             "top_headlines": [
+              "Reuters | Breaking International News & Views - Reuters",
               "US, Israel launch new airstrikes against Iran after months-long lull in fighting - Reuters",
               "Trump says US struck Iran in missile, aerial and drone attack - Reuters",
               "Israel tried to assassinate Iran supreme leader Mojtaba Khamenei, Axios reports - Reuters",
-              "Hungarians hold candlelit vigil for slain Roma girl - Reuters",
-              "Yemen's Houthi-run Al Masirah TV says 11 killed in Saudi airstrike north of Sanaa - Reuters"
+              "Hungarians hold candlelit vigil for slain Roma girl - Reuters"
             ]
           },
           "price": {
@@ -115272,8 +115270,8 @@
       "finnhub_cache_used": false,
       "finnhub_failed_requests": 9,
       "finnhub_missing": false,
-      "finnhub_rate_limited": true,
-      "finnhub_successful_requests": 6
+      "finnhub_rate_limited": false,
+      "finnhub_successful_requests": 7
     },
     "flow_status": {
       "average_flow_quality_score": 100.0,
@@ -115303,18 +115301,18 @@
       "fred_missing": false,
       "fred_rate_limited": false,
       "fred_successful_series": [
-        "BAA_SPREAD",
-        "HY_OAS",
-        "IG_OAS",
         "DGS3MO",
         "DGS10",
         "DGS2",
-        "DFII10",
+        "IG_OAS",
+        "BAA_SPREAD",
+        "HY_OAS",
         "RECESSION",
-        "FINANCIAL_STRESS"
+        "FINANCIAL_STRESS",
+        "DFII10"
       ]
     },
-    "generated_at": "2027-01-02T01:24:37.490553+00:00",
+    "generated_at": "2027-01-02T02:11:50.417355+00:00",
     "high_confidence_signal_report": {
       "by_bucket": {
         "low_confidence_reference": {
@@ -115928,7 +115926,7 @@
         }
       },
       "conclusion": "confidence_not_yet_validated",
-      "generated_at": "2027-01-02T01:24:37.490538+00:00",
+      "generated_at": "2027-01-02T02:11:50.417317+00:00",
       "high_confidence_better_than_low_confidence": false,
       "high_vs_low_comparison_by_horizon": {
         "10d": false,
@@ -116658,7 +116656,7 @@
         "evidence_note": "Forward-only sample gate has opened; compare breadth-supported buckets against conflicted buckets before raising confidence.",
         "status": "forward_ready"
       },
-      "generated_at": "2027-01-02T01:24:49.153680Z",
+      "generated_at": "2027-01-02T02:12:00.486432Z",
       "notes": [
         "This audit compares the same run with true breadth provider disabled vs enabled.",
         "The audit does not change Alpha v1 and does not prove tradable alpha.",
@@ -116928,7 +116926,7 @@
           "status": "available"
         }
       },
-      "generated_at": "2027-01-02T01:24:37.491152+00:00",
+      "generated_at": "2027-01-02T02:11:50.418125+00:00",
       "notes": [
         "Flow / positioning is proxy-only unless a true fund-flow, CFTC, dealer-positioning or prime-brokerage feed is explicitly connected.",
         "Macro event risk uses rule-based calendar fallback until a real economic calendar is connected.",
@@ -117713,14 +117711,14 @@
         "finnhub_quote_SPY": {
           "fallback_used": false,
           "latest_date": null,
-          "missing_data": true,
-          "point_in_time_safe": false,
-          "rate_limited": true,
-          "real_data": false,
-          "rows": 0,
+          "missing_data": false,
+          "point_in_time_safe": true,
+          "rate_limited": false,
+          "real_data": true,
+          "rows": 1,
           "source": "finnhub",
-          "stale_data": false,
-          "status": "rate_limited",
+          "stale_data": true,
+          "status": "stale",
           "symbol": "finnhub_quote_SPY"
         },
         "finnhub_rates_data": {
@@ -117977,7 +117975,7 @@
         "fallback_used": true,
         "finnhub_available": true,
         "finnhub_missing": false,
-        "finnhub_rate_limited": true,
+        "finnhub_rate_limited": false,
         "flow_available": true,
         "flow_provider_status": "proxy",
         "flow_proxy_only": true,
@@ -118055,17 +118053,17 @@
         "fred_rate_limited": false,
         "fred_required": true,
         "fred_successful_series": [
-          "BAA_SPREAD",
-          "HY_OAS",
-          "IG_OAS",
           "DGS3MO",
           "DGS10",
           "DGS2",
-          "DFII10",
+          "IG_OAS",
+          "BAA_SPREAD",
+          "HY_OAS",
           "RECESSION",
-          "FINANCIAL_STRESS"
+          "FINANCIAL_STRESS",
+          "DFII10"
         ],
-        "freshness_warning_message": "美股当前没有新的完整交易日，使用最近完成交易日 2026-12-31 的数据。 当前美东时间 2027-01-01 20:24。",
+        "freshness_warning_message": "美股当前没有新的完整交易日，使用最近完成交易日 2026-12-31 的数据。 当前美东时间 2027-01-01 21:12。",
         "gamma_available": false,
         "gamma_exposure_available": false,
         "latest_confirmed_market_date": "2026-12-31",
@@ -118073,7 +118071,6 @@
         "latest_market_date": "2026-12-31",
         "missing_data": true,
         "missing_key_sources": [
-          "finnhub_quote_SPY",
           "finnhub_candle_SPY",
           "finnhub_candle_QQQ",
           "finnhub_candle_IWM",
@@ -118098,7 +118095,7 @@
           "event_detection_confidence": 75,
           "event_risk_level": "high",
           "headline_count": 40,
-          "last_update": "2027-01-02T01:24:37.498504+00:00",
+          "last_update": "2027-01-02T02:11:50.425933+00:00",
           "major_event_count": 14,
           "missing_reason": null,
           "news_direction": "risk_off",
@@ -118234,7 +118231,7 @@
       "available": true,
       "cache_used": false,
       "configured": true,
-      "rate_limited": true
+      "rate_limited": false
     },
     "fred_effect_summary": {
       "data_completeness_delta": 6,
@@ -118309,18 +118306,18 @@
       "fallback_used": false,
       "rate_limited": false,
       "successful_series": [
-        "BAA_SPREAD",
-        "HY_OAS",
-        "IG_OAS",
         "DGS3MO",
         "DGS10",
         "DGS2",
-        "DFII10",
+        "IG_OAS",
+        "BAA_SPREAD",
+        "HY_OAS",
         "RECESSION",
-        "FINANCIAL_STRESS"
+        "FINANCIAL_STRESS",
+        "DFII10"
       ]
     },
-    "generated_at": "2027-01-02T01:24:37.498491+00:00",
+    "generated_at": "2027-01-02T02:11:50.425908+00:00",
     "high_confidence_edge_report": {
       "breadth_forward_validation": {
         "bounce_with_breadth_support": {
@@ -119591,7 +119588,7 @@
       },
       "forward_completed_sample_size": 320,
       "forward_validation_notice": "Forward samples have started to mature, but alpha status remains research-only until stability is proven.",
-      "generated_at": "2027-01-02T01:24:37.496111+00:00",
+      "generated_at": "2027-01-02T02:11:50.423283+00:00",
       "internal_resonance_forward_validation": {
         "aligned_internal_resonance": {
           "by_horizon": {
@@ -119981,7 +119978,7 @@
       },
       "event_detection_confidence": 75,
       "event_risk_level": "high",
-      "generated_at": "2027-01-02T01:24:37.498504+00:00",
+      "generated_at": "2027-01-02T02:11:50.425933+00:00",
       "limits": [
         "News/event intelligence is an explanatory forecast input, not a standalone forecast model.",
         "Headline classification is rules-based and must be forward validated before it can raise model confidence materially.",
@@ -120014,7 +120011,7 @@
           "importance_score": 100,
           "narrative": "geopolitics_escalation_risk_off",
           "provider": "finnhub",
-          "published_at": "2027-01-01T23:51:43+00:00",
+          "published_at": "2027-01-02T00:30:18+00:00",
           "source": "Reuters"
         },
         {
@@ -120036,7 +120033,7 @@
           "event_type": "geopolitical_risk_escalation",
           "expected_horizon": "intraday-5d",
           "expected_market_direction": "risk_off",
-          "freshness_score": 95,
+          "freshness_score": 94,
           "headline": "Trump says US struck Iran in missile, aerial and drone attack - Reuters",
           "importance_score": 100,
           "narrative": "geopolitics_escalation_risk_off",
@@ -120063,7 +120060,7 @@
           "event_type": "geopolitical_risk_escalation",
           "expected_horizon": "intraday-5d",
           "expected_market_direction": "risk_off",
-          "freshness_score": 94,
+          "freshness_score": 92,
           "headline": "Yemen's Houthi-run Al Masirah TV says 11 killed in Saudi airstrike north of Sanaa - Reuters",
           "importance_score": 100,
           "narrative": "geopolitics_escalation_risk_off",
@@ -120090,7 +120087,7 @@
           "event_type": "geopolitical_risk_escalation",
           "expected_horizon": "intraday-5d",
           "expected_market_direction": "risk_off",
-          "freshness_score": 94,
+          "freshness_score": 92,
           "headline": "US, Israel launch fresh strikes on Iran, Axios reporter says - Reuters",
           "importance_score": 100,
           "narrative": "geopolitics_escalation_risk_off",
@@ -120121,7 +120118,7 @@
           "event_type": "geopolitical_risk_easing",
           "expected_horizon": "1d-5d",
           "expected_market_direction": "risk_on",
-          "freshness_score": 94,
+          "freshness_score": 92,
           "headline": "Russia, Ukraine accuse each other of thousands of violations before New Year truce expires - Reuters",
           "importance_score": 99,
           "narrative": "geopolitics_easing_risk_on",
@@ -120141,14 +120138,14 @@
             "TLT"
           ],
           "confidence": "high",
-          "confidence_score": 79,
+          "confidence_score": 78,
           "detected_event_conditions": [
             "geopolitical_risk_escalation"
           ],
           "event_type": "geopolitical_risk_escalation",
           "expected_horizon": "intraday-5d",
           "expected_market_direction": "risk_off",
-          "freshness_score": 89,
+          "freshness_score": 87,
           "headline": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
           "importance_score": 100,
           "narrative": "geopolitics_escalation_risk_off",
@@ -120175,7 +120172,7 @@
           "event_type": "geopolitical_risk_escalation",
           "expected_horizon": "intraday-5d",
           "expected_market_direction": "risk_off",
-          "freshness_score": 83,
+          "freshness_score": 81,
           "headline": "Israeli strikes in Gaza kill 20 in highest daily toll under Eisenkot - Reuters",
           "importance_score": 100,
           "narrative": "geopolitics_escalation_risk_off",
@@ -120195,14 +120192,14 @@
             "TLT"
           ],
           "confidence": "high",
-          "confidence_score": 76,
+          "confidence_score": 75,
           "detected_event_conditions": [
             "geopolitical_risk_escalation"
           ],
           "event_type": "geopolitical_risk_escalation",
           "expected_horizon": "intraday-5d",
           "expected_market_direction": "risk_off",
-          "freshness_score": 76,
+          "freshness_score": 74,
           "headline": "Pope warns against 'worship of power' in New Year homily - Reuters",
           "importance_score": 100,
           "narrative": "geopolitics_escalation_risk_off",
@@ -120222,14 +120219,14 @@
             "TLT"
           ],
           "confidence": "medium",
-          "confidence_score": 74,
+          "confidence_score": 73,
           "detected_event_conditions": [
             "geopolitical_risk_escalation"
           ],
           "event_type": "geopolitical_risk_escalation",
           "expected_horizon": "intraday-5d",
           "expected_market_direction": "risk_off",
-          "freshness_score": 68,
+          "freshness_score": 66,
           "headline": "Pope Leo urges Mozambique to protect Christians after deadly attacks - Reuters",
           "importance_score": 100,
           "narrative": "geopolitics_escalation_risk_off",
@@ -120256,7 +120253,7 @@
           "event_type": "geopolitical_risk_escalation",
           "expected_horizon": "intraday-5d",
           "expected_market_direction": "risk_off",
-          "freshness_score": 57,
+          "freshness_score": 56,
           "headline": "Zelenskiy tells Ukrainians to take pride in wartime accomplishments - Reuters",
           "importance_score": 100,
           "narrative": "geopolitics_escalation_risk_off",
@@ -120283,7 +120280,7 @@
           "event_type": "geopolitical_risk_escalation",
           "expected_horizon": "intraday-5d",
           "expected_market_direction": "risk_off",
-          "freshness_score": 35,
+          "freshness_score": 33,
           "headline": "Trump urges federal probes using Cold War-era law that outlawed Communist Party - Reuters",
           "importance_score": 100,
           "narrative": "geopolitics_escalation_risk_off",
@@ -120310,7 +120307,7 @@
           "event_type": "geopolitical_risk_escalation",
           "expected_horizon": "intraday-5d",
           "expected_market_direction": "risk_off",
-          "freshness_score": 34,
+          "freshness_score": 32,
           "headline": "Cuba releases dissident detained shortly after US attack, activist group says - Reuters",
           "importance_score": 100,
           "narrative": "geopolitics_escalation_risk_off",
@@ -120337,7 +120334,7 @@
           "event_type": "geopolitical_risk_escalation",
           "expected_horizon": "intraday-5d",
           "expected_market_direction": "risk_off",
-          "freshness_score": 34,
+          "freshness_score": 32,
           "headline": "Nigeria recalls UN ambassador over reported remarks on US strikes on Cuba - Reuters",
           "importance_score": 100,
           "narrative": "geopolitics_escalation_risk_off",
@@ -120357,14 +120354,14 @@
             "TLT"
           ],
           "confidence": "medium",
-          "confidence_score": 65,
+          "confidence_score": 64,
           "detected_event_conditions": [
             "geopolitical_risk_escalation"
           ],
           "event_type": "geopolitical_risk_escalation",
           "expected_horizon": "intraday-5d",
           "expected_market_direction": "risk_off",
-          "freshness_score": 33,
+          "freshness_score": 31,
           "headline": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
           "importance_score": 100,
           "narrative": "geopolitics_escalation_risk_off",
@@ -120414,7 +120411,7 @@
             "expected_market_direction": "risk_off",
             "headline": "US, Israel launch new airstrikes against Iran after months-long lull in fighting - Reuters",
             "importance_score": 100,
-            "published_at": "2027-01-01T23:51:43+00:00",
+            "published_at": "2027-01-02T00:30:18+00:00",
             "source": "Reuters"
           },
           {
@@ -120683,7 +120680,7 @@
           "status": "available"
         },
         "gdelt_public_news": {
-          "error_type": "HTTPError",
+          "error_type": "URLError",
           "source": "gdelt",
           "stale": false,
           "status": "failed"
@@ -122616,7 +122613,7 @@
         "primary_mean_absolute_error": 0.041192
       }
     },
-    "generated_at": "2027-01-02T01:24:50.644537+00:00",
+    "generated_at": "2027-01-02T02:12:02.036042+00:00",
     "guardrails": [
       "Alpha v1 threshold remains frozen at 0.32534311.",
       "Baseline v1 records are immutable except realized-outcome backfills.",
@@ -123440,7 +123437,7 @@
   },
   "model_promotion_status": {
     "active_model_version": "baseline_v1",
-    "generated_at": "2027-01-02T01:24:50.644629+00:00",
+    "generated_at": "2027-01-02T02:12:02.036141+00:00",
     "guardrails": [
       "Alpha v1 threshold remains frozen at 0.32534311.",
       "Baseline v1 records are immutable except realized-outcome backfills.",
@@ -123614,7 +123611,7 @@
     },
     "event_detection_confidence": 75,
     "event_risk_level": "high",
-    "generated_at": "2027-01-02T01:24:37.498504+00:00",
+    "generated_at": "2027-01-02T02:11:50.425933+00:00",
     "limits": [
       "News/event intelligence is an explanatory forecast input, not a standalone forecast model.",
       "Headline classification is rules-based and must be forward validated before it can raise model confidence materially.",
@@ -123647,7 +123644,7 @@
         "importance_score": 100,
         "narrative": "geopolitics_escalation_risk_off",
         "provider": "finnhub",
-        "published_at": "2027-01-01T23:51:43+00:00",
+        "published_at": "2027-01-02T00:30:18+00:00",
         "source": "Reuters"
       },
       {
@@ -123669,7 +123666,7 @@
         "event_type": "geopolitical_risk_escalation",
         "expected_horizon": "intraday-5d",
         "expected_market_direction": "risk_off",
-        "freshness_score": 95,
+        "freshness_score": 94,
         "headline": "Trump says US struck Iran in missile, aerial and drone attack - Reuters",
         "importance_score": 100,
         "narrative": "geopolitics_escalation_risk_off",
@@ -123696,7 +123693,7 @@
         "event_type": "geopolitical_risk_escalation",
         "expected_horizon": "intraday-5d",
         "expected_market_direction": "risk_off",
-        "freshness_score": 94,
+        "freshness_score": 92,
         "headline": "Yemen's Houthi-run Al Masirah TV says 11 killed in Saudi airstrike north of Sanaa - Reuters",
         "importance_score": 100,
         "narrative": "geopolitics_escalation_risk_off",
@@ -123723,7 +123720,7 @@
         "event_type": "geopolitical_risk_escalation",
         "expected_horizon": "intraday-5d",
         "expected_market_direction": "risk_off",
-        "freshness_score": 94,
+        "freshness_score": 92,
         "headline": "US, Israel launch fresh strikes on Iran, Axios reporter says - Reuters",
         "importance_score": 100,
         "narrative": "geopolitics_escalation_risk_off",
@@ -123754,7 +123751,7 @@
         "event_type": "geopolitical_risk_easing",
         "expected_horizon": "1d-5d",
         "expected_market_direction": "risk_on",
-        "freshness_score": 94,
+        "freshness_score": 92,
         "headline": "Russia, Ukraine accuse each other of thousands of violations before New Year truce expires - Reuters",
         "importance_score": 99,
         "narrative": "geopolitics_easing_risk_on",
@@ -123774,14 +123771,14 @@
           "TLT"
         ],
         "confidence": "high",
-        "confidence_score": 79,
+        "confidence_score": 78,
         "detected_event_conditions": [
           "geopolitical_risk_escalation"
         ],
         "event_type": "geopolitical_risk_escalation",
         "expected_horizon": "intraday-5d",
         "expected_market_direction": "risk_off",
-        "freshness_score": 89,
+        "freshness_score": 87,
         "headline": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
         "importance_score": 100,
         "narrative": "geopolitics_escalation_risk_off",
@@ -123808,7 +123805,7 @@
         "event_type": "geopolitical_risk_escalation",
         "expected_horizon": "intraday-5d",
         "expected_market_direction": "risk_off",
-        "freshness_score": 83,
+        "freshness_score": 81,
         "headline": "Israeli strikes in Gaza kill 20 in highest daily toll under Eisenkot - Reuters",
         "importance_score": 100,
         "narrative": "geopolitics_escalation_risk_off",
@@ -123828,14 +123825,14 @@
           "TLT"
         ],
         "confidence": "high",
-        "confidence_score": 76,
+        "confidence_score": 75,
         "detected_event_conditions": [
           "geopolitical_risk_escalation"
         ],
         "event_type": "geopolitical_risk_escalation",
         "expected_horizon": "intraday-5d",
         "expected_market_direction": "risk_off",
-        "freshness_score": 76,
+        "freshness_score": 74,
         "headline": "Pope warns against 'worship of power' in New Year homily - Reuters",
         "importance_score": 100,
         "narrative": "geopolitics_escalation_risk_off",
@@ -123855,14 +123852,14 @@
           "TLT"
         ],
         "confidence": "medium",
-        "confidence_score": 74,
+        "confidence_score": 73,
         "detected_event_conditions": [
           "geopolitical_risk_escalation"
         ],
         "event_type": "geopolitical_risk_escalation",
         "expected_horizon": "intraday-5d",
         "expected_market_direction": "risk_off",
-        "freshness_score": 68,
+        "freshness_score": 66,
         "headline": "Pope Leo urges Mozambique to protect Christians after deadly attacks - Reuters",
         "importance_score": 100,
         "narrative": "geopolitics_escalation_risk_off",
@@ -123889,7 +123886,7 @@
         "event_type": "geopolitical_risk_escalation",
         "expected_horizon": "intraday-5d",
         "expected_market_direction": "risk_off",
-        "freshness_score": 57,
+        "freshness_score": 56,
         "headline": "Zelenskiy tells Ukrainians to take pride in wartime accomplishments - Reuters",
         "importance_score": 100,
         "narrative": "geopolitics_escalation_risk_off",
@@ -123916,7 +123913,7 @@
         "event_type": "geopolitical_risk_escalation",
         "expected_horizon": "intraday-5d",
         "expected_market_direction": "risk_off",
-        "freshness_score": 35,
+        "freshness_score": 33,
         "headline": "Trump urges federal probes using Cold War-era law that outlawed Communist Party - Reuters",
         "importance_score": 100,
         "narrative": "geopolitics_escalation_risk_off",
@@ -123943,7 +123940,7 @@
         "event_type": "geopolitical_risk_escalation",
         "expected_horizon": "intraday-5d",
         "expected_market_direction": "risk_off",
-        "freshness_score": 34,
+        "freshness_score": 32,
         "headline": "Cuba releases dissident detained shortly after US attack, activist group says - Reuters",
         "importance_score": 100,
         "narrative": "geopolitics_escalation_risk_off",
@@ -123970,7 +123967,7 @@
         "event_type": "geopolitical_risk_escalation",
         "expected_horizon": "intraday-5d",
         "expected_market_direction": "risk_off",
-        "freshness_score": 34,
+        "freshness_score": 32,
         "headline": "Nigeria recalls UN ambassador over reported remarks on US strikes on Cuba - Reuters",
         "importance_score": 100,
         "narrative": "geopolitics_escalation_risk_off",
@@ -123990,14 +123987,14 @@
           "TLT"
         ],
         "confidence": "medium",
-        "confidence_score": 65,
+        "confidence_score": 64,
         "detected_event_conditions": [
           "geopolitical_risk_escalation"
         ],
         "event_type": "geopolitical_risk_escalation",
         "expected_horizon": "intraday-5d",
         "expected_market_direction": "risk_off",
-        "freshness_score": 33,
+        "freshness_score": 31,
         "headline": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
         "importance_score": 100,
         "narrative": "geopolitics_escalation_risk_off",
@@ -124047,7 +124044,7 @@
           "expected_market_direction": "risk_off",
           "headline": "US, Israel launch new airstrikes against Iran after months-long lull in fighting - Reuters",
           "importance_score": 100,
-          "published_at": "2027-01-01T23:51:43+00:00",
+          "published_at": "2027-01-02T00:30:18+00:00",
           "source": "Reuters"
         },
         {
@@ -124316,7 +124313,7 @@
         "status": "available"
       },
       "gdelt_public_news": {
-        "error_type": "HTTPError",
+        "error_type": "URLError",
         "source": "gdelt",
         "stale": false,
         "status": "failed"
@@ -124398,7 +124395,7 @@
     "version": "news_event_intelligence_v1"
   },
   "options_status": {
-    "generated_at": "2027-01-02T01:24:27.539148+00:00",
+    "generated_at": "2027-01-02T02:11:43.401609+00:00",
     "market": {
       "failed_bounce_options_risk": 0.3948,
       "gamma_exposure": null,
@@ -124689,10 +124686,10 @@
       "can_append_forecast_record": true,
       "can_backfill_completed_outcomes": true,
       "current_date": "2027-01-01",
-      "current_time_us_eastern": "2027-01-01T20:24:49.162448-05:00",
+      "current_time_us_eastern": "2027-01-01T21:12:00.496392-05:00",
       "data_freshness_status": "market_closed",
       "expected_latest_trading_date": "2026-12-31",
-      "generated_at": "2027-01-02T01:24:49.162448+00:00",
+      "generated_at": "2027-01-02T02:12:00.496392+00:00",
       "guardrails": [
         "If status is stale or provider_failed, the dashboard must not present the snapshot as a current-day forecast.",
         "If status is market_open_unconfirmed, the snapshot is intraday only and must not append a baseline forecast record.",
@@ -125431,13 +125428,13 @@
         "finnhub_quote_SPY": {
           "fallback_used": false,
           "latest_date": null,
-          "missing_data": true,
-          "point_in_time_safe": false,
-          "real_data": false,
-          "rows": 0,
+          "missing_data": false,
+          "point_in_time_safe": true,
+          "real_data": true,
+          "rows": 1,
           "source": "finnhub",
-          "stale_data": false,
-          "status": "rate_limited",
+          "stale_data": true,
+          "status": "stale",
           "symbol": "finnhub_quote_SPY"
         },
         "finnhub_rates_data": {
@@ -125623,7 +125620,7 @@
       },
       "stale_days": 0,
       "version": "data_freshness_gate_v3",
-      "warning_message": "美股当前没有新的完整交易日，使用最近完成交易日 2026-12-31 的数据。 当前美东时间 2027-01-01 20:24。"
+      "warning_message": "美股当前没有新的完整交易日，使用最近完成交易日 2026-12-31 的数据。 当前美东时间 2027-01-01 21:12。"
     },
     "data_quality_summary": {
       "average_breadth_quality_score": 67.0,
@@ -125653,7 +125650,7 @@
       "fallback_used": true,
       "finnhub_available": true,
       "finnhub_missing": false,
-      "finnhub_rate_limited": true,
+      "finnhub_rate_limited": false,
       "flow_available": true,
       "flow_provider_status": "proxy",
       "flow_proxy_only": true,
@@ -125731,17 +125728,17 @@
       "fred_rate_limited": false,
       "fred_required": true,
       "fred_successful_series": [
-        "BAA_SPREAD",
-        "HY_OAS",
-        "IG_OAS",
         "DGS3MO",
         "DGS10",
         "DGS2",
-        "DFII10",
+        "IG_OAS",
+        "BAA_SPREAD",
+        "HY_OAS",
         "RECESSION",
-        "FINANCIAL_STRESS"
+        "FINANCIAL_STRESS",
+        "DFII10"
       ],
-      "freshness_warning_message": "美股当前没有新的完整交易日，使用最近完成交易日 2026-12-31 的数据。 当前美东时间 2027-01-01 20:24。",
+      "freshness_warning_message": "美股当前没有新的完整交易日，使用最近完成交易日 2026-12-31 的数据。 当前美东时间 2027-01-01 21:12。",
       "gamma_available": false,
       "gamma_exposure_available": false,
       "latest_confirmed_market_date": "2026-12-31",
@@ -125749,7 +125746,6 @@
       "latest_market_date": "2026-12-31",
       "missing_data": true,
       "missing_key_sources": [
-        "finnhub_quote_SPY",
         "finnhub_candle_SPY",
         "finnhub_candle_QQQ",
         "finnhub_candle_IWM",
@@ -125774,7 +125770,7 @@
         "event_detection_confidence": 75,
         "event_risk_level": "high",
         "headline_count": 40,
-        "last_update": "2027-01-02T01:24:37.498504+00:00",
+        "last_update": "2027-01-02T02:11:50.425933+00:00",
         "major_event_count": 14,
         "missing_reason": null,
         "news_direction": "risk_off",
@@ -126047,7 +126043,7 @@
             "expected_market_direction": "risk_off",
             "headline": "US, Israel launch new airstrikes against Iran after months-long lull in fighting - Reuters",
             "importance_score": 100,
-            "published_at": "2027-01-01T23:51:43+00:00",
+            "published_at": "2027-01-02T00:30:18+00:00",
             "source": "Reuters"
           },
           {
@@ -127766,11 +127762,11 @@
             "news_item_count": 40,
             "news_risk_score": 0.25,
             "top_headlines": [
+              "Reuters | Breaking International News & Views - Reuters",
               "US, Israel launch new airstrikes against Iran after months-long lull in fighting - Reuters",
               "Trump says US struck Iran in missile, aerial and drone attack - Reuters",
               "Israel tried to assassinate Iran supreme leader Mojtaba Khamenei, Axios reports - Reuters",
-              "Hungarians hold candlelit vigil for slain Roma girl - Reuters",
-              "Yemen's Houthi-run Al Masirah TV says 11 killed in Saudi airstrike north of Sanaa - Reuters"
+              "Hungarians hold candlelit vigil for slain Roma girl - Reuters"
             ]
           },
           "price": {
@@ -128687,7 +128683,7 @@
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
               "provider": "finnhub",
-              "published_at": "2027-01-01T23:51:43+00:00",
+              "published_at": "2027-01-02T00:30:18+00:00",
               "source": "Reuters"
             },
             {
@@ -128709,7 +128705,7 @@
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 95,
+              "freshness_score": 94,
               "headline": "Trump says US struck Iran in missile, aerial and drone attack - Reuters",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
@@ -128736,7 +128732,7 @@
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 94,
+              "freshness_score": 92,
               "headline": "Yemen's Houthi-run Al Masirah TV says 11 killed in Saudi airstrike north of Sanaa - Reuters",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
@@ -128763,7 +128759,7 @@
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 94,
+              "freshness_score": 92,
               "headline": "US, Israel launch fresh strikes on Iran, Axios reporter says - Reuters",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
@@ -128794,7 +128790,7 @@
               "event_type": "geopolitical_risk_easing",
               "expected_horizon": "1d-5d",
               "expected_market_direction": "risk_on",
-              "freshness_score": 94,
+              "freshness_score": 92,
               "headline": "Russia, Ukraine accuse each other of thousands of violations before New Year truce expires - Reuters",
               "importance_score": 99,
               "narrative": "geopolitics_easing_risk_on",
@@ -128814,14 +128810,14 @@
                 "TLT"
               ],
               "confidence": "high",
-              "confidence_score": 79,
+              "confidence_score": 78,
               "detected_event_conditions": [
                 "geopolitical_risk_escalation"
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 89,
+              "freshness_score": 87,
               "headline": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
@@ -128871,7 +128867,7 @@
                 "expected_market_direction": "risk_off",
                 "headline": "US, Israel launch new airstrikes against Iran after months-long lull in fighting - Reuters",
                 "importance_score": 100,
-                "published_at": "2027-01-01T23:51:43+00:00",
+                "published_at": "2027-01-02T00:30:18+00:00",
                 "source": "Reuters"
               },
               {
@@ -130250,11 +130246,11 @@
             "news_item_count": 40,
             "news_risk_score": 0.25,
             "top_headlines": [
+              "Reuters | Breaking International News & Views - Reuters",
               "US, Israel launch new airstrikes against Iran after months-long lull in fighting - Reuters",
               "Trump says US struck Iran in missile, aerial and drone attack - Reuters",
               "Israel tried to assassinate Iran supreme leader Mojtaba Khamenei, Axios reports - Reuters",
-              "Hungarians hold candlelit vigil for slain Roma girl - Reuters",
-              "Yemen's Houthi-run Al Masirah TV says 11 killed in Saudi airstrike north of Sanaa - Reuters"
+              "Hungarians hold candlelit vigil for slain Roma girl - Reuters"
             ]
           },
           "price": {
@@ -131161,7 +131157,7 @@
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
               "provider": "finnhub",
-              "published_at": "2027-01-01T23:51:43+00:00",
+              "published_at": "2027-01-02T00:30:18+00:00",
               "source": "Reuters"
             },
             {
@@ -131183,7 +131179,7 @@
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 95,
+              "freshness_score": 94,
               "headline": "Trump says US struck Iran in missile, aerial and drone attack - Reuters",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
@@ -131210,7 +131206,7 @@
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 94,
+              "freshness_score": 92,
               "headline": "Yemen's Houthi-run Al Masirah TV says 11 killed in Saudi airstrike north of Sanaa - Reuters",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
@@ -131237,7 +131233,7 @@
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 94,
+              "freshness_score": 92,
               "headline": "US, Israel launch fresh strikes on Iran, Axios reporter says - Reuters",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
@@ -131268,7 +131264,7 @@
               "event_type": "geopolitical_risk_easing",
               "expected_horizon": "1d-5d",
               "expected_market_direction": "risk_on",
-              "freshness_score": 94,
+              "freshness_score": 92,
               "headline": "Russia, Ukraine accuse each other of thousands of violations before New Year truce expires - Reuters",
               "importance_score": 99,
               "narrative": "geopolitics_easing_risk_on",
@@ -131288,14 +131284,14 @@
                 "TLT"
               ],
               "confidence": "high",
-              "confidence_score": 79,
+              "confidence_score": 78,
               "detected_event_conditions": [
                 "geopolitical_risk_escalation"
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 89,
+              "freshness_score": 87,
               "headline": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
@@ -131345,7 +131341,7 @@
                 "expected_market_direction": "risk_off",
                 "headline": "US, Israel launch new airstrikes against Iran after months-long lull in fighting - Reuters",
                 "importance_score": 100,
-                "published_at": "2027-01-01T23:51:43+00:00",
+                "published_at": "2027-01-02T00:30:18+00:00",
                 "source": "Reuters"
               },
               {
@@ -132749,11 +132745,11 @@
             "news_item_count": 40,
             "news_risk_score": 0.25,
             "top_headlines": [
+              "Reuters | Breaking International News & Views - Reuters",
               "US, Israel launch new airstrikes against Iran after months-long lull in fighting - Reuters",
               "Trump says US struck Iran in missile, aerial and drone attack - Reuters",
               "Israel tried to assassinate Iran supreme leader Mojtaba Khamenei, Axios reports - Reuters",
-              "Hungarians hold candlelit vigil for slain Roma girl - Reuters",
-              "Yemen's Houthi-run Al Masirah TV says 11 killed in Saudi airstrike north of Sanaa - Reuters"
+              "Hungarians hold candlelit vigil for slain Roma girl - Reuters"
             ]
           },
           "price": {
@@ -133645,7 +133641,7 @@
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
               "provider": "finnhub",
-              "published_at": "2027-01-01T23:51:43+00:00",
+              "published_at": "2027-01-02T00:30:18+00:00",
               "source": "Reuters"
             },
             {
@@ -133667,7 +133663,7 @@
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 95,
+              "freshness_score": 94,
               "headline": "Trump says US struck Iran in missile, aerial and drone attack - Reuters",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
@@ -133694,7 +133690,7 @@
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 94,
+              "freshness_score": 92,
               "headline": "Yemen's Houthi-run Al Masirah TV says 11 killed in Saudi airstrike north of Sanaa - Reuters",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
@@ -133721,7 +133717,7 @@
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 94,
+              "freshness_score": 92,
               "headline": "US, Israel launch fresh strikes on Iran, Axios reporter says - Reuters",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
@@ -133752,7 +133748,7 @@
               "event_type": "geopolitical_risk_easing",
               "expected_horizon": "1d-5d",
               "expected_market_direction": "risk_on",
-              "freshness_score": 94,
+              "freshness_score": 92,
               "headline": "Russia, Ukraine accuse each other of thousands of violations before New Year truce expires - Reuters",
               "importance_score": 99,
               "narrative": "geopolitics_easing_risk_on",
@@ -133772,14 +133768,14 @@
                 "TLT"
               ],
               "confidence": "high",
-              "confidence_score": 79,
+              "confidence_score": 78,
               "detected_event_conditions": [
                 "geopolitical_risk_escalation"
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 89,
+              "freshness_score": 87,
               "headline": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
@@ -133829,7 +133825,7 @@
                 "expected_market_direction": "risk_off",
                 "headline": "US, Israel launch new airstrikes against Iran after months-long lull in fighting - Reuters",
                 "importance_score": 100,
-                "published_at": "2027-01-01T23:51:43+00:00",
+                "published_at": "2027-01-02T00:30:18+00:00",
                 "source": "Reuters"
               },
               {
@@ -135132,8 +135128,8 @@
             "ig_oas_20d_change": 0.010000000000000009
           },
           "daily_market_brief": {
-            "brief": "Finnhub quote unavailable; news risk 25%; no major macro event flag; rates pressure 5%.",
-            "finnhub_quote_available": false,
+            "brief": "Finnhub quote 723.41; news risk 25%; no major macro event flag; rates pressure 5%.",
+            "finnhub_quote_available": true,
             "macro_event_risk_flag": false,
             "news_risk_score": 0.25,
             "rates_pressure_score": 0.0506922273977129,
@@ -135142,11 +135138,11 @@
           "finnhub": {
             "candle_status": "failed",
             "news_sentiment_status": "failed",
-            "quote_change_percent": null,
-            "quote_previous_close": null,
-            "quote_price": null,
+            "quote_change_percent": -0.8498,
+            "quote_previous_close": 729.61,
+            "quote_price": 723.41,
             "quote_source": "finnhub",
-            "quote_status": "rate_limited",
+            "quote_status": "available",
             "sentiment_score": null
           },
           "flow_positioning_proxy": {
@@ -135204,11 +135200,11 @@
             "news_item_count": 40,
             "news_risk_score": 0.25,
             "top_headlines": [
+              "Reuters | Breaking International News & Views - Reuters",
               "US, Israel launch new airstrikes against Iran after months-long lull in fighting - Reuters",
               "Trump says US struck Iran in missile, aerial and drone attack - Reuters",
               "Israel tried to assassinate Iran supreme leader Mojtaba Khamenei, Axios reports - Reuters",
-              "Hungarians hold candlelit vigil for slain Roma girl - Reuters",
-              "Yemen's Houthi-run Al Masirah TV says 11 killed in Saudi airstrike north of Sanaa - Reuters"
+              "Hungarians hold candlelit vigil for slain Roma girl - Reuters"
             ]
           },
           "price": {
@@ -136125,7 +136121,7 @@
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
               "provider": "finnhub",
-              "published_at": "2027-01-01T23:51:43+00:00",
+              "published_at": "2027-01-02T00:30:18+00:00",
               "source": "Reuters"
             },
             {
@@ -136147,7 +136143,7 @@
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 95,
+              "freshness_score": 94,
               "headline": "Trump says US struck Iran in missile, aerial and drone attack - Reuters",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
@@ -136174,7 +136170,7 @@
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 94,
+              "freshness_score": 92,
               "headline": "Yemen's Houthi-run Al Masirah TV says 11 killed in Saudi airstrike north of Sanaa - Reuters",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
@@ -136201,7 +136197,7 @@
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 94,
+              "freshness_score": 92,
               "headline": "US, Israel launch fresh strikes on Iran, Axios reporter says - Reuters",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
@@ -136232,7 +136228,7 @@
               "event_type": "geopolitical_risk_easing",
               "expected_horizon": "1d-5d",
               "expected_market_direction": "risk_on",
-              "freshness_score": 94,
+              "freshness_score": 92,
               "headline": "Russia, Ukraine accuse each other of thousands of violations before New Year truce expires - Reuters",
               "importance_score": 99,
               "narrative": "geopolitics_easing_risk_on",
@@ -136252,14 +136248,14 @@
                 "TLT"
               ],
               "confidence": "high",
-              "confidence_score": 79,
+              "confidence_score": 78,
               "detected_event_conditions": [
                 "geopolitical_risk_escalation"
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 89,
+              "freshness_score": 87,
               "headline": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
@@ -136309,7 +136305,7 @@
                 "expected_market_direction": "risk_off",
                 "headline": "US, Israel launch new airstrikes against Iran after months-long lull in fighting - Reuters",
                 "importance_score": 100,
-                "published_at": "2027-01-01T23:51:43+00:00",
+                "published_at": "2027-01-02T00:30:18+00:00",
                 "source": "Reuters"
               },
               {
@@ -137295,7 +137291,7 @@
   },
   "price_volume_structure": {
     "disclaimer": "K线和成交量结构只用于预测确认，不是交易信号、买卖建议或仓位建议。",
-    "generated_at": "2027-01-02T01:24:49.158222+00:00",
+    "generated_at": "2027-01-02T02:12:00.491255+00:00",
     "summary": {
       "average_price_structure_score": 31.0,
       "average_volume_confirmation_score": 46.0,
@@ -138075,10 +138071,10 @@
       "can_append_forecast_record": true,
       "can_backfill_completed_outcomes": true,
       "current_date": "2027-01-01",
-      "current_time_us_eastern": "2027-01-01T20:24:49.162448-05:00",
+      "current_time_us_eastern": "2027-01-01T21:12:00.496392-05:00",
       "data_freshness_status": "market_closed",
       "expected_latest_trading_date": "2026-12-31",
-      "generated_at": "2027-01-02T01:24:49.162448+00:00",
+      "generated_at": "2027-01-02T02:12:00.496392+00:00",
       "guardrails": [
         "If status is stale or provider_failed, the dashboard must not present the snapshot as a current-day forecast.",
         "If status is market_open_unconfirmed, the snapshot is intraday only and must not append a baseline forecast record.",
@@ -138817,13 +138813,13 @@
         "finnhub_quote_SPY": {
           "fallback_used": false,
           "latest_date": null,
-          "missing_data": true,
-          "point_in_time_safe": false,
-          "real_data": false,
-          "rows": 0,
+          "missing_data": false,
+          "point_in_time_safe": true,
+          "real_data": true,
+          "rows": 1,
           "source": "finnhub",
-          "stale_data": false,
-          "status": "rate_limited",
+          "stale_data": true,
+          "status": "stale",
           "symbol": "finnhub_quote_SPY"
         },
         "finnhub_rates_data": {
@@ -139009,7 +139005,7 @@
       },
       "stale_days": 0,
       "version": "data_freshness_gate_v3",
-      "warning_message": "美股当前没有新的完整交易日，使用最近完成交易日 2026-12-31 的数据。 当前美东时间 2027-01-01 20:24。"
+      "warning_message": "美股当前没有新的完整交易日，使用最近完成交易日 2026-12-31 的数据。 当前美东时间 2027-01-01 21:12。"
     },
     "data_quality_summary": {
       "average_breadth_quality_score": 67.0,
@@ -139039,7 +139035,7 @@
       "fallback_used": true,
       "finnhub_available": true,
       "finnhub_missing": false,
-      "finnhub_rate_limited": true,
+      "finnhub_rate_limited": false,
       "flow_available": true,
       "flow_provider_status": "proxy",
       "flow_proxy_only": true,
@@ -139117,17 +139113,17 @@
       "fred_rate_limited": false,
       "fred_required": true,
       "fred_successful_series": [
-        "BAA_SPREAD",
-        "HY_OAS",
-        "IG_OAS",
         "DGS3MO",
         "DGS10",
         "DGS2",
-        "DFII10",
+        "IG_OAS",
+        "BAA_SPREAD",
+        "HY_OAS",
         "RECESSION",
-        "FINANCIAL_STRESS"
+        "FINANCIAL_STRESS",
+        "DFII10"
       ],
-      "freshness_warning_message": "美股当前没有新的完整交易日，使用最近完成交易日 2026-12-31 的数据。 当前美东时间 2027-01-01 20:24。",
+      "freshness_warning_message": "美股当前没有新的完整交易日，使用最近完成交易日 2026-12-31 的数据。 当前美东时间 2027-01-01 21:12。",
       "gamma_available": false,
       "gamma_exposure_available": false,
       "latest_confirmed_market_date": "2026-12-31",
@@ -139135,7 +139131,6 @@
       "latest_market_date": "2026-12-31",
       "missing_data": true,
       "missing_key_sources": [
-        "finnhub_quote_SPY",
         "finnhub_candle_SPY",
         "finnhub_candle_QQQ",
         "finnhub_candle_IWM",
@@ -139160,7 +139155,7 @@
         "event_detection_confidence": 75,
         "event_risk_level": "high",
         "headline_count": 40,
-        "last_update": "2027-01-02T01:24:37.498504+00:00",
+        "last_update": "2027-01-02T02:11:50.425933+00:00",
         "major_event_count": 14,
         "missing_reason": null,
         "news_direction": "risk_off",
@@ -139264,7 +139259,7 @@
             "expected_market_direction": "risk_off",
             "headline": "US, Israel launch new airstrikes against Iran after months-long lull in fighting - Reuters",
             "importance_score": 100,
-            "published_at": "2027-01-01T23:51:43+00:00",
+            "published_at": "2027-01-02T00:30:18+00:00",
             "source": "Reuters"
           },
           {
@@ -140362,11 +140357,11 @@
             "news_item_count": 40,
             "news_risk_score": 0.25,
             "top_headlines": [
+              "Reuters | Breaking International News & Views - Reuters",
               "US, Israel launch new airstrikes against Iran after months-long lull in fighting - Reuters",
               "Trump says US struck Iran in missile, aerial and drone attack - Reuters",
               "Israel tried to assassinate Iran supreme leader Mojtaba Khamenei, Axios reports - Reuters",
-              "Hungarians hold candlelit vigil for slain Roma girl - Reuters",
-              "Yemen's Houthi-run Al Masirah TV says 11 killed in Saudi airstrike north of Sanaa - Reuters"
+              "Hungarians hold candlelit vigil for slain Roma girl - Reuters"
             ]
           },
           "price": {
@@ -141731,7 +141726,7 @@
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
               "provider": "finnhub",
-              "published_at": "2027-01-01T23:51:43+00:00",
+              "published_at": "2027-01-02T00:30:18+00:00",
               "source": "Reuters"
             },
             {
@@ -141753,7 +141748,7 @@
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 95,
+              "freshness_score": 94,
               "headline": "Trump says US struck Iran in missile, aerial and drone attack - Reuters",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
@@ -141780,7 +141775,7 @@
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 94,
+              "freshness_score": 92,
               "headline": "Yemen's Houthi-run Al Masirah TV says 11 killed in Saudi airstrike north of Sanaa - Reuters",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
@@ -141807,7 +141802,7 @@
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 94,
+              "freshness_score": 92,
               "headline": "US, Israel launch fresh strikes on Iran, Axios reporter says - Reuters",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
@@ -141838,7 +141833,7 @@
               "event_type": "geopolitical_risk_easing",
               "expected_horizon": "1d-5d",
               "expected_market_direction": "risk_on",
-              "freshness_score": 94,
+              "freshness_score": 92,
               "headline": "Russia, Ukraine accuse each other of thousands of violations before New Year truce expires - Reuters",
               "importance_score": 99,
               "narrative": "geopolitics_easing_risk_on",
@@ -141858,14 +141853,14 @@
                 "TLT"
               ],
               "confidence": "high",
-              "confidence_score": 79,
+              "confidence_score": 78,
               "detected_event_conditions": [
                 "geopolitical_risk_escalation"
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 89,
+              "freshness_score": 87,
               "headline": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
@@ -141915,7 +141910,7 @@
                 "expected_market_direction": "risk_off",
                 "headline": "US, Israel launch new airstrikes against Iran after months-long lull in fighting - Reuters",
                 "importance_score": 100,
-                "published_at": "2027-01-01T23:51:43+00:00",
+                "published_at": "2027-01-02T00:30:18+00:00",
                 "source": "Reuters"
               },
               {
@@ -144522,11 +144517,11 @@
             "news_item_count": 40,
             "news_risk_score": 0.25,
             "top_headlines": [
+              "Reuters | Breaking International News & Views - Reuters",
               "US, Israel launch new airstrikes against Iran after months-long lull in fighting - Reuters",
               "Trump says US struck Iran in missile, aerial and drone attack - Reuters",
               "Israel tried to assassinate Iran supreme leader Mojtaba Khamenei, Axios reports - Reuters",
-              "Hungarians hold candlelit vigil for slain Roma girl - Reuters",
-              "Yemen's Houthi-run Al Masirah TV says 11 killed in Saudi airstrike north of Sanaa - Reuters"
+              "Hungarians hold candlelit vigil for slain Roma girl - Reuters"
             ]
           },
           "price": {
@@ -145881,7 +145876,7 @@
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
               "provider": "finnhub",
-              "published_at": "2027-01-01T23:51:43+00:00",
+              "published_at": "2027-01-02T00:30:18+00:00",
               "source": "Reuters"
             },
             {
@@ -145903,7 +145898,7 @@
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 95,
+              "freshness_score": 94,
               "headline": "Trump says US struck Iran in missile, aerial and drone attack - Reuters",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
@@ -145930,7 +145925,7 @@
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 94,
+              "freshness_score": 92,
               "headline": "Yemen's Houthi-run Al Masirah TV says 11 killed in Saudi airstrike north of Sanaa - Reuters",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
@@ -145957,7 +145952,7 @@
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 94,
+              "freshness_score": 92,
               "headline": "US, Israel launch fresh strikes on Iran, Axios reporter says - Reuters",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
@@ -145988,7 +145983,7 @@
               "event_type": "geopolitical_risk_easing",
               "expected_horizon": "1d-5d",
               "expected_market_direction": "risk_on",
-              "freshness_score": 94,
+              "freshness_score": 92,
               "headline": "Russia, Ukraine accuse each other of thousands of violations before New Year truce expires - Reuters",
               "importance_score": 99,
               "narrative": "geopolitics_easing_risk_on",
@@ -146008,14 +146003,14 @@
                 "TLT"
               ],
               "confidence": "high",
-              "confidence_score": 79,
+              "confidence_score": 78,
               "detected_event_conditions": [
                 "geopolitical_risk_escalation"
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 89,
+              "freshness_score": 87,
               "headline": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
@@ -146065,7 +146060,7 @@
                 "expected_market_direction": "risk_off",
                 "headline": "US, Israel launch new airstrikes against Iran after months-long lull in fighting - Reuters",
                 "importance_score": 100,
-                "published_at": "2027-01-01T23:51:43+00:00",
+                "published_at": "2027-01-02T00:30:18+00:00",
                 "source": "Reuters"
               },
               {
@@ -148698,11 +148693,11 @@
             "news_item_count": 40,
             "news_risk_score": 0.25,
             "top_headlines": [
+              "Reuters | Breaking International News & Views - Reuters",
               "US, Israel launch new airstrikes against Iran after months-long lull in fighting - Reuters",
               "Trump says US struck Iran in missile, aerial and drone attack - Reuters",
               "Israel tried to assassinate Iran supreme leader Mojtaba Khamenei, Axios reports - Reuters",
-              "Hungarians hold candlelit vigil for slain Roma girl - Reuters",
-              "Yemen's Houthi-run Al Masirah TV says 11 killed in Saudi airstrike north of Sanaa - Reuters"
+              "Hungarians hold candlelit vigil for slain Roma girl - Reuters"
             ]
           },
           "price": {
@@ -150042,7 +150037,7 @@
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
               "provider": "finnhub",
-              "published_at": "2027-01-01T23:51:43+00:00",
+              "published_at": "2027-01-02T00:30:18+00:00",
               "source": "Reuters"
             },
             {
@@ -150064,7 +150059,7 @@
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 95,
+              "freshness_score": 94,
               "headline": "Trump says US struck Iran in missile, aerial and drone attack - Reuters",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
@@ -150091,7 +150086,7 @@
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 94,
+              "freshness_score": 92,
               "headline": "Yemen's Houthi-run Al Masirah TV says 11 killed in Saudi airstrike north of Sanaa - Reuters",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
@@ -150118,7 +150113,7 @@
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 94,
+              "freshness_score": 92,
               "headline": "US, Israel launch fresh strikes on Iran, Axios reporter says - Reuters",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
@@ -150149,7 +150144,7 @@
               "event_type": "geopolitical_risk_easing",
               "expected_horizon": "1d-5d",
               "expected_market_direction": "risk_on",
-              "freshness_score": 94,
+              "freshness_score": 92,
               "headline": "Russia, Ukraine accuse each other of thousands of violations before New Year truce expires - Reuters",
               "importance_score": 99,
               "narrative": "geopolitics_easing_risk_on",
@@ -150169,14 +150164,14 @@
                 "TLT"
               ],
               "confidence": "high",
-              "confidence_score": 79,
+              "confidence_score": 78,
               "detected_event_conditions": [
                 "geopolitical_risk_escalation"
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 89,
+              "freshness_score": 87,
               "headline": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
@@ -150226,7 +150221,7 @@
                 "expected_market_direction": "risk_off",
                 "headline": "US, Israel launch new airstrikes against Iran after months-long lull in fighting - Reuters",
                 "importance_score": 100,
-                "published_at": "2027-01-01T23:51:43+00:00",
+                "published_at": "2027-01-02T00:30:18+00:00",
                 "source": "Reuters"
               },
               {
@@ -152757,8 +152752,8 @@
             "ig_oas_20d_change": 0.010000000000000009
           },
           "daily_market_brief": {
-            "brief": "Finnhub quote unavailable; news risk 25%; no major macro event flag; rates pressure 5%.",
-            "finnhub_quote_available": false,
+            "brief": "Finnhub quote 723.41; news risk 25%; no major macro event flag; rates pressure 5%.",
+            "finnhub_quote_available": true,
             "macro_event_risk_flag": false,
             "news_risk_score": 0.25,
             "rates_pressure_score": 0.0506922273977129,
@@ -152767,11 +152762,11 @@
           "finnhub": {
             "candle_status": "failed",
             "news_sentiment_status": "failed",
-            "quote_change_percent": null,
-            "quote_previous_close": null,
-            "quote_price": null,
+            "quote_change_percent": -0.8498,
+            "quote_previous_close": 729.61,
+            "quote_price": 723.41,
             "quote_source": "finnhub",
-            "quote_status": "rate_limited",
+            "quote_status": "available",
             "sentiment_score": null
           },
           "flow_positioning_proxy": {
@@ -152829,11 +152824,11 @@
             "news_item_count": 40,
             "news_risk_score": 0.25,
             "top_headlines": [
+              "Reuters | Breaking International News & Views - Reuters",
               "US, Israel launch new airstrikes against Iran after months-long lull in fighting - Reuters",
               "Trump says US struck Iran in missile, aerial and drone attack - Reuters",
               "Israel tried to assassinate Iran supreme leader Mojtaba Khamenei, Axios reports - Reuters",
-              "Hungarians hold candlelit vigil for slain Roma girl - Reuters",
-              "Yemen's Houthi-run Al Masirah TV says 11 killed in Saudi airstrike north of Sanaa - Reuters"
+              "Hungarians hold candlelit vigil for slain Roma girl - Reuters"
             ]
           },
           "price": {
@@ -154198,7 +154193,7 @@
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
               "provider": "finnhub",
-              "published_at": "2027-01-01T23:51:43+00:00",
+              "published_at": "2027-01-02T00:30:18+00:00",
               "source": "Reuters"
             },
             {
@@ -154220,7 +154215,7 @@
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 95,
+              "freshness_score": 94,
               "headline": "Trump says US struck Iran in missile, aerial and drone attack - Reuters",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
@@ -154247,7 +154242,7 @@
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 94,
+              "freshness_score": 92,
               "headline": "Yemen's Houthi-run Al Masirah TV says 11 killed in Saudi airstrike north of Sanaa - Reuters",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
@@ -154274,7 +154269,7 @@
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 94,
+              "freshness_score": 92,
               "headline": "US, Israel launch fresh strikes on Iran, Axios reporter says - Reuters",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
@@ -154305,7 +154300,7 @@
               "event_type": "geopolitical_risk_easing",
               "expected_horizon": "1d-5d",
               "expected_market_direction": "risk_on",
-              "freshness_score": 94,
+              "freshness_score": 92,
               "headline": "Russia, Ukraine accuse each other of thousands of violations before New Year truce expires - Reuters",
               "importance_score": 99,
               "narrative": "geopolitics_easing_risk_on",
@@ -154325,14 +154320,14 @@
                 "TLT"
               ],
               "confidence": "high",
-              "confidence_score": 79,
+              "confidence_score": 78,
               "detected_event_conditions": [
                 "geopolitical_risk_escalation"
               ],
               "event_type": "geopolitical_risk_escalation",
               "expected_horizon": "intraday-5d",
               "expected_market_direction": "risk_off",
-              "freshness_score": 89,
+              "freshness_score": 87,
               "headline": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
               "importance_score": 100,
               "narrative": "geopolitics_escalation_risk_off",
@@ -154382,7 +154377,7 @@
                 "expected_market_direction": "risk_off",
                 "headline": "US, Israel launch new airstrikes against Iran after months-long lull in fighting - Reuters",
                 "importance_score": 100,
-                "published_at": "2027-01-01T23:51:43+00:00",
+                "published_at": "2027-01-02T00:30:18+00:00",
                 "source": "Reuters"
               },
               {
@@ -156660,7 +156655,7 @@
       },
       "version": "stock_data_provider_v1"
     },
-    "generated_at": "2027-01-02T01:24:50.986099+00:00",
+    "generated_at": "2027-01-02T02:12:02.408861+00:00",
     "guardrails": [
       "This is a probabilistic stock forecast module, not a trading system.",
       "Missing fundamentals, earnings, company news and single-stock options are labeled missing, not inferred.",
@@ -156749,7 +156744,7 @@
         },
         "question": "high final_radar_score 是否真的对应更大次日 range？"
       },
-      "generated_at": "2027-01-02T01:24:51.059556+00:00",
+      "generated_at": "2027-01-02T02:12:02.482073+00:00",
       "not_validated_warning": "not_enough_forward_samples",
       "pending_records": 557,
       "risk_score_effectiveness": {
@@ -156881,6 +156876,12 @@
             "event_risk_flag": "low",
             "headlines": [
               {
+                "datetime": 1798852321,
+                "headline": "3 U.S. Utility Stocks With AI Data Center Power Demand Exposure",
+                "source": "Yahoo",
+                "url": "https://finnhub.io/api/news?id=f0d33bae63f9561fb4db7fe8265d10915b10d07fbc3557de363cd599ebf29a38"
+              },
+              {
                 "datetime": 1798810305,
                 "headline": "NRG's AI Plant Costs Five Times Its Spare Cash",
                 "source": "Yahoo",
@@ -156921,18 +156922,12 @@
                 "headline": "S&P 500 Top Gainers and Losers in Today's US Session",
                 "source": "ChartMill",
                 "url": "https://finnhub.io/api/news?id=3f59f99fc5f18d1494848243a41558532bedf6971d04d22b1085f282645e7e49"
-              },
-              {
-                "datetime": 1798656812,
-                "headline": "Oklo Is Down 5% Today and 73% This Year as NuScale and Other Nuclear Stocks Slide. Can OKLO Stock Hit $25 by 2027?",
-                "source": "Yahoo",
-                "url": "https://finnhub.io/api/news?id=4a9aa268dce61fac7bcdf0ae9ced7031a3bf8bd51a64dd262c3729a7c03d86be"
               }
             ],
-            "major_company_headline": "NRG's AI Plant Costs Five Times Its Spare Cash",
-            "news_count_24h": 1,
-            "news_count_72h": 16,
-            "news_risk_score": 28.0,
+            "major_company_headline": "3 U.S. Utility Stocks With AI Data Center Power Demand Exposure",
+            "news_count_24h": 2,
+            "news_count_72h": 17,
+            "news_risk_score": 36.0,
             "news_sentiment": "neutral"
           },
           "price_trend": {
@@ -158374,7 +158369,7 @@
             {
               "affected_ticker": "CEG",
               "alert_level": "NO_ALERT",
-              "alert_score": 8.62,
+              "alert_score": 8.71,
               "alert_type": "Stock Bounce Setup",
               "confirmation_needed": [
                 "价格站上主路径确认价",
@@ -158784,7 +158779,7 @@
           "components": {
             "catalyst": {
               "evidence": [
-                "公司新闻已接入: NRG's AI Plant Costs Five Times Its Spare Cash",
+                "公司新闻已接入: 3 U.S. Utility Stocks With AI Data Center Power Demand Exposure",
                 "增长数据具备 EPS 上修叙事基础"
               ],
               "max_points": 10,
@@ -158899,7 +158894,7 @@
           },
           "thesis": {
             "capital_confirmation": "资金确认不足或仍需观察",
-            "catalyst": "NRG's AI Plant Costs Five Times Its Spare Cash",
+            "catalyst": "3 U.S. Utility Stocks With AI Data Center Power Demand Exposure",
             "expectation_gap": [
               "收入增长较强，具备正向预期差基础",
               "EPS 增长较强，可能支持盈利上修叙事"
@@ -158964,8 +158959,8 @@
             },
             "news_event": {
               "evidence": "公司新闻源已接入",
-              "reason": "NRG's AI Plant Costs Five Times Its Spare Cash",
-              "score": 53.96,
+              "reason": "3 U.S. Utility Stocks With AI Data Center Power Demand Exposure",
+              "score": 56.52,
               "status": "neutral"
             },
             "options_volatility": {
@@ -159000,7 +158995,7 @@
             }
           },
           "requires_multi_source_confirmation": true,
-          "stock_confluence_score": 47.82,
+          "stock_confluence_score": 48.01,
           "summary": "个股强判断必须先通过大盘风险背景，再通过板块/行业过滤，最后才看个股价格、成交量、相对强弱、波动率、新闻/事件和历史相似共振。",
           "supporting_evidence": [
             "个股跑赢所属板块",
@@ -161342,7 +161337,7 @@
             ],
             "major_company_headline": "Trump Media Is Up 4% Today but Still Down 87% in 2026 After the Nuclear Fusion Pivot. What Will It Take to Get DJT Stock Back to $2?",
             "news_count_24h": 0,
-            "news_count_72h": 10,
+            "news_count_72h": 9,
             "news_risk_score": 32.0,
             "news_sentiment": "negative"
           },
@@ -165652,7 +165647,7 @@
         "top_candidate": "CEG",
         "validation_status": "not_yet_validated"
       },
-      "generated_at": "2027-01-02T01:24:51.038072+00:00",
+      "generated_at": "2027-01-02T02:12:02.459096+00:00",
       "model_version": "stock_baseline_v1",
       "notes": [
         "This radar ranks next-day high-elasticity forecast candidates, not trade recommendations.",
@@ -165674,7 +165669,7 @@
           "candidate_type": "failed_bounce_risk",
           "catalyst_score": 61.94,
           "company_name": "Constellation Energy Corp",
-          "confluence_score": 47.82,
+          "confluence_score": 48.01,
           "data_missing": [
             "single_stock_options"
           ],
@@ -165691,7 +165686,7 @@
             "mid": 266.87,
             "range_pct": 0.0352
           },
-          "final_radar_score": 55.32,
+          "final_radar_score": 55.34,
           "forecast_date": "2026-12-31",
           "invalidation_level": 225.43,
           "last_close": 267.20001220703125,
@@ -166087,7 +166082,7 @@
       },
       "question": "high final_radar_score 是否真的对应更大次日 range？"
     },
-    "generated_at": "2027-01-02T01:24:51.059556+00:00",
+    "generated_at": "2027-01-02T02:12:02.482073+00:00",
     "not_validated_warning": "not_enough_forward_samples",
     "pending_records": 557,
     "risk_score_effectiveness": {
@@ -166159,7 +166154,7 @@
       "top_candidate": "CEG",
       "validation_status": "not_yet_validated"
     },
-    "generated_at": "2027-01-02T01:24:51.038072+00:00",
+    "generated_at": "2027-01-02T02:12:02.459096+00:00",
     "model_version": "stock_baseline_v1",
     "notes": [
       "This radar ranks next-day high-elasticity forecast candidates, not trade recommendations.",
@@ -166181,7 +166176,7 @@
         "candidate_type": "failed_bounce_risk",
         "catalyst_score": 61.94,
         "company_name": "Constellation Energy Corp",
-        "confluence_score": 47.82,
+        "confluence_score": 48.01,
         "data_missing": [
           "single_stock_options"
         ],
@@ -166198,7 +166193,7 @@
           "mid": 266.87,
           "range_pct": 0.0352
         },
-        "final_radar_score": 55.32,
+        "final_radar_score": 55.34,
         "forecast_date": "2026-12-31",
         "invalidation_level": 225.43,
         "last_close": 267.20001220703125,
